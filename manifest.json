@@ -8,12 +8,23 @@
       "description": "AnimeSalt (animesalt.cx) - anime with Hindi/Tamil/Telugu/English audio, HLS streams",
       "version": "1.0.0",
       "author": "Deepakraj1207",
-      "supportedTypes": ["movie", "tv"],
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
       "filename": "providers/animesalt.js",
       "enabled": true,
-      "formats": ["m3u8"],
+      "formats": [
+        "m3u8"
+      ],
       "logo": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
-      "contentLanguage": ["hi", "ta", "te", "en", "ja"]
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en",
+        "ja"
+      ]
     },
     {
       "id": "thengamoodi",
@@ -21,12 +32,62 @@
       "description": "ThengaMoodi - Tamil-dubbed classic cartoons (Pokemon, Ben 10, Avatar, Power Rangers...)",
       "version": "1.0.0",
       "author": "Deepakraj1207",
-      "supportedTypes": ["tv"],
+      "supportedTypes": [
+        "tv"
+      ],
       "filename": "providers/thengamoodi.js",
       "enabled": true,
-      "formats": ["mp4"],
+      "formats": [
+        "mp4"
+      ],
       "logo": "https://www.google.com/s2/favicons?domain=thengamoodi.blogspot.com&sz=128",
-      "contentLanguage": ["ta"]
+      "contentLanguage": [
+        "ta"
+      ]
+    },
+    {
+      "id": "piratexplay",
+      "name": "PirateXPlay",
+      "description": "PirateXPlay (piratexplay.cc) - multi-audio anime, series and movies (Hindi/Tamil/Telugu/English/Japanese)",
+      "version": "1.0.0",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/piratexplay.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=piratexplay.cc&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "tamilgun",
+      "name": "TamilGun",
+      "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via playallu player",
+      "version": "1.0.0",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/tamilgun.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=tamilgun.now&sz=128",
+      "contentLanguage": [
+        "ta"
+      ]
     }
   ]
 }

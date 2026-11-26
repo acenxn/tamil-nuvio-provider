@@ -19,8 +19,12 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 |---|---|---|---|---|
 | **AnimeSalt** | animesalt.cx | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
 | **ThengaMoodi** | thengamoodi.blogspot.com | tv | MP4 (360p) | Tamil |
+| **PirateXPlay** | piratexplay.cc | movie, tv | HLS / MP4 | Hindi, Tamil, Telugu, English, Japanese |
+| **TamilGun** | tamilgun.now | movie | HLS (m3u8) | Tamil |
 
 ### Notes
+- **PirateXPlay**: matches titles by TMDB id (site slugs end in the id). Streams come from Abyss / FirePlayer / StreamWish-style hosts and may need the headers on each stream object.
+- **TamilGun**: movies only; resolves the playallu player (AES-signed API call) to an HLS URL. Needs the stream's `Referer`/`Origin` headers.
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
 - **ThengaMoodi**: classic Tamil-dubbed cartoons. Only titles with a matching Blogspot mirror return streams (e.g. Pokémon, Avatar work; Ben 10 may not). Links are googlevideo URLs that expire after roughly 8 hours.
 
@@ -31,7 +35,9 @@ my-nuvio-providers/
 ├── manifest.json        # provider index read by Nuvio
 ├── providers/
 │   ├── animesalt.js
-│   └── thengamoodi.js
+│   ├── thengamoodi.js
+│   ├── piratexplay.js
+│   └── tamilgun.js
 ├── scripts/
 │   ├── test-provider.js       # run one provider from the CLI
 │   └── validate-manifest.js   # check manifest ↔ files
