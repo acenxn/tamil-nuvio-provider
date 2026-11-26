@@ -1,0 +1,32 @@
+{
+  "name": "My Nuvio Providers",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "description": "AnimeSalt (animesalt.cx) - anime with Hindi/Tamil/Telugu/English audio, HLS streams",
+      "version": "1.0.0",
+      "author": "Deepakraj1207",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/animesalt.js",
+      "enabled": true,
+      "formats": ["m3u8"],
+      "logo": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
+      "contentLanguage": ["hi", "ta", "te", "en", "ja"]
+    },
+    {
+      "id": "thengamoodi",
+      "name": "ThengaMoodi",
+      "description": "ThengaMoodi - Tamil-dubbed classic cartoons (Pokemon, Ben 10, Avatar, Power Rangers...)",
+      "version": "1.0.0",
+      "author": "Deepakraj1207",
+      "supportedTypes": ["tv"],
+      "filename": "providers/thengamoodi.js",
+      "enabled": true,
+      "formats": ["mp4"],
+      "logo": "https://www.google.com/s2/favicons?domain=thengamoodi.blogspot.com&sz=128",
+      "contentLanguage": ["ta"]
+    }
+  ]
+}
