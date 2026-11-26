@@ -1,0 +1,14 @@
+{
+  "name": "my-nuvio-providers",
+  "version": "1.0.0",
+  "description": "Local scraper providers for Nuvio",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate-manifest.js",
+    "test": "node scripts/test-provider.js"
+  },
+  "devDependencies": {
+    "cheerio-without-node-native": "*",
+    "crypto-js": "^4.2.0"
+  }
+}
