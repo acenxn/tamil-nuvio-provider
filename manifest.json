@@ -1,12 +1,12 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "scrapers": [
     {
       "id": "animesalt",
       "name": "AnimeSalt",
       "description": "AnimeSalt (animesalt.cx) - anime with Hindi/Tamil/Telugu/English audio, HLS streams",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -30,7 +30,7 @@
       "id": "thengamoodi",
       "name": "ThengaMoodi",
       "description": "ThengaMoodi - Tamil-dubbed classic cartoons (Pokemon, Ben 10, Avatar, Power Rangers...)",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "tv"
@@ -49,7 +49,7 @@
       "id": "piratexplay",
       "name": "PirateXPlay",
       "description": "PirateXPlay (piratexplay.cc) - multi-audio anime, series and movies (Hindi/Tamil/Telugu/English/Japanese)",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -74,7 +74,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via playallu player",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
