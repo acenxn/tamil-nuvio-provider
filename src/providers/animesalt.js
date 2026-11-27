@@ -723,7 +723,10 @@ async function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
   // Season buttons carry data-season="N" and data-post="{WordPress post ID}"
   // The site uses <a data-post="…" data-season="N"> inside a .sel-temp container.
   let seasonBtn = $s(`[data-season="${seasonNum}"]`).first();
-  if (!seasonBtn.length) seasonBtn = $s("[data-season]").first(); // fallback to first season
+  // Only fall back to the first season button when season 1 was asked for;
+  // otherwise we would play an episode from the wrong season.
+  if (!seasonBtn.length && seasonNum === 1) seasonBtn = $s("[data-season]").first();
+  if (!seasonBtn.length) return null;
 
   const postId     = seasonBtn.attr("data-post");
   const dataSeason = seasonBtn.attr("data-season") || String(seasonNum);
@@ -819,15 +822,17 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       if (sim > bestSim) { bestSim = sim; best = item; }
     }
     // Accept even a low-similarity match as a last resort
-    if (bestSim < 0.2) best = results[0];
+    // No confident title match: return nothing rather than a different show
+    if (bestSim < 0.5) return [];
 
     // ── 4. Navigate to the episode/movie page ─────────────────────────────────
     let targetUrl = best.href;
     if (mediaType === "tv") {
       const epUrl = await findEpisodeUrl(best.href, seasonNum, episodeNum);
-      if (epUrl) targetUrl = epUrl;
-      // If no episode page was found, fall through to the series page
-      // (it won't have episode player iframes but won't throw)
+      // No episode page means no stream: the series page can carry a player for a
+      // different episode, which would play the wrong thing.
+      if (!epUrl) return [];
+      targetUrl = epUrl;
     }
 
     // ── 5. Extract all streams from the target page ──────────────────────────

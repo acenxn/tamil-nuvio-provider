@@ -505,7 +505,8 @@ function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
     const seriesHtml = yield seriesRes.text();
     const $s = cheerio.load(seriesHtml);
     let seasonBtn = $s(`[data-season="${seasonNum}"]`).first();
-    if (!seasonBtn.length) seasonBtn = $s("[data-season]").first();
+    if (!seasonBtn.length && seasonNum === 1) seasonBtn = $s("[data-season]").first();
+    if (!seasonBtn.length) return null;
     const postId = seasonBtn.attr("data-post");
     const dataSeason = seasonBtn.attr("data-season") || String(seasonNum);
     if (!postId) return null;
@@ -561,11 +562,12 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
           best = item;
         }
       }
-      if (bestSim < 0.2) best = results[0];
+      if (bestSim < 0.5) return [];
       let targetUrl = best.href;
       if (mediaType === "tv") {
         const epUrl = yield findEpisodeUrl(best.href, seasonNum, episodeNum);
-        if (epUrl) targetUrl = epUrl;
+        if (!epUrl) return [];
+        targetUrl = epUrl;
       }
       const rawStreams = yield extractStreamsFromPage(targetUrl);
       const seen = /* @__PURE__ */ new Set();
