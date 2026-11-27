@@ -90,7 +90,8 @@ function isRealStreamUrl(url) {
   if (!url || typeof url !== "string") return false;
   if (!url.startsWith("http://") && !url.startsWith("https://")) return false;
   const lc = url.toLowerCase();
-  if (lc.includes("/embed/") || lc.includes("/embed-") || lc.includes("/e/") || lc.includes("/play.php") || lc.includes("/player.php") || lc.includes("abyssplayer.com") || lc.includes("short.icu") || lc.includes("cloudy.upns.one") || lc.includes("vidcloud.upns.ink") || lc.includes("filesforever.link") || lc.includes("strmup.to") || lc.includes("emturbovid.com") || lc.includes("animedekho.app") || lc.includes("animesalt.cx") || lc.includes("youtube.com") || lc.includes("youtu.be") || lc.includes("vimeo.com") || lc.includes(".html") || lc.includes(".htm") || lc.includes(".php") || lc.includes("#")) return false;
+  if (lc.includes("/embed/") || lc.includes("/embed-") || lc.includes("/e/") || lc.includes("/play.php") || lc.includes("/player.php") || lc.includes("abyssplayer.com") || lc.includes("short.icu") || lc.includes("cloudy.upns.one") || lc.includes("vidcloud.upns.ink") || lc.includes("filesforever.link") || lc.includes("strmup.to") || lc.includes("emturbovid.com") || lc.includes("animedekho.app") || lc.includes("animesalt.cx") || lc.includes("youtube.com") || lc.includes("youtu.be") || lc.includes("vimeo.com") || lc.includes(".html") || lc.includes(".htm") || lc.includes(".php") || lc.includes("#") || // Abyss/Hydrax /sora/ links only play in Abyss's own web player (404 elsewhere)
+  lc.includes("/sora/") || lc.includes("sssrr.org")) return false;
   return lc.includes(".m3u8") || lc.includes(".mp4") || lc.includes(".mkv") || lc.includes(".mpd") || lc.includes("/sora/") || lc.includes("/stream/");
 }
 function isPlayableStream(stream) {
@@ -357,7 +358,13 @@ function fetchTmdbDetails(tmdbId, mediaType) {
       const d = yield res.json();
       return {
         title: mediaType === "movie" ? d.title || d.original_title || "" : d.name || d.original_name || "",
-        original: mediaType === "movie" ? d.original_title : d.original_name
+        original: mediaType === "movie" ? d.original_title : d.original_name,
+        year: ((mediaType === "movie" ? d.release_date : d.first_air_date) || "").slice(0, 4),
+        // episode counts per season number (season 0 = specials), for absolute numbering
+        seasons: (d.seasons || []).reduce((acc, s) => {
+          acc[s.season_number] = s.episode_count || 0;
+          return acc;
+        }, {})
       };
     } catch (e) {
       return null;
@@ -394,13 +401,17 @@ function searchSite(keyword) {
 }
 function findEntry(details, tmdbId, mediaType) {
   return __async(this, null, function* () {
-    const queries = [details.title, details.original].filter(Boolean);
+    const ascii = (details.title || "").normalize("NFD").replace(/[̀-ͯ]/g, "");
+    const queries = [...new Set([details.title, ascii, details.original].filter(Boolean))];
     for (const q of queries) {
-      const results = yield searchSite(q);
+      let results = yield searchSite(q);
+      if (!results.length) results = yield searchSite(q);
       const hit = results.find((r) => r.slug.endsWith(`-${tmdbId}`));
       if (hit) return hit;
     }
-    return null;
+    const base = ascii.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    if (!base) return null;
+    return { title: details.title, type: mediaType === "movie" ? "movie" : "series", slug: mediaType === "movie" ? `${base}${details.year ? "-" + details.year : ""}-${tmdbId}` : `${base}-season-1-${tmdbId}`, guessed: true };
   });
 }
 function resolveSeasonSlug(slug, seasonNum) {
@@ -440,21 +451,18 @@ function extractStreamsFromPage(pageUrl) {
       iframes.set(src, serverNames[idx] || `Server ${idx + 1}`);
     });
     const streams = [];
-    yield Promise.allSettled([...iframes].map(([u, serverName]) => {
-      if (u.includes("player.php") && u.includes("data=")) {
-        try {
-          const data = queryParam(u, "data");
-          if (data) return extractMultiLang(data, serverName).then((r) => {
-            if (r == null ? void 0 : r.length) streams.push(...r);
-          });
-        } catch (e) {
-        }
+    const vidmolyUrls = [];
+    yield Promise.allSettled([...iframes].map(([rawUrl, serverName]) => {
+      let u = rawUrl.includes("/proxy/play.php") ? queryParam(rawUrl, "url") || rawUrl : rawUrl;
+      if (/animedekho\.[a-z]+\/moly\.php/.test(u) && queryParam(u, "url")) {
+        u = `https://vidmoly.net/embed-${queryParam(u, "url")}.html`;
+      }
+      if (u.includes("abyssplayer.com") || u.includes("short.icu") || u.includes("multi.php") || u.includes("player.php")) {
         return Promise.resolve();
       }
-      if (u.includes("abyssplayer.com") || u.includes("short.icu")) {
-        return extractAbyss(u, "Default", serverName).then((r) => {
-          if (r == null ? void 0 : r.length) streams.push(...r);
-        });
+      if (u.includes("vidmoly")) {
+        vidmolyUrls.push([u, serverName]);
+        return Promise.resolve();
       }
       if (u.includes("ravok.buzz") || u.includes("zephyrix")) {
         return extractFirePlayer(u, serverName).then((r) => {
@@ -478,7 +486,36 @@ function extractStreamsFromPage(pageUrl) {
       }
       return Promise.resolve();
     }));
+    for (const [u, serverName] of vidmolyUrls) {
+      const r = yield extractVidmoly(u, serverName);
+      if (r) {
+        streams.push(r);
+        break;
+      }
+    }
     return streams;
+  });
+}
+function extractVidmoly(url, serverName) {
+  return __async(this, null, function* () {
+    try {
+      const res = yield fetch(url, { headers: __spreadProps(__spreadValues({}, HEADERS), { Referer: `${MAIN_URL}/` }), redirect: "follow" });
+      if (!res.ok) return null;
+      const html = yield res.text();
+      const m = html.match(/file\s*:\s*['"](https?:[^'"]+\.m3u8[^'"]*)['"]/);
+      if (!m) return null;
+      const origin = originOf(res.url || url) || "https://vidmoly.biz";
+      return {
+        name: `PirateXPlay [${serverName || "Vidmoly"}] (HLS)`,
+        url: m[1],
+        quality: "Auto",
+        headers: { Referer: `${origin}/`, Origin: origin, "User-Agent": UA },
+        subtitles: [],
+        type: "m3u8"
+      };
+    } catch (e) {
+      return null;
+    }
   });
 }
 function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
@@ -493,7 +530,14 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
         pageUrl = `${MAIN_URL}/movies/${entry.slug}/`;
       } else {
         const seasonSlug = yield resolveSeasonSlug(entry.slug, seasonNum);
-        pageUrl = `${MAIN_URL}/episode/${seasonSlug}-${seasonNum}x${episodeNum}/`;
+        let absolute = episodeNum;
+        for (let s = 1; s < seasonNum; s++) absolute += details.seasons[s] || 0;
+        const candidates = [.../* @__PURE__ */ new Set([episodeNum, absolute])].map((n) => `${MAIN_URL}/episode/${seasonSlug}-${seasonNum}x${n}/`);
+        pageUrl = candidates[0];
+        if (candidates.length > 1) {
+          const first = yield getHtml(candidates[0]).catch(() => "");
+          if (!/id=["']options-\d+["'][\s\S]*?<iframe/.test(first)) pageUrl = candidates[1];
+        }
       }
       const raw = yield extractStreamsFromPage(pageUrl);
       const seen = /* @__PURE__ */ new Set();

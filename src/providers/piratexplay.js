@@ -83,7 +83,9 @@ function isRealStreamUrl(url) {
     lc.includes("animesalt.cx") || lc.includes("youtube.com") ||
     lc.includes("youtu.be") || lc.includes("vimeo.com") ||
     lc.includes(".html") || lc.includes(".htm") ||
-    lc.includes(".php") || lc.includes("#")
+    lc.includes(".php") || lc.includes("#") ||
+    // Abyss/Hydrax /sora/ links only play in Abyss's own web player (404 elsewhere)
+    lc.includes("/sora/") || lc.includes("sssrr.org")
   ) return false;
   return (
     lc.includes(".m3u8") || lc.includes(".mp4") || lc.includes(".mkv") ||
@@ -459,6 +461,9 @@ async function fetchTmdbDetails(tmdbId, mediaType) {
     return {
       title: mediaType === "movie" ? (d.title || d.original_title || "") : (d.name || d.original_name || ""),
       original: mediaType === "movie" ? d.original_title : d.original_name,
+      year: ((mediaType === "movie" ? d.release_date : d.first_air_date) || "").slice(0, 4),
+      // episode counts per season number (season 0 = specials), for absolute numbering
+      seasons: (d.seasons || []).reduce((acc, s) => { acc[s.season_number] = s.episode_count || 0; return acc; }, {}),
     };
   } catch {
     return null;
@@ -494,13 +499,19 @@ async function searchSite(keyword) {
 
 /** Find the site entry for a TMDB id: the slug ends with "-{tmdbId}". */
 async function findEntry(details, tmdbId, mediaType) {
-  const queries = [details.title, details.original].filter(Boolean);
+  const ascii = (details.title || "").normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const queries = [...new Set([details.title, ascii, details.original].filter(Boolean))];
   for (const q of queries) {
-    const results = await searchSite(q);
+    let results = await searchSite(q);
+    if (!results.length) results = await searchSite(q); // one retry: the API is flaky
     const hit = results.find((r) => r.slug.endsWith(`-${tmdbId}`));
     if (hit) return hit;
   }
-  return null;
+  // Fallback when search is unavailable: the site's slugs are "<title>-<tmdbId>" for
+  // movies and "<title>-season-<n>-<tmdbId>" for series.
+  const base = ascii.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  if (!base) return null;
+  return { title: details.title, type: mediaType === "movie" ? "movie" : "series", slug: mediaType === "movie" ? `${base}${details.year ? "-" + details.year : ""}-${tmdbId}` : `${base}-season-1-${tmdbId}`, guessed: true };
 }
 
 /** For TV: resolve the slug of the requested season from the series page. */
@@ -539,16 +550,24 @@ async function extractStreamsFromPage(pageUrl) {
   });
 
   const streams = [];
-  await Promise.allSettled([...iframes].map(([u, serverName]) => {
-    if (u.includes("player.php") && u.includes("data=")) {
-      try {
-        const data = queryParam(u, "data");
-        if (data) return extractMultiLang(data, serverName).then((r) => { if (r?.length) streams.push(...r); });
-      } catch {}
+  const vidmolyUrls = [];
+  await Promise.allSettled([...iframes].map(([rawUrl, serverName]) => {
+    // The site wraps some embeds as /proxy/play.php?url=<real embed>
+    let u = rawUrl.includes("/proxy/play.php") ? (queryParam(rawUrl, "url") || rawUrl) : rawUrl;
+    // animedekho.*/moly.php?url=<id> is a wrapper around vidmoly embed-<id>.html
+    if (/animedekho\.[a-z]+\/moly\.php/.test(u) && queryParam(u, "url")) {
+      u = `https://vidmoly.net/embed-${queryParam(u, "url")}.html`;
+    }
+
+    // Abyss / Hydrax (abyssplayer.com, short.icu, multi.php) is skipped on purpose:
+    // its /sora/ links only play inside Abyss's own chunked web player and
+    // return 404 to normal players such as Nuvio's.
+    if (u.includes("abyssplayer.com") || u.includes("short.icu") || u.includes("multi.php") || u.includes("player.php")) {
       return Promise.resolve();
     }
-    if (u.includes("abyssplayer.com") || u.includes("short.icu")) {
-      return extractAbyss(u, "Default", serverName).then((r) => { if (r?.length) streams.push(...r); });
+    if (u.includes("vidmoly")) {
+      vidmolyUrls.push([u, serverName]); // done one at a time below; vidmoly rejects bursts
+      return Promise.resolve();
     }
     if (u.includes("ravok.buzz") || u.includes("zephyrix")) {
       return extractFirePlayer(u, serverName).then((r) => { if (r?.url) streams.push(r); });
@@ -566,7 +585,33 @@ async function extractStreamsFromPage(pageUrl) {
     }
     return Promise.resolve();
   }));
+  for (const [u, serverName] of vidmolyUrls) {
+    const r = await extractVidmoly(u, serverName);
+    if (r) { streams.push(r); break; }
+  }
   return streams;
+}
+
+/** vidmoly.* embeds expose a plain jwplayer `sources: [{ file: '...m3u8' }]`. */
+async function extractVidmoly(url, serverName) {
+  try {
+    const res = await fetch(url, { headers: { ...HEADERS, Referer: `${MAIN_URL}/` }, redirect: "follow" });
+    if (!res.ok) return null;
+    const html = await res.text();
+    const m = html.match(/file\s*:\s*['"](https?:[^'"]+\.m3u8[^'"]*)['"]/);
+    if (!m) return null;
+    const origin = originOf(res.url || url) || "https://vidmoly.biz";
+    return {
+      name: `PirateXPlay [${serverName || "Vidmoly"}] (HLS)`,
+      url: m[1],
+      quality: "Auto",
+      headers: { Referer: `${origin}/`, Origin: origin, "User-Agent": UA },
+      subtitles: [],
+      type: "m3u8",
+    };
+  } catch {
+    return null;
+  }
 }
 
 // ── Main export ──────────────────────────────────────────────────────────────
@@ -584,7 +629,17 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       pageUrl = `${MAIN_URL}/movies/${entry.slug}/`;
     } else {
       const seasonSlug = await resolveSeasonSlug(entry.slug, seasonNum);
-      pageUrl = `${MAIN_URL}/episode/${seasonSlug}-${seasonNum}x${episodeNum}/`;
+      // Some shows keep absolute numbering inside seasons (Naruto Shippuden S2E1 = "2x33"),
+      // so try the per-season number first, then the absolute one from TMDB counts.
+      let absolute = episodeNum;
+      for (let s = 1; s < seasonNum; s++) absolute += details.seasons[s] || 0;
+      const candidates = [...new Set([episodeNum, absolute])]
+        .map((n) => `${MAIN_URL}/episode/${seasonSlug}-${seasonNum}x${n}/`);
+      pageUrl = candidates[0];
+      if (candidates.length > 1) {
+        const first = await getHtml(candidates[0]).catch(() => "");
+        if (!/id=["']options-\d+["'][\s\S]*?<iframe/.test(first)) pageUrl = candidates[1];
+      }
     }
 
     const raw = await extractStreamsFromPage(pageUrl);

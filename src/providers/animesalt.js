@@ -122,7 +122,9 @@ function isRealStreamUrl(url) {
     lc.includes("animesalt.cx") || lc.includes("youtube.com") ||
     lc.includes("youtu.be") || lc.includes("vimeo.com") ||
     lc.includes(".html") || lc.includes(".htm") ||
-    lc.includes(".php") || lc.includes("#")
+    lc.includes(".php") || lc.includes("#") ||
+    // Abyss/Hydrax /sora/ links only play in Abyss's own web player (404 elsewhere)
+    lc.includes("/sora/") || lc.includes("sssrr.org")
   ) return false;
   return (
     lc.includes(".m3u8") || lc.includes(".mp4") || lc.includes(".mkv") ||

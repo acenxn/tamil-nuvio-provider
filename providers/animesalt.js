@@ -106,7 +106,8 @@ function isRealStreamUrl(url) {
   if (!url || typeof url !== "string") return false;
   if (!url.startsWith("http://") && !url.startsWith("https://")) return false;
   const lc = url.toLowerCase();
-  if (lc.includes("/embed/") || lc.includes("/embed-") || lc.includes("/e/") || lc.includes("/play.php") || lc.includes("/player.php") || lc.includes("abyssplayer.com") || lc.includes("short.icu") || lc.includes("cloudy.upns.one") || lc.includes("vidcloud.upns.ink") || lc.includes("filesforever.link") || lc.includes("strmup.to") || lc.includes("emturbovid.com") || lc.includes("animedekho.app") || lc.includes("animesalt.cx") || lc.includes("youtube.com") || lc.includes("youtu.be") || lc.includes("vimeo.com") || lc.includes(".html") || lc.includes(".htm") || lc.includes(".php") || lc.includes("#")) return false;
+  if (lc.includes("/embed/") || lc.includes("/embed-") || lc.includes("/e/") || lc.includes("/play.php") || lc.includes("/player.php") || lc.includes("abyssplayer.com") || lc.includes("short.icu") || lc.includes("cloudy.upns.one") || lc.includes("vidcloud.upns.ink") || lc.includes("filesforever.link") || lc.includes("strmup.to") || lc.includes("emturbovid.com") || lc.includes("animedekho.app") || lc.includes("animesalt.cx") || lc.includes("youtube.com") || lc.includes("youtu.be") || lc.includes("vimeo.com") || lc.includes(".html") || lc.includes(".htm") || lc.includes(".php") || lc.includes("#") || // Abyss/Hydrax /sora/ links only play in Abyss's own web player (404 elsewhere)
+  lc.includes("/sora/") || lc.includes("sssrr.org")) return false;
   return lc.includes(".m3u8") || lc.includes(".mp4") || lc.includes(".mkv") || lc.includes(".mpd") || lc.includes("/sora/") || lc.includes("/stream/");
 }
 function isPlayableStream(stream) {

@@ -89,6 +89,46 @@ async function nuvioFetch(url, options = {}) {
   };
 }
 
+// Fetch the stream the way a player would (with the stream's headers) and check
+// that real media bytes come back: MPEG-TS (0x47), fMP4/MP4 ('ftyp'/'moof'/'styp'),
+// or an HLS playlist whose first media segment is one of those.
+function looksLikeMedia(buf) {
+  if (!buf || buf.length < 8) return false;
+  if (buf[0] === 0x47) return true;
+  const box = buf.slice(4, 8).toString("latin1");
+  return ["ftyp", "moof", "styp", "sidx", "moov"].includes(box);
+}
+async function probe(s) {
+  const headers = s.headers || {};
+  const get = async (u, range) => {
+    const r = await fetch(u, { headers: range ? { ...headers, Range: "bytes=0-2047" } : headers, signal: AbortSignal.timeout(15000) });
+    const b = Buffer.from(await r.arrayBuffer());
+    return { r, b };
+  };
+  try {
+    let { r, b } = await get(s.url, !/m3u8/i.test(s.url));
+    if (!r.ok) return `HTTP ${r.status}`;
+    let text = b.toString("utf8");
+    let base = r.url || s.url;
+    if (text.startsWith("#EXTM3U")) {
+      const firstUri = (t) => t.split(/\r?\n/).find((l) => l && !l.startsWith("#"));
+      if (/#EXT-X-STREAM-INF/.test(text)) {
+        const v = new URL(firstUri(text), base).href;
+        ({ r, b } = await get(v));
+        if (!r.ok) return `variant HTTP ${r.status}`;
+        text = b.toString("utf8"); base = r.url || v;
+      }
+      const seg = firstUri(text);
+      if (!seg) return "empty playlist";
+      ({ r, b } = await get(new URL(seg, base).href, true));
+      if (!r.ok) return `segment HTTP ${r.status}`;
+    }
+    return looksLikeMedia(b) ? "PLAYABLE" : `not media (${(r.headers.get("content-type") || "?")})`;
+  } catch (e) {
+    return `error ${e.cause && e.cause.code || e.name}`;
+  }
+}
+
 const cheerio = makeCheerio();
 const sandbox = {
   console,
@@ -121,6 +161,11 @@ getStreams(String(tmdbId), mediaType, season == null ? undefined : Number(season
     const out = JSON.parse(JSON.stringify(r || []));
     const valid = out.filter((s) => s && typeof s.url === "string" && s.url.trim());
     console.log(`${name}: ${valid.length} stream(s) in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
-    for (const s of valid) console.log(" -", s.name || s.title, "|", s.quality, "|", s.url.slice(0, 90));
+    return (async () => {
+      for (const s of valid) {
+        const verdict = await probe(s);
+        console.log(` - [${verdict}]`, s.name || s.title, "|", s.quality, "|", s.url.slice(0, 80));
+      }
+    })();
   })
   .catch((e) => { clearTimeout(killer); console.error("getStreams error:", e && e.stack || e); process.exit(1); });

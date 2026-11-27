@@ -19,13 +19,13 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 |---|---|---|---|---|
 | **AnimeSalt** | animesalt.cx | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
 | **ThengaMoodi** | thengamoodi.blogspot.com | tv | MP4 (360p) | Tamil |
-| **PirateXPlay** | piratexplay.cc | movie, tv | HLS / MP4 | Hindi, Tamil, Telugu, English, Japanese |
+| **PirateXPlay** | piratexplay.cc | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
 | **TamilGun** | tamilgun.now | movie | HLS (m3u8) | Tamil |
 
 ### Notes
 - TMDB lookups go to `api.tmdb.org` first and fall back to `api.themoviedb.org`, because some ISPs (e.g. Jio) block the latter.
 - **TamilGun**: `tamilgun.now` is blocked on some Indian ISPs; it returns nothing there unless you use a VPN/DNS change.
-- **PirateXPlay**: matches titles by TMDB id (site slugs end in the id). Streams come from Abyss / FirePlayer / StreamWish-style hosts and may need the headers on each stream object.
+- **PirateXPlay**: matches titles by TMDB id. Returns Ravok and Vidmoly HLS streams. Abyss/Hydrax servers are skipped because their links only play inside Abyss's own web player. Handles shows that keep absolute episode numbers inside seasons (e.g. Naruto Shippuden).
 - **TamilGun**: movies only; resolves the playallu player (AES-signed API call) to an HLS URL. Needs the stream's `Referer`/`Origin` headers.
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
 - **ThengaMoodi**: classic Tamil-dubbed cartoons. Only titles with a matching Blogspot mirror return streams (e.g. Pokémon, Avatar work; Ben 10 may not). Links are googlevideo URLs that expire after roughly 8 hours.
