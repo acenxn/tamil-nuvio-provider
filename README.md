@@ -1,4 +1,4 @@
-# My Nuvio Providers
+# Tamil Nuvio Provider
 
 Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), structured like the All-in-One-Nuvio repository: a `manifest.json` index plus one self-contained JS file per provider.
 
@@ -8,7 +8,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 2. Add this repository URL:
 
    ```
-   https://raw.githubusercontent.com/Deepakraj1207/my-nuvio-providers/refs/heads/main/manifest.json
+   https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
    ```
 
 3. Enable the scrapers you want.
@@ -31,7 +31,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 ## Repository layout
 
 ```
-my-nuvio-providers/
+tamil-nuvio-provider/
 ├── manifest.json        # provider index read by Nuvio
 ├── providers/
 │   ├── animesalt.js
