@@ -23,6 +23,8 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 | **TamilGun** | tamilgun.now | movie | HLS (m3u8) | Tamil |
 
 ### Notes
+- TMDB lookups go to `api.tmdb.org` first and fall back to `api.themoviedb.org`, because some ISPs (e.g. Jio) block the latter.
+- **TamilGun**: `tamilgun.now` is blocked on some Indian ISPs; it returns nothing there unless you use a VPN/DNS change.
 - **PirateXPlay**: matches titles by TMDB id (site slugs end in the id). Streams come from Abyss / FirePlayer / StreamWish-style hosts and may need the headers on each stream object.
 - **TamilGun**: movies only; resolves the playallu player (AES-signed API call) to an HLS URL. Needs the stream's `Referer`/`Origin` headers.
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
@@ -39,6 +41,8 @@ tamil-nuvio-provider/
 │   ├── piratexplay.js
 │   └── tamilgun.js
 ├── scripts/
+│   ├── build.js               # transpile src/providers -> providers
+│   ├── nuvio-sandbox.js       # emulate the Nuvio plugin runtime
 │   ├── test-provider.js       # run one provider from the CLI
 │   └── validate-manifest.js   # check manifest ↔ files
 ├── package.json
@@ -65,13 +69,14 @@ Providers may use `cheerio-without-node-native` and `crypto-js`, which Nuvio sup
 
 ```powershell
 npm install
+npm run build                                   # src/providers -> providers (what Nuvio loads)
 npm run validate
-npm test -- animesalt 31910 tv 1 1
+npm run sandbox -- piratexplay 31910 tv 1 1     # run a provider the way Nuvio does (QuickJS rules, 60 s limit)
 ```
 
 ## Adding a provider
 
-1. Add `providers/<id>.js` exporting `getStreams`.
+1. Add `src/providers/<id>.js` exporting `getStreams`, then `npm run build`.
 2. Add an entry to `manifest.json` (`id`, `name`, `description`, `version`, `supportedTypes`, `filename`, `enabled`, `formats`, `logo`, `contentLanguage`).
 3. Run `npm run validate`, commit and push. Bump the entry's `version` when you change a provider so Nuvio refreshes it.
 

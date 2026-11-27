@@ -50,7 +50,19 @@ function queryParam(u, k) {
 }
 const MAIN_URL = "https://piratexplay.cc";
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
-const TMDB_BASE = "https://api.themoviedb.org/3";
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+function tmdbFetch(pathAndQuery, options) {
+  return __async(this, null, function* () {
+    for (const base of TMDB_HOSTS) {
+      try {
+        const res = yield fetch(base + pathAndQuery, options);
+        if (res.ok) return res;
+      } catch (e) {
+      }
+    }
+    return { ok: false, status: 0, json: () => Promise.resolve(null), text: () => Promise.resolve("") };
+  });
+}
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 const HEADERS = {
   "User-Agent": UA,
@@ -340,7 +352,7 @@ function fetchTmdbDetails(tmdbId, mediaType) {
   return __async(this, null, function* () {
     try {
       const ep = mediaType === "movie" ? "movie" : "tv";
-      const res = yield fetch(`${TMDB_BASE}/${ep}/${tmdbId}?api_key=${TMDB_KEY}`, { headers: HEADERS });
+      const res = yield tmdbFetch(`/${ep}/${tmdbId}?api_key=${TMDB_KEY}`, { headers: HEADERS });
       if (!res.ok) return null;
       const d = yield res.json();
       return {

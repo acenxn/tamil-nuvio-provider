@@ -33,7 +33,17 @@ const cheerio = require("cheerio-without-node-native");
 // ── Constants ─────────────────────────────────────────────────────────────────
 
 const TMDB_KEY  = "1865f43a0549ca50d341dd9ab8b29f49";
-const TMDB_BASE = "https://api.themoviedb.org/3";
+// api.themoviedb.org is blocked by some ISPs (e.g. Jio in India); api.tmdb.org is the official alternate host.
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+async function tmdbFetch(pathAndQuery, options) {
+  for (const base of TMDB_HOSTS) {
+    try {
+      const res = await fetch(base + pathAndQuery, options);
+      if (res.ok) return res;
+    } catch (e) {}
+  }
+  return { ok: false, status: 0, json: () => Promise.resolve(null), text: () => Promise.resolve("") };
+}
 const UA        = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 
 const HEADERS = {
@@ -226,8 +236,8 @@ async function fetchHtml(url, extraHeaders = {}) {
 async function fetchTmdbDetails(tmdbId, mediaType) {
   try {
     const ep  = mediaType === "movie" ? "movie" : "tv";
-    const url = `${TMDB_BASE}/${ep}/${tmdbId}?api_key=${TMDB_KEY}`;
-    const res = await fetch(url, { headers: HEADERS });
+    const url = `/${ep}/${tmdbId}?api_key=${TMDB_KEY}`;
+    const res = await tmdbFetch(url, { headers: HEADERS });
     if (!res.ok) return null;
     const d = await res.json();
     return {

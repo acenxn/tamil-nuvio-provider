@@ -16,7 +16,17 @@ function originOf(u) { const m = String(u).match(/^(https?:[/][/][^/?#]+)/i); re
 function queryParam(u, k) { const m = String(u).match(new RegExp("[?&]" + k + "=([^&#]*)")); return m ? decodeURIComponent(m[1]) : null; }
 
 const TMDB_KEY  = "1865f43a0549ca50d341dd9ab8b29f49";
-const TMDB_BASE = "https://api.themoviedb.org/3";
+// api.themoviedb.org is blocked by some ISPs (e.g. Jio in India); api.tmdb.org is the official alternate host.
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+async function tmdbFetch(pathAndQuery, options) {
+  for (const base of TMDB_HOSTS) {
+    try {
+      const res = await fetch(base + pathAndQuery, options);
+      if (res.ok) return res;
+    } catch (e) {}
+  }
+  return { ok: false, status: 0, json: () => Promise.resolve(null), text: () => Promise.resolve("") };
+}
 const BASE_URL  = "https://tamilgun.now";
 const PLAYER_ORIGIN = "https://play.playallu.xyz";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
@@ -69,7 +79,7 @@ async function getText(url, headers = {}) {
 }
 
 async function fetchTmdbMovie(tmdbId) {
-  const res = await fetch(`${TMDB_BASE}/movie/${tmdbId}?api_key=${TMDB_KEY}`, { headers: HEADERS });
+  const res = await tmdbFetch(`/movie/${tmdbId}?api_key=${TMDB_KEY}`, { headers: HEADERS });
   if (!res.ok) return null;
   const d = await res.json();
   return {

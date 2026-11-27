@@ -48,7 +48,19 @@ function queryParam(u, k) {
   return m ? decodeURIComponent(m[1]) : null;
 }
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
-const TMDB_BASE = "https://api.themoviedb.org/3";
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+function tmdbFetch(pathAndQuery, options) {
+  return __async(this, null, function* () {
+    for (const base of TMDB_HOSTS) {
+      try {
+        const res = yield fetch(base + pathAndQuery, options);
+        if (res.ok) return res;
+      } catch (e) {
+      }
+    }
+    return { ok: false, status: 0, json: () => Promise.resolve(null), text: () => Promise.resolve("") };
+  });
+}
 const BASE_URL = "https://tamilgun.now";
 const PLAYER_ORIGIN = "https://play.playallu.xyz";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
@@ -92,7 +104,7 @@ function getText(_0) {
 }
 function fetchTmdbMovie(tmdbId) {
   return __async(this, null, function* () {
-    const res = yield fetch(`${TMDB_BASE}/movie/${tmdbId}?api_key=${TMDB_KEY}`, { headers: HEADERS });
+    const res = yield tmdbFetch(`/movie/${tmdbId}?api_key=${TMDB_KEY}`, { headers: HEADERS });
     if (!res.ok) return null;
     const d = yield res.json();
     return {
