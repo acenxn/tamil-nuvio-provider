@@ -83,7 +83,12 @@ function aesEncryptToHex(plain, pass) {
   return CryptoJS.enc.Base64.parse(b64).toString(CryptoJS.enc.Hex);
 }
 function cleanTitle(s) {
-  return (s || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  const ROMAN = { ii: "2", iii: "3", iv: "4", v: "5", vi: "6" };
+  return (s || "").toLowerCase().replace(/[-_:]/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\b(ii|iii|iv|v|vi)\b/g, (r) => ROMAN[r]).replace(/\s+/g, " ").trim();
+}
+const NOISE_WORDS = /\b(hd|hq|cam|camrip|hdrip|hdtv|predvd|dvdrip|dvdscr|webrip|web|dl|tc|ts|4k|1080p|720p|480p|tamil|dubbed|full|movie|uncut|original|audio|new|print|watch|online)\b/gi;
+function siteTitle(s) {
+  return (s || "").replace(/\[[^\]]*\]/g, " ").replace(/\(?\b(19|20)\d{2}\b\)?/g, " ").replace(NOISE_WORDS, " ");
 }
 function titleSimilarity(a, b) {
   const ca = cleanTitle(a), cb = cleanTitle(b);
@@ -122,7 +127,8 @@ function searchSite(query) {
       const $el = $(el);
       const href = $el.find("a").first().attr("href");
       if (!href || !href.includes("/video/")) return;
-      out.push({ title: $el.find(".item-title").text().trim(), url: href, quality: $el.find(".top-button").text().trim() });
+      const year = parseInt($el.find(".year").text().trim()) || null;
+      out.push({ title: $el.find(".item-title").text().trim(), url: href, quality: $el.find(".top-button").text().trim(), year });
     });
     return out;
   });
@@ -130,13 +136,37 @@ function searchSite(query) {
 function getPlayers(movieUrl) {
   return __async(this, null, function* () {
     const html = yield getText(movieUrl, { Referer: BASE_URL });
-    const $ = cheerio.load(html);
     const players = [];
-    $('[id^="player-"] iframe, iframe[src*="playallu.xyz"], iframe[src*="player"]').each((i, el) => {
-      const src = $(el).attr("src") || $(el).attr("data-src");
-      if (src && src.includes("play.playallu.xyz")) players.push({ index: i + 1, src });
-    });
+    const seen = {};
+    const re = /<iframe\b[^>]*?\b(?:data-src|src)\s*=\s*["'](https?:[^"']+)["']/gi;
+    let m;
+    while (m = re.exec(html)) {
+      const src = m[1].replace(/&amp;/g, "&");
+      if (seen[src]) continue;
+      if (/spirituallifewell\.com\/embed\//i.test(src) || /play\.playallu\.xyz/i.test(src)) {
+        seen[src] = true;
+        players.push({ index: players.length + 1, src });
+      }
+    }
     return players;
+  });
+}
+function resolveNextEmbed(playerUrl, movieUrl) {
+  return __async(this, null, function* () {
+    const html = yield getText(playerUrl, { Referer: movieUrl });
+    const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+    if (!m) throw new Error("__NEXT_DATA__ not found");
+    const data = JSON.parse(m[1]);
+    const servers = data && data.props && data.props.pageProps && data.props.pageProps.moviesRedis || {};
+    const out = [];
+    for (const k of Object.keys(servers)) {
+      const s = servers[k];
+      if (s && typeof s.urlStream === "string" && /^https?:/.test(s.urlStream)) {
+        out.push({ url: s.urlStream, label: s.name || "Server", main: !!s.isMainServer, type: s.type || "direct" });
+      }
+    }
+    out.sort((a, b) => (b.main ? 1 : 0) - (a.main ? 1 : 0));
+    return out;
   });
 }
 function resolvePlayallu(playerUrl, movieUrl) {
@@ -187,38 +217,95 @@ function getStreams(tmdbId, mediaType) {
       const info = yield fetchTmdbMovie(tmdbId);
       if (!info || !info.titles.length) return [];
       let best = null, bestScore = 0;
-      for (const t of info.titles) {
-        const results = yield searchSite(t);
+      const titles = info.titles.filter((t) => /[a-z]{3}/.test(cleanTitle(t)));
+      const queries = [];
+      for (const t of titles) {
+        const head = t.split(/[:\-–(]/)[0].trim();
+        const first = cleanTitle(t).split(" ")[0];
+        for (const q of [t, head, first]) {
+          if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
+        }
+      }
+      for (const { q, t } of queries) {
+        let results = [];
+        try {
+          results = yield searchSite(q);
+        } catch (e) {
+        }
         for (const r of results) {
-          let score = titleSimilarity(t, r.title.replace(/\(?\b(19|20)\d{2}\b\)?/g, ""));
-          if (info.year && r.title.includes(String(info.year))) score += 0.1;
+          let score = titleSimilarity(t, siteTitle(r.title));
+          if (info.year && r.year) {
+            const diff = Math.abs(r.year - info.year);
+            if (diff === 0) score += 0.1;
+            else if (diff > 1) score -= 0.3;
+          }
           if (score > bestScore) {
             bestScore = score;
             best = r;
           }
         }
-        if (bestScore >= 0.9) break;
+        if (bestScore >= 1) break;
       }
       if (!best || bestScore < 0.7) return [];
       const players = yield getPlayers(best.url);
-      const streams = [];
+      const direct = [];
+      const playallu = [];
+      const seen = {};
+      const addPlayallu = (src) => {
+        if (!seen[src]) {
+          seen[src] = true;
+          playallu.push(src);
+        }
+      };
       for (const p of players) {
+        if (/play\.playallu\.xyz/i.test(p.src)) {
+          addPlayallu(p.src);
+          continue;
+        }
         try {
-          const m3u8 = yield resolvePlayallu(p.src, best.url);
-          streams.push({
-            name: `TamilGun Server ${p.index} (HLS)`,
-            title: best.title,
-            url: m3u8,
-            quality: best.quality || "HD",
-            headers: { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA },
-            subtitles: [],
-            provider: "tamilgun",
-            type: "hls"
-          });
+          const origin = originOf(p.src);
+          for (const s of yield resolveNextEmbed(p.src, best.url)) {
+            if (seen[s.url]) continue;
+            if (/play\.playallu\.xyz/i.test(s.url)) {
+              addPlayallu(s.url);
+              continue;
+            }
+            if (s.type !== "direct") continue;
+            seen[s.url] = true;
+            direct.push({ url: s.url, label: s.label, origin });
+          }
         } catch (e) {
         }
       }
-      return streams;
+      const tasks = [];
+      for (const d of direct) {
+        tasks.push((() => __async(null, null, function* () {
+          const headers = { "Referer": `${d.origin}/`, "Origin": d.origin, "User-Agent": UA };
+          const res = yield fetch(d.url, { headers });
+          if (!res.ok) return null;
+          const body = yield res.text();
+          if (!/^\s*#EXTM3U/.test(body)) return null;
+          return { name: `TamilGun ${d.label} (HLS)`, url: d.url, headers };
+        }))().catch(() => null));
+      }
+      playallu.forEach((src, i) => {
+        tasks.push(resolvePlayallu(src, best.url).then((m3u8) => ({
+          name: `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""} (HLS)`,
+          url: m3u8,
+          headers: { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA }
+        })).catch(() => null));
+      });
+      const resolved = yield Promise.all(tasks);
+      return resolved.filter(Boolean).map((s) => ({
+        name: s.name,
+        title: best.title,
+        url: s.url,
+        quality: best.quality || "HD",
+        headers: s.headers,
+        subtitles: [],
+        provider: "tamilgun",
+        type: "hls"
+      }));
     } catch (e) {
       return [];
     }

@@ -1,11 +1,14 @@
 /**
  * tamilgun.js
  *
- * Nuvio provider for tamilgun.now (Tamil movies, playallu.xyz HLS player).
+ * Nuvio provider for tamilgun.now (Tamil movies, HLS).
  * Exports: { getStreams }
  *
- * Flow: TMDB title -> tamilgun search -> movie page -> playallu iframe(s)
- *       -> decrypt idfile/iduser -> signed POST to playiframe API -> decrypt M3U8.
+ * Flow: TMDB title -> tamilgun search -> movie page -> player iframe(s):
+ *   - player3.spirituallifewell.com/embed/<id> (Next.js): M3U8 sits in __NEXT_DATA__
+ *     (props.pageProps.moviesRedis[*].urlStream); the CDN needs that player as Referer.
+ *   - play.playallu.xyz (older uploads): decrypt idfile/iduser -> signed POST to
+ *     playiframe API -> decrypt M3U8.
  */
 
 const cheerio  = require("cheerio-without-node-native");
@@ -58,7 +61,16 @@ function aesEncryptToHex(plain, pass) {
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
 function cleanTitle(s) {
-  return (s || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  const ROMAN = { ii: "2", iii: "3", iv: "4", v: "5", vi: "6" };
+  return (s || "").toLowerCase().replace(/[-_:]/g, " ").replace(/[^a-z0-9\s]/g, "")
+    .replace(/\b(ii|iii|iv|v|vi)\b/g, (r) => ROMAN[r]).replace(/\s+/g, " ").trim();
+}
+
+// Site titles carry release tags ("Leo HD", "Napoleon (2023) Cam [English]"); drop them
+// so "LEO (2023) Kids Movie HD" no longer outranks "Leo HD" for TMDB "Leo".
+const NOISE_WORDS = /\b(hd|hq|cam|camrip|hdrip|hdtv|predvd|dvdrip|dvdscr|webrip|web|dl|tc|ts|4k|1080p|720p|480p|tamil|dubbed|full|movie|uncut|original|audio|new|print|watch|online)\b/gi;
+function siteTitle(s) {
+  return (s || "").replace(/\[[^\]]*\]/g, " ").replace(/\(?\b(19|20)\d{2}\b\)?/g, " ").replace(NOISE_WORDS, " ");
 }
 
 function titleSimilarity(a, b) {
@@ -98,20 +110,46 @@ async function searchSite(query) {
     const $el = $(el);
     const href = $el.find("a").first().attr("href");
     if (!href || !href.includes("/video/")) return;
-    out.push({ title: $el.find(".item-title").text().trim(), url: href, quality: $el.find(".top-button").text().trim() });
+    const year = parseInt($el.find(".year").text().trim()) || null;
+    out.push({ title: $el.find(".item-title").text().trim(), url: href, quality: $el.find(".top-button").text().trim(), year });
   });
   return out;
 }
 
+// Regex over the raw HTML instead of cheerio selectors: Nuvio's reduced cheerio
+// ignores attribute selectors and some players are lazy-loaded via data-src.
 async function getPlayers(movieUrl) {
   const html = await getText(movieUrl, { Referer: BASE_URL });
-  const $ = cheerio.load(html);
   const players = [];
-  $('[id^="player-"] iframe, iframe[src*="playallu.xyz"], iframe[src*="player"]').each((i, el) => {
-    const src = $(el).attr("src") || $(el).attr("data-src");
-    if (src && src.includes("play.playallu.xyz")) players.push({ index: i + 1, src });
-  });
+  const seen = {};
+  const re = /<iframe\b[^>]*?\b(?:data-src|src)\s*=\s*["'](https?:[^"']+)["']/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    const src = m[1].replace(/&amp;/g, "&");
+    if (seen[src]) continue;
+    if (/spirituallifewell\.com\/embed\//i.test(src) || /play\.playallu\.xyz/i.test(src)) {
+      seen[src] = true;
+      players.push({ index: players.length + 1, src });
+    }
+  }
   return players;
+}
+
+async function resolveNextEmbed(playerUrl, movieUrl) {
+  const html = await getText(playerUrl, { Referer: movieUrl });
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!m) throw new Error("__NEXT_DATA__ not found");
+  const data = JSON.parse(m[1]);
+  const servers = (data && data.props && data.props.pageProps && data.props.pageProps.moviesRedis) || {};
+  const out = [];
+  for (const k of Object.keys(servers)) {
+    const s = servers[k];
+    if (s && typeof s.urlStream === "string" && /^https?:/.test(s.urlStream)) {
+      out.push({ url: s.urlStream, label: s.name || "Server", main: !!s.isMainServer, type: s.type || "direct" });
+    }
+  }
+  out.sort((a, b) => (b.main ? 1 : 0) - (a.main ? 1 : 0));
+  return out;
 }
 
 async function resolvePlayallu(playerUrl, movieUrl) {
@@ -166,35 +204,87 @@ async function getStreams(tmdbId, mediaType) {
     if (!info || !info.titles.length) return [];
 
     let best = null, bestScore = 0;
-    for (const t of info.titles) {
-      const results = await searchSite(t);
+    // Site search is an AND over words, so "Viduthalai: Part II" finds nothing while
+    // "Viduthalai" finds "Viduthalai Part 2". Try the full title, then the part before
+    // ":", then the first word. Skip non-Latin titles: they clean down to stray digits.
+    const titles = info.titles.filter((t) => /[a-z]{3}/.test(cleanTitle(t)));
+    const queries = [];
+    for (const t of titles) {
+      const head = t.split(/[:\-–(]/)[0].trim();
+      const first = cleanTitle(t).split(" ")[0];
+      for (const q of [t, head, first]) {
+        if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
+      }
+    }
+    for (const { q, t } of queries) {
+      let results = [];
+      try { results = await searchSite(q); } catch (e) {}
       for (const r of results) {
-        let score = titleSimilarity(t, r.title.replace(/\(?\b(19|20)\d{2}\b\)?/g, ""));
-        if (info.year && r.title.includes(String(info.year))) score += 0.1;
+        let score = titleSimilarity(t, siteTitle(r.title));
+        if (info.year && r.year) {
+          const diff = Math.abs(r.year - info.year);
+          if (diff === 0) score += 0.1;
+          else if (diff > 1) score -= 0.3;
+        }
         if (score > bestScore) { bestScore = score; best = r; }
       }
-      if (bestScore >= 0.9) break;
+      if (bestScore >= 1) break;
     }
     if (!best || bestScore < 0.7) return [];
 
     const players = await getPlayers(best.url);
-    const streams = [];
+
+    // Candidates: direct M3U8s from the Next.js player, plus playallu embeds
+    // (found on the page itself or listed as a backup inside the Next.js player).
+    const direct = [];
+    const playallu = [];
+    const seen = {};
+    const addPlayallu = (src) => { if (!seen[src]) { seen[src] = true; playallu.push(src); } };
     for (const p of players) {
+      if (/play\.playallu\.xyz/i.test(p.src)) { addPlayallu(p.src); continue; }
       try {
-        const m3u8 = await resolvePlayallu(p.src, best.url);
-        streams.push({
-          name: `TamilGun Server ${p.index} (HLS)`,
-          title: best.title,
-          url: m3u8,
-          quality: best.quality || "HD",
-          headers: { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA },
-          subtitles: [],
-          provider: "tamilgun",
-          type: "hls",
-        });
-      } catch { /* skip failed server */ }
+        const origin = originOf(p.src);
+        for (const s of await resolveNextEmbed(p.src, best.url)) {
+          if (seen[s.url]) continue;
+          if (/play\.playallu\.xyz/i.test(s.url)) { addPlayallu(s.url); continue; }
+          if (s.type !== "direct") continue; // other embed hosts (tamils.life...) are not resolvable
+          seen[s.url] = true;
+          direct.push({ url: s.url, label: s.label, origin });
+        }
+      } catch (e) { /* skip failed player */ }
     }
-    return streams;
+
+    const tasks = [];
+    for (const d of direct) {
+      tasks.push((async () => {
+        const headers = { "Referer": `${d.origin}/`, "Origin": d.origin, "User-Agent": UA };
+        // Drop dead links (e.g. expired Vimeo externals) before handing them to the player.
+        const res = await fetch(d.url, { headers });
+        if (!res.ok) return null;
+        const body = await res.text();
+        if (!/^\s*#EXTM3U/.test(body)) return null;
+        return { name: `TamilGun ${d.label} (HLS)`, url: d.url, headers };
+      })().catch(() => null));
+    }
+    playallu.forEach((src, i) => {
+      tasks.push(resolvePlayallu(src, best.url).then((m3u8) => ({
+        name: `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""} (HLS)`,
+        url: m3u8,
+        headers: { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA },
+      })).catch(() => null));
+    });
+
+    const resolved = await Promise.all(tasks);
+    return resolved.filter(Boolean).map((s) => ({
+      name: s.name,
+      title: best.title,
+      url: s.url,
+      quality: best.quality || "HD",
+      headers: s.headers,
+      subtitles: [],
+      provider: "tamilgun",
+      type: "hls",
+    }));
   } catch {
     return [];
   }

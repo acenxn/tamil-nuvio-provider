@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "scrapers": [
     {
       "id": "animesalt",
@@ -72,8 +72,8 @@
     {
       "id": "tamilgun",
       "name": "TamilGun",
-      "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via playallu player",
-      "version": "1.0.4",
+      "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
+      "version": "1.0.5",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"

@@ -95,6 +95,11 @@ async function nuvioFetch(url, options = {}) {
 function looksLikeMedia(buf) {
   if (!buf || buf.length < 8) return false;
   if (buf[0] === 0x47) return true;
+  // TS behind a fake image header (PNG/JPEG-disguised segments): ExoPlayer's TsExtractor
+  // and hls.js scan the first packet length for a sync byte repeating every 188 bytes.
+  for (let i = 1; i < 188 && i + 376 < buf.length; i++) {
+    if (buf[i] === 0x47 && buf[i + 188] === 0x47 && buf[i + 376] === 0x47) return true;
+  }
   const box = buf.slice(4, 8).toString("latin1");
   return ["ftyp", "moof", "styp", "sidx", "moov"].includes(box);
 }
