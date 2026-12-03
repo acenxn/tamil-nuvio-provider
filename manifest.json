@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "scrapers": [
     {
       "id": "animesalt",
@@ -84,6 +84,26 @@
         "m3u8"
       ],
       "logo": "https://www.google.com/s2/favicons?domain=tamilgun.now&sz=128",
+      "contentLanguage": [
+        "ta"
+      ]
+    },
+    {
+      "id": "tamilyogi",
+      "name": "TamilYogi",
+      "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Vidara, Vidmoly, VidHide, Uqload)",
+      "version": "1.0.6",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tamilyogi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
       "contentLanguage": [
         "ta"
       ]

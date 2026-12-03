@@ -1,0 +1,314 @@
+var __async = (__this, __arguments, generator) => {
+  return new Promise((resolve, reject) => {
+    var fulfilled = (value) => {
+      try {
+        step(generator.next(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var rejected = (value) => {
+      try {
+        step(generator.throw(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
+    step((generator = generator.apply(__this, __arguments)).next());
+  });
+};
+const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+const BASE_URL = "https://1tamilyogi.ro";
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+const HEADERS = {
+  "User-Agent": UA,
+  "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  "Accept-Language": "en-US,en;q=0.9"
+};
+function originOf(u) {
+  const m = String(u).match(/^(https?:\/\/[^/?#]+)/i);
+  return m ? m[1] : "";
+}
+function resolveUrl(base, rel) {
+  if (/^https?:\/\//i.test(rel)) return rel;
+  if (rel.startsWith("//")) return base.split(":")[0] + ":" + rel;
+  if (rel.startsWith("/")) return originOf(base) + rel;
+  return base.split("?")[0].replace(/[^/]*$/, "") + rel;
+}
+function decodeEntities(s) {
+  return String(s || "").replace(/&#0?38;|&amp;/g, "&").replace(/&#8211;|&#8212;/g, "-").replace(/&#8217;|&#039;/g, "'").replace(/&quot;/g, '"').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
+}
+function tmdbFetch(pathAndQuery) {
+  return __async(this, null, function* () {
+    for (const base of TMDB_HOSTS) {
+      try {
+        const res = yield fetch(base + pathAndQuery, { headers: HEADERS });
+        if (res.ok) return yield res.json();
+      } catch (e) {
+      }
+    }
+    return null;
+  });
+}
+function getText(url, headers) {
+  return __async(this, null, function* () {
+    const res = yield fetch(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return { text: yield res.text(), url: res.url || url };
+  });
+}
+const ROMAN = { ii: "2", iii: "3", iv: "4", v: "5", vi: "6" };
+function cleanTitle(s) {
+  return (s || "").toLowerCase().replace(/[-_:]/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\b(ii|iii|iv|v|vi)\b/g, (r) => ROMAN[r]).replace(/\s+/g, " ").trim();
+}
+const NOISE = /\b(hd|hq|cam|camrip|hdrip|predvd|dvdrip|webrip|web|dl|tc|ts|4k|1080p|720p|480p|tamil|telugu|dubbed|full|movie|movies|online|watch|audio|leak|download|now|uncut|new)\b/gi;
+function siteTitle(s) {
+  return (s || "").replace(/\[[^\]]*\]/g, " ").replace(/\(?\b(19|20)\d{2}\b\)?/g, " ").replace(/season\s*\d+.*$/i, " ").replace(NOISE, " ");
+}
+function titleSimilarity(a, b) {
+  const ca = cleanTitle(a), cb = cleanTitle(b);
+  if (!ca || !cb) return 0;
+  if (ca === cb) return 1;
+  if (ca.includes(cb) || cb.includes(ca)) return 0.8;
+  const wa = new Set(ca.split(" ")), wb = new Set(cb.split(" "));
+  let n = 0;
+  for (const w of wa) if (wb.has(w)) n++;
+  return n * 2 / (wa.size + wb.size);
+}
+function yearOf(s) {
+  const m = String(s).match(/\b(19|20)\d{2}\b/);
+  return m ? +m[0] : null;
+}
+function searchSite(query, page) {
+  return __async(this, null, function* () {
+    const url = page > 1 ? `${BASE_URL}/page/${page}/?s=${encodeURIComponent(query)}` : `${BASE_URL}/?s=${encodeURIComponent(query)}`;
+    let html;
+    try {
+      html = (yield getText(url, { Referer: BASE_URL + "/" })).text;
+    } catch (e) {
+      return [];
+    }
+    const out = [];
+    const seen = {};
+    const re = /<h2[^>]*>\s*<a\s+href="(https:\/\/1tamilyogi\.ro\/[^"]+)"[^>]*?title="([^"]+)"/gi;
+    let m;
+    while (m = re.exec(html)) {
+      if (seen[m[1]] || /\/(category|tag|page)\//.test(m[1])) continue;
+      seen[m[1]] = true;
+      const title = decodeEntities(m[2]);
+      const se = title.match(/season\s*0*(\d+)\s*\(?\s*epi(?:sode)?\s*0*(\d+)/i) || m[1].match(/season-0*(\d+)-epi-0*(\d+)/i);
+      out.push({ url: m[1], title, year: yearOf(title), season: se ? +se[1] : null, episode: se ? +se[2] : null });
+    }
+    return out;
+  });
+}
+function getEmbeds(pageUrl) {
+  return __async(this, null, function* () {
+    const { text } = yield getText(pageUrl, { Referer: BASE_URL + "/" });
+    const out = [];
+    const re = /<iframe\b[^>]*?\b(?:data-src|src)\s*=\s*["'](https?:[^"']+)["']/gi;
+    let m;
+    while (m = re.exec(text)) {
+      const src = decodeEntities(m[1]);
+      if (/cbox\.ws|youtube\.com|facebook\.com|googletagmanager/i.test(src)) continue;
+      if (out.indexOf(src) < 0) out.push(src);
+    }
+    return out;
+  });
+}
+function unpack(code) {
+  const m = code.match(/}\((['"])([\s\S]*?)\1,\s*(\d+),\s*(\d+),\s*(['"])([\s\S]*?)\5\.split\((['"])\|\7\)/);
+  if (!m) return null;
+  let p = m[2].replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+  const radix = parseInt(m[3]);
+  let count = parseInt(m[4]);
+  const k = m[6].split("|");
+  const enc = (n) => (n < radix ? "" : enc(Math.floor(n / radix))) + ((n = n % radix) > 35 ? String.fromCharCode(n + 29) : n.toString(36));
+  const d = {};
+  while (count--) d[enc(count)] = k[count] || enc(count);
+  return p.replace(/\b\w+\b/g, (w) => d[w]);
+}
+function extractVidara(embedUrl) {
+  return __async(this, null, function* () {
+    const origin = originOf(embedUrl);
+    const code = embedUrl.split("#")[0].split("?")[0].replace(/\/+$/, "").split("/").pop();
+    const res = yield fetch(`${origin}/api/stream`, {
+      method: "POST",
+      headers: Object.assign({}, HEADERS, { "Content-Type": "application/json", Accept: "*/*", Origin: origin, Referer: embedUrl }),
+      body: JSON.stringify({ filecode: code, device: "web", codecs: [] })
+    });
+    if (!res.ok) return null;
+    const j = yield res.json();
+    if (!j || !j.streaming_url) return null;
+    return { master: j.streaming_url, referer: origin + "/", host: "Vidara" };
+  });
+}
+function extractVidmoly(embedUrl) {
+  return __async(this, null, function* () {
+    const { text, url } = yield getText(embedUrl, { Referer: BASE_URL + "/" });
+    const m = text.match(/file\s*:\s*['"](https?:[^'"]+\.m3u8[^'"]*)['"]/);
+    if (!m) return null;
+    return { master: m[1], referer: originOf(url) + "/", host: "Vidmoly" };
+  });
+}
+function extractPacked(embedUrl, host) {
+  return __async(this, null, function* () {
+    const { text, url } = yield getText(embedUrl, { Referer: BASE_URL + "/" });
+    const origin = originOf(url);
+    const packed = text.match(/eval\(function\(p,a,c,k,e,d\)[\s\S]*?\.split\(['"]\|['"]\)\)/);
+    const src = packed ? unpack(packed[0]) || "" : text;
+    const links = {};
+    const lre = /"(hls\d)"\s*:\s*"([^"]+)"/g;
+    let m;
+    while (m = lre.exec(src)) links[m[1]] = m[2];
+    const masters = [];
+    for (const k of ["hls3", "hls4", "hls2"]) {
+      if (links[k] && /\.m3u8/.test(links[k])) masters.push(resolveUrl(url, links[k]));
+    }
+    const f = src.match(/file\s*:\s*["']([^"']+\.m3u8[^"']*)["']/);
+    if (f) masters.push(resolveUrl(url, f[1]));
+    return masters.length ? { masters, referer: origin + "/", host } : null;
+  });
+}
+function resolveEmbed(src) {
+  return __async(this, null, function* () {
+    if (/vidara\./i.test(src)) return extractVidara(src);
+    if (/vidmoly\./i.test(src)) return extractVidmoly(src);
+    if (/uqload\./i.test(src)) return extractPacked(src, "Uqload");
+    if (/abyssplayer|short\.icu|player4me|dintezuvio/i.test(src)) return null;
+    if (/\/(embed|e|v)\/[A-Za-z0-9]+/.test(src)) return extractPacked(src, "VidHide");
+    return null;
+  });
+}
+function qualityLabel(w, h) {
+  if (w >= 1800 || h >= 1e3) return "1080p";
+  if (w >= 1200 || h >= 700) return "720p";
+  if (w >= 800 || h >= 460) return "480p";
+  if (w > 0 || h > 0) return "360p";
+  return "Auto";
+}
+function expandMaster(r) {
+  return __async(this, null, function* () {
+    const headers = { Referer: r.referer, Origin: r.referer.replace(/\/$/, ""), "User-Agent": UA };
+    const res = yield fetch(r.master, { headers });
+    if (!res.ok) return [];
+    const body = yield res.text();
+    if (!/#EXTM3U/.test(body)) return [];
+    const variants = [];
+    const lines = body.split(/\r?\n/);
+    for (let i = 0; i < lines.length; i++) {
+      if (!/^#EXT-X-STREAM-INF/i.test(lines[i])) continue;
+      const res2 = lines[i].match(/RESOLUTION=(\d+)x(\d+)/i);
+      const bw = lines[i].match(/[^-]BANDWIDTH=(\d+)/i);
+      let uri = "";
+      for (let j = i + 1; j < lines.length; j++) {
+        if (lines[j] && !lines[j].startsWith("#")) {
+          uri = lines[j].trim();
+          break;
+        }
+      }
+      if (!uri) continue;
+      variants.push({
+        url: resolveUrl(res.url || r.master, uri),
+        quality: res2 ? qualityLabel(+res2[1], +res2[2]) : "Auto",
+        bw: bw ? +bw[1] : 0
+      });
+    }
+    const byQ = {};
+    for (const v of variants) if (!byQ[v.quality] || v.bw > byQ[v.quality].bw) byQ[v.quality] = v;
+    const uniq = Object.keys(byQ).map((q) => byQ[q]);
+    if (uniq.length <= 1) {
+      return [{ url: r.master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host: r.host }];
+    }
+    const rank = { "2160p": 5, "1080p": 4, "720p": 3, "480p": 2, "360p": 1, Auto: 0 };
+    uniq.sort((a, b) => (rank[b.quality] || 0) - (rank[a.quality] || 0));
+    return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host: r.host }));
+  });
+}
+function findPost(info, mediaType, season, episode) {
+  return __async(this, null, function* () {
+    const titles = info.titles.filter((t) => /[a-z]{3}/.test(cleanTitle(t)));
+    const queries = [];
+    for (const t of titles) {
+      const head = t.split(/[:\-–(]/)[0].trim();
+      const first = cleanTitle(t).split(" ")[0];
+      for (const q of [t, head, first]) {
+        if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
+      }
+    }
+    let best = null, bestScore = 0;
+    for (const { q, t } of queries) {
+      const pages = mediaType === "tv" ? [1, 2, 3] : [1];
+      for (const pg of pages) {
+        const results = yield searchSite(q, pg);
+        if (!results.length) break;
+        for (const r of results) {
+          const isEp = r.season != null;
+          if (mediaType === "tv" ? !(isEp && r.season === season && r.episode === episode) : isEp) continue;
+          let score = titleSimilarity(t, siteTitle(r.title));
+          if (info.year && r.year) {
+            const diff = Math.abs(r.year - info.year);
+            if (diff === 0) score += 0.1;
+            else if (diff > 1 && mediaType !== "tv") score -= 0.3;
+          }
+          if (score > bestScore) {
+            bestScore = score;
+            best = r;
+          }
+        }
+        if (bestScore >= 1) break;
+      }
+      if (bestScore >= 1) break;
+    }
+    return best && bestScore >= 0.7 ? best : null;
+  });
+}
+function getStreams(tmdbId, mediaType, season, episode) {
+  return __async(this, null, function* () {
+    try {
+      const type = mediaType === "tv" ? "tv" : "movie";
+      const d = yield tmdbFetch(`/${type}/${tmdbId}?api_key=${TMDB_KEY}`);
+      if (!d) return [];
+      const info = {
+        titles: (type === "tv" ? [d.name, d.original_name] : [d.title, d.original_title]).filter(Boolean),
+        year: parseInt(((type === "tv" ? d.first_air_date : d.release_date) || "").slice(0, 4)) || null
+      };
+      if (!info.titles.length) return [];
+      const post = yield findPost(info, type, Number(season) || 1, Number(episode) || 1);
+      if (!post) return [];
+      const embeds = yield getEmbeds(post.url);
+      const groups = yield Promise.all(embeds.map((src) => resolveEmbed(src).then((r) => __async(null, null, function* () {
+        if (!r) return [];
+        for (const master of r.masters || [r.master]) {
+          try {
+            const out = yield expandMaster({ master, referer: r.referer, host: r.host });
+            if (out.length) return out;
+          } catch (e) {
+          }
+        }
+        return [];
+      })).catch(() => [])));
+      const streams = [];
+      for (const g of groups) {
+        for (const s of g) {
+          streams.push({
+            name: `TamilYogi ${s.host} ${s.quality}`,
+            title: post.title,
+            url: s.url,
+            quality: s.quality,
+            headers: s.headers,
+            subtitles: [],
+            provider: "tamilyogi",
+            type: "hls"
+          });
+        }
+      }
+      return streams;
+    } catch (e) {
+      return [];
+    }
+  });
+}
+module.exports = { name: "tamilyogi", getStreams };
