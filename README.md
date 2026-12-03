@@ -46,7 +46,8 @@ tamil-nuvio-provider/
 │   ├── test-provider.js       # run one provider from the CLI
 │   └── validate-manifest.js   # check manifest ↔ files
 ├── tools/
-│   └── animesalt-python/      # standalone Python client for animesalt.cx (not loaded by Nuvio)
+│   ├── animesalt-python/      # standalone Python client for animesalt.cx (not loaded by Nuvio)
+│   └── piratexplay-python/    # standalone Python client for piratexplay.cc + thengamoodi (not loaded by Nuvio)
 ├── package.json
 └── README.md
 ```
