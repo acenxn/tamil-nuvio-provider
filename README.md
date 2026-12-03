@@ -22,6 +22,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 | **PirateXPlay** | piratexplay.cc | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
 | **TamilGun** | tamilgun.now | movie | HLS (m3u8) | Tamil |
 | **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS (m3u8), 480p/720p/1080p | Tamil |
+| **TamilCrow** | 1tamilcrow.net | movie | MP4 480p/720p/1080p (OK.ru), HLS (VidHide) | Tamil |
 
 ### Notes
 - TMDB lookups go to `api.tmdb.org` first and fall back to `api.themoviedb.org`, because some ISPs (e.g. Jio) block the latter.
@@ -29,6 +30,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 - **PirateXPlay**: matches titles by TMDB id. Returns Ravok and Vidmoly HLS streams. Abyss/Hydrax servers are skipped because their links only play inside Abyss's own web player. Handles shows that keep absolute episode numbers inside seasons (e.g. Naruto Shippuden).
 - **TamilGun**: movies only; resolves the spirituallifewell (Next.js) and playallu (AES-signed API) players to HLS URLs. Needs the stream's `Referer`/`Origin` headers.
 - **TamilYogi**: movies and web-series episodes. Resolves Vidara, Vidmoly, VidHide and Uqload embeds and lists each rendition (1080p/720p/480p) as its own stream. Abyss, player4me and dintezuvio uploads are skipped. Vidara links are tied to the IP that requested them.
+- **TamilCrow**: movies only. Each film has OK.ru, VidHide and VOE players; OK.ru gives separate 1080p/720p/480p MP4s and VidHide an HLS stream. VOE is skipped. OK.ru links are tied to the IP that requested them and expire after a few hours.
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
 - **ThengaMoodi**: classic Tamil-dubbed cartoons. Only titles with a matching Blogspot mirror return streams (e.g. Pokémon, Avatar work; Ben 10 may not). Links are googlevideo URLs that expire after roughly 8 hours.
 
@@ -42,7 +44,8 @@ tamil-nuvio-provider/
 │   ├── thengamoodi.js
 │   ├── piratexplay.js
 │   ├── tamilgun.js
-│   └── tamilyogi.js
+│   ├── tamilyogi.js
+│   └── tamilcrow.js
 ├── scripts/
 │   ├── build.js               # transpile src/providers -> providers
 │   ├── nuvio-sandbox.js       # emulate the Nuvio plugin runtime

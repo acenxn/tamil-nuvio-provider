@@ -1,0 +1,288 @@
+var __async = (__this, __arguments, generator) => {
+  return new Promise((resolve, reject) => {
+    var fulfilled = (value) => {
+      try {
+        step(generator.next(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var rejected = (value) => {
+      try {
+        step(generator.throw(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
+    step((generator = generator.apply(__this, __arguments)).next());
+  });
+};
+const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+const BASE_URL = "https://www.1tamilcrow.net";
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+const HEADERS = {
+  "User-Agent": UA,
+  "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  "Accept-Language": "en-US,en;q=0.9"
+};
+function originOf(u) {
+  const m = String(u).match(/^(https?:\/\/[^/?#]+)/i);
+  return m ? m[1] : "";
+}
+function resolveUrl(base, rel) {
+  if (/^https?:\/\//i.test(rel)) return rel;
+  if (rel.startsWith("//")) return "https:" + rel;
+  if (rel.startsWith("/")) return originOf(base) + rel;
+  return base.split("?")[0].replace(/[^/]*$/, "") + rel;
+}
+function decodeEntities(s) {
+  return String(s || "").replace(/&#0?38;|&amp;/g, "&").replace(/&#8211;|&#8212;/g, "-").replace(/&#8217;|&#039;/g, "'").replace(/&quot;/g, '"').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
+}
+function tmdbFetch(pathAndQuery) {
+  return __async(this, null, function* () {
+    for (const base of TMDB_HOSTS) {
+      try {
+        const res = yield fetch(base + pathAndQuery, { headers: HEADERS });
+        if (res.ok) return yield res.json();
+      } catch (e) {
+      }
+    }
+    return null;
+  });
+}
+function getText(url, headers) {
+  return __async(this, null, function* () {
+    const res = yield fetch(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return { text: yield res.text(), url: res.url || url };
+  });
+}
+const NUMWORDS = { ii: "2", iii: "3", iv: "4", v: "5", vi: "6", two: "2", three: "3", four: "4", five: "5" };
+function cleanTitle(s) {
+  return (s || "").toLowerCase().replace(/[-_:]/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\b(ii|iii|iv|v|vi|two|three|four|five)\b/g, (r) => NUMWORDS[r]).replace(/\s+/g, " ").trim();
+}
+const NOISE = /\b(watch|hd|hq|cam|camrip|hdrip|predvd|dvdrip|webrip|web|dl|4k|1080p|720p|480p|tamil|dubbed|full|movie|online|uncut)\b/gi;
+function siteTitle(s) {
+  return (s || "").replace(/\[[^\]]*\]/g, " ").replace(/\(?\b(19|20)\d{2}\b\)?/g, " ").replace(NOISE, " ");
+}
+function titleSimilarity(a, b) {
+  const ca = cleanTitle(a), cb = cleanTitle(b);
+  if (!ca || !cb) return 0;
+  if (ca === cb) return 1;
+  if (ca.includes(cb) || cb.includes(ca)) return 0.8;
+  const wa = new Set(ca.split(" ")), wb = new Set(cb.split(" "));
+  let n = 0;
+  for (const w of wa) if (wb.has(w)) n++;
+  return n * 2 / (wa.size + wb.size);
+}
+function yearOf(s) {
+  const m = String(s).match(/\b(19|20)\d{2}\b/);
+  return m ? +m[0] : null;
+}
+function searchSite(query) {
+  return __async(this, null, function* () {
+    let html;
+    try {
+      html = (yield getText(`${BASE_URL}/?s=${encodeURIComponent(query)}`, { Referer: BASE_URL + "/" })).text;
+    } catch (e) {
+      return [];
+    }
+    const out = [];
+    const seen = {};
+    const re = /class="post-listing-title"\s+href="(https:\/\/www\.1tamilcrow\.net\/[^"]+)"\s+title="([^"]+)"/gi;
+    let m;
+    while (m = re.exec(html)) {
+      if (seen[m[1]]) continue;
+      seen[m[1]] = true;
+      const title = decodeEntities(m[2]);
+      if (/episode|season|day \d+|live stream|vijay tv|serial/i.test(title)) continue;
+      out.push({ url: m[1], title, year: yearOf(title) });
+    }
+    return out;
+  });
+}
+function getEmbeds(pageUrl) {
+  return __async(this, null, function* () {
+    const { text } = yield getText(pageUrl, { Referer: BASE_URL + "/" });
+    const out = [];
+    const re = /<iframe\b[^>]*?\b(?:data-src|src)\s*=\s*["']?((?:https?:)?\/\/[^"'\s>]+)/gi;
+    let m;
+    while (m = re.exec(text)) {
+      const src = resolveUrl(BASE_URL + "/", decodeEntities(m[1]));
+      if (/youtube\.com|facebook\.com|googletagmanager|disqus/i.test(src)) continue;
+      if (out.indexOf(src) < 0) out.push(src);
+    }
+    return out;
+  });
+}
+const OK_QUALITY = { full: "1080p", hd: "720p", sd: "480p", low: "360p", lowest: "240p", mobile: "144p", quad: "1440p", ultra: "2160p" };
+const QUALITY_RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1, "144p": 0, Auto: -1 };
+function extractOkRu(embedUrl) {
+  return __async(this, null, function* () {
+    const { text } = yield getText(embedUrl, { Referer: BASE_URL + "/" });
+    const m = text.match(/data-options="([^"]+)"/);
+    if (!m) return [];
+    const opts = JSON.parse(decodeEntities(m[1]));
+    let md = opts && opts.flashvars && opts.flashvars.metadata;
+    if (typeof md === "string") md = JSON.parse(md);
+    if (!md || !md.videos) return [];
+    const headers = { "User-Agent": UA, Referer: "https://ok.ru/" };
+    const all = md.videos.filter((v) => v && v.url && OK_QUALITY[v.name] && !v.disallowed).map((v) => ({ url: v.url, quality: OK_QUALITY[v.name], headers, host: "OK.ru", kind: "mp4" }));
+    const good = all.filter((v) => QUALITY_RANK[v.quality] >= QUALITY_RANK["480p"]);
+    const list = good.length ? good : all.slice(-1);
+    list.sort((a, b) => QUALITY_RANK[b.quality] - QUALITY_RANK[a.quality]);
+    return list;
+  });
+}
+function unpack(code) {
+  const m = code.match(/}\((['"])([\s\S]*?)\1,\s*(\d+),\s*(\d+),\s*(['"])([\s\S]*?)\5\.split\((['"])\|\7\)/);
+  if (!m) return null;
+  const p = m[2].replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+  const radix = parseInt(m[3]);
+  let count = parseInt(m[4]);
+  const k = m[6].split("|");
+  const enc = (n) => (n < radix ? "" : enc(Math.floor(n / radix))) + ((n = n % radix) > 35 ? String.fromCharCode(n + 29) : n.toString(36));
+  const d = {};
+  while (count--) d[enc(count)] = k[count] || enc(count);
+  return p.replace(/\b\w+\b/g, (w) => d[w]);
+}
+function qualityLabel(w, h) {
+  if (w >= 1800 || h >= 1e3) return "1080p";
+  if (w >= 1200 || h >= 700) return "720p";
+  if (w >= 800 || h >= 460) return "480p";
+  if (w > 0 || h > 0) return "360p";
+  return "Auto";
+}
+function expandMaster(master, referer, host) {
+  return __async(this, null, function* () {
+    const headers = { Referer: referer, Origin: referer.replace(/\/$/, ""), "User-Agent": UA };
+    const res = yield fetch(master, { headers });
+    if (!res.ok) return [];
+    const body = yield res.text();
+    if (!/#EXTM3U/.test(body)) return [];
+    const byQ = {};
+    const lines = body.split(/\r?\n/);
+    for (let i = 0; i < lines.length; i++) {
+      if (!/^#EXT-X-STREAM-INF/i.test(lines[i])) continue;
+      const r = lines[i].match(/RESOLUTION=(\d+)x(\d+)/i);
+      const bw = lines[i].match(/[^-]BANDWIDTH=(\d+)/i);
+      let uri = "";
+      for (let j = i + 1; j < lines.length; j++) {
+        if (lines[j] && !lines[j].startsWith("#")) {
+          uri = lines[j].trim();
+          break;
+        }
+      }
+      if (!uri) continue;
+      const v = { url: resolveUrl(res.url || master, uri), quality: r ? qualityLabel(+r[1], +r[2]) : "Auto", bw: bw ? +bw[1] : 0 };
+      if (!byQ[v.quality] || v.bw > byQ[v.quality].bw) byQ[v.quality] = v;
+    }
+    const uniq = Object.keys(byQ).map((q) => byQ[q]);
+    if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls" }];
+    uniq.sort((a, b) => QUALITY_RANK[b.quality] - QUALITY_RANK[a.quality]);
+    return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "hls" }));
+  });
+}
+function extractVidHide(embedUrl) {
+  return __async(this, null, function* () {
+    const { text, url } = yield getText(embedUrl, { Referer: BASE_URL + "/" });
+    const origin = originOf(url);
+    const packed = text.match(/eval\(function\(p,a,c,k,e,d\)[\s\S]*?\.split\(['"]\|['"]\)\)/);
+    const src = packed ? unpack(packed[0]) || "" : text;
+    const links = {};
+    const lre = /"(hls\d)"\s*:\s*"([^"]+)"/g;
+    let m;
+    while (m = lre.exec(src)) links[m[1]] = m[2];
+    const masters = [];
+    for (const k of ["hls3", "hls4", "hls2"]) if (links[k] && /\.m3u8/.test(links[k])) masters.push(resolveUrl(url, links[k]));
+    const f = src.match(/file\s*:\s*["']([^"']+\.m3u8[^"']*)["']/);
+    if (f) masters.push(resolveUrl(url, f[1]));
+    for (const master of masters) {
+      try {
+        const out = yield expandMaster(master, origin + "/", "VidHide");
+        if (out.length) return out;
+      } catch (e) {
+      }
+    }
+    return [];
+  });
+}
+function resolveEmbed(src) {
+  return __async(this, null, function* () {
+    if (/ok\.ru\/video(embed)?\//i.test(src)) return extractOkRu(src);
+    if (/voe\.sx|youtube/i.test(src)) return [];
+    if (/\/(embed|e|v)\/[A-Za-z0-9]+/.test(src)) return extractVidHide(src);
+    return [];
+  });
+}
+function findPost(info) {
+  return __async(this, null, function* () {
+    const titles = info.titles.filter((t) => /[a-z]{3}/.test(cleanTitle(t)));
+    const queries = [];
+    for (const t of titles) {
+      const head = t.split(/[:\-–(]/)[0].trim();
+      const first = cleanTitle(t).split(" ")[0];
+      for (const q of [t, head, first]) {
+        if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
+      }
+    }
+    let best = null, bestScore = 0;
+    for (const { q, t } of queries) {
+      const results = yield searchSite(q);
+      for (const r of results) {
+        let score = titleSimilarity(t, siteTitle(r.title));
+        if (info.year && r.year) {
+          const diff = Math.abs(r.year - info.year);
+          if (diff === 0) score += 0.1;
+          else if (diff > 1) score -= 0.3;
+        }
+        if (score > bestScore) {
+          bestScore = score;
+          best = r;
+        }
+      }
+      if (bestScore >= 1) break;
+    }
+    return best && bestScore >= 0.7 ? best : null;
+  });
+}
+function getStreams(tmdbId, mediaType) {
+  return __async(this, null, function* () {
+    try {
+      if (mediaType !== "movie") return [];
+      const d = yield tmdbFetch(`/movie/${tmdbId}?api_key=${TMDB_KEY}`);
+      if (!d) return [];
+      const info = {
+        titles: [d.title, d.original_title].filter(Boolean),
+        year: parseInt((d.release_date || "").slice(0, 4)) || null
+      };
+      if (!info.titles.length) return [];
+      const post = yield findPost(info);
+      if (!post) return [];
+      const embeds = yield getEmbeds(post.url);
+      const groups = yield Promise.all(embeds.map((src) => resolveEmbed(src).catch(() => [])));
+      const streams = [];
+      for (const g of groups) {
+        for (const s of g) {
+          streams.push({
+            name: `TamilCrow ${s.host} ${s.quality}`,
+            title: post.title,
+            url: s.url,
+            quality: s.quality,
+            headers: s.headers,
+            subtitles: [],
+            provider: "tamilcrow",
+            type: s.kind
+          });
+        }
+      }
+      streams.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
+      return streams;
+    } catch (e) {
+      return [];
+    }
+  });
+}
+module.exports = { name: "tamilcrow", getStreams };
