@@ -784,6 +784,10 @@ async function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
 
 const RAVOK_MASTER_RE = /^https?:\/\/(?:ravok\.buzz|[^/]*zephyrix[^/]*)\/cdn\/hls\/.+\.m3u8/i;
 const SEGMENT_HOST_RE = /^https?:\/\/([^/?#]+)/i;
+// Hosts known to be blocked on common Indian ISPs. They are always routed
+// around, even when a probe gets through, because the blocks are not applied
+// to every connection.
+const RAVOK_AVOID_HOSTS = ["as-cdn28.top"];
 
 function ravokTimeout(promise, ms, fallback) {
   return new Promise((resolve) => {
@@ -796,10 +800,16 @@ function ravokTimeout(promise, ms, fallback) {
 }
 
 async function ravokText(url, headers) {
-  const res = await ravokTimeout(fetch(url, { headers }), 15000, null);
-  if (!res || !res.ok) return null;
-  const text = await ravokTimeout(res.text(), 15000, null);
-  return text && text.indexOf("#EXTM3U") !== -1 ? text : null;
+  // One retry: ravok.buzz drops the odd connection, and a missing playlist
+  // would otherwise mean falling back to the unfixed direct link.
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const res = await ravokTimeout(fetch(url, { headers }), 12000, null);
+    if (res && res.ok) {
+      const text = await ravokTimeout(res.text(), 12000, null);
+      if (text && text.indexOf("#EXTM3U") !== -1) return text;
+    }
+  }
+  return null;
 }
 
 function ravokResolve(base, ref) {
@@ -826,14 +836,15 @@ function ravokAbsolutize(text, baseUrl) {
   }).filter((l) => l !== null);
 }
 
-async function ravokHostReachable(host, ua) {
+// Probe with a real segment (first TS packet only): the same request the player makes.
+async function ravokHostReachable(sampleUrl, ua) {
   const res = await ravokTimeout(
-    fetch(`https://${host}/`, { headers: { "User-Agent": ua } }),
+    fetch(sampleUrl, { headers: { "User-Agent": ua, Range: "bytes=0-187" } }),
     7000,
     null
   );
   // Nuvio's fetch reports network failures as status 0 instead of throwing.
-  return !!res && res.status > 0;
+  return !!res && (res.ok || res.status === 206);
 }
 
 /**
@@ -880,18 +891,19 @@ async function expandRavokStream(stream, maxQualities = 3) {
     const videoLines = videoTexts.map((t, i) => (t ? ravokAbsolutize(t, chosen[i].url) : null));
 
     // Probe every segment host once, from this device's network.
-    const hosts = new Set();
+    const hosts = new Map(); // host -> one segment URL served from it
     for (const ls of [...audioLines, ...videoLines]) {
       if (!ls) continue;
       for (const l of ls) {
         if (l.startsWith("#")) continue;
         const m = l.match(SEGMENT_HOST_RE);
-        if (m) hosts.add(m[1].toLowerCase());
+        if (m && !hosts.has(m[1].toLowerCase())) hosts.set(m[1].toLowerCase(), l);
       }
     }
-    const hostList = [...hosts];
+    const hostList = [...hosts.keys()];
     const ua = headers["User-Agent"] || UA;
-    const reach = await Promise.all(hostList.map((h) => ravokHostReachable(h, ua)));
+    const reach = await Promise.all(hostList.map((h) =>
+      RAVOK_AVOID_HOSTS.includes(h) ? Promise.resolve(false) : ravokHostReachable(hosts.get(h), ua)));
     const good = hostList.filter((_, i) => reach[i]);
     const bad = new Set(hostList.filter((_, i) => !reach[i]));
     if (!bad.size || !good.length) return [stream]; // nothing to fix, or nothing to fix it with
