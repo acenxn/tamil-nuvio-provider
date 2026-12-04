@@ -1,0 +1,157 @@
+var __async = (__this, __arguments, generator) => {
+  return new Promise((resolve, reject) => {
+    var fulfilled = (value) => {
+      try {
+        step(generator.next(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var rejected = (value) => {
+      try {
+        step(generator.throw(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
+    step((generator = generator.apply(__this, __arguments)).next());
+  });
+};
+const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+const API = "https://ls2allanimesource-ls2allanimes-api.hf.space";
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+const HEADERS = {
+  "User-Agent": UA,
+  Accept: "application/json, text/plain, */*",
+  Origin: "https://www.ls2allanimes.fun",
+  Referer: "https://www.ls2allanimes.fun/"
+};
+const QUALITY_RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1 };
+const LANGS = { ta: "Tamil", te: "Telugu", hi: "Hindi", en: "English", ml: "Malayalam", kn: "Kannada", ja: "Japanese", bn: "Bengali", ko: "Korean" };
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8e3);
+    fetch(url, options).then((r) => {
+      clearTimeout(timer);
+      resolve(r);
+    }, (e) => {
+      clearTimeout(timer);
+      reject(e);
+    });
+  });
+}
+function getJson(url) {
+  return __async(this, null, function* () {
+    try {
+      const res = yield fetchT(url, { headers: HEADERS }, 1e4);
+      if (!res.ok) return null;
+      return yield res.json();
+    } catch (e) {
+      return null;
+    }
+  });
+}
+function tmdbFetch(pathAndQuery) {
+  return __async(this, null, function* () {
+    for (const base of TMDB_HOSTS) {
+      const j = yield getJson(base + pathAndQuery);
+      if (j) return j;
+    }
+    return null;
+  });
+}
+function normQuality(q, name) {
+  const m = String(q || "").match(/(\d{3,4})p/i) || String(name || "").match(/\b(2160|1440|1080|720|480|360|240)p\b/i);
+  if (m) return m[1] + "p";
+  if (/4k|2160/i.test(String(q) + name)) return "2160p";
+  return "Unknown";
+}
+function findEntries(tmdbId, type, titles) {
+  return __async(this, null, function* () {
+    const docs = /* @__PURE__ */ new Map();
+    const queries = Array.from(new Set(titles.filter(Boolean)));
+    const pages = yield Promise.all(queries.map((q) => getJson(`${API}/api/search/?query=${encodeURIComponent(q)}&page=1`)));
+    for (const page of pages) {
+      for (const r of page && page.results || []) {
+        if (String(r.tmdb_id) === String(tmdbId) && r.media_type === type && r._id) docs.set(r._id, r);
+      }
+    }
+    return Array.from(docs.keys());
+  });
+}
+function filesOf(detail, type, season, episode) {
+  if (!detail) return [];
+  if (type === "movie") return detail.telegram || [];
+  const s = (detail.seasons || []).find((x) => Number(x.season_number) === Number(season));
+  const e = s && (s.episodes || []).find((x) => Number(x.episode_number) === Number(episode));
+  return e && e.telegram || [];
+}
+function getStreamsInner(tmdbId, mediaType, season, episode) {
+  return __async(this, null, function* () {
+    const type = mediaType === "tv" ? "tv" : "movie";
+    if (type === "tv" && (season == null || episode == null)) return [];
+    const info = yield tmdbFetch(`/${type}/${tmdbId}?api_key=${TMDB_KEY}`);
+    const titles = info ? [info.title || info.name, info.original_title || info.original_name] : [];
+    const docIds = yield findEntries(tmdbId, type, titles);
+    const lookups = docIds.map((id) => `${API}/api/id/${tmdbId}?doc_id=${encodeURIComponent(id)}`);
+    if (!lookups.length) lookups.push(`${API}/api/id/${tmdbId}`);
+    const details = yield Promise.all(lookups.map(getJson));
+    const streams = [];
+    const seen = /* @__PURE__ */ new Set();
+    for (const d of details) {
+      if (!d || d.media_type && d.media_type !== type) continue;
+      for (const f of filesOf(d, type, season, episode)) {
+        if (!f || !f.id || seen.has(f.id)) continue;
+        seen.add(f.id);
+        const name = f.name || `${d.title || "video"}.mkv`;
+        const quality = normQuality(f.quality, name);
+        const langs = (f.languages || []).map((l) => LANGS[l] || l).join(", ");
+        const extra = /fan ?dub/i.test(d.title || "") ? " [Fan Dub]" : "";
+        streams.push({
+          name: `Ls2allAnimes ${quality}${extra}`,
+          title: [name.replace(/^\[[^\]]*\]\s*/, ""), [f.size, langs].filter(Boolean).join(" | ")].filter(Boolean).join("\n"),
+          url: `${API}/stream/${f.id}/${encodeURIComponent(name)}`,
+          quality,
+          headers: { "User-Agent": UA },
+          subtitles: [],
+          provider: "ls2allanimes",
+          type: "direct"
+        });
+      }
+      if (d.manual_stream_url && /^https?:\/\//.test(d.manual_stream_url) && !seen.has(d.manual_stream_url)) {
+        seen.add(d.manual_stream_url);
+        streams.push({
+          name: "Ls2allAnimes Auto",
+          title: d.title || "",
+          url: d.manual_stream_url,
+          quality: "Auto",
+          headers: { "User-Agent": UA },
+          subtitles: [],
+          provider: "ls2allanimes",
+          type: /m3u8/i.test(d.manual_stream_url) ? "hls" : "direct"
+        });
+      }
+    }
+    streams.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
+    return streams;
+  });
+}
+const OVERALL_DEADLINE_MS = 25e3;
+function getStreams(tmdbId, mediaType, season, episode) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode).then(
+      (r) => {
+        clearTimeout(timer);
+        resolve(r || []);
+      },
+      () => {
+        clearTimeout(timer);
+        resolve([]);
+      }
+    );
+  });
+}
+module.exports = { getStreams };

@@ -99,6 +99,7 @@ async function nuvioFetch(url, options = {}) {
 function looksLikeMedia(buf) {
   if (!buf || buf.length < 8) return false;
   if (buf[0] === 0x47) return true;
+  if (buf[0] === 0x1a && buf[1] === 0x45 && buf[2] === 0xdf && buf[3] === 0xa3) return true; // Matroska/WebM (EBML)
   // TS behind a fake image header (PNG/JPEG-disguised segments): ExoPlayer's TsExtractor
   // and hls.js scan the first packet length for a sync byte repeating every 188 bytes.
   for (let i = 1; i < 188 && i + 376 < buf.length; i++) {

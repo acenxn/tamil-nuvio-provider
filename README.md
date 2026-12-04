@@ -23,6 +23,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 | **TamilGun** | tamilgun.now | movie | HLS (m3u8) | Tamil |
 | **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS (m3u8), 480p/720p/1080p | Tamil |
 | **TamilCrow** | 1tamilcrow.net | movie | MP4 480p/720p/1080p (OK.ru), HLS (VidHide, VOE) | Tamil |
+| **Ls2allAnimes** | ls2allanimes.fun | movie, tv | MKV 480p/720p/1080p (some 2160p) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
 
 ### Notes
 - TMDB lookups go to `api.tmdb.org` first and fall back to `api.themoviedb.org`, because some ISPs (e.g. Jio) block the latter.
@@ -31,6 +32,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 - **TamilGun**: movies only; resolves the spirituallifewell (Next.js) and playallu (AES-signed API) players to HLS URLs. Needs the stream's `Referer`/`Origin` headers.
 - **TamilYogi**: movies and web-series episodes. Resolves Vidara, Vidmoly, VidHide and Uqload embeds and lists each rendition (1080p/720p/480p) as its own stream. Abyss, player4me and dintezuvio uploads are skipped. Vidara links are tied to the IP that requested them.
 - **TamilCrow**: movies only. Each film has OK.ru, VidHide and VOE players; OK.ru gives separate 1080p/720p/480p MP4s, VidHide and VOE give HLS. OK.ru and VOE links are tied to the IP that requested them and expire after a few hours.
+- **Ls2allAnimes**: anime movies and series. The site's API (a Hugging Face Space) is keyed by TMDB id and lists one Telegram-backed file per quality; each is served as a plain range-capable MKV, so every quality is its own stream. Fan dubs that share a TMDB id show up tagged `[Fan Dub]`. The first request after the Space has been idle can take a few seconds.
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
 - **ThengaMoodi**: classic Tamil-dubbed cartoons. Only titles with a matching Blogspot mirror return streams (e.g. Pokémon, Avatar work; Ben 10 may not). Links are googlevideo URLs that expire after roughly 8 hours.
 
@@ -45,7 +47,8 @@ tamil-nuvio-provider/
 │   ├── piratexplay.js
 │   ├── tamilgun.js
 │   ├── tamilyogi.js
-│   └── tamilcrow.js
+│   ├── tamilcrow.js
+│   └── ls2allanimes.js
 ├── scripts/
 │   ├── build.js               # transpile src/providers -> providers
 │   ├── nuvio-sandbox.js       # emulate the Nuvio plugin runtime
