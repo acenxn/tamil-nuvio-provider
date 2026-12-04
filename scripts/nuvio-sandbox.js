@@ -72,7 +72,21 @@ function makeCheerio() {
 // HANG_HOSTS=regex makes matching requests never answer, like a host an ISP silently
 // blocks (e.g. HANG_HOSTS="vidara|1tamilyogi"), to check the provider still returns in time.
 const HANG_HOSTS = process.env.HANG_HOSTS ? new RegExp(process.env.HANG_HOSTS, "i") : null;
-async function nuvioFetch(url, options = {}) {
+// Nuvio's fetch bridge calls the native client with runBlocking, so a plugin's
+// requests never overlap: Promise.all over fetches runs them one by one, and
+// a timer cannot cut a request short. Serialize them here too (PARALLEL=1 to
+// get the old, optimistic behaviour).
+let fetchQueue = Promise.resolve();
+let fetchCount = 0;
+function nuvioFetch(url, options = {}) {
+  if (process.env.PARALLEL) return nuvioFetchNow(url, options);
+  const run = fetchQueue.then(() => nuvioFetchNow(url, options));
+  fetchQueue = run.catch(() => {});
+  return run;
+}
+async function nuvioFetchNow(url, options = {}) {
+  fetchCount++;
+  if (process.env.TRACE) console.error(`[fetch ${fetchCount}] ${String(url).slice(0, 110)}`);
   if (HANG_HOSTS && HANG_HOSTS.test(String(url).split("/")[2] || "")) return new Promise(() => {});
   const res = await fetch(url, {
     method: (options.method || "GET").toUpperCase(),
@@ -171,6 +185,8 @@ getStreams(String(tmdbId), mediaType, season == null ? undefined : Number(season
     const out = JSON.parse(JSON.stringify(r || []));
     const valid = out.filter((s) => s && typeof s.url === "string" && s.url.trim());
     console.log(`${name}: ${valid.length} stream(s) in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+    // DUMP=out.json saves the full stream objects (URLs, headers) for inspection.
+    if (process.env.DUMP) fs.writeFileSync(process.env.DUMP, JSON.stringify(valid, null, 1));
     return (async () => {
       for (const s of valid) {
         const verdict = await probe(s);

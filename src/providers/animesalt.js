@@ -778,15 +778,20 @@ async function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
 // Ravok playlists spread their segments round-robin over several as-cdnNN.top
 // hosts, and some ISPs block one of them (e.g. as-cdn28.top on Indian ISPs),
 // which kills playback a few seconds in. Every host serves every segment, so we
-// probe the hosts from the device, move segments off unreachable ones, and hand
-// the player self-contained data: playlists (one per quality, all audio tracks).
-// When every host is reachable the original link is returned untouched.
+// move segments off the known-blocked hosts and hand the player self-contained
+// data: playlists (one per quality, all audio tracks). When a playlist uses no
+// blocked host the original link is returned untouched.
+//
+// No live reachability probes: Nuvio's plugin fetch is blocking (runBlocking),
+// so requests run one after another, a setTimeout cannot cut one short, and a
+// host that never answers costs up to 60 s (OkHttp connect timeout), which is
+// the whole plugin budget. Probing ~10 CDN hosts that way made AnimeWorld
+// return no streams at all on phones.
 
 const RAVOK_MASTER_RE = /^https?:\/\/(?:ravok\.buzz|[^/]*zephyrix[^/]*)\/cdn\/hls\/.+\.m3u8/i;
 const SEGMENT_HOST_RE = /^https?:\/\/([^/?#]+)/i;
 // Hosts known to be blocked on common Indian ISPs. They are always routed
-// around, even when a probe gets through, because the blocks are not applied
-// to every connection.
+// around, because the blocks are not applied to every connection.
 const RAVOK_AVOID_HOSTS = ["as-cdn28.top"];
 
 function ravokTimeout(promise, ms, fallback) {
@@ -819,9 +824,40 @@ function ravokResolve(base, ref) {
   return base.replace(/[?#].*$/, "").replace(/[^/]*$/, "") + ref;
 }
 
+// Base64, not percent-encoding: Media3's DataSchemeDataSource takes the
+// *decoded* scheme-specific part and requires exactly one "," in it, so a
+// percent-encoded playlist (a "," on every #EXTINF line) fails with
+// "Unexpected URI format"; libmpv/ffmpeg also does not percent-decode plain
+// data: URIs. Base64 has no "," and both players decode it.
+// Hand-rolled because the plugin runtime has neither Buffer nor a reliable btoa.
+const B64_ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+function ravokBase64(text) {
+  const bytes = [];
+  for (let i = 0; i < text.length; i++) {
+    let c = text.charCodeAt(i);
+    if (c >= 0xd800 && c <= 0xdbff && i + 1 < text.length) {
+      c = 0x10000 + ((c - 0xd800) << 10) + (text.charCodeAt(++i) - 0xdc00);
+    }
+    if (c < 0x80) bytes.push(c);
+    else if (c < 0x800) bytes.push(0xc0 | (c >> 6), 0x80 | (c & 63));
+    else if (c < 0x10000) bytes.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+    else bytes.push(0xf0 | (c >> 18), 0x80 | ((c >> 12) & 63), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+  }
+  const out = [];
+  for (let i = 0; i < bytes.length; i += 3) {
+    const n = (bytes[i] << 16) | ((bytes[i + 1] || 0) << 8) | (bytes[i + 2] || 0);
+    out.push(
+      B64_ALPHABET[(n >> 18) & 63],
+      B64_ALPHABET[(n >> 12) & 63],
+      i + 1 < bytes.length ? B64_ALPHABET[(n >> 6) & 63] : "=",
+      i + 2 < bytes.length ? B64_ALPHABET[n & 63] : "="
+    );
+  }
+  return out.join("");
+}
+
 function ravokDataUri(text) {
-  // Percent-encoded (not base64): ExoPlayer splits data: URIs on "," and URL-decodes the rest.
-  return "data:application/vnd.apple.mpegurl," + encodeURIComponent(text);
+  return "data:application/vnd.apple.mpegurl;base64," + ravokBase64(text);
 }
 
 // Make every URI in a media playlist absolute (a data: playlist has no base URL).
@@ -836,15 +872,15 @@ function ravokAbsolutize(text, baseUrl) {
   }).filter((l) => l !== null);
 }
 
-// Probe with a real segment (first TS packet only): the same request the player makes.
-async function ravokHostReachable(sampleUrl, ua) {
-  const res = await ravokTimeout(
-    fetch(sampleUrl, { headers: { "User-Agent": ua, Range: "bytes=0-187" } }),
-    7000,
-    null
-  );
-  // Nuvio's fetch reports network failures as status 0 instead of throwing.
-  return !!res && (res.ok || res.status === 206);
+function ravokSegmentHosts(lines) {
+  const hosts = [];
+  for (const l of lines) {
+    if (l.startsWith("#")) continue;
+    const m = l.match(SEGMENT_HOST_RE);
+    const h = m && m[1].toLowerCase();
+    if (h && hosts.indexOf(h) === -1) hosts.push(h);
+  }
+  return hosts;
 }
 
 /**
@@ -882,30 +918,35 @@ async function expandRavokStream(stream, maxQualities = 3) {
     const chosen = variants.filter((v) => v.height >= 480).slice(0, maxQualities);
     if (!chosen.length) chosen.push(variants[0]);
 
-    // Fetch the media playlists we need.
-    const [audioTexts, videoTexts] = await Promise.all([
-      Promise.all(audios.map((a) => ravokText(a.url, headers))),
-      Promise.all(chosen.map((v) => ravokText(v.url, headers))),
-    ]);
-    const audioLines = audioTexts.map((t, i) => (t ? ravokAbsolutize(t, audios[i].url) : null));
-    const videoLines = videoTexts.map((t, i) => (t ? ravokAbsolutize(t, chosen[i].url) : null));
+    // Look at one quality first: if it uses no blocked host, the stream needs
+    // no fix and the remaining playlists are never fetched (each fetch is a
+    // sequential round trip on the phone).
+    const firstText = await ravokText(chosen[0].url, headers);
+    if (!firstText) return [stream];
+    const firstLines = ravokAbsolutize(firstText, chosen[0].url);
+    const firstHosts = ravokSegmentHosts(firstLines);
+    if (!firstHosts.some((h) => RAVOK_AVOID_HOSTS.includes(h))) return [stream];
 
-    // Probe every segment host once, from this device's network.
-    const hosts = new Map(); // host -> one segment URL served from it
+    // Fetch the other media playlists we need (in order: the runtime would
+    // serialize a Promise.all anyway).
+    const videoLines = [firstLines];
+    for (let i = 1; i < chosen.length; i++) {
+      const t = await ravokText(chosen[i].url, headers);
+      videoLines.push(t ? ravokAbsolutize(t, chosen[i].url) : null);
+    }
+    const audioLines = [];
+    for (const a of audios) {
+      const t = await ravokText(a.url, headers);
+      audioLines.push(t ? ravokAbsolutize(t, a.url) : null);
+    }
+
+    const hostList = [];
     for (const ls of [...audioLines, ...videoLines]) {
       if (!ls) continue;
-      for (const l of ls) {
-        if (l.startsWith("#")) continue;
-        const m = l.match(SEGMENT_HOST_RE);
-        if (m && !hosts.has(m[1].toLowerCase())) hosts.set(m[1].toLowerCase(), l);
-      }
+      for (const h of ravokSegmentHosts(ls)) if (hostList.indexOf(h) === -1) hostList.push(h);
     }
-    const hostList = [...hosts.keys()];
-    const ua = headers["User-Agent"] || UA;
-    const reach = await Promise.all(hostList.map((h) =>
-      RAVOK_AVOID_HOSTS.includes(h) ? Promise.resolve(false) : ravokHostReachable(hosts.get(h), ua)));
-    const good = hostList.filter((_, i) => reach[i]);
-    const bad = new Set(hostList.filter((_, i) => !reach[i]));
+    const good = hostList.filter((h) => !RAVOK_AVOID_HOSTS.includes(h));
+    const bad = new Set(hostList.filter((h) => RAVOK_AVOID_HOSTS.includes(h)));
     if (!bad.size || !good.length) return [stream]; // nothing to fix, or nothing to fix it with
 
     let rr = 0;

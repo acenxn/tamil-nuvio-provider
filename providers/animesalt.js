@@ -576,8 +576,33 @@ function ravokResolve(base, ref) {
   if (ref.startsWith("/")) return originOf(base) + ref;
   return base.replace(/[?#].*$/, "").replace(/[^/]*$/, "") + ref;
 }
+const B64_ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+function ravokBase64(text) {
+  const bytes = [];
+  for (let i = 0; i < text.length; i++) {
+    let c = text.charCodeAt(i);
+    if (c >= 55296 && c <= 56319 && i + 1 < text.length) {
+      c = 65536 + (c - 55296 << 10) + (text.charCodeAt(++i) - 56320);
+    }
+    if (c < 128) bytes.push(c);
+    else if (c < 2048) bytes.push(192 | c >> 6, 128 | c & 63);
+    else if (c < 65536) bytes.push(224 | c >> 12, 128 | c >> 6 & 63, 128 | c & 63);
+    else bytes.push(240 | c >> 18, 128 | c >> 12 & 63, 128 | c >> 6 & 63, 128 | c & 63);
+  }
+  const out = [];
+  for (let i = 0; i < bytes.length; i += 3) {
+    const n = bytes[i] << 16 | (bytes[i + 1] || 0) << 8 | (bytes[i + 2] || 0);
+    out.push(
+      B64_ALPHABET[n >> 18 & 63],
+      B64_ALPHABET[n >> 12 & 63],
+      i + 1 < bytes.length ? B64_ALPHABET[n >> 6 & 63] : "=",
+      i + 2 < bytes.length ? B64_ALPHABET[n & 63] : "="
+    );
+  }
+  return out.join("");
+}
 function ravokDataUri(text) {
-  return "data:application/vnd.apple.mpegurl," + encodeURIComponent(text);
+  return "data:application/vnd.apple.mpegurl;base64," + ravokBase64(text);
 }
 function ravokAbsolutize(text, baseUrl) {
   return text.split(/\r?\n/).map((line) => {
@@ -589,15 +614,15 @@ function ravokAbsolutize(text, baseUrl) {
     return ravokResolve(baseUrl, t);
   }).filter((l) => l !== null);
 }
-function ravokHostReachable(sampleUrl, ua) {
-  return __async(this, null, function* () {
-    const res = yield ravokTimeout(
-      fetch(sampleUrl, { headers: { "User-Agent": ua, Range: "bytes=0-187" } }),
-      7e3,
-      null
-    );
-    return !!res && (res.ok || res.status === 206);
-  });
+function ravokSegmentHosts(lines) {
+  const hosts = [];
+  for (const l of lines) {
+    if (l.startsWith("#")) continue;
+    const m = l.match(SEGMENT_HOST_RE);
+    const h = m && m[1].toLowerCase();
+    if (h && hosts.indexOf(h) === -1) hosts.push(h);
+  }
+  return hosts;
 }
 function expandRavokStream(stream, maxQualities = 3) {
   return __async(this, null, function* () {
@@ -628,26 +653,28 @@ function expandRavokStream(stream, maxQualities = 3) {
       variants.sort((a, b) => b.height - a.height);
       const chosen = variants.filter((v) => v.height >= 480).slice(0, maxQualities);
       if (!chosen.length) chosen.push(variants[0]);
-      const [audioTexts, videoTexts] = yield Promise.all([
-        Promise.all(audios.map((a) => ravokText(a.url, headers))),
-        Promise.all(chosen.map((v) => ravokText(v.url, headers)))
-      ]);
-      const audioLines = audioTexts.map((t, i) => t ? ravokAbsolutize(t, audios[i].url) : null);
-      const videoLines = videoTexts.map((t, i) => t ? ravokAbsolutize(t, chosen[i].url) : null);
-      const hosts = /* @__PURE__ */ new Map();
+      const firstText = yield ravokText(chosen[0].url, headers);
+      if (!firstText) return [stream];
+      const firstLines = ravokAbsolutize(firstText, chosen[0].url);
+      const firstHosts = ravokSegmentHosts(firstLines);
+      if (!firstHosts.some((h) => RAVOK_AVOID_HOSTS.includes(h))) return [stream];
+      const videoLines = [firstLines];
+      for (let i = 1; i < chosen.length; i++) {
+        const t = yield ravokText(chosen[i].url, headers);
+        videoLines.push(t ? ravokAbsolutize(t, chosen[i].url) : null);
+      }
+      const audioLines = [];
+      for (const a of audios) {
+        const t = yield ravokText(a.url, headers);
+        audioLines.push(t ? ravokAbsolutize(t, a.url) : null);
+      }
+      const hostList = [];
       for (const ls of [...audioLines, ...videoLines]) {
         if (!ls) continue;
-        for (const l of ls) {
-          if (l.startsWith("#")) continue;
-          const m = l.match(SEGMENT_HOST_RE);
-          if (m && !hosts.has(m[1].toLowerCase())) hosts.set(m[1].toLowerCase(), l);
-        }
+        for (const h of ravokSegmentHosts(ls)) if (hostList.indexOf(h) === -1) hostList.push(h);
       }
-      const hostList = [...hosts.keys()];
-      const ua = headers["User-Agent"] || UA;
-      const reach = yield Promise.all(hostList.map((h) => RAVOK_AVOID_HOSTS.includes(h) ? Promise.resolve(false) : ravokHostReachable(hosts.get(h), ua)));
-      const good = hostList.filter((_, i) => reach[i]);
-      const bad = new Set(hostList.filter((_, i) => !reach[i]));
+      const good = hostList.filter((h) => !RAVOK_AVOID_HOSTS.includes(h));
+      const bad = new Set(hostList.filter((h) => RAVOK_AVOID_HOSTS.includes(h)));
       if (!bad.size || !good.length) return [stream];
       let rr = 0;
       const fix = (ls) => {
