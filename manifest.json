@@ -73,7 +73,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
-      "version": "1.0.10",
+      "version": "1.0.14",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -92,7 +92,7 @@
       "id": "tamilyogi",
       "name": "TamilYogi",
       "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Vidara, Vidmoly, VidHide, Uqload)",
-      "version": "1.0.10",
+      "version": "1.0.14",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -112,7 +112,7 @@
       "id": "tamilcrow",
       "name": "TamilCrow",
       "description": "TamilCrow (1tamilcrow.net) - Tamil movies; OK.ru MP4 in 480p/720p/1080p plus VidHide and VOE HLS",
-      "version": "1.0.10",
+      "version": "1.0.14",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"

@@ -274,8 +274,9 @@ function findPost(info, mediaType, season, episode) {
     return best && bestScore >= 0.7 ? best : null;
   });
 }
-function getStreamsInner(tmdbId, mediaType, season, episode) {
+function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
   return __async(this, null, function* () {
+    partial = partial || [];
     try {
       const type = mediaType === "tv" ? "tv" : "movie";
       const d = yield tmdbFetch(`/${type}/${tmdbId}?api_key=${TMDB_KEY}`);
@@ -288,6 +289,16 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
       const post = yield findPost(info, type, Number(season) || 1, Number(episode) || 1);
       if (!post) return [];
       const embeds = yield getEmbeds(post.url);
+      const fmt = (s) => ({
+        name: `TamilYogi ${s.host} ${s.quality}`,
+        title: post.title,
+        url: s.url,
+        quality: s.quality,
+        headers: s.headers,
+        subtitles: [],
+        provider: "tamilyogi",
+        type: "hls"
+      });
       const groups = yield Promise.all(embeds.map((src) => resolveEmbed(src).then((r) => __async(null, null, function* () {
         if (!r) return [];
         for (const master of r.masters || [r.master]) {
@@ -298,33 +309,26 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
           }
         }
         return [];
-      })).catch(() => [])));
-      const streams = [];
-      for (const g of groups) {
-        for (const s of g) {
-          streams.push({
-            name: `TamilYogi ${s.host} ${s.quality}`,
-            title: post.title,
-            url: s.url,
-            quality: s.quality,
-            headers: s.headers,
-            subtitles: [],
-            provider: "tamilyogi",
-            type: "hls"
-          });
-        }
-      }
-      return streams;
+      })).catch(() => []).then((g) => {
+        g.forEach((s) => partial.push(fmt(s)));
+        return g;
+      })));
+      return [].concat.apply([], groups).map(fmt);
     } catch (e) {
       return [];
     }
   });
 }
 const OVERALL_DEADLINE_MS = 25e3;
+const RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1 };
+function byQuality(list) {
+  return list.slice().sort((a, b) => (RANK[b.quality] || 0) - (RANK[a.quality] || 0));
+}
 function getStreams(tmdbId, mediaType, season, episode) {
+  const partial = [];
   return new Promise((resolve) => {
-    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
-    getStreamsInner(tmdbId, mediaType, season, episode).then(
+    const timer = setTimeout(() => resolve(byQuality(partial)), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode, partial).then(
       (r) => {
         clearTimeout(timer);
         resolve(r || []);

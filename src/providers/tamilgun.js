@@ -243,7 +243,8 @@ function splitMaster(text, url, headers, name) {
 
 // ── Entry point ──────────────────────────────────────────────────────────────
 
-async function getStreamsInner(tmdbId, mediaType) {
+async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
+  partial = partial || [];
   try {
     if (mediaType !== "movie") return [];
     const info = await fetchTmdbMovie(tmdbId);
@@ -300,6 +301,16 @@ async function getStreamsInner(tmdbId, mediaType) {
       } catch (e) { /* skip failed player */ }
     }
 
+    const fmt = (s) => ({
+      name: s.name,
+      title: best.title,
+      url: s.url,
+      quality: s.quality || best.quality || "HD",
+      headers: s.headers,
+      subtitles: [],
+      provider: "tamilgun",
+      type: "hls",
+    });
     const tasks = [];
     for (const d of direct) {
       tasks.push((async () => {
@@ -323,18 +334,10 @@ async function getStreamsInner(tmdbId, mediaType) {
       })().catch(() => []));
     });
 
-    const resolved = [].concat.apply([], await Promise.all(tasks));
+    const resolved = [].concat.apply([], await Promise.all(tasks.map((t) =>
+      t.then((g) => { (g || []).forEach((s) => partial.push(fmt(s))); return g || []; }))));
     resolved.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
-    return resolved.map((s) => ({
-      name: s.name,
-      title: best.title,
-      url: s.url,
-      quality: s.quality || best.quality || "HD",
-      headers: s.headers,
-      subtitles: [],
-      provider: "tamilgun",
-      type: "hls",
-    }));
+    return resolved.map(fmt);
   } catch {
     return [];
   }
@@ -343,10 +346,15 @@ async function getStreamsInner(tmdbId, mediaType) {
 // Overall deadline: per-request timeouts still add up across the TMDB -> search -> page
 // -> embed -> playlist chain, so cap the whole call well under Nuvio's 60 s limit.
 const OVERALL_DEADLINE_MS = 25000;
+// Streams found so far are kept in `partial`, so hitting the deadline returns
+// what was already resolved instead of an empty list.
+const RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1 };
+function byQuality(list) { return list.slice().sort((a, b) => (RANK[b.quality] || 0) - (RANK[a.quality] || 0)); }
 function getStreams(tmdbId, mediaType, season, episode) {
+  const partial = [];
   return new Promise((resolve) => {
-    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
-    getStreamsInner(tmdbId, mediaType, season, episode).then(
+    const timer = setTimeout(() => resolve(byQuality(partial)), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode, partial).then(
       (r) => { clearTimeout(timer); resolve(r || []); },
       () => { clearTimeout(timer); resolve([]); });
   });

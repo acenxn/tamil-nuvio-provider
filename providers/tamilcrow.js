@@ -294,8 +294,9 @@ function findPost(info) {
     return best && bestScore >= 0.7 ? best : null;
   });
 }
-function getStreamsInner(tmdbId, mediaType) {
+function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
   return __async(this, null, function* () {
+    partial = partial || [];
     try {
       if (mediaType !== "movie") return [];
       const d = yield tmdbFetch(`/movie/${tmdbId}?api_key=${TMDB_KEY}`);
@@ -308,22 +309,21 @@ function getStreamsInner(tmdbId, mediaType) {
       const post = yield findPost(info);
       if (!post) return [];
       const embeds = yield getEmbeds(post.url);
-      const groups = yield Promise.all(embeds.map((src) => resolveEmbed(src).catch(() => [])));
-      const streams = [];
-      for (const g of groups) {
-        for (const s of g) {
-          streams.push({
-            name: `TamilCrow ${s.host} ${s.quality}`,
-            title: post.title,
-            url: s.url,
-            quality: s.quality,
-            headers: s.headers,
-            subtitles: [],
-            provider: "tamilcrow",
-            type: s.kind
-          });
-        }
-      }
+      const fmt = (s) => ({
+        name: `TamilCrow ${s.host} ${s.quality}`,
+        title: post.title,
+        url: s.url,
+        quality: s.quality,
+        headers: s.headers,
+        subtitles: [],
+        provider: "tamilcrow",
+        type: s.kind
+      });
+      const groups = yield Promise.all(embeds.map((src) => resolveEmbed(src).catch(() => []).then((g) => {
+        (g || []).forEach((s) => partial.push(fmt(s)));
+        return g || [];
+      })));
+      const streams = [].concat.apply([], groups).map(fmt);
       streams.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
       return streams;
     } catch (e) {
@@ -332,10 +332,15 @@ function getStreamsInner(tmdbId, mediaType) {
   });
 }
 const OVERALL_DEADLINE_MS = 25e3;
+const RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1 };
+function byQuality(list) {
+  return list.slice().sort((a, b) => (RANK[b.quality] || 0) - (RANK[a.quality] || 0));
+}
 function getStreams(tmdbId, mediaType, season, episode) {
+  const partial = [];
   return new Promise((resolve) => {
-    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
-    getStreamsInner(tmdbId, mediaType, season, episode).then(
+    const timer = setTimeout(() => resolve(byQuality(partial)), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode, partial).then(
       (r) => {
         clearTimeout(timer);
         resolve(r || []);

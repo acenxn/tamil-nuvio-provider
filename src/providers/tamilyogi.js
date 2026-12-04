@@ -273,7 +273,8 @@ async function findPost(info, mediaType, season, episode) {
   return best && bestScore >= 0.7 ? best : null;
 }
 
-async function getStreamsInner(tmdbId, mediaType, season, episode) {
+async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
+  partial = partial || [];
   try {
     const type = mediaType === "tv" ? "tv" : "movie";
     const d = await tmdbFetch(`/${type}/${tmdbId}?api_key=${TMDB_KEY}`);
@@ -288,6 +289,16 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
     if (!post) return [];
 
     const embeds = await getEmbeds(post.url);
+    const fmt = (s) => ({
+      name: `TamilYogi ${s.host} ${s.quality}`,
+      title: post.title,
+      url: s.url,
+      quality: s.quality,
+      headers: s.headers,
+      subtitles: [],
+      provider: "tamilyogi",
+      type: "hls",
+    });
     const groups = await Promise.all(embeds.map((src) =>
       resolveEmbed(src).then(async (r) => {
         if (!r) return [];
@@ -298,24 +309,9 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
           } catch (e) {}
         }
         return [];
-      }).catch(() => [])));
+      }).catch(() => []).then((g) => { g.forEach((s) => partial.push(fmt(s))); return g; })));
 
-    const streams = [];
-    for (const g of groups) {
-      for (const s of g) {
-        streams.push({
-          name: `TamilYogi ${s.host} ${s.quality}`,
-          title: post.title,
-          url: s.url,
-          quality: s.quality,
-          headers: s.headers,
-          subtitles: [],
-          provider: "tamilyogi",
-          type: "hls",
-        });
-      }
-    }
-    return streams;
+    return [].concat.apply([], groups).map(fmt);
   } catch (e) {
     return [];
   }
@@ -324,10 +320,15 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
 // Overall deadline: per-request timeouts still add up across the TMDB -> search -> page
 // -> embed -> playlist chain, so cap the whole call well under Nuvio's 60 s limit.
 const OVERALL_DEADLINE_MS = 25000;
+// Streams found so far are kept in `partial`, so hitting the deadline returns
+// what was already resolved instead of an empty list.
+const RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1 };
+function byQuality(list) { return list.slice().sort((a, b) => (RANK[b.quality] || 0) - (RANK[a.quality] || 0)); }
 function getStreams(tmdbId, mediaType, season, episode) {
+  const partial = [];
   return new Promise((resolve) => {
-    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
-    getStreamsInner(tmdbId, mediaType, season, episode).then(
+    const timer = setTimeout(() => resolve(byQuality(partial)), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode, partial).then(
       (r) => { clearTimeout(timer); resolve(r || []); },
       () => { clearTimeout(timer); resolve([]); });
   });
