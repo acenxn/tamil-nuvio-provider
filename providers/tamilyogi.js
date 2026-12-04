@@ -27,6 +27,18 @@ const HEADERS = {
   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
   "Accept-Language": "en-US,en;q=0.9"
 };
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 1e4);
+    fetch(url, options).then((r) => {
+      clearTimeout(timer);
+      resolve(r);
+    }, (e) => {
+      clearTimeout(timer);
+      reject(e);
+    });
+  });
+}
 function originOf(u) {
   const m = String(u).match(/^(https?:\/\/[^/?#]+)/i);
   return m ? m[1] : "";
@@ -44,7 +56,7 @@ function tmdbFetch(pathAndQuery) {
   return __async(this, null, function* () {
     for (const base of TMDB_HOSTS) {
       try {
-        const res = yield fetch(base + pathAndQuery, { headers: HEADERS });
+        const res = yield fetchT(base + pathAndQuery, { headers: HEADERS });
         if (res.ok) return yield res.json();
       } catch (e) {
       }
@@ -54,7 +66,7 @@ function tmdbFetch(pathAndQuery) {
 }
 function getText(url, headers) {
   return __async(this, null, function* () {
-    const res = yield fetch(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+    const res = yield fetchT(url, { headers: Object.assign({}, HEADERS, headers || {}) });
     if (!res.ok) throw new Error("HTTP " + res.status);
     return { text: yield res.text(), url: res.url || url };
   });
@@ -134,7 +146,7 @@ function extractVidara(embedUrl) {
   return __async(this, null, function* () {
     const origin = originOf(embedUrl);
     const code = embedUrl.split("#")[0].split("?")[0].replace(/\/+$/, "").split("/").pop();
-    const res = yield fetch(`${origin}/api/stream`, {
+    const res = yield fetchT(`${origin}/api/stream`, {
       method: "POST",
       headers: Object.assign({}, HEADERS, { "Content-Type": "application/json", Accept: "*/*", Origin: origin, Referer: embedUrl }),
       body: JSON.stringify({ filecode: code, device: "web", codecs: [] })
@@ -192,7 +204,7 @@ function qualityLabel(w, h) {
 function expandMaster(r) {
   return __async(this, null, function* () {
     const headers = { Referer: r.referer, Origin: r.referer.replace(/\/$/, ""), "User-Agent": UA };
-    const res = yield fetch(r.master, { headers });
+    const res = yield fetchT(r.master, { headers });
     if (!res.ok) return [];
     const body = yield res.text();
     if (!/#EXTM3U/.test(body)) return [];
@@ -238,29 +250,26 @@ function findPost(info, mediaType, season, episode) {
         if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
       }
     }
+    const pages = mediaType === "tv" ? [1, 2, 3] : [1];
+    const jobs = [];
+    for (const { q, t } of queries) for (const pg of pages) jobs.push(searchSite(q, pg).then((rs) => ({ t, rs })));
+    const done = yield Promise.all(jobs);
     let best = null, bestScore = 0;
-    for (const { q, t } of queries) {
-      const pages = mediaType === "tv" ? [1, 2, 3] : [1];
-      for (const pg of pages) {
-        const results = yield searchSite(q, pg);
-        if (!results.length) break;
-        for (const r of results) {
-          const isEp = r.season != null;
-          if (mediaType === "tv" ? !(isEp && r.season === season && r.episode === episode) : isEp) continue;
-          let score = titleSimilarity(t, siteTitle(r.title));
-          if (info.year && r.year) {
-            const diff = Math.abs(r.year - info.year);
-            if (diff === 0) score += 0.1;
-            else if (diff > 1 && mediaType !== "tv") score -= 0.3;
-          }
-          if (score > bestScore) {
-            bestScore = score;
-            best = r;
-          }
+    for (const { t, rs } of done) {
+      for (const r of rs) {
+        const isEp = r.season != null;
+        if (mediaType === "tv" ? !(isEp && r.season === season && r.episode === episode) : isEp) continue;
+        let score = titleSimilarity(t, siteTitle(r.title));
+        if (info.year && r.year) {
+          const diff = Math.abs(r.year - info.year);
+          if (diff === 0) score += 0.1;
+          else if (diff > 1 && mediaType !== "tv") score -= 0.3;
         }
-        if (bestScore >= 1) break;
+        if (score > bestScore) {
+          bestScore = score;
+          best = r;
+        }
       }
-      if (bestScore >= 1) break;
     }
     return best && bestScore >= 0.7 ? best : null;
   });

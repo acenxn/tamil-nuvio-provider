@@ -39,6 +39,18 @@ var __async = (__this, __arguments, generator) => {
 };
 const cheerio = require("cheerio-without-node-native");
 const CryptoJS = require("crypto-js");
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 1e4);
+    fetch(url, options).then((r) => {
+      clearTimeout(timer);
+      resolve(r);
+    }, (e) => {
+      clearTimeout(timer);
+      reject(e);
+    });
+  });
+}
 function originOf(u) {
   const m = String(u).match(/^(https?:[/][/][^/?#]+)/i);
   return m ? m[1] : "";
@@ -53,7 +65,7 @@ function tmdbFetch(pathAndQuery, options) {
   return __async(this, null, function* () {
     for (const base of TMDB_HOSTS) {
       try {
-        const res = yield fetch(base + pathAndQuery, options);
+        const res = yield fetchT(base + pathAndQuery, options);
         if (res.ok) return res;
       } catch (e) {
       }
@@ -102,7 +114,7 @@ function titleSimilarity(a, b) {
 }
 function getText(_0) {
   return __async(this, arguments, function* (url, headers = {}) {
-    const res = yield fetch(url, { headers: __spreadValues(__spreadValues({}, HEADERS), headers) });
+    const res = yield fetchT(url, { headers: __spreadValues(__spreadValues({}, HEADERS), headers) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return res.text();
   });
@@ -192,7 +204,7 @@ function resolvePlayallu(playerUrl, movieUrl) {
     });
     const hex = aesEncryptToHex(payload, KEY_PAYLOAD);
     const sig = CryptoJS.MD5(hex + MD5_SALT).toString();
-    const res = yield fetch(`${d[1]}/playiframe`, {
+    const res = yield fetchT(`${d[1]}/playiframe`, {
       method: "POST",
       headers: __spreadProps(__spreadValues({}, HEADERS), {
         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
@@ -209,6 +221,42 @@ function resolvePlayallu(playerUrl, movieUrl) {
     if (!m3u8 || !m3u8.startsWith("http")) throw new Error("decrypt failed");
     return m3u8;
   });
+}
+const QUALITY_RANK = { "1080p": 4, "720p": 3, "480p": 2, "360p": 1, HD: 0 };
+function qualityLabel(w, h) {
+  if (w >= 1800 || h >= 1e3) return "1080p";
+  if (w >= 1200 || h >= 700) return "720p";
+  if (w >= 800 || h >= 460) return "480p";
+  return "360p";
+}
+function resolveRel(base, rel) {
+  if (/^https?:\/\//i.test(rel)) return rel;
+  if (rel.startsWith("/")) return originOf(base) + rel;
+  return base.split("?")[0].replace(/[^/]*$/, "") + rel;
+}
+function splitMaster(text, url, headers, name) {
+  const byQ = {};
+  const lines = String(text || "").split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    if (!/^#EXT-X-STREAM-INF/i.test(lines[i])) continue;
+    const r = lines[i].match(/RESOLUTION=(\d+)x(\d+)/i);
+    const bw = lines[i].match(/[^-]BANDWIDTH=(\d+)/i);
+    let uri = "";
+    for (let j = i + 1; j < lines.length; j++) {
+      if (lines[j] && !lines[j].startsWith("#")) {
+        uri = lines[j].trim();
+        break;
+      }
+    }
+    if (!uri || !r) continue;
+    const q = qualityLabel(+r[1], +r[2]);
+    const b = bw ? +bw[1] : 0;
+    if (!byQ[q] || b > byQ[q].bw) byQ[q] = { url: resolveRel(url, uri), bw: b };
+  }
+  const qs = Object.keys(byQ);
+  if (qs.length <= 1) return [{ name: `${name} ${qs[0] || "HD"}`, url, headers, quality: qs[0] || "HD" }];
+  qs.sort((a, b) => QUALITY_RANK[b] - QUALITY_RANK[a]);
+  return qs.map((q) => ({ name: `${name} ${q}`, url: byQ[q].url, headers, quality: q }));
 }
 function getStreams(tmdbId, mediaType) {
   return __async(this, null, function* () {
@@ -281,26 +329,34 @@ function getStreams(tmdbId, mediaType) {
       for (const d of direct) {
         tasks.push((() => __async(null, null, function* () {
           const headers = { "Referer": `${d.origin}/`, "Origin": d.origin, "User-Agent": UA };
-          const res = yield fetch(d.url, { headers });
-          if (!res.ok) return null;
-          const body = yield res.text();
-          if (!/^\s*#EXTM3U/.test(body)) return null;
-          return { name: `TamilGun ${d.label} (HLS)`, url: d.url, headers };
-        }))().catch(() => null));
+          const res = yield fetchT(d.url, { headers });
+          if (!res.ok) return [];
+          const text = yield res.text();
+          if (!/^\s*#EXTM3U/.test(text)) return [];
+          return splitMaster(text, res.url || d.url, headers, `TamilGun ${d.label}`);
+        }))().catch(() => []));
       }
       playallu.forEach((src, i) => {
-        tasks.push(resolvePlayallu(src, best.url).then((m3u8) => ({
-          name: `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""} (HLS)`,
-          url: m3u8,
-          headers: { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA }
-        })).catch(() => null));
+        tasks.push((() => __async(null, null, function* () {
+          const m3u8 = yield resolvePlayallu(src, best.url);
+          const headers = { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA };
+          const name = `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""}`;
+          let text = "";
+          try {
+            const r = yield fetchT(m3u8, { headers });
+            if (r.ok) text = yield r.text();
+          } catch (e) {
+          }
+          return splitMaster(text, m3u8, headers, name);
+        }))().catch(() => []));
       });
-      const resolved = yield Promise.all(tasks);
-      return resolved.filter(Boolean).map((s) => ({
+      const resolved = [].concat.apply([], yield Promise.all(tasks));
+      resolved.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
+      return resolved.map((s) => ({
         name: s.name,
         title: best.title,
         url: s.url,
-        quality: best.quality || "HD",
+        quality: s.quality || best.quality || "HD",
         headers: s.headers,
         subtitles: [],
         provider: "tamilgun",

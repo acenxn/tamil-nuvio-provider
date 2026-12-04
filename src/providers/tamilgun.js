@@ -15,6 +15,16 @@ const cheerio  = require("cheerio-without-node-native");
 const CryptoJS = require("crypto-js");
 
 // RN/Hermes-safe URL helpers (new URL().origin / searchParams are unavailable there)
+
+// Every request gets a deadline: one slow or ISP-blocked host must not stall the whole
+// provider until Nuvio kills it at 60 s (the stream list would just keep loading).
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 10000);
+    fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
+  });
+}
+
 function originOf(u) { const m = String(u).match(/^(https?:[/][/][^/?#]+)/i); return m ? m[1] : ""; }
 function queryParam(u, k) { const m = String(u).match(new RegExp("[?&]" + k + "=([^&#]*)")); return m ? decodeURIComponent(m[1]) : null; }
 
@@ -24,7 +34,7 @@ const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 async function tmdbFetch(pathAndQuery, options) {
   for (const base of TMDB_HOSTS) {
     try {
-      const res = await fetch(base + pathAndQuery, options);
+      const res = await fetchT(base + pathAndQuery, options);
       if (res.ok) return res;
     } catch (e) {}
   }
@@ -85,7 +95,7 @@ function titleSimilarity(a, b) {
 }
 
 async function getText(url, headers = {}) {
-  const res = await fetch(url, { headers: { ...HEADERS, ...headers } });
+  const res = await fetchT(url, { headers: { ...HEADERS, ...headers } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.text();
 }
@@ -176,7 +186,7 @@ async function resolvePlayallu(playerUrl, movieUrl) {
   const hex = aesEncryptToHex(payload, KEY_PAYLOAD);
   const sig = CryptoJS.MD5(hex + MD5_SALT).toString();
 
-  const res = await fetch(`${d[1]}/playiframe`, {
+  const res = await fetchT(`${d[1]}/playiframe`, {
     method: "POST",
     headers: {
       ...HEADERS,
@@ -193,6 +203,42 @@ async function resolvePlayallu(playerUrl, movieUrl) {
   const m3u8 = aesDecryptHex(json.data, KEY_RESPONSE);
   if (!m3u8 || !m3u8.startsWith("http")) throw new Error("decrypt failed");
   return m3u8;
+}
+
+// ── Quality: label by real resolution and give each rendition its own stream ──
+
+const QUALITY_RANK = { "1080p": 4, "720p": 3, "480p": 2, "360p": 1, HD: 0 };
+function qualityLabel(w, h) {
+  if (w >= 1800 || h >= 1000) return "1080p";
+  if (w >= 1200 || h >= 700) return "720p";
+  if (w >= 800 || h >= 460) return "480p";
+  return "360p";
+}
+function resolveRel(base, rel) {
+  if (/^https?:\/\//i.test(rel)) return rel;
+  if (rel.startsWith("/")) return originOf(base) + rel;
+  return base.split("?")[0].replace(/[^/]*$/, "") + rel;
+}
+// A master with several renditions becomes one stream per quality (best first);
+// a single-rendition master or a media playlist stays one stream, labelled when possible.
+function splitMaster(text, url, headers, name) {
+  const byQ = {};
+  const lines = String(text || "").split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    if (!/^#EXT-X-STREAM-INF/i.test(lines[i])) continue;
+    const r = lines[i].match(/RESOLUTION=(\d+)x(\d+)/i);
+    const bw = lines[i].match(/[^-]BANDWIDTH=(\d+)/i);
+    let uri = "";
+    for (let j = i + 1; j < lines.length; j++) { if (lines[j] && !lines[j].startsWith("#")) { uri = lines[j].trim(); break; } }
+    if (!uri || !r) continue;
+    const q = qualityLabel(+r[1], +r[2]);
+    const b = bw ? +bw[1] : 0;
+    if (!byQ[q] || b > byQ[q].bw) byQ[q] = { url: resolveRel(url, uri), bw: b };
+  }
+  const qs = Object.keys(byQ);
+  if (qs.length <= 1) return [{ name: `${name} ${qs[0] || "HD"}`, url, headers, quality: qs[0] || "HD" }];
+  qs.sort((a, b) => QUALITY_RANK[b] - QUALITY_RANK[a]);
+  return qs.map((q) => ({ name: `${name} ${q}`, url: byQ[q].url, headers, quality: q }));
 }
 
 // ── Entry point ──────────────────────────────────────────────────────────────
@@ -259,27 +305,31 @@ async function getStreams(tmdbId, mediaType) {
       tasks.push((async () => {
         const headers = { "Referer": `${d.origin}/`, "Origin": d.origin, "User-Agent": UA };
         // Drop dead links (e.g. expired Vimeo externals) before handing them to the player.
-        const res = await fetch(d.url, { headers });
-        if (!res.ok) return null;
-        const body = await res.text();
-        if (!/^\s*#EXTM3U/.test(body)) return null;
-        return { name: `TamilGun ${d.label} (HLS)`, url: d.url, headers };
-      })().catch(() => null));
+        const res = await fetchT(d.url, { headers });
+        if (!res.ok) return [];
+        const text = await res.text();
+        if (!/^\s*#EXTM3U/.test(text)) return [];
+        return splitMaster(text, res.url || d.url, headers, `TamilGun ${d.label}`);
+      })().catch(() => []));
     }
     playallu.forEach((src, i) => {
-      tasks.push(resolvePlayallu(src, best.url).then((m3u8) => ({
-        name: `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""} (HLS)`,
-        url: m3u8,
-        headers: { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA },
-      })).catch(() => null));
+      tasks.push((async () => {
+        const m3u8 = await resolvePlayallu(src, best.url);
+        const headers = { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA };
+        const name = `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""}`;
+        let text = "";
+        try { const r = await fetchT(m3u8, { headers }); if (r.ok) text = await r.text(); } catch (e) {}
+        return splitMaster(text, m3u8, headers, name);
+      })().catch(() => []));
     });
 
-    const resolved = await Promise.all(tasks);
-    return resolved.filter(Boolean).map((s) => ({
+    const resolved = [].concat.apply([], await Promise.all(tasks));
+    resolved.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
+    return resolved.map((s) => ({
       name: s.name,
       title: best.title,
       url: s.url,
-      quality: best.quality || "HD",
+      quality: s.quality || best.quality || "HD",
       headers: s.headers,
       subtitles: [],
       provider: "tamilgun",

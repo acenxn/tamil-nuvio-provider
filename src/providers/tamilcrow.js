@@ -28,6 +28,16 @@ const HEADERS = {
 
 // ── RN/Hermes-safe helpers (no URL class there) ──────────────────────────────
 
+
+// Every request gets a deadline: one slow or ISP-blocked host must not stall the whole
+// provider until Nuvio kills it at 60 s (the stream list would just keep loading).
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 10000);
+    fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
+  });
+}
+
 function originOf(u) { const m = String(u).match(/^(https?:\/\/[^/?#]+)/i); return m ? m[1] : ""; }
 function resolveUrl(base, rel) {
   if (/^https?:\/\//i.test(rel)) return rel;
@@ -43,7 +53,7 @@ function decodeEntities(s) {
 async function tmdbFetch(pathAndQuery) {
   for (const base of TMDB_HOSTS) {
     try {
-      const res = await fetch(base + pathAndQuery, { headers: HEADERS });
+      const res = await fetchT(base + pathAndQuery, { headers: HEADERS });
       if (res.ok) return await res.json();
     } catch (e) {}
   }
@@ -51,7 +61,7 @@ async function tmdbFetch(pathAndQuery) {
 }
 
 async function getText(url, headers) {
-  const res = await fetch(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+  const res = await fetchT(url, { headers: Object.assign({}, HEADERS, headers || {}) });
   if (!res.ok) throw new Error("HTTP " + res.status);
   return { text: await res.text(), url: res.url || url };
 }
@@ -163,7 +173,7 @@ function qualityLabel(w, h) {
 
 async function expandMaster(master, referer, host) {
   const headers = { Referer: referer, Origin: referer.replace(/\/$/, ""), "User-Agent": UA };
-  const res = await fetch(master, { headers });
+  const res = await fetchT(master, { headers });
   if (!res.ok) return [];
   const body = await res.text();
   if (!/#EXTM3U/.test(body)) return [];

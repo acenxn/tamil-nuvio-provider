@@ -30,6 +30,16 @@ const HEADERS = {
 
 // ── RN/Hermes-safe URL helpers (no URL class there) ──────────────────────────
 
+
+// Every request gets a deadline: one slow or ISP-blocked host must not stall the whole
+// provider until Nuvio kills it at 60 s (the stream list would just keep loading).
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 10000);
+    fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
+  });
+}
+
 function originOf(u) { const m = String(u).match(/^(https?:\/\/[^/?#]+)/i); return m ? m[1] : ""; }
 function resolveUrl(base, rel) {
   if (/^https?:\/\//i.test(rel)) return rel;
@@ -45,7 +55,7 @@ function decodeEntities(s) {
 async function tmdbFetch(pathAndQuery) {
   for (const base of TMDB_HOSTS) {
     try {
-      const res = await fetch(base + pathAndQuery, { headers: HEADERS });
+      const res = await fetchT(base + pathAndQuery, { headers: HEADERS });
       if (res.ok) return await res.json();
     } catch (e) {}
   }
@@ -53,7 +63,7 @@ async function tmdbFetch(pathAndQuery) {
 }
 
 async function getText(url, headers) {
-  const res = await fetch(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+  const res = await fetchT(url, { headers: Object.assign({}, HEADERS, headers || {}) });
   if (!res.ok) throw new Error("HTTP " + res.status);
   return { text: await res.text(), url: res.url || url };
 }
@@ -134,7 +144,7 @@ function unpack(code) {
 async function extractVidara(embedUrl) {
   const origin = originOf(embedUrl);
   const code = embedUrl.split("#")[0].split("?")[0].replace(/\/+$/, "").split("/").pop();
-  const res = await fetch(`${origin}/api/stream`, {
+  const res = await fetchT(`${origin}/api/stream`, {
     method: "POST",
     headers: Object.assign({}, HEADERS, { "Content-Type": "application/json", Accept: "*/*", Origin: origin, Referer: embedUrl }),
     body: JSON.stringify({ filecode: code, device: "web", codecs: [] }),
@@ -196,7 +206,7 @@ function qualityLabel(w, h) {
 
 async function expandMaster(r) {
   const headers = { Referer: r.referer, Origin: r.referer.replace(/\/$/, ""), "User-Agent": UA };
-  const res = await fetch(r.master, { headers });
+  const res = await fetchT(r.master, { headers });
   if (!res.ok) return [];
   const body = await res.text();
   if (!/#EXTM3U/.test(body)) return [];
@@ -239,26 +249,26 @@ async function findPost(info, mediaType, season, episode) {
       if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
     }
   }
+  // All searches in parallel (they used to run one after another, which on a slow
+  // connection could take longer than Nuvio waits).
+  const pages = mediaType === "tv" ? [1, 2, 3] : [1];
+  const jobs = [];
+  for (const { q, t } of queries) for (const pg of pages) jobs.push(searchSite(q, pg).then((rs) => ({ t, rs })));
+  const done = await Promise.all(jobs);
+
   let best = null, bestScore = 0;
-  for (const { q, t } of queries) {
-    const pages = mediaType === "tv" ? [1, 2, 3] : [1];
-    for (const pg of pages) {
-      const results = await searchSite(q, pg);
-      if (!results.length) break;
-      for (const r of results) {
-        const isEp = r.season != null;
-        if (mediaType === "tv" ? !(isEp && r.season === season && r.episode === episode) : isEp) continue;
-        let score = titleSimilarity(t, siteTitle(r.title));
-        if (info.year && r.year) {
-          const diff = Math.abs(r.year - info.year);
-          if (diff === 0) score += 0.1;
-          else if (diff > 1 && mediaType !== "tv") score -= 0.3;
-        }
-        if (score > bestScore) { bestScore = score; best = r; }
+  for (const { t, rs } of done) {
+    for (const r of rs) {
+      const isEp = r.season != null;
+      if (mediaType === "tv" ? !(isEp && r.season === season && r.episode === episode) : isEp) continue;
+      let score = titleSimilarity(t, siteTitle(r.title));
+      if (info.year && r.year) {
+        const diff = Math.abs(r.year - info.year);
+        if (diff === 0) score += 0.1;
+        else if (diff > 1 && mediaType !== "tv") score -= 0.3;
       }
-      if (bestScore >= 1) break;
+      if (score > bestScore) { bestScore = score; best = r; }
     }
-    if (bestScore >= 1) break;
   }
   return best && bestScore >= 0.7 ? best : null;
 }

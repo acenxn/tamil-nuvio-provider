@@ -27,6 +27,18 @@ const HEADERS = {
   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
   "Accept-Language": "en-US,en;q=0.9"
 };
+function fetchT(url, options, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 1e4);
+    fetch(url, options).then((r) => {
+      clearTimeout(timer);
+      resolve(r);
+    }, (e) => {
+      clearTimeout(timer);
+      reject(e);
+    });
+  });
+}
 function originOf(u) {
   const m = String(u).match(/^(https?:\/\/[^/?#]+)/i);
   return m ? m[1] : "";
@@ -44,7 +56,7 @@ function tmdbFetch(pathAndQuery) {
   return __async(this, null, function* () {
     for (const base of TMDB_HOSTS) {
       try {
-        const res = yield fetch(base + pathAndQuery, { headers: HEADERS });
+        const res = yield fetchT(base + pathAndQuery, { headers: HEADERS });
         if (res.ok) return yield res.json();
       } catch (e) {
       }
@@ -54,7 +66,7 @@ function tmdbFetch(pathAndQuery) {
 }
 function getText(url, headers) {
   return __async(this, null, function* () {
-    const res = yield fetch(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+    const res = yield fetchT(url, { headers: Object.assign({}, HEADERS, headers || {}) });
     if (!res.ok) throw new Error("HTTP " + res.status);
     return { text: yield res.text(), url: res.url || url };
   });
@@ -158,7 +170,7 @@ function qualityLabel(w, h) {
 function expandMaster(master, referer, host) {
   return __async(this, null, function* () {
     const headers = { Referer: referer, Origin: referer.replace(/\/$/, ""), "User-Agent": UA };
-    const res = yield fetch(master, { headers });
+    const res = yield fetchT(master, { headers });
     if (!res.ok) return [];
     const body = yield res.text();
     if (!/#EXTM3U/.test(body)) return [];
