@@ -24,6 +24,8 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 | **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS (m3u8), 480p/720p/1080p | Tamil |
 | **TamilCrow** | 1tamilcrow.net | movie | MP4 480p/720p/1080p (OK.ru), HLS (VidHide, VOE) | Tamil |
 | **Ls2allAnimes** | ls2allanimes.fun | movie, tv | MKV 480p/720p/1080p (some 2160p) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
+| **Einthusan** | einthusan.tv (via einthusan.asaddon.com) | movie | MP4 720p/1080p | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
+| **AnimeWorld** | watchanimeworld.one | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
 
 ### Notes
 - TMDB lookups go to `api.tmdb.org` first and fall back to `api.themoviedb.org`, because some ISPs (e.g. Jio) block the latter.
@@ -36,6 +38,8 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
 - **Ravok CDN fix (AnimeSalt, PirateXPlay)**: Ravok spreads video segments over several `as-cdnNN.top` hosts, and some ISPs block one of them (e.g. `as-cdn28.top`), which stops playback seconds in or with a connection reset / HTTP 403. Both providers test each host from the device; if any is unreachable they return `CDN fix` streams (1080p/720p/480p, all audio tracks) whose playlists are rewritten to use only reachable hosts, delivered as `data:` URLs (~270 KB per episode, ~1 MB per movie). The original link is kept as `(HLS, direct)`. On unblocked networks (or with WARP) only the direct link is returned.
 - **ThengaMoodi**: classic Tamil-dubbed cartoons. Only titles with a matching Blogspot mirror return streams (e.g. Pokémon, Avatar work; Ben 10 may not). Links are googlevideo URLs that expire after roughly 8 hours.
+- **Einthusan**: movies only, looked up by IMDb id through the public EinthusanTV Stremio addon, one stream per available dub (original language first). Links are signed `cdn1.einthusan.io` MP4s that expire after a while; they must be used unchanged.
+- **AnimeWorld**: same site theme and Zephyrix player as AnimeSalt, so it shares AnimeSalt's extractors and the Ravok/as-cdn CDN fix. The Zephyrix embed only answers when the site is sent as `Referer`. Shows the site numbers straight through (Naruto: site S1 = eps 1-57, TMDB S1 = 1-52) are mapped by absolute episode number. The per-language Abyss "dub player" is skipped (Abyss links only play in its own web player).
 
 ## Repository layout
 
@@ -49,7 +53,9 @@ tamil-nuvio-provider/
 │   ├── tamilgun.js
 │   ├── tamilyogi.js
 │   ├── tamilcrow.js
-│   └── ls2allanimes.js
+│   ├── ls2allanimes.js
+│   ├── einthusan.js
+│   └── animeworld.js
 ├── scripts/
 │   ├── build.js               # transpile src/providers -> providers
 │   ├── nuvio-sandbox.js       # emulate the Nuvio plugin runtime
