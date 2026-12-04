@@ -42,21 +42,32 @@ function fetchT(url, options, ms) {
     });
   });
 }
-function getJson(url) {
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+function getJson(url, tries) {
   return __async(this, null, function* () {
-    try {
-      const res = yield fetchT(url, { headers: HEADERS }, 1e4);
-      if (!res.ok) return null;
-      return yield res.json();
-    } catch (e) {
-      return null;
+    const n = tries || 3;
+    for (let i = 0; i < n; i++) {
+      try {
+        const res = yield fetchT(url, { headers: HEADERS }, 1e4);
+        if (res.ok) {
+          const j = yield res.json();
+          if (j) return j;
+        } else if (res.status < 429 && res.status !== 408) {
+          return null;
+        }
+      } catch (e) {
+      }
+      if (i < n - 1) yield sleep(1200 * (i + 1));
     }
+    return null;
   });
 }
 function tmdbFetch(pathAndQuery) {
   return __async(this, null, function* () {
     for (const base of TMDB_HOSTS) {
-      const j = yield getJson(base + pathAndQuery);
+      const j = yield getJson(base + pathAndQuery, 1);
       if (j) return j;
     }
     return null;

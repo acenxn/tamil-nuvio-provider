@@ -30,19 +30,29 @@ function fetchT(url, options, ms) {
   });
 }
 
-async function getJson(url) {
-  try {
-    const res = await fetchT(url, { headers: HEADERS }, 10000);
-    if (!res.ok) return null;
-    return await res.json();
-  } catch (e) {
-    return null;
+// Hugging Face rate-limits per IP, and VPN exits such as Cloudflare WARP are shared
+// by many users, so a 429/5xx or a stalled request is retried before giving up.
+function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
+async function getJson(url, tries) {
+  const n = tries || 3;
+  for (let i = 0; i < n; i++) {
+    try {
+      const res = await fetchT(url, { headers: HEADERS }, 10000);
+      if (res.ok) {
+        const j = await res.json();
+        if (j) return j;
+      } else if (res.status < 429 && res.status !== 408) {
+        return null; // 404 etc.: retrying will not help
+      }
+    } catch (e) {}
+    if (i < n - 1) await sleep(1200 * (i + 1));
   }
+  return null;
 }
 
 async function tmdbFetch(pathAndQuery) {
   for (const base of TMDB_HOSTS) {
-    const j = await getJson(base + pathAndQuery);
+    const j = await getJson(base + pathAndQuery, 1);
     if (j) return j;
   }
   return null;
