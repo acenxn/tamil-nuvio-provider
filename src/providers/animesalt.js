@@ -774,6 +774,170 @@ async function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
   return targetUrl;
 }
 
+// ── Ravok CDN-host workaround ─────────────────────────────────────────────────
+// Ravok playlists spread their segments round-robin over several as-cdnNN.top
+// hosts, and some ISPs block one of them (e.g. as-cdn28.top on Indian ISPs),
+// which kills playback a few seconds in. Every host serves every segment, so we
+// probe the hosts from the device, move segments off unreachable ones, and hand
+// the player self-contained data: playlists (one per quality, all audio tracks).
+// When every host is reachable the original link is returned untouched.
+
+const RAVOK_MASTER_RE = /^https?:\/\/(?:ravok\.buzz|[^/]*zephyrix[^/]*)\/cdn\/hls\/.+\.m3u8/i;
+const SEGMENT_HOST_RE = /^https?:\/\/([^/?#]+)/i;
+
+function ravokTimeout(promise, ms, fallback) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve(fallback), ms);
+    promise.then(
+      (v) => { clearTimeout(timer); resolve(v); },
+      () => { clearTimeout(timer); resolve(fallback); }
+    );
+  });
+}
+
+async function ravokText(url, headers) {
+  const res = await ravokTimeout(fetch(url, { headers }), 15000, null);
+  if (!res || !res.ok) return null;
+  const text = await ravokTimeout(res.text(), 15000, null);
+  return text && text.indexOf("#EXTM3U") !== -1 ? text : null;
+}
+
+function ravokResolve(base, ref) {
+  if (/^[a-z][a-z0-9+.-]*:/i.test(ref)) return ref;
+  if (ref.startsWith("//")) return "https:" + ref;
+  if (ref.startsWith("/")) return originOf(base) + ref;
+  return base.replace(/[?#].*$/, "").replace(/[^/]*$/, "") + ref;
+}
+
+function ravokDataUri(text) {
+  // Percent-encoded (not base64): ExoPlayer splits data: URIs on "," and URL-decodes the rest.
+  return "data:application/vnd.apple.mpegurl," + encodeURIComponent(text);
+}
+
+// Make every URI in a media playlist absolute (a data: playlist has no base URL).
+function ravokAbsolutize(text, baseUrl) {
+  return text.split(/\r?\n/).map((line) => {
+    const t = line.trim();
+    if (!t) return null;
+    if (t.startsWith("#")) {
+      return t.replace(/URI="([^"]+)"/g, (_, u) => `URI="${ravokResolve(baseUrl, u)}"`);
+    }
+    return ravokResolve(baseUrl, t);
+  }).filter((l) => l !== null);
+}
+
+async function ravokHostReachable(host, ua) {
+  const res = await ravokTimeout(
+    fetch(`https://${host}/`, { headers: { "User-Agent": ua } }),
+    7000,
+    null
+  );
+  // Nuvio's fetch reports network failures as status 0 instead of throwing.
+  return !!res && res.status > 0;
+}
+
+/**
+ * Expand one Ravok master-playlist stream into CDN-fixed per-quality streams.
+ * Returns [stream] unchanged when nothing needs fixing or anything goes wrong.
+ */
+async function expandRavokStream(stream, maxQualities = 3) {
+  try {
+    if (!RAVOK_MASTER_RE.test(stream.url)) return [stream];
+    const headers = stream.headers || {};
+    const master = await ravokText(stream.url, headers);
+    if (!master) return [stream];
+
+    // Parse audio renditions and video variants.
+    const lines = master.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    const audios = [];   // { line, url }
+    const variants = []; // { inf, url, height }
+    for (let i = 0; i < lines.length; i++) {
+      const l = lines[i];
+      if (l.startsWith("#EXT-X-MEDIA:") && /TYPE=AUDIO/.test(l)) {
+        const m = l.match(/URI="([^"]+)"/);
+        if (m) audios.push({ line: l, url: ravokResolve(stream.url, m[1]) });
+      } else if (l.startsWith("#EXT-X-STREAM-INF:")) {
+        let j = i + 1;
+        while (j < lines.length && lines[j].startsWith("#")) j++;
+        if (j < lines.length) {
+          const h = l.match(/RESOLUTION=\d+x(\d+)/);
+          variants.push({ inf: l, url: ravokResolve(stream.url, lines[j]), height: h ? parseInt(h[1], 10) : 0 });
+          i = j;
+        }
+      }
+    }
+    if (!variants.length) return [stream];
+    variants.sort((a, b) => b.height - a.height);
+    const chosen = variants.filter((v) => v.height >= 480).slice(0, maxQualities);
+    if (!chosen.length) chosen.push(variants[0]);
+
+    // Fetch the media playlists we need.
+    const [audioTexts, videoTexts] = await Promise.all([
+      Promise.all(audios.map((a) => ravokText(a.url, headers))),
+      Promise.all(chosen.map((v) => ravokText(v.url, headers))),
+    ]);
+    const audioLines = audioTexts.map((t, i) => (t ? ravokAbsolutize(t, audios[i].url) : null));
+    const videoLines = videoTexts.map((t, i) => (t ? ravokAbsolutize(t, chosen[i].url) : null));
+
+    // Probe every segment host once, from this device's network.
+    const hosts = new Set();
+    for (const ls of [...audioLines, ...videoLines]) {
+      if (!ls) continue;
+      for (const l of ls) {
+        if (l.startsWith("#")) continue;
+        const m = l.match(SEGMENT_HOST_RE);
+        if (m) hosts.add(m[1].toLowerCase());
+      }
+    }
+    const hostList = [...hosts];
+    const ua = headers["User-Agent"] || UA;
+    const reach = await Promise.all(hostList.map((h) => ravokHostReachable(h, ua)));
+    const good = hostList.filter((_, i) => reach[i]);
+    const bad = new Set(hostList.filter((_, i) => !reach[i]));
+    if (!bad.size || !good.length) return [stream]; // nothing to fix, or nothing to fix it with
+
+    let rr = 0;
+    const fix = (ls) => {
+      const out = ls.map((l) => {
+        if (l.startsWith("#")) return l;
+        const m = l.match(SEGMENT_HOST_RE);
+        if (!m || !bad.has(m[1].toLowerCase())) return l;
+        return l.replace(m[1], good[rr++ % good.length]);
+      });
+      if (!out.some((l) => l.startsWith("#EXT-X-ENDLIST"))) out.push("#EXT-X-ENDLIST");
+      return out.join("\n") + "\n";
+    };
+
+    const audioMedia = [];
+    audios.forEach((a, i) => {
+      if (!audioLines[i]) return;
+      audioMedia.push(a.line.replace(/URI="[^"]+"/, `URI="${ravokDataUri(fix(audioLines[i]))}"`));
+    });
+    const keepAudio = audioMedia.length > 0;
+
+    const fixed = [];
+    chosen.forEach((v, i) => {
+      if (!videoLines[i]) return;
+      const inf = keepAudio ? v.inf : v.inf.replace(/,AUDIO="[^"]*"/, "");
+      const masterText = ["#EXTM3U", "#EXT-X-VERSION:3", ...(keepAudio ? audioMedia : []), inf, ravokDataUri(fix(videoLines[i]))].join("\n") + "\n";
+      const q = v.height ? `${v.height}p` : (stream.quality || "Auto");
+      fixed.push({
+        ...stream,
+        name: String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "") + ` (HLS ${q}, CDN fix)`,
+        url: ravokDataUri(masterText),
+        quality: q,
+      });
+    });
+    if (!fixed.length) return [stream];
+    return [
+      ...fixed,
+      { ...stream, name: String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "") + " (HLS, direct)" },
+    ];
+  } catch {
+    return [stream];
+  }
+}
+
 // ── Main export ───────────────────────────────────────────────────────────────
 
 /**
@@ -870,7 +1034,11 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
 
     // ── 8. Sort by quality: 1080p > 720p > 480p > 360p > Auto ────────────────
     const Q = { "1080p": 4, "720p": 3, "480p": 2, "360p": 1, "Auto": 0 };
-    return final.sort((a, b) => (Q[b.quality] ?? 0) - (Q[a.quality] ?? 0));
+    final.sort((a, b) => (Q[b.quality] ?? 0) - (Q[a.quality] ?? 0));
+
+    // ── 9. Route Ravok segments around ISP-blocked CDN hosts ─────────────────
+    const expanded = await Promise.all(final.map((s) => expandRavokStream(s)));
+    return [].concat(...expanded);
 
   } catch {
     return [];

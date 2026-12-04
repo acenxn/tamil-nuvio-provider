@@ -1,12 +1,12 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "scrapers": [
     {
       "id": "animesalt",
       "name": "AnimeSalt",
       "description": "AnimeSalt (animesalt.cx) - anime with Hindi/Tamil/Telugu/English audio, HLS streams",
-      "version": "1.0.4",
+      "version": "1.0.13",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -49,7 +49,7 @@
       "id": "piratexplay",
       "name": "PirateXPlay",
       "description": "PirateXPlay (piratexplay.cc) - multi-audio anime, series and movies (Hindi/Tamil/Telugu/English/Japanese)",
-      "version": "1.0.4",
+      "version": "1.0.13",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",

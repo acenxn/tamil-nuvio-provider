@@ -518,6 +518,149 @@ function extractVidmoly(url, serverName) {
     }
   });
 }
+const RAVOK_MASTER_RE = /^https?:\/\/(?:ravok\.buzz|[^/]*zephyrix[^/]*)\/cdn\/hls\/.+\.m3u8/i;
+const SEGMENT_HOST_RE = /^https?:\/\/([^/?#]+)/i;
+function ravokTimeout(promise, ms, fallback) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve(fallback), ms);
+    promise.then(
+      (v) => {
+        clearTimeout(timer);
+        resolve(v);
+      },
+      () => {
+        clearTimeout(timer);
+        resolve(fallback);
+      }
+    );
+  });
+}
+function ravokText(url, headers) {
+  return __async(this, null, function* () {
+    const res = yield ravokTimeout(fetch(url, { headers }), 15e3, null);
+    if (!res || !res.ok) return null;
+    const text = yield ravokTimeout(res.text(), 15e3, null);
+    return text && text.indexOf("#EXTM3U") !== -1 ? text : null;
+  });
+}
+function ravokResolve(base, ref) {
+  if (/^[a-z][a-z0-9+.-]*:/i.test(ref)) return ref;
+  if (ref.startsWith("//")) return "https:" + ref;
+  if (ref.startsWith("/")) return originOf(base) + ref;
+  return base.replace(/[?#].*$/, "").replace(/[^/]*$/, "") + ref;
+}
+function ravokDataUri(text) {
+  return "data:application/vnd.apple.mpegurl," + encodeURIComponent(text);
+}
+function ravokAbsolutize(text, baseUrl) {
+  return text.split(/\r?\n/).map((line) => {
+    const t = line.trim();
+    if (!t) return null;
+    if (t.startsWith("#")) {
+      return t.replace(/URI="([^"]+)"/g, (_, u) => `URI="${ravokResolve(baseUrl, u)}"`);
+    }
+    return ravokResolve(baseUrl, t);
+  }).filter((l) => l !== null);
+}
+function ravokHostReachable(host, ua) {
+  return __async(this, null, function* () {
+    const res = yield ravokTimeout(
+      fetch(`https://${host}/`, { headers: { "User-Agent": ua } }),
+      7e3,
+      null
+    );
+    return !!res && res.status > 0;
+  });
+}
+function expandRavokStream(stream, maxQualities = 3) {
+  return __async(this, null, function* () {
+    try {
+      if (!RAVOK_MASTER_RE.test(stream.url)) return [stream];
+      const headers = stream.headers || {};
+      const master = yield ravokText(stream.url, headers);
+      if (!master) return [stream];
+      const lines = master.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      const audios = [];
+      const variants = [];
+      for (let i = 0; i < lines.length; i++) {
+        const l = lines[i];
+        if (l.startsWith("#EXT-X-MEDIA:") && /TYPE=AUDIO/.test(l)) {
+          const m = l.match(/URI="([^"]+)"/);
+          if (m) audios.push({ line: l, url: ravokResolve(stream.url, m[1]) });
+        } else if (l.startsWith("#EXT-X-STREAM-INF:")) {
+          let j = i + 1;
+          while (j < lines.length && lines[j].startsWith("#")) j++;
+          if (j < lines.length) {
+            const h = l.match(/RESOLUTION=\d+x(\d+)/);
+            variants.push({ inf: l, url: ravokResolve(stream.url, lines[j]), height: h ? parseInt(h[1], 10) : 0 });
+            i = j;
+          }
+        }
+      }
+      if (!variants.length) return [stream];
+      variants.sort((a, b) => b.height - a.height);
+      const chosen = variants.filter((v) => v.height >= 480).slice(0, maxQualities);
+      if (!chosen.length) chosen.push(variants[0]);
+      const [audioTexts, videoTexts] = yield Promise.all([
+        Promise.all(audios.map((a) => ravokText(a.url, headers))),
+        Promise.all(chosen.map((v) => ravokText(v.url, headers)))
+      ]);
+      const audioLines = audioTexts.map((t, i) => t ? ravokAbsolutize(t, audios[i].url) : null);
+      const videoLines = videoTexts.map((t, i) => t ? ravokAbsolutize(t, chosen[i].url) : null);
+      const hosts = /* @__PURE__ */ new Set();
+      for (const ls of [...audioLines, ...videoLines]) {
+        if (!ls) continue;
+        for (const l of ls) {
+          if (l.startsWith("#")) continue;
+          const m = l.match(SEGMENT_HOST_RE);
+          if (m) hosts.add(m[1].toLowerCase());
+        }
+      }
+      const hostList = [...hosts];
+      const ua = headers["User-Agent"] || UA;
+      const reach = yield Promise.all(hostList.map((h) => ravokHostReachable(h, ua)));
+      const good = hostList.filter((_, i) => reach[i]);
+      const bad = new Set(hostList.filter((_, i) => !reach[i]));
+      if (!bad.size || !good.length) return [stream];
+      let rr = 0;
+      const fix = (ls) => {
+        const out = ls.map((l) => {
+          if (l.startsWith("#")) return l;
+          const m = l.match(SEGMENT_HOST_RE);
+          if (!m || !bad.has(m[1].toLowerCase())) return l;
+          return l.replace(m[1], good[rr++ % good.length]);
+        });
+        if (!out.some((l) => l.startsWith("#EXT-X-ENDLIST"))) out.push("#EXT-X-ENDLIST");
+        return out.join("\n") + "\n";
+      };
+      const audioMedia = [];
+      audios.forEach((a, i) => {
+        if (!audioLines[i]) return;
+        audioMedia.push(a.line.replace(/URI="[^"]+"/, `URI="${ravokDataUri(fix(audioLines[i]))}"`));
+      });
+      const keepAudio = audioMedia.length > 0;
+      const fixed = [];
+      chosen.forEach((v, i) => {
+        if (!videoLines[i]) return;
+        const inf = keepAudio ? v.inf : v.inf.replace(/,AUDIO="[^"]*"/, "");
+        const masterText = ["#EXTM3U", "#EXT-X-VERSION:3", ...keepAudio ? audioMedia : [], inf, ravokDataUri(fix(videoLines[i]))].join("\n") + "\n";
+        const q = v.height ? `${v.height}p` : stream.quality || "Auto";
+        fixed.push(__spreadProps(__spreadValues({}, stream), {
+          name: String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "") + ` (HLS ${q}, CDN fix)`,
+          url: ravokDataUri(masterText),
+          quality: q
+        }));
+      });
+      if (!fixed.length) return [stream];
+      return [
+        ...fixed,
+        __spreadProps(__spreadValues({}, stream), { name: String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "") + " (HLS, direct)" })
+      ];
+    } catch (e) {
+      return [stream];
+    }
+  });
+}
 function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
   return __async(this, null, function* () {
     try {
@@ -558,10 +701,12 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
         });
       }
       const Q = { "1080p": 4, "720p": 3, "480p": 2, "360p": 1, "Auto": 0 };
-      return out.sort((a, b) => {
+      out.sort((a, b) => {
         var _a, _b;
         return ((_a = Q[b.quality]) != null ? _a : 0) - ((_b = Q[a.quality]) != null ? _b : 0);
       });
+      const expanded = yield Promise.all(out.map((s) => expandRavokStream(s)));
+      return [].concat(...expanded);
     } catch (e) {
       return [];
     }
