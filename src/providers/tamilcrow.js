@@ -12,7 +12,7 @@
  *                              (sd = 480p, hd = 720p, full = 1080p). URLs are bound to the
  *                              requesting IP (srcIp), so they must be resolved on-device.
  *   morencius.com/v/<id>       VidHide: packed jwplayer config -> links.hls3 / hls4 / hls2 master
- *   voe.sx/e/<id>              not handled (unreachable from where this was built, untested)
+ *   voe.sx/e/<id>              redirects to a mirror; decode its JSON config blob -> HLS master
  */
 
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
@@ -208,9 +208,42 @@ async function extractVidHide(embedUrl) {
   return [];
 }
 
+// ── VOE: voe.sx redirects to a rotating mirror whose page holds an encoded config ─
+// <script type="application/json">["<blob>"]</script>: ROT13 -> drop junk markers -> base64
+// -> shift chars by -3 -> reverse -> base64 -> JSON { source: master.m3u8, ... }.
+
+function decodeVoe(blob) {
+  let s = blob.replace(/[a-zA-Z]/g, (c) => {
+    const base = c <= "Z" ? 65 : 97;
+    return String.fromCharCode(((c.charCodeAt(0) - base + 13) % 26) + base);
+  });
+  ["@$", "^^", "~@", "%?", "*~", "!!", "#&"].forEach((p) => { s = s.split(p).join(""); });
+  s = atob(s);
+  let shifted = "";
+  for (let i = 0; i < s.length; i++) shifted += String.fromCharCode(s.charCodeAt(i) - 3);
+  s = atob(shifted.split("").reverse().join(""));
+  try { s = decodeURIComponent(escape(s)); } catch (e) {}
+  return JSON.parse(s);
+}
+
+async function extractVoe(embedUrl) {
+  let { text, url } = await getText(embedUrl, { Referer: BASE_URL + "/" });
+  const red = text.match(/window\.location\.href\s*=\s*['"]([^'"]+)['"]/);
+  if (red && !/<script type="application\/json">/.test(text)) {
+    ({ text, url } = await getText(red[1], { Referer: BASE_URL + "/" }));
+  }
+  const m = text.match(/<script type="application\/json">([\s\S]*?)<\/script>/);
+  if (!m) return [];
+  const arr = JSON.parse(m[1]);
+  const cfg = decodeVoe(Array.isArray(arr) ? arr[0] : arr);
+  if (!cfg || !cfg.source) return [];
+  return expandMaster(cfg.source, originOf(url) + "/", "VOE");
+}
+
 async function resolveEmbed(src) {
   if (/ok\.ru\/video(embed)?\//i.test(src)) return extractOkRu(src);
-  if (/voe\.sx|youtube/i.test(src)) return [];
+  if (/voe\.sx/i.test(src)) return extractVoe(src);
+  if (/youtube/i.test(src)) return [];
   if (/\/(embed|e|v)\/[A-Za-z0-9]+/.test(src)) return extractVidHide(src);
   return [];
 }

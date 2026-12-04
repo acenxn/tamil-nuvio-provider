@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "scrapers": [
     {
       "id": "animesalt",
@@ -111,8 +111,8 @@
     {
       "id": "tamilcrow",
       "name": "TamilCrow",
-      "description": "TamilCrow (1tamilcrow.net) - Tamil movies; OK.ru MP4 in 480p/720p/1080p plus VidHide HLS",
-      "version": "1.0.7",
+      "description": "TamilCrow (1tamilcrow.net) - Tamil movies; OK.ru MP4 in 480p/720p/1080p plus VidHide and VOE HLS",
+      "version": "1.0.8",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
