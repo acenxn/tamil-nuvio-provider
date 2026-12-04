@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "scrapers": [
     {
       "id": "animesalt",
@@ -30,7 +30,7 @@
       "id": "thengamoodi",
       "name": "ThengaMoodi",
       "description": "ThengaMoodi - Tamil-dubbed classic cartoons (Pokemon, Ben 10, Avatar, Power Rangers...)",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "tv"
@@ -151,6 +151,56 @@
         "hi",
         "en",
         "ml",
+        "ja"
+      ]
+    },
+    {
+      "id": "einthusan",
+      "name": "Einthusan",
+      "description": "Einthusan (einthusan.tv) - Tamil/Hindi/Telugu/Malayalam/Kannada/Bengali movies, direct MP4 up to 1080p (via the EinthusanTV addon)",
+      "version": "1.0.17",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/einthusan.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=einthusan.tv&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "bn",
+        "mr",
+        "pa"
+      ]
+    },
+    {
+      "id": "animeworld",
+      "name": "AnimeWorld",
+      "description": "AnimeWorld India (watchanimeworld.one) - anime with Hindi/Tamil/Telugu/English/Japanese audio, HLS streams",
+      "version": "1.0.17",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animeworld.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=watchanimeworld.one&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en",
         "ja"
       ]
     }

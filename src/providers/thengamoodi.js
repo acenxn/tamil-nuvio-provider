@@ -116,20 +116,27 @@ const CATALOG = [
 
   // ── Jackie Chan Adventures ───────────────────────────────────────────────
   // Episode sub-blog: thengamoodiajc.blogspot.com
+  // The season pages only link part of each season (Season 2: 13 of 39), but
+  // every episode is a post on the episode blog, so episodes come from its feed.
   {
     keys:    ["jackie chan adventures"],
     type:    "season-subpages",
     homeUrl: "https://thengamoodiajch.blogspot.com/",
+    episodeBlog: "thengamoodiajc.blogspot.com",
     lang:    "Tamil",
   },
 
   // ── Avatar: The Last Airbender ───────────────────────────────────────────
   // Episode sub-blog: thengamoodialabe.blogspot.com
   // Uses "Book" (season) and "Chapter" (episode): b{S}c{E}-*.html
+  // The index page lists Book 1 only; all three Books are on the episode blog.
   {
     keys:    ["avatar: the last airbender", "avatar the last airbender", "avatar"],
+    // Not the 2024 live-action series of the same name.
+    years:   [2005],
     type:    "inline",
     pageUrl: "https://thengamoodi.blogspot.com/2021/06/avatar-last-airbender.html",
+    episodeBlog: "thengamoodialabe.blogspot.com",
     scheme:  "book-chapter",
     lang:    "Tamil",
   },
@@ -154,6 +161,34 @@ const CATALOG = [
     type:    "inline",
     pageUrl: "https://thengamoodi.blogspot.com/2021/06/timon-and-pumba.html",
     lang:    "Tamil",
+  },
+
+  // ── Power Rangers (TMDB 2328: one show, each sub-series is a season) ─────
+  // Each page numbers its episodes 1..N, which is TMDB's numbering within that
+  // season. S.P.D. (TMDB season 13) has no episodes uploaded on the site.
+  {
+    keys:       ["power rangers"],
+    years:      [1993],
+    tmdbSeason: 11,
+    type:       "inline",
+    pageUrl:    "https://thengamoodipr.blogspot.com/2021/06/power-rangers-ninja-storm.html",
+    lang:       "Tamil",
+  },
+  {
+    keys:       ["power rangers"],
+    years:      [1993],
+    tmdbSeason: 12,
+    type:       "inline",
+    pageUrl:    "https://thengamoodipr.blogspot.com/2021/06/power-rangers-dino-thunder_13.html",
+    lang:       "Tamil",
+  },
+  {
+    keys:       ["power rangers"],
+    years:      [1993],
+    tmdbSeason: 14,
+    type:       "inline",
+    pageUrl:    "https://thengamoodipr.blogspot.com/2021/06/power-rangers-mystic-force.html",
+    lang:       "Tamil",
   },
 
   // ── Power Rangers: Dino Thunder ──────────────────────────────────────────
@@ -277,7 +312,7 @@ async function fetchTmdbDetails(tmdbId, mediaType) {
  * Find the catalog entry that best matches a TMDB title.
  * Returns the entry or null if no reasonable match exists.
  */
-function matchCatalog(title, year) {
+function matchCatalog(title, year, seasonNum) {
   if (!title) return null;
   const clean = cleanTitle(title);
 
@@ -286,6 +321,7 @@ function matchCatalog(title, year) {
 
   for (const entry of CATALOG) {
     if (entry.years && year && !entry.years.includes(year)) continue;
+    if (entry.tmdbSeason && Number(seasonNum) !== entry.tmdbSeason) continue;
     for (const key of entry.keys) {
       const ck = cleanTitle(key);
       // A key that only extends the title is a different show:
@@ -526,7 +562,62 @@ function pickInlineEpisode(links, seasonCounts, seasonNames, seasonNum, episodeN
   return cand.url;
 }
 
+/**
+ * Episode posts of one season from an episode blog's JSON feed.
+ *
+ * Post titles start with a code and then the episode title:
+ *   "B2C5 Avatar Day", "B214 City of Walls…" (Avatar: B{book}…),
+ *   "S2E39 Through the Rabbit Hole" (Jackie Chan: S{season}…).
+ * The code's first digit is the season; its episode part is not reliable
+ * (Jackie Chan numbers by production order), so episodes are ordered by the
+ * post slug (s2e1-…, b2c14 / b214-…), which follows broadcast order.
+ */
+async function listFeedEpisodes(blog, seasonNum) {
+  const posts = [];
+  const pageSize = 150;
+  for (let start = 1; start <= 1 + pageSize * 4; start += pageSize) {
+    const res = await fetch(
+      `https://${blog}/feeds/posts/summary?alt=json&max-results=${pageSize}&start-index=${start}`,
+      { headers: HEADERS }
+    );
+    if (!res.ok) break;
+    const d = await res.json();
+    const entries = (d && d.feed && d.feed.entry) || [];
+    for (const e of entries) {
+      const alt = (e.link || []).find((l) => l.rel === "alternate");
+      const title = (e.title && e.title.$t) || "";
+      if (alt && alt.href) posts.push({ url: alt.href.replace(/^http:/, "https:"), title });
+    }
+    if (entries.length < pageSize) break;
+  }
+
+  const out = [];
+  for (const p of posts) {
+    const code = p.title.match(/^\s*([BS])(\d)[A-Z]?\d*\s+(.*)$/i);
+    if (!code || Number(code[2]) !== seasonNum) continue;
+    const slug = p.url.split("/").pop();
+    // s2e39 / s2s7 / b2c5 / b214 → episode 39 / 7 / 5 / 14
+    const sm = slug.match(/^[a-z]+(\d)[a-z]?(\d+)/i);
+    out.push({ url: p.url, text: code[3].trim(), order: sm ? Number(sm[2]) : 9999 });
+  }
+  out.sort((a, b) => a.order - b.order);
+  return out;
+}
+
 async function resolveEpisodeUrl(entry, seasonNum, episodeNum, seasonCounts, seasonNames) {
+  // Shows whose index pages are incomplete: use every post on the episode blog.
+  if (entry.episodeBlog) {
+    try {
+      const links = await listFeedEpisodes(entry.episodeBlog, seasonNum);
+      if (links.length) {
+        const only = {};
+        if (seasonCounts && seasonCounts[seasonNum]) only[seasonNum] = seasonCounts[seasonNum];
+        const url = pickInlineEpisode(links, only, seasonNames, seasonNum, episodeNum);
+        if (url) return url;
+      }
+    } catch (e) {}
+  }
+
   let pageUrl;
 
   if (entry.type === "season-subpages") {
@@ -543,7 +634,13 @@ async function resolveEpisodeUrl(entry, seasonNum, episodeNum, seasonCounts, sea
   const $    = cheerio.load(html);
   if (entry.type === "inline" && entry.scheme !== "book-chapter") {
     const links = listEpisodeLinks($, pageUrl);
-    if (links.length) return pickInlineEpisode(links, seasonCounts, seasonNames, seasonNum, episodeNum);
+    // A page holding a single TMDB season (Power Rangers) counts only that season.
+    let counts = seasonCounts;
+    if (entry.tmdbSeason) {
+      counts = {};
+      if (seasonCounts && seasonCounts[seasonNum]) counts[seasonNum] = seasonCounts[seasonNum];
+    }
+    if (links.length) return pickInlineEpisode(links, counts, seasonNames, seasonNum, episodeNum);
   }
   return findEpisodeUrl($, seasonNum, episodeNum, entry.scheme);
 }
@@ -626,11 +723,12 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     if (!details?.title) return [];
 
     // ── 2. Match against the known catalog ───────────────────────────────────
-    const entry = matchCatalog(details.title, details.year);
+    const entry = matchCatalog(details.title, details.year, seasonNum);
     if (!entry) return [];   // show not in catalog
 
     // ── 3. Navigate to the episode page ─────────────────────────────────────
-    const seasonNames = entry.type === "inline" ? await fetchTmdbSeasonNames(tmdbId, seasonNum) : null;
+    const seasonNames = (entry.type === "inline" || entry.episodeBlog)
+      ? await fetchTmdbSeasonNames(tmdbId, seasonNum) : null;
     const episodeUrl = await resolveEpisodeUrl(entry, Number(seasonNum), Number(episodeNum), details.seasonCounts, seasonNames);
     if (!episodeUrl) return [];
 
