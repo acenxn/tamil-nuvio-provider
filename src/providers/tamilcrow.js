@@ -33,7 +33,7 @@ const HEADERS = {
 // provider until Nuvio kills it at 60 s (the stream list would just keep loading).
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 10000);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8000);
     fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
   });
 }
@@ -287,7 +287,7 @@ async function findPost(info) {
   return best && bestScore >= 0.7 ? best : null;
 }
 
-async function getStreams(tmdbId, mediaType) {
+async function getStreamsInner(tmdbId, mediaType) {
   try {
     if (mediaType !== "movie") return [];
     const d = await tmdbFetch(`/movie/${tmdbId}?api_key=${TMDB_KEY}`);
@@ -324,6 +324,18 @@ async function getStreams(tmdbId, mediaType) {
   } catch (e) {
     return [];
   }
+}
+
+// Overall deadline: per-request timeouts still add up across the TMDB -> search -> page
+// -> embed -> playlist chain, so cap the whole call well under Nuvio's 60 s limit.
+const OVERALL_DEADLINE_MS = 25000;
+function getStreams(tmdbId, mediaType, season, episode) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode).then(
+      (r) => { clearTimeout(timer); resolve(r || []); },
+      () => { clearTimeout(timer); resolve([]); });
+  });
 }
 
 module.exports = { name: "tamilcrow", getStreams };

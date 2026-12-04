@@ -41,7 +41,7 @@ const cheerio = require("cheerio-without-node-native");
 const CryptoJS = require("crypto-js");
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 1e4);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8e3);
     fetch(url, options).then((r) => {
       clearTimeout(timer);
       resolve(r);
@@ -258,7 +258,7 @@ function splitMaster(text, url, headers, name) {
   qs.sort((a, b) => QUALITY_RANK[b] - QUALITY_RANK[a]);
   return qs.map((q) => ({ name: `${name} ${q}`, url: byQ[q].url, headers, quality: q }));
 }
-function getStreams(tmdbId, mediaType) {
+function getStreamsInner(tmdbId, mediaType) {
   return __async(this, null, function* () {
     try {
       if (mediaType !== "movie") return [];
@@ -365,6 +365,22 @@ function getStreams(tmdbId, mediaType) {
     } catch (e) {
       return [];
     }
+  });
+}
+const OVERALL_DEADLINE_MS = 25e3;
+function getStreams(tmdbId, mediaType, season, episode) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode).then(
+      (r) => {
+        clearTimeout(timer);
+        resolve(r || []);
+      },
+      () => {
+        clearTimeout(timer);
+        resolve([]);
+      }
+    );
   });
 }
 module.exports = { name: "tamilgun", getStreams };

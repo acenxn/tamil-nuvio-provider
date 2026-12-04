@@ -29,7 +29,7 @@ const HEADERS = {
 };
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 1e4);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8e3);
     fetch(url, options).then((r) => {
       clearTimeout(timer);
       resolve(r);
@@ -274,7 +274,7 @@ function findPost(info, mediaType, season, episode) {
     return best && bestScore >= 0.7 ? best : null;
   });
 }
-function getStreams(tmdbId, mediaType, season, episode) {
+function getStreamsInner(tmdbId, mediaType, season, episode) {
   return __async(this, null, function* () {
     try {
       const type = mediaType === "tv" ? "tv" : "movie";
@@ -318,6 +318,22 @@ function getStreams(tmdbId, mediaType, season, episode) {
     } catch (e) {
       return [];
     }
+  });
+}
+const OVERALL_DEADLINE_MS = 25e3;
+function getStreams(tmdbId, mediaType, season, episode) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve([]), OVERALL_DEADLINE_MS);
+    getStreamsInner(tmdbId, mediaType, season, episode).then(
+      (r) => {
+        clearTimeout(timer);
+        resolve(r || []);
+      },
+      () => {
+        clearTimeout(timer);
+        resolve([]);
+      }
+    );
   });
 }
 module.exports = { name: "tamilyogi", getStreams };

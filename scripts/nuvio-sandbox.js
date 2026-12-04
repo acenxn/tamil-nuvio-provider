@@ -69,7 +69,11 @@ function makeCheerio() {
   };
 }
 
+// HANG_HOSTS=regex makes matching requests never answer, like a host an ISP silently
+// blocks (e.g. HANG_HOSTS="vidara|1tamilyogi"), to check the provider still returns in time.
+const HANG_HOSTS = process.env.HANG_HOSTS ? new RegExp(process.env.HANG_HOSTS, "i") : null;
 async function nuvioFetch(url, options = {}) {
+  if (HANG_HOSTS && HANG_HOSTS.test(String(url).split("/")[2] || "")) return new Promise(() => {});
   const res = await fetch(url, {
     method: (options.method || "GET").toUpperCase(),
     headers: options.headers,
