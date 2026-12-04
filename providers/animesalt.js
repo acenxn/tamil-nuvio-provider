@@ -155,7 +155,7 @@ function searchAnimeSalt(query) {
           "X-Requested-With": "XMLHttpRequest",
           "Referer": `${MAIN_URL}/`
         }),
-        body: `action=torofilm_infinite_scroll&page=1&per_page=12&query_type=search&query_args[s]=${encodeURIComponent(query)}`
+        body: `action=torofilm_infinite_scroll&page=1&per_page=40&query_type=search&query_args[s]=${encodeURIComponent(query)}`
       });
       if (!res.ok) return [];
       const json = yield res.json();
@@ -688,15 +688,15 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     try {
       const details = yield fetchTmdbDetails(tmdbId, mediaType);
       if (!(details == null ? void 0 : details.title)) return [];
-      let results = yield searchAnimeSalt(details.title);
+      const kind = mediaType === "movie" ? "/movies/" : "/series/";
+      let results = (yield searchAnimeSalt(details.title)).filter((r) => r.href.includes(kind));
       if (!results.length) {
         const alt = cleanTitle(details.title);
         if (alt && alt !== details.title.toLowerCase()) {
-          results = yield searchAnimeSalt(alt);
+          results = (yield searchAnimeSalt(alt)).filter((r) => r.href.includes(kind));
         }
       }
-      if (!results.length) return [];
-      let best = results[0];
+      let best = null;
       let bestSim = 0;
       for (const item of results) {
         const sim = titleSimilarity(details.title, item.title);
@@ -705,7 +705,18 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
           best = item;
         }
       }
-      if (bestSim < 0.5) return [];
+      if (bestSim < 1) {
+        const slug = cleanTitle(details.title).replace(/\s+/g, "-");
+        const direct = `${MAIN_URL}${kind}${slug}/`;
+        if (slug && (!best || best.href !== direct)) {
+          const res = yield fetch(direct, { headers: HEADERS }).catch(() => null);
+          if (res && res.ok) {
+            best = { title: details.title, href: direct };
+            bestSim = 1;
+          }
+        }
+      }
+      if (!best || bestSim < 0.5) return [];
       let targetUrl = best.href;
       if (mediaType === "tv") {
         const epUrl = yield findEpisodeUrl(best.href, seasonNum, episodeNum);

@@ -1,12 +1,12 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "scrapers": [
     {
       "id": "animesalt",
       "name": "AnimeSalt",
       "description": "AnimeSalt (animesalt.cx) - anime with Hindi/Tamil/Telugu/English audio, HLS streams",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",

@@ -183,7 +183,7 @@ async function fetchTmdbDetails(tmdbId, mediaType) {
  * Returns [{ title, href }] – the href is the canonical content page URL.
  *
  * Endpoint: POST /wp-admin/admin-ajax.php
- * Body:     action=torofilm_infinite_scroll&page=1&per_page=12
+ * Body:     action=torofilm_infinite_scroll&page=1&per_page=40
  *           &query_type=search&query_args[s]={query}
  * Response: { success: true, data: { content: "<HTML articles>" } }
  */
@@ -197,7 +197,7 @@ async function searchAnimeSalt(query) {
         "X-Requested-With": "XMLHttpRequest",
         "Referer":          `${MAIN_URL}/`,
       },
-      body: `action=torofilm_infinite_scroll&page=1&per_page=12&query_type=search&query_args[s]=${encodeURIComponent(query)}`,
+      body: `action=torofilm_infinite_scroll&page=1&per_page=40&query_type=search&query_args[s]=${encodeURIComponent(query)}`,
     });
     if (!res.ok) return [];
     const json = await res.json();
@@ -968,26 +968,38 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     if (!details?.title) return [];
 
     // ── 2. Search animesalt.cx for the title ─────────────────────────────────
-    let results = await searchAnimeSalt(details.title);
+    // Only /series/ pages have episodes and only /movies/ pages are films, so a
+    // same-name result of the other kind (e.g. "Ben 10: Alien X-Tinction" for the
+    // Ben 10 series) must never be picked.
+    const kind = mediaType === "movie" ? "/movies/" : "/series/";
+    let results = (await searchAnimeSalt(details.title)).filter((r) => r.href.includes(kind));
     if (!results.length) {
       // Retry with cleaned title (removes punctuation that might confuse search)
       const alt = cleanTitle(details.title);
       if (alt && alt !== details.title.toLowerCase()) {
-        results = await searchAnimeSalt(alt);
+        results = (await searchAnimeSalt(alt)).filter((r) => r.href.includes(kind));
       }
     }
-    if (!results.length) return [];
 
     // ── 3. Pick the best-matching result ─────────────────────────────────────
-    let best    = results[0];
+    let best    = null;
     let bestSim = 0;
     for (const item of results) {
       const sim = titleSimilarity(details.title, item.title);
       if (sim > bestSim) { bestSim = sim; best = item; }
     }
-    // Accept even a low-similarity match as a last resort
+    // Search ranks spin-offs first and caps the result count, so an exact title
+    // can be missing from it: try the page the site would use for that title.
+    if (bestSim < 1) {
+      const slug = cleanTitle(details.title).replace(/\s+/g, "-");
+      const direct = `${MAIN_URL}${kind}${slug}/`;
+      if (slug && (!best || best.href !== direct)) {
+        const res = await fetch(direct, { headers: HEADERS }).catch(() => null);
+        if (res && res.ok) { best = { title: details.title, href: direct }; bestSim = 1; }
+      }
+    }
     // No confident title match: return nothing rather than a different show
-    if (bestSim < 0.5) return [];
+    if (!best || bestSim < 0.5) return [];
 
     // ── 4. Navigate to the episode/movie page ─────────────────────────────────
     let targetUrl = best.href;
