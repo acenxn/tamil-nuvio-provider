@@ -83,6 +83,8 @@ const CATALOG = [
   // Episode sub-blog: thengamooditoons.blogspot.com
   {
     keys:    ["ben 10"],
+    // Only the 2005 series: the 2016 reboot (also titled "Ben 10") is not on the site.
+    years:   [2005, 2006],
     type:    "inline",
     pageUrl: "https://thengamoodibenh.blogspot.com/2021/06/ben-10-classic.html",
     lang:    "Tamil",
@@ -222,13 +224,24 @@ function decodeUnicodeEscapes(str) {
 
 // ── HTTP helpers ──────────────────────────────────────────────────────────────
 
+// One retry: Blogger occasionally drops a request, and any failure here
+// otherwise ends the whole lookup with no stream.
 async function fetchHtml(url, extraHeaders = {}) {
-  const res = await fetch(url, {
-    headers: { ...HEADERS, ...extraHeaders },
-    redirect: "follow",
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return res.text();
+  let lastErr;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, {
+        headers: { ...HEADERS, ...extraHeaders },
+        redirect: "follow",
+      });
+      if (res.ok) return res.text();
+      lastErr = new Error(`HTTP ${res.status} for ${url}`);
+      if (res.status === 404) break;
+    } catch (e) {
+      lastErr = e;
+    }
+  }
+  throw lastErr;
 }
 
 // ── TMDB ──────────────────────────────────────────────────────────────────────
@@ -240,11 +253,18 @@ async function fetchTmdbDetails(tmdbId, mediaType) {
     const res = await tmdbFetch(url, { headers: HEADERS });
     if (!res.ok) return null;
     const d = await res.json();
+    // Episode counts of the regular seasons (season 0 = specials is skipped),
+    // used to turn TMDB S/E into an absolute episode number.
+    const seasonCounts = {};
+    for (const s of (d.seasons || [])) {
+      if (s && s.season_number > 0) seasonCounts[s.season_number] = s.episode_count || 0;
+    }
     return {
       title: mediaType === "movie"
         ? (d.title || d.original_title || "")
         : (d.name  || d.original_name  || ""),
       year: parseInt((d.release_date || d.first_air_date || "").slice(0, 4)) || null,
+      seasonCounts,
     };
   } catch {
     return null;
@@ -257,7 +277,7 @@ async function fetchTmdbDetails(tmdbId, mediaType) {
  * Find the catalog entry that best matches a TMDB title.
  * Returns the entry or null if no reasonable match exists.
  */
-function matchCatalog(title) {
+function matchCatalog(title, year) {
   if (!title) return null;
   const clean = cleanTitle(title);
 
@@ -265,7 +285,12 @@ function matchCatalog(title) {
   let bestSim = 0;
 
   for (const entry of CATALOG) {
+    if (entry.years && year && !entry.years.includes(year)) continue;
     for (const key of entry.keys) {
+      const ck = cleanTitle(key);
+      // A key that only extends the title is a different show:
+      // "Ben 10" must not match "ben 10 alien force".
+      if (ck !== clean && ck.includes(clean)) continue;
       const sim = titleSimilarity(clean, key);
       if (sim > bestSim) {
         bestSim = sim;
@@ -293,8 +318,9 @@ function findEpisodeUrl($, season, episode, scheme) {
   const S = season;
   const E = episode;
   const patterns = [
-    // s1e1 or s01e01 (case-insensitive)
-    new RegExp(`/s0*${S}e0*${E}(?:[^0-9]|$)`, "i"),
+    // s1e1 or s01e01 (case-insensitive), optionally behind a show prefix
+    // such as af-s1e1-… (Alien Force), ua-… (Ultimate Alien), ov-… (Omniverse)
+    new RegExp(`/(?:[a-z]+-)?s0*${S}e0*${E}(?:[^0-9]|$)`, "i"),
     // S1E1.html (Pokémon exact)
     new RegExp(`/S${S}E${E}\\.html`, "i"),
     // b1c1 (Avatar – Book/Chapter)
@@ -341,7 +367,166 @@ async function fetchSeasonPageUrl(homeUrl, seasonNum) {
  * High-level helper: given a catalog entry, season, and episode,
  * return the URL of the individual episode page.
  */
-async function resolveEpisodeUrl(entry, seasonNum, episodeNum) {
+/**
+ * Episode post links of an index page, in page order, deduplicated.
+ * Episode posts are dated Blogger URLs (/YYYY/MM/slug.html) on the show's
+ * episode sub-blog, i.e. the host most of those links point to.
+ */
+function listEpisodeLinks($, pageUrl) {
+  const links = [];
+  const seen = {};
+  $("a[href]").each((_, el) => {
+    const href = ($(el).attr("href") || "")
+      .replace(/^http:/, "https:").replace(/^https:\/\/www\./, "https://")
+      .split("#")[0].split("?")[0];
+    if (!/^https:\/\/[a-z0-9-]+\.blogspot\.com\/\d{4}\/\d{2}\/[^/]+\.html$/i.test(href)) return;
+    if (href === pageUrl.replace(/^http:/, "https:") || seen[href]) return;
+    seen[href] = true;
+    links.push({ url: href, text: $(el).text().trim() });
+  });
+  const hostCount = {};
+  for (const l of links) { const h = l.url.split("/")[2]; hostCount[h] = (hostCount[h] || 0) + 1; }
+  let host = null;
+  for (const h in hostCount) if (!host || hostCount[h] > hostCount[host]) host = h;
+  return links.filter((l) => l.url.split("/")[2] === host);
+}
+
+// ── Episode-title matching ───────────────────────────────────────────────────
+//
+// The index pages label every link with the episode's English title, which is
+// far more reliable than the post slugs. Titles are compared on letters/digits
+// only, with character-bigram similarity, so "Benwolf" = "Ben Wolf",
+// "Fool's Gold" = "Fools Gold" and typos like "Perplexhahedron" still match.
+// A "(2)" / "Part 2" number must agree, so multi-part episodes never swap.
+
+function episodePart(name) {
+  const m = (name || "").toLowerCase().match(/(?:\(|\bpart\s*)(\d+)\)?/);
+  return m ? Number(m[1]) : null;
+}
+
+const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+
+function squashTitle(name) {
+  return (name || "").toLowerCase()
+    .replace(/\(\d+\)|\bpart\s*\d+/g, "")
+    // "Ben Four Good Buddy" = "Ben 4 Good Buddy"
+    .replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/g, (w) => String(NUMBER_WORDS[w]))
+    .replace(/\b(the|a|an|and|of)\b/g, "")
+    .replace(/[^a-z0-9]/g, "");
+}
+
+function bigramSimilarity(a, b) {
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  if (a.length < 2 || b.length < 2) return 0;
+  const grams = {};
+  for (let i = 0; i < a.length - 1; i++) { const g = a.substr(i, 2); grams[g] = (grams[g] || 0) + 1; }
+  let common = 0;
+  for (let i = 0; i < b.length - 1; i++) {
+    const g = b.substr(i, 2);
+    if (grams[g] > 0) { grams[g]--; common++; }
+  }
+  return (2 * common) / (a.length - 1 + b.length - 1);
+}
+
+const TITLE_MATCH = 0.8;
+
+function episodeTitleScore(tmdbName, linkText) {
+  if (episodePart(tmdbName) !== episodePart(linkText)) return 0;
+  return bigramSimilarity(squashTitle(tmdbName), squashTitle(linkText));
+}
+
+/** The link whose text is this TMDB episode's title, or null. */
+function episodeByTitle(links, tmdbName) {
+  if (!tmdbName || /^episode\s*\d+$/i.test(tmdbName.trim())) return null;
+  let best = null;
+  let bestScore = 0;
+  for (const l of links) {
+    const s = episodeTitleScore(tmdbName, l.text);
+    if (s > bestScore) { bestScore = s; best = l; }
+  }
+  return bestScore >= TITLE_MATCH ? best : null;
+}
+
+async function fetchTmdbSeasonNames(tmdbId, seasonNum) {
+  try {
+    const res = await tmdbFetch(`/tv/${tmdbId}/season/${seasonNum}?api_key=${TMDB_KEY}`, { headers: HEADERS });
+    if (!res.ok) return null;
+    const d = await res.json();
+    const names = {};
+    for (const ep of ((d && d.episodes) || [])) names[ep.episode_number] = ep.name || "";
+    return names;
+  } catch (e) {
+    return null;
+  }
+}
+
+/**
+ * Map TMDB S/E onto the index page's episode list by absolute position.
+ * Only trusted when the page has exactly as many episodes as TMDB's regular
+ * seasons: the site's own slugs are unreliable (unnumbered "and-then-there-was-10",
+ * mislabelled "af-s1e2-alone-together" for S2E2) and its season split can differ
+ * from TMDB's (Omniverse: site 5×10 + 30, TMDB 8×10).
+ */
+function episodeByPosition(links, seasonCounts, seasonNum, episodeNum) {
+  if (!seasonCounts || !seasonCounts[seasonNum] || episodeNum > seasonCounts[seasonNum]) return null;
+  let total = 0;
+  let before = 0;
+  for (const s in seasonCounts) {
+    total += seasonCounts[s];
+    if (Number(s) < seasonNum) before += seasonCounts[s];
+  }
+  if (total !== links.length) return null;
+  return links[before + episodeNum - 1] || null;
+}
+
+/**
+ * The link the site's own slug numbers as S{S}E{E}, reading the page in order
+ * and repairing slugs that are missing ("3-krakken", "and-then-there-was-10")
+ * or contradict their neighbours ("af-s1e2-alone-together" between S2E1 and S2E3).
+ */
+function episodeBySlugSequence(links, seasonNum, episodeNum) {
+  let s = 1;
+  let e = 0;
+  for (const l of links) {
+    const slug = l.url.split("/").pop();
+    const m = slug.match(/(?:^|-)s(\d+)[es](\d+)(?:\D|$)/i);
+    const ps = m ? Number(m[1]) : null;
+    const pe = m ? Number(m[2]) : null;
+    if (ps === s && pe === e + 1) { e = pe; }
+    else if (ps === s + 1 && pe === 1) { s = ps; e = 1; }
+    else { e++; }
+    if (s === seasonNum && e === episodeNum) return l;
+  }
+  return null;
+}
+
+/**
+ * Pick the episode link for TMDB S/E on an "inline" index page:
+ *   1. by episode title (TMDB name ↔ link text),
+ *   2. else by absolute position when the page and TMDB have the same total,
+ *   3. else by the page's own (repaired) S/E numbering.
+ * A fallback pick is dropped when its title is clearly another TMDB episode of
+ * this season, e.g. TMDB's "Secret of the Omnitrix (3)", which the site lacks,
+ * must not turn into the next episode.
+ */
+function pickInlineEpisode(links, seasonCounts, seasonNames, seasonNum, episodeNum) {
+  const wanted = seasonNames && seasonNames[episodeNum];
+  const byTitle = episodeByTitle(links, wanted);
+  if (byTitle) return byTitle.url;
+
+  const cand = episodeByPosition(links, seasonCounts, seasonNum, episodeNum)
+            || episodeBySlugSequence(links, seasonNum, episodeNum);
+  if (!cand) return null;
+  if (seasonNames) {
+    for (const n in seasonNames) {
+      if (Number(n) !== episodeNum && episodeTitleScore(seasonNames[n], cand.text) >= TITLE_MATCH) return null;
+    }
+  }
+  return cand.url;
+}
+
+async function resolveEpisodeUrl(entry, seasonNum, episodeNum, seasonCounts, seasonNames) {
   let pageUrl;
 
   if (entry.type === "season-subpages") {
@@ -356,6 +541,10 @@ async function resolveEpisodeUrl(entry, seasonNum, episodeNum) {
   // 2. Scrape the page for the episode link
   const html = await fetchHtml(pageUrl);
   const $    = cheerio.load(html);
+  if (entry.type === "inline" && entry.scheme !== "book-chapter") {
+    const links = listEpisodeLinks($, pageUrl);
+    if (links.length) return pickInlineEpisode(links, seasonCounts, seasonNames, seasonNum, episodeNum);
+  }
   return findEpisodeUrl($, seasonNum, episodeNum, entry.scheme);
 }
 
@@ -437,11 +626,12 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     if (!details?.title) return [];
 
     // ── 2. Match against the known catalog ───────────────────────────────────
-    const entry = matchCatalog(details.title);
+    const entry = matchCatalog(details.title, details.year);
     if (!entry) return [];   // show not in catalog
 
     // ── 3. Navigate to the episode page ─────────────────────────────────────
-    const episodeUrl = await resolveEpisodeUrl(entry, seasonNum, episodeNum);
+    const seasonNames = entry.type === "inline" ? await fetchTmdbSeasonNames(tmdbId, seasonNum) : null;
+    const episodeUrl = await resolveEpisodeUrl(entry, Number(seasonNum), Number(episodeNum), details.seasonCounts, seasonNames);
     if (!episodeUrl) return [];
 
     // ── 4. Extract the Blogger video token from the episode page ─────────────

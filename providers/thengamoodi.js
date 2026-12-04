@@ -70,6 +70,8 @@ const CATALOG = [
   // Episode sub-blog: thengamooditoons.blogspot.com
   {
     keys: ["ben 10"],
+    // Only the 2005 series: the 2016 reboot (also titled "Ben 10") is not on the site.
+    years: [2005, 2006],
     type: "inline",
     pageUrl: "https://thengamoodibenh.blogspot.com/2021/06/ben-10-classic.html",
     lang: "Tamil"
@@ -187,12 +189,21 @@ function decodeUnicodeEscapes(str) {
 }
 function fetchHtml(_0) {
   return __async(this, arguments, function* (url, extraHeaders = {}) {
-    const res = yield fetch(url, {
-      headers: __spreadValues(__spreadValues({}, HEADERS), extraHeaders),
-      redirect: "follow"
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-    return res.text();
+    let lastErr;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const res = yield fetch(url, {
+          headers: __spreadValues(__spreadValues({}, HEADERS), extraHeaders),
+          redirect: "follow"
+        });
+        if (res.ok) return res.text();
+        lastErr = new Error(`HTTP ${res.status} for ${url}`);
+        if (res.status === 404) break;
+      } catch (e) {
+        lastErr = e;
+      }
+    }
+    throw lastErr;
   });
 }
 function fetchTmdbDetails(tmdbId, mediaType) {
@@ -203,22 +214,30 @@ function fetchTmdbDetails(tmdbId, mediaType) {
       const res = yield tmdbFetch(url, { headers: HEADERS });
       if (!res.ok) return null;
       const d = yield res.json();
+      const seasonCounts = {};
+      for (const s of d.seasons || []) {
+        if (s && s.season_number > 0) seasonCounts[s.season_number] = s.episode_count || 0;
+      }
       return {
         title: mediaType === "movie" ? d.title || d.original_title || "" : d.name || d.original_name || "",
-        year: parseInt((d.release_date || d.first_air_date || "").slice(0, 4)) || null
+        year: parseInt((d.release_date || d.first_air_date || "").slice(0, 4)) || null,
+        seasonCounts
       };
     } catch (e) {
       return null;
     }
   });
 }
-function matchCatalog(title) {
+function matchCatalog(title, year) {
   if (!title) return null;
   const clean = cleanTitle(title);
   let best = null;
   let bestSim = 0;
   for (const entry of CATALOG) {
+    if (entry.years && year && !entry.years.includes(year)) continue;
     for (const key of entry.keys) {
+      const ck = cleanTitle(key);
+      if (ck !== clean && ck.includes(clean)) continue;
       const sim = titleSimilarity(clean, key);
       if (sim > bestSim) {
         bestSim = sim;
@@ -232,8 +251,9 @@ function findEpisodeUrl($, season, episode, scheme) {
   const S = season;
   const E = episode;
   const patterns = [
-    // s1e1 or s01e01 (case-insensitive)
-    new RegExp(`/s0*${S}e0*${E}(?:[^0-9]|$)`, "i"),
+    // s1e1 or s01e01 (case-insensitive), optionally behind a show prefix
+    // such as af-s1e1-… (Alien Force), ua-… (Ultimate Alien), ov-… (Omniverse)
+    new RegExp(`/(?:[a-z]+-)?s0*${S}e0*${E}(?:[^0-9]|$)`, "i"),
     // S1E1.html (Pokémon exact)
     new RegExp(`/S${S}E${E}\\.html`, "i"),
     // b1c1 (Avatar – Book/Chapter)
@@ -266,7 +286,129 @@ function fetchSeasonPageUrl(homeUrl, seasonNum) {
     return seasonUrl;
   });
 }
-function resolveEpisodeUrl(entry, seasonNum, episodeNum) {
+function listEpisodeLinks($, pageUrl) {
+  const links = [];
+  const seen = {};
+  $("a[href]").each((_, el) => {
+    const href = ($(el).attr("href") || "").replace(/^http:/, "https:").replace(/^https:\/\/www\./, "https://").split("#")[0].split("?")[0];
+    if (!/^https:\/\/[a-z0-9-]+\.blogspot\.com\/\d{4}\/\d{2}\/[^/]+\.html$/i.test(href)) return;
+    if (href === pageUrl.replace(/^http:/, "https:") || seen[href]) return;
+    seen[href] = true;
+    links.push({ url: href, text: $(el).text().trim() });
+  });
+  const hostCount = {};
+  for (const l of links) {
+    const h = l.url.split("/")[2];
+    hostCount[h] = (hostCount[h] || 0) + 1;
+  }
+  let host = null;
+  for (const h in hostCount) if (!host || hostCount[h] > hostCount[host]) host = h;
+  return links.filter((l) => l.url.split("/")[2] === host);
+}
+function episodePart(name) {
+  const m = (name || "").toLowerCase().match(/(?:\(|\bpart\s*)(\d+)\)?/);
+  return m ? Number(m[1]) : null;
+}
+const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+function squashTitle(name) {
+  return (name || "").toLowerCase().replace(/\(\d+\)|\bpart\s*\d+/g, "").replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/g, (w) => String(NUMBER_WORDS[w])).replace(/\b(the|a|an|and|of)\b/g, "").replace(/[^a-z0-9]/g, "");
+}
+function bigramSimilarity(a, b) {
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  if (a.length < 2 || b.length < 2) return 0;
+  const grams = {};
+  for (let i = 0; i < a.length - 1; i++) {
+    const g = a.substr(i, 2);
+    grams[g] = (grams[g] || 0) + 1;
+  }
+  let common = 0;
+  for (let i = 0; i < b.length - 1; i++) {
+    const g = b.substr(i, 2);
+    if (grams[g] > 0) {
+      grams[g]--;
+      common++;
+    }
+  }
+  return 2 * common / (a.length - 1 + b.length - 1);
+}
+const TITLE_MATCH = 0.8;
+function episodeTitleScore(tmdbName, linkText) {
+  if (episodePart(tmdbName) !== episodePart(linkText)) return 0;
+  return bigramSimilarity(squashTitle(tmdbName), squashTitle(linkText));
+}
+function episodeByTitle(links, tmdbName) {
+  if (!tmdbName || /^episode\s*\d+$/i.test(tmdbName.trim())) return null;
+  let best = null;
+  let bestScore = 0;
+  for (const l of links) {
+    const s = episodeTitleScore(tmdbName, l.text);
+    if (s > bestScore) {
+      bestScore = s;
+      best = l;
+    }
+  }
+  return bestScore >= TITLE_MATCH ? best : null;
+}
+function fetchTmdbSeasonNames(tmdbId, seasonNum) {
+  return __async(this, null, function* () {
+    try {
+      const res = yield tmdbFetch(`/tv/${tmdbId}/season/${seasonNum}?api_key=${TMDB_KEY}`, { headers: HEADERS });
+      if (!res.ok) return null;
+      const d = yield res.json();
+      const names = {};
+      for (const ep of d && d.episodes || []) names[ep.episode_number] = ep.name || "";
+      return names;
+    } catch (e) {
+      return null;
+    }
+  });
+}
+function episodeByPosition(links, seasonCounts, seasonNum, episodeNum) {
+  if (!seasonCounts || !seasonCounts[seasonNum] || episodeNum > seasonCounts[seasonNum]) return null;
+  let total = 0;
+  let before = 0;
+  for (const s in seasonCounts) {
+    total += seasonCounts[s];
+    if (Number(s) < seasonNum) before += seasonCounts[s];
+  }
+  if (total !== links.length) return null;
+  return links[before + episodeNum - 1] || null;
+}
+function episodeBySlugSequence(links, seasonNum, episodeNum) {
+  let s = 1;
+  let e = 0;
+  for (const l of links) {
+    const slug = l.url.split("/").pop();
+    const m = slug.match(/(?:^|-)s(\d+)[es](\d+)(?:\D|$)/i);
+    const ps = m ? Number(m[1]) : null;
+    const pe = m ? Number(m[2]) : null;
+    if (ps === s && pe === e + 1) {
+      e = pe;
+    } else if (ps === s + 1 && pe === 1) {
+      s = ps;
+      e = 1;
+    } else {
+      e++;
+    }
+    if (s === seasonNum && e === episodeNum) return l;
+  }
+  return null;
+}
+function pickInlineEpisode(links, seasonCounts, seasonNames, seasonNum, episodeNum) {
+  const wanted = seasonNames && seasonNames[episodeNum];
+  const byTitle = episodeByTitle(links, wanted);
+  if (byTitle) return byTitle.url;
+  const cand = episodeByPosition(links, seasonCounts, seasonNum, episodeNum) || episodeBySlugSequence(links, seasonNum, episodeNum);
+  if (!cand) return null;
+  if (seasonNames) {
+    for (const n in seasonNames) {
+      if (Number(n) !== episodeNum && episodeTitleScore(seasonNames[n], cand.text) >= TITLE_MATCH) return null;
+    }
+  }
+  return cand.url;
+}
+function resolveEpisodeUrl(entry, seasonNum, episodeNum, seasonCounts, seasonNames) {
   return __async(this, null, function* () {
     let pageUrl;
     if (entry.type === "season-subpages") {
@@ -277,6 +419,10 @@ function resolveEpisodeUrl(entry, seasonNum, episodeNum) {
     }
     const html = yield fetchHtml(pageUrl);
     const $ = cheerio.load(html);
+    if (entry.type === "inline" && entry.scheme !== "book-chapter") {
+      const links = listEpisodeLinks($, pageUrl);
+      if (links.length) return pickInlineEpisode(links, seasonCounts, seasonNames, seasonNum, episodeNum);
+    }
     return findEpisodeUrl($, seasonNum, episodeNum, entry.scheme);
   });
 }
@@ -303,9 +449,10 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     try {
       const details = yield fetchTmdbDetails(tmdbId, mediaType);
       if (!(details == null ? void 0 : details.title)) return [];
-      const entry = matchCatalog(details.title);
+      const entry = matchCatalog(details.title, details.year);
       if (!entry) return [];
-      const episodeUrl = yield resolveEpisodeUrl(entry, seasonNum, episodeNum);
+      const seasonNames = entry.type === "inline" ? yield fetchTmdbSeasonNames(tmdbId, seasonNum) : null;
+      const episodeUrl = yield resolveEpisodeUrl(entry, Number(seasonNum), Number(episodeNum), details.seasonCounts, seasonNames);
       if (!episodeUrl) return [];
       const episodeHtml = yield fetchHtml(episodeUrl);
       const token = extractBloggerToken(episodeHtml);
