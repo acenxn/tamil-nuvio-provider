@@ -81,12 +81,33 @@ function findEntries(tmdbId, type, titles) {
     return Array.from(docs.keys());
   });
 }
-function filesOf(detail, type, season, episode) {
+function filesOf(detail, type, season, episode, tmdbSeasons) {
   if (!detail) return [];
   if (type === "movie") return detail.telegram || [];
-  const s = (detail.seasons || []).find((x) => Number(x.season_number) === Number(season));
-  const e = s && (s.episodes || []).find((x) => Number(x.episode_number) === Number(episode));
-  return e && e.telegram || [];
+  const seasons = detail.seasons || [];
+  const has = (e2) => e2 && e2.telegram && e2.telegram.length;
+  const s = seasons.find((x) => Number(x.season_number) === Number(season));
+  const eps = s && s.episodes || [];
+  let e = eps.find((x) => Number(x.episode_number) === Number(episode));
+  if (has(e)) return e.telegram;
+  if (eps.length) {
+    const first = Math.min.apply(null, eps.map((x) => Number(x.episode_number) || Infinity));
+    if (first > 1 && isFinite(first)) {
+      e = eps.find((x) => Number(x.episode_number) === first + Number(episode) - 1);
+      if (has(e)) return e.telegram;
+    }
+  }
+  if (tmdbSeasons && tmdbSeasons.length) {
+    let abs = Number(episode);
+    for (const ts of tmdbSeasons) {
+      if (ts.season_number > 0 && ts.season_number < Number(season)) abs += ts.episode_count || 0;
+    }
+    for (const x of seasons) {
+      e = (x.episodes || []).find((y) => Number(y.episode_number) === abs);
+      if (has(e)) return e.telegram;
+    }
+  }
+  return [];
 }
 function getStreamsInner(tmdbId, mediaType, season, episode) {
   return __async(this, null, function* () {
@@ -102,7 +123,7 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
     const seen = /* @__PURE__ */ new Set();
     for (const d of details) {
       if (!d || d.media_type && d.media_type !== type) continue;
-      for (const f of filesOf(d, type, season, episode)) {
+      for (const f of filesOf(d, type, season, episode, info && info.seasons)) {
         if (!f || !f.id || seen.has(f.id)) continue;
         seen.add(f.id);
         const name = f.name || `${d.title || "video"}.mkv`;
