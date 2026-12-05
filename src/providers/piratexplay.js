@@ -585,22 +585,46 @@ async function extractStreamsFromPage(pageUrl) {
     }
     return Promise.resolve();
   }));
+  // One at a time (vidmoly rejects bursts), but keep every server that works:
+  // stopping at the first one left most titles with a single stream.
+  const seenVidmoly = new Set();
   for (const [u, serverName] of vidmolyUrls) {
     const r = await extractVidmoly(u, serverName);
-    if (r) { streams.push(r); break; }
+    if (r && !seenVidmoly.has(r.url)) { seenVidmoly.add(r.url); streams.push(r); }
   }
   return streams;
 }
 
+// Indian ISPs reset TLS to vidmoly.net/.to/.me/.biz; vidmoly.org serves the same
+// embeds and gets through, so it is tried first. Only mirrors that answer fast
+// are listed: Nuvio's fetch is blocking, so a host that hangs costs up to 60 s.
+const VIDMOLY_MIRRORS = ["vidmoly.org"];
+
+function vidmolyCandidates(url) {
+  const m = String(url).match(/^https?:\/\/[^/]*vidmoly[^/]*(\/.*)$/i);
+  if (!m) return [url];
+  const out = VIDMOLY_MIRRORS.map((h) => `https://${h}${m[1]}`);
+  if (out.indexOf(url) === -1) out.push(url);
+  return out;
+}
+
 /** vidmoly.* embeds expose a plain jwplayer `sources: [{ file: '...m3u8' }]`. */
 async function extractVidmoly(url, serverName) {
+  for (const candidate of vidmolyCandidates(url)) {
+    const r = await extractVidmolyFrom(candidate, serverName);
+    if (r) return r;
+  }
+  return null;
+}
+
+async function extractVidmolyFrom(url, serverName) {
   try {
     const res = await fetch(url, { headers: { ...HEADERS, Referer: `${MAIN_URL}/` }, redirect: "follow" });
-    if (!res.ok) return null;
+    if (!res || !res.ok) return null;
     const html = await res.text();
     const m = html.match(/file\s*:\s*['"](https?:[^'"]+\.m3u8[^'"]*)['"]/);
     if (!m) return null;
-    const origin = originOf(res.url || url) || "https://vidmoly.biz";
+    const origin = originOf(res.url || url) || "https://vidmoly.org";
     return {
       name: `PirateXPlay [${serverName || "Vidmoly"}] (HLS)`,
       url: m[1],

@@ -486,25 +486,43 @@ function extractStreamsFromPage(pageUrl) {
       }
       return Promise.resolve();
     }));
+    const seenVidmoly = /* @__PURE__ */ new Set();
     for (const [u, serverName] of vidmolyUrls) {
       const r = yield extractVidmoly(u, serverName);
-      if (r) {
+      if (r && !seenVidmoly.has(r.url)) {
+        seenVidmoly.add(r.url);
         streams.push(r);
-        break;
       }
     }
     return streams;
   });
 }
+const VIDMOLY_MIRRORS = ["vidmoly.org"];
+function vidmolyCandidates(url) {
+  const m = String(url).match(/^https?:\/\/[^/]*vidmoly[^/]*(\/.*)$/i);
+  if (!m) return [url];
+  const out = VIDMOLY_MIRRORS.map((h) => `https://${h}${m[1]}`);
+  if (out.indexOf(url) === -1) out.push(url);
+  return out;
+}
 function extractVidmoly(url, serverName) {
+  return __async(this, null, function* () {
+    for (const candidate of vidmolyCandidates(url)) {
+      const r = yield extractVidmolyFrom(candidate, serverName);
+      if (r) return r;
+    }
+    return null;
+  });
+}
+function extractVidmolyFrom(url, serverName) {
   return __async(this, null, function* () {
     try {
       const res = yield fetch(url, { headers: __spreadProps(__spreadValues({}, HEADERS), { Referer: `${MAIN_URL}/` }), redirect: "follow" });
-      if (!res.ok) return null;
+      if (!res || !res.ok) return null;
       const html = yield res.text();
       const m = html.match(/file\s*:\s*['"](https?:[^'"]+\.m3u8[^'"]*)['"]/);
       if (!m) return null;
-      const origin = originOf(res.url || url) || "https://vidmoly.biz";
+      const origin = originOf(res.url || url) || "https://vidmoly.org";
       return {
         name: `PirateXPlay [${serverName || "Vidmoly"}] (HLS)`,
         url: m[1],

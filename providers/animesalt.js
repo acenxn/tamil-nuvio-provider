@@ -70,8 +70,20 @@ const HEADERS = {
   "Accept": "*/*",
   "Accept-Language": "en-US,en;q=0.5"
 };
+function stripAccents(str) {
+  try {
+    return String(str || "").normalize("NFD").replace(/[̀-ͯ]/g, "");
+  } catch (e) {
+    return String(str || "");
+  }
+}
 function cleanTitle(str) {
-  return (str || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return stripAccents(str).toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+}
+const FILLER_WORDS = /* @__PURE__ */ new Set(["the", "movie", "a", "an", "of", "and"]);
+function titleMatchScore(a, b) {
+  const strip = (s) => cleanTitle(s).split(" ").filter((w) => w && !FILLER_WORDS.has(w)).join(" ");
+  return Math.max(titleSimilarity(a, b), titleSimilarity(strip(a), strip(b)));
 }
 function titleSimilarity(a, b) {
   const ca = cleanTitle(a);
@@ -721,21 +733,27 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       const details = yield fetchTmdbDetails(tmdbId, mediaType);
       if (!(details == null ? void 0 : details.title)) return [];
       const kind = mediaType === "movie" ? "/movies/" : "/series/";
-      let results = (yield searchAnimeSalt(details.title)).filter((r) => r.href.includes(kind));
-      if (!results.length) {
-        const alt = cleanTitle(details.title);
-        if (alt && alt !== details.title.toLowerCase()) {
-          results = (yield searchAnimeSalt(alt)).filter((r) => r.href.includes(kind));
-        }
+      const parts = details.title.split(/\s*[:：\-–]\s+/);
+      const queries = [];
+      for (const q of [details.title, cleanTitle(details.title), parts.slice(1).join(" "), parts[0]]) {
+        const t = (q || "").trim();
+        if (t.length >= 3 && queries.indexOf(t) === -1) queries.push(t);
       }
       let best = null;
       let bestSim = 0;
-      for (const item of results) {
-        const sim = titleSimilarity(details.title, item.title);
-        if (sim > bestSim) {
-          bestSim = sim;
-          best = item;
+      const seenHref = /* @__PURE__ */ new Set();
+      for (const q of queries) {
+        const found = (yield searchAnimeSalt(q)).filter((r) => r.href.includes(kind));
+        for (const item of found) {
+          if (seenHref.has(item.href)) continue;
+          seenHref.add(item.href);
+          const sim = titleMatchScore(details.title, item.title);
+          if (sim > bestSim) {
+            bestSim = sim;
+            best = item;
+          }
         }
+        if (bestSim >= 1) break;
       }
       if (bestSim < 1) {
         const slug = cleanTitle(details.title).replace(/\s+/g, "-");
@@ -748,7 +766,7 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
           }
         }
       }
-      if (!best || bestSim < 0.5) return [];
+      if (!best || bestSim < 0.6) return [];
       let targetUrl = best.href;
       if (mediaType === "tv") {
         const epUrl = yield findEpisodeUrl(best.href, seasonNum, episodeNum);

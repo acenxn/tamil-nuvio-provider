@@ -61,8 +61,20 @@ const HEADERS = {
 
 // ── General utilities ─────────────────────────────────────────────────────────
 
+function stripAccents(str) {
+  // "Shippūden" -> "Shippuden"; otherwise the "ū" is dropped and the word no longer matches.
+  try { return String(str || "").normalize("NFD").replace(/[̀-ͯ]/g, ""); } catch (e) { return String(str || ""); }
+}
+
 function cleanTitle(str) {
-  return (str || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return stripAccents(str).toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+}
+
+// Words that sites add or drop freely ("Doraemon the Movie: ...").
+const FILLER_WORDS = new Set(["the", "movie", "a", "an", "of", "and"]);
+function titleMatchScore(a, b) {
+  const strip = (s) => cleanTitle(s).split(" ").filter((w) => w && !FILLER_WORDS.has(w)).join(" ");
+  return Math.max(titleSimilarity(a, b), titleSimilarity(strip(a), strip(b)));
 }
 
 function titleSimilarity(a, b) {
@@ -1025,21 +1037,29 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     // same-name result of the other kind (e.g. "Ben 10: Alien X-Tinction" for the
     // Ben 10 series) must never be picked.
     const kind = mediaType === "movie" ? "/movies/" : "/series/";
-    let results = (await searchAnimeSalt(details.title)).filter((r) => r.href.includes(kind));
-    if (!results.length) {
-      // Retry with cleaned title (removes punctuation that might confuse search)
-      const alt = cleanTitle(details.title);
-      if (alt && alt !== details.title.toLowerCase()) {
-        results = (await searchAnimeSalt(alt)).filter((r) => r.href.includes(kind));
-      }
+    // The site's titles often differ from TMDB's ("Doraemon the Movie: Nobita's
+    // Earth Symphony" vs "Doraemon: Nobita's Earth Symphony") and its search finds
+    // nothing for the TMDB wording, so also search each side of the colon.
+    const parts = details.title.split(/\s*[:：\-–]\s+/);
+    const queries = [];
+    for (const q of [details.title, cleanTitle(details.title), parts.slice(1).join(" "), parts[0]]) {
+      const t = (q || "").trim();
+      if (t.length >= 3 && queries.indexOf(t) === -1) queries.push(t);
     }
 
     // ── 3. Pick the best-matching result ─────────────────────────────────────
     let best    = null;
     let bestSim = 0;
-    for (const item of results) {
-      const sim = titleSimilarity(details.title, item.title);
-      if (sim > bestSim) { bestSim = sim; best = item; }
+    const seenHref = new Set();
+    for (const q of queries) {
+      const found = (await searchAnimeSalt(q)).filter((r) => r.href.includes(kind));
+      for (const item of found) {
+        if (seenHref.has(item.href)) continue;
+        seenHref.add(item.href);
+        const sim = titleMatchScore(details.title, item.title);
+        if (sim > bestSim) { bestSim = sim; best = item; }
+      }
+      if (bestSim >= 1) break;
     }
     // Search ranks spin-offs first and caps the result count, so an exact title
     // can be missing from it: try the page the site would use for that title.
@@ -1052,7 +1072,9 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       }
     }
     // No confident title match: return nothing rather than a different show
-    if (!best || bestSim < 0.5) return [];
+    // (0.6 keeps "Doraemon: Nobita's New Dinosaur" from standing in for
+    // another Doraemon film, which shares half its words).
+    if (!best || bestSim < 0.6) return [];
 
     // ── 4. Navigate to the episode/movie page ─────────────────────────────────
     let targetUrl = best.href;
