@@ -7,7 +7,8 @@
     "build": "node scripts/build.js",
     "validate": "node scripts/validate-manifest.js",
     "test": "node scripts/test-provider.js",
-    "sandbox": "node scripts/nuvio-sandbox.js"
+    "sandbox": "node scripts/nuvio-sandbox.js",
+    "sync-catalogs": "node scripts/sync-catalogs.js"
   },
   "devDependencies": {
     "cheerio-without-node-native": "*",

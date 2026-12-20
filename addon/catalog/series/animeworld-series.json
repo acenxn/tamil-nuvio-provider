@@ -1,0 +1,570 @@
+{
+  "metas": [
+    {
+      "id": "tt37532893",
+      "type": "series",
+      "name": "BLACK TORCH",
+      "poster": "https://image.tmdb.org/t/p/w500/fkZ19fifxAOAxbE2ZJvXGVvDDGs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ceirDIa8QgeeiFKFnLcQpfAH5V7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Jiro Azuma is no average high schooler. A descendant of ninjas and trained in the ancient warrior art of the shinobi, Jiro is also able to talk with animals. After a mysterious encounter with an injured cat named Rago, Jiro discovers the feline is actually the legendary Black Star of Doom! Joined by the Bureau of Espionage, they fight off swarms of mononoke lying in wait to exploit Rago’s powers."
+    },
+    {
+      "id": "tt33334216",
+      "type": "series",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nEZcSckXC9zC8U3O0BkxksTOVPo.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class."
+    },
+    {
+      "id": "tt41276828",
+      "type": "series",
+      "name": "Hanaori-san Still Wants to Fight in the Next Life",
+      "poster": "https://image.tmdb.org/t/p/w500/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rGpovV6h1XSyksXyHRn0zzQNW8V.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Once the Demon King, now a shut-in NEET—Ryusei Narukami's second life is anything but peaceful! When Meteor Hanaori, the Hero who once defeated him, suddenly returns as a normal high school girl, his world is thrown into chaos. Determined to change, Ryusei reenters society as a teacher and ends up teaching at her school! Their explosive reunion reignites the past—and sparks an unexpected love!"
+    },
+    {
+      "id": "tt39443204",
+      "type": "series",
+      "name": "I Became a Legend After My 10 Year-Long Last Stand",
+      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Luck, an S-rank mage in the hero's party, makes a last stand against the Demon King to save his companions. When he finally returns victorious, ten years have passed, and the world praises him as a legendary hero who died in battle. Unable to reclaim his former life, Luck conceals his identity and begins again as \"Lock,\" an F-rank adventurer forging a future in a world that moved on without him."
+    },
+    {
+      "id": "tt32869308",
+      "type": "series",
+      "name": "Tomb Raider King",
+      "poster": "https://image.tmdb.org/t/p/w500/xDW6cor12UD0b2IqboQWnrIn0UO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/irM3WhxOorkklhx5To9cfG2ktM6.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics granting overwhelming power, triggering a global power struggle to claim them for dominion. Among the havoc, a raider, Jooheon Suh, is betrayed and left for dead until a second chance brings him back years before the relics. Fueled by fury and future knowledge, he sets out to raid each tomb before they arise."
+    },
+    {
+      "id": "tt39551330",
+      "type": "series",
+      "name": "Chainsmoker Cat",
+      "poster": "https://image.tmdb.org/t/p/w500/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future."
+    },
+    {
+      "id": "tt13375866",
+      "type": "series",
+      "name": "Heaven Official's Blessing",
+      "poster": "https://image.tmdb.org/t/p/w500/4psWk1qJZKXlH78DjZUnvXCwSAM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xPzeiPXPpdUJNHAnCZMeFmbxDPc.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Banished to the mortal realm to exorcise ghosts, an eight-century-old deity reckons with a demon and slowly uncovers dark secrets behind the many heavenly gods."
+    },
+    {
+      "id": "tt2348803",
+      "type": "series",
+      "name": "Kuroko's Basketball",
+      "poster": "https://image.tmdb.org/t/p/w500/qi8dlAgQEeahpEn1AOb5BJEOcVB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "In the story, Kagami Taiga has just enrolled into Seirin High School when he meets Kuroko Tetsuya of the school's basketball team. Kuroko happens to be the shadowy sixth member of the legendary Generation of Miracles basketball team. Together, Kagami and Kuroko aim to take their team to the inter-high school championship - against Kuroko's former teammates."
+    },
+    {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://image.tmdb.org/t/p/w500/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkmE41A5ev5M299hLgX3JrWAM16.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
+    },
+    {
+      "id": "tt43589481",
+      "type": "series",
+      "name": "Thunder 3",
+      "poster": "https://image.tmdb.org/t/p/w500/sAWjEgblLSXWHMKJCKC0UYjK5AN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing."
+    },
+    {
+      "id": "tt38939446",
+      "type": "series",
+      "name": "Sparks of Tomorrow",
+      "poster": "https://image.tmdb.org/t/p/w500/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In an alternate past, an unlikely duo team up to look for a missing catalog that could bring electricity to the smoke-filled streets of Kyoto."
+    },
+    {
+      "id": "tt0434685",
+      "type": "series",
+      "name": "GANTZ",
+      "poster": "https://image.tmdb.org/t/p/w500/spyDQ1Cv8m4L8EaXS6iXSpbLWA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wlaBpzJPkBe5vKxyb51IlESAcKP.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "If you are chosen by the bizarre black sphere known as the Gantz, you are already dead—yet you might be able to reclaim your mortality. First, the Gantz demands that you undertake brutal missions of madness, killing aliens hidden among the population. It is your only chance and you have no choice. You must play this disturbing game. And if you die again—and you likely will—it’s permanent."
+    },
+    {
+      "id": "tt37532722",
+      "type": "series",
+      "name": "Tamon's B-Side",
+      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway."
+    },
+    {
+      "id": "tt38895862",
+      "type": "series",
+      "name": "Yowayowa Sensei",
+      "poster": "https://image.tmdb.org/t/p/w500/1WDp9RjN7odYw490WLNw79iceLa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dKA8y1HxEq09M11p896hBkZsku1.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Hiyori Hiwamura is known as the \"Scary Teacher,\" and if you offend her, she'll put a curse on you! Or at least that's what everyone believes. She's secretly a total softy who's deeply misunderstood, and once you see her sweet side, she'll put a different kind of spell on you."
+    },
+    {
+      "id": "tt32535912",
+      "type": "series",
+      "name": "Watari-kun's ****** Is About to Collapse",
+      "poster": "https://image.tmdb.org/t/p/w500/lbg43t7mslXskfuWpLeMz1NEQGR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wlDhjgzU1NnlZT3jd40OgnC2wL9.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Naoto Watari lives solely for his little sister, Suzushiro, until his chaotic childhood friend, Satsuki, storms back into his life. Without uttering a single word, her very presence ignites buried memories and unravels his rigid routine. As tensions rise and secrets surface, Naoto’s devotion to Suzushiro clashes with unresolved pain, threatening to collapse his fragile world."
+    },
+    {
+      "id": "tt10431290",
+      "type": "series",
+      "name": "Arifureta: From Commonplace to World's Strongest",
+      "poster": "https://image.tmdb.org/t/p/w500/kB9tdE00Z5zWIJQux1jiYvRyPIC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fWzHIkoTCnt4oBwHK1g5ljekit0.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Hajime Nagumo and his high school class are suddenly summoned to a fantastical land as heroes. But while most of his classmates have powerful stats and abilities, Hajime does not. Underappreciated and unprepared, he tumbles into the depths of a monster-infested dungeon where voracity and sacrifice are his only options. To thrive in this savage world, he’ll have no choice but to welcome the abyss."
+    },
+    {
+      "id": "tt19223420",
+      "type": "series",
+      "name": "Farming Life in Another World",
+      "poster": "https://image.tmdb.org/t/p/w500/n8rforZjHAB9uxqbwy7g6EdertA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After Hiraku dies of a serious illness, God brings him back to life, gives his health and youth back, and sends him to a fantasy world of his choice. In order to enjoy his second shot, God bestows upon him the almighty farming tool! Watch as Hiraku digs, chops, and ploughs in another world in this laidback farming fantasy!"
+    },
+    {
+      "id": "tt14476236",
+      "type": "series",
+      "name": "Skeleton Knight in Another World",
+      "poster": "https://image.tmdb.org/t/p/w500/qvL6teyHqTemldh30vioZc4Bzo9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AfJ0xWaW4ApJ0DOOnl9C3t3g41R.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "One day, a gamer played video games until he fell asleep...and when he woke up, he found himself in the game world—as a skeleton! Equipped with the powerful weapons and armor of his avatar but stuck with its frightening skeletal appearance, Arc has to find a place for himself in this new, fantastical land. All his hopes for a quiet life are dashed when he crosses paths with a beautiful elven warrior, setting him on a journey full of conflict and adventure."
+    },
+    {
+      "id": "tt36290183",
+      "type": "series",
+      "name": "Scum of the Brave",
+      "poster": "https://image.tmdb.org/t/p/w500/kSJv65fW98dUqRD5f0ahLLYoZQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1hS9huDDGeirdy1Regli71wo9ot.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In the mid-21st century, Tokyo's mafia can turn into ether-enhanced Demon Lords, and Braves hunt them down. Yashiro, the Grim Reaper, reluctantly takes a new apprentice named Aki Jogamine, a high school girl training to become a Brave. He soon finds himself dragged into one troublesome case after another. The supernatural story of a scumbag master and his self-proclaimed apprentice begins!"
+    },
+    {
+      "id": "tt32550889",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "poster": "https://image.tmdb.org/t/p/w500/78m1Tv3suHmUryTI9VNPwKLKjHZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y3dVSmz75MI4yX7Fyib8GY8aswB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope."
+    },
+    {
+      "id": "tt8086718",
+      "type": "series",
+      "name": "Grand Blue Dreaming",
+      "poster": "https://image.tmdb.org/t/p/w500/ii1yrluzWisy1rygSKz8lJkAkil.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gitV0eHjJfuC0aW61QodENeXsWf.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "A college student joins the local diving club after meeting some rowdy upperclassmen. New adventures in booze and the ocean await."
+    },
+    {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell."
+    },
+    {
+      "id": "tt7784442",
+      "type": "series",
+      "name": "Captain Tsubasa",
+      "poster": "https://image.tmdb.org/t/p/w500/zHgc9nTXiP77qoy14BO7WUFTwkp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dSvRkislUYBu8jWpqRpUsfNFNcr.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The passionate story of an elementary school student whose thoughts and dreams revolve almost entirely around the love of soccer. 11-year-old Tsubasa Oozora started playing football at a very young age, and while it was mostly just a recreational sport for his friends, for him, it developed into something of an obsession.  In order to pursue his dream to the best of his elementary school abilities, Tsubasa moves with his mother to Nankatsu city, which is well-known for its excellent elementary school soccer teams. But although he was easily the best in his old town, Nankatsu has a lot more competition, and he will need all of his skill and talent in order to stand out from this new crowd."
+    },
+    {
+      "id": "tt40546935",
+      "type": "series",
+      "name": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+      "poster": "https://image.tmdb.org/t/p/w500/xlpYhXiyX52t6Dtg1fFN0CqLbK4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/esmoeVNjHb4SAXRQJpkSoPX4nFB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Bertia is reincarnated into her favorite otome game—not as the heroine, but as the villainess engaged to the perfect Crown Prince Cecil! Fully aware that her role is to sabotage his future romance, she’s determined to bloom as a wicked flower and wither away according to the story. But no matter how hard she tries to scheme, her “evil” plans only make her more endearing!"
+    },
+    {
+      "id": "tt39229727",
+      "type": "series",
+      "name": "SNOWBALL EARTH",
+      "poster": "https://image.tmdb.org/t/p/w500/cF09k4csKKjzr9C1Qw1S2WlK8YJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5Jhaxj3sBDGB5oLj9snBz2bdqBG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ten years after saving Earth with his robot friend Yukio, Tetsuo returns to a planet of endless ice and snow."
+    },
+    {
+      "id": "tmdb:288659",
+      "type": "series",
+      "name": "Agents of the Four Seasons Dance of Spring",
+      "poster": "https://image.tmdb.org/t/p/w500/dlWRXxIuTLC5zd44itmWuXQp89v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lQcUbt8Rs0TcmIhsVGpoEeqWHwE.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again."
+    },
+    {
+      "id": "tt39122591",
+      "type": "series",
+      "name": "Eren the Southpaw",
+      "poster": "https://image.tmdb.org/t/p/w500/AkhxnKGDcNKikr1xDP4mi1wpfEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lfbfiNYyiM27U6BwT94taynXXH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths."
+    },
+    {
+      "id": "tt39229633",
+      "type": "series",
+      "name": "LIAR GAME",
+      "poster": "https://image.tmdb.org/t/p/w500/w8yyntTxZlDlZ2TR8kb4C92pmcO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Ag6VnSAb1g02YWHYxYFKRUiBtnc.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "When Nao Kanzaki receives a strange letter and a suitcase containing 100 million yen, she learns that she has been selected to participate in the LIAR GAME. In this high-stakes psychological battle, lies, deception, and betrayal reign supreme. Naïve and honest, Nao turns to Shinichi Akiyama, a brilliant former con artist, to survive the twisted game. In a game built on lies, can honesty prevail?"
+    },
+    {
+      "id": "tt36593277",
+      "type": "series",
+      "name": "The Warrior Princess and the Barbaric King",
+      "poster": "https://image.tmdb.org/t/p/w500/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xVRpdsYlQR6hsapwFbwxVnFXDBH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "Serafina, the West’s fiercest knight, expected torture when captured by barbarians. Instead, she got a marriage proposal! Marrying her sworn enemy is a hard no! But after seeing her wedding captor’s culture and very pretty face, she may be tempted to swap her sword for a wedding veil. Get ready for the ultimate enemies-to-maybe-lovers arc."
+    },
+    {
+      "id": "tt37532356",
+      "type": "series",
+      "name": "Daemons of the Shadow Realm",
+      "poster": "https://image.tmdb.org/t/p/w500/vIE1llfr1lcmzlsV4xn8vhgtlQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qc30hdrxHQgN5wiopU4bkRZow5L.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Yuru, a young hunter, lives in a small village deep in the mountains, hunting wild game and leading a humble life with Asa, his younger twin sister. Their peaceful lives are torn apart when a dragon’s roar echoes across the sky. What secrets lurk within their village? What fate awaits them?"
+    },
+    {
+      "id": "tt40370555",
+      "type": "series",
+      "name": "Release that Witch",
+      "poster": "https://image.tmdb.org/t/p/w500/ygXvdkB7Ue9ELUUlQe7wFh5fdJa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t1lGQIFl5lAwxJ6yWtuONYJcWFL.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Roland, a modern man reborn as a prince in the dangerous Border Town, rescues the witches Anna and Nana Pine from the Church. Harnessing their extraordinary powers, he fuses magic and technology to craft weapons, armies, and steam engines to defend his people. As the Demon Moon rises and conspiracies close in on his family, Roland must lead a revolution to protect his allies and reshape the world."
+    },
+    {
+      "id": "tt23139038",
+      "type": "series",
+      "name": "TO BE HERO X",
+      "poster": "https://image.tmdb.org/t/p/w500/7ynNG9lYS9HIR8cYMgawO19VPkg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xBqKMyb3VjJSjOAw7RunDVwYA3Q.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a world full of brilliant heroes, it’s the trust of fans that turns heroes into superheroes. If a hero loses the people’s trust, they lose their special abilities. Trust value is collected, quantified, and used to determine a hero’s ranking, displayed on their wrist. Every two years, the top heroes go to a tournament to fight, determine new trust values, and earn their rankings."
+    },
+    {
+      "id": "tt38977386",
+      "type": "series",
+      "name": "Easygoing Territory Defense by the Optimistic Lord",
+      "poster": "https://image.tmdb.org/t/p/w500/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Reborn as a marquis’ fourth son, Van was once hailed as a genius prodigy until he’s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his “useless” power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!"
+    },
+    {
+      "id": "tt11428630",
+      "type": "series",
+      "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "poster": "https://image.tmdb.org/t/p/w500/fdcMiknnRcmVgWb9wGS9TxE06cG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nNwFLAtKjfs27C1TZgojNES5ZZb.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Kaede Honjou is invited by her friend Risa Shiramine to play a virtual reality MMO game with her. While Kaede doesn't dislike games, what she really, truly dislikes is being in pain. She creates a character named Maple, and decides to put all her points in VIT to minimize pain. As a result, she moves slowly, can't use magic, and even a rabbit can get the best of her. But as it turns out, she acquires a skill known as \"Absolute Defense\" as a result of her pumping points into VIT, as well as a \"Counter Skill\" that works against special moves. Now, with her ability to nullify all damage, she goes on adventures."
+    },
+    {
+      "id": "tmdb:68129",
+      "type": "series",
+      "name": "Yuri!!! on Ice",
+      "poster": "https://image.tmdb.org/t/p/w500/oxenakJNCj06JrWHENjvwaWGcSz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mWwWhDiQWONiSS4Go12TTjNw0E5.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "While on the verge of retirement, skater Yuri Katsuki meets Yuri Plisetsky and Victor Nikiforov, two skaters who rekindle his competitive fire."
+    },
+    {
+      "id": "tt21216104",
+      "type": "series",
+      "name": "TRIGUN STAMPEDE",
+      "poster": "https://image.tmdb.org/t/p/w500/4rMkVmkk6AzrcbBX9JSwqyG7pbK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6dErjmx17e8kZn5zHAqLrbcTesV.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Vash the Stampede's a joyful gunslinging pacifist, so why does he have a $$6 million bounty on his head?\n\nThat's what's puzzling rookie reporter Meryl Stryfe and her jaded veteran partner when looking into the vigilante only to find someone who hates blood."
+    },
+    {
+      "id": "tt38646016",
+      "type": "series",
+      "name": "A Misanthrope Teaches a Class for Demi-Humans",
+      "poster": "https://image.tmdb.org/t/p/w500/yOM6DxJblSheZwOeGwAzfIHxnCc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yrDQ24QE2qW2eNB2TGNafYT1Wnh.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "After a traumatic incident ends his teaching career, Rei Hitoma is certain he hates humans. Yet when he sees a job for \"a teacher who truly cares for their students,\" he's compelled to apply. Before he knows it, he's hired—only to find out his students are demi-humans. What begins as a job becomes a journey for healing for both a teacher who's lost faith in humanity and students who dream of it."
+    },
+    {
+      "id": "tt37901124",
+      "type": "series",
+      "name": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
+      "poster": "https://image.tmdb.org/t/p/w500/uzRpWknriZnd8fxkse5sfVaQwJn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uLC9tdRSPcKsgvRLth38WEbm8pa.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Flum wasn't chosen for her strength—she has none. No magic, no skill, only an ability called “Reversal” that even she doesn't understand. So why did God place her in the hero's party? After being betrayed and sold into slavery, Flum is abused and eventually thrown to monsters for entertainment. Now faced with death, Flum must choose: be devoured or take up a cursed sword said to kill its wielder."
+    }
+  ]
+}

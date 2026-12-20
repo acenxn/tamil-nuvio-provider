@@ -1,0 +1,133 @@
+{
+  "metas": [
+    {
+      "id": "tt0168366",
+      "type": "series",
+      "name": "Pokémon",
+      "poster": "https://image.tmdb.org/t/p/w500/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
+    },
+    {
+      "id": "tt0760437",
+      "type": "series",
+      "name": "Ben 10",
+      "poster": "https://image.tmdb.org/t/p/w500/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eIRe2cNOhvwPPtGDjFVEXGaMkVg.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "When 10-year-old Ben Tennyson discovers a mysterious device, he gains the power to change into ten different alien heroes, each with uniquely awesome powers. With such abilities at his disposal, Ben realizes a greater responsibility to help others and stop evildoers, but that doesn't mean he's above a little superpowered mischief now and then."
+    },
+    {
+      "id": "tt0103530",
+      "type": "series",
+      "name": "Roundhouse",
+      "poster": "https://image.tmdb.org/t/p/w500/ump8G8r65DgY4ErnucAqrMjunEN.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
+      "genres": [
+        "Kids",
+        "Comedy",
+        "Family"
+      ],
+      "description": "Roundhouse is an American sketch comedy television series that aired on Nickelodeon from 1992 through 1996."
+    },
+    {
+      "id": "tt1925095",
+      "type": "series",
+      "name": "My Generation",
+      "releaseInfo": "2010",
+      "description": "My Generation, hosted by Leeza Gibbons, is a lively lifestyle show covering issues from health and money to relationships and enjoying life. It also profiles inspiring individuals who make a difference by giving back. One full episode called, “Quiet Heroes”, nominated for an Emmy Award, includes stories about a running club started to help homeless men get back on their feet and African American Giving Circles."
+    },
+    {
+      "id": "tmdb:44374",
+      "type": "series",
+      "name": "Ben 10: Omniverse",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt0259141",
+      "type": "series",
+      "name": "Jackie Chan Adventures",
+      "poster": "https://image.tmdb.org/t/p/w500/by2GTFpd2BQ5uJxWPlfcmfrNrfB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cjvyqIvCKQtUzd3J5TbVnCFbSNZ.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Archaeologist Jackie Chan joins forces with his adventurous 11-year-old niece, Jade, to race around the world in search of twelve powerful magical talismans before they fall into the hands of the sinister Dark Hand crime syndicate. Along the way, they're aided by Uncle, Jackie's eccentric yet brilliant uncle, whose ancient knowledge and mystical expertise often prove to be the key to defeating dark forces."
+    },
+    {
+      "id": "tt0417299",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
+    },
+    {
+      "id": "tt0213341",
+      "type": "series",
+      "name": "Dinosaucers",
+      "poster": "https://image.tmdb.org/t/p/w500/3x79WIHve9Az6N61jQItrfuqW3C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9OV2wlBJkKvNDFReDQlQ7FIMK8.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure",
+        "Family"
+      ],
+      "description": "Dinosaucers is an animated television series co-produced in the United States and Canada. It was created by DIC Entertainment which has done the overseas animation and in association with Ellipse Programmé and Nelvana. This animated program originally aired in syndication in the USA in 1987 by Coca-Cola Telecommunications. 65 total episodes were made throughout the show's broadcasting, but it only lasted one season during the 1987-1988 television season.\n\nThe show's first 21 episodes can be purchased individually by episode or as a set from online retailer Amazon.com.\n\nThere were originally plans by Galoob to release a Dinosaucers toyline, and prototype figures were produced; however, the line was scrapped after the show was canceled. The toys included Stego, Bronto-Thunder, Allo, Bonehead, Plesio, Quackpot, Ankylo, and Genghis Rex."
+    },
+    {
+      "id": "tt0287212",
+      "type": "series",
+      "name": "Drudge",
+      "releaseInfo": "1995",
+      "imdbRating": "7.0",
+      "description": "Drudge is a television series on Fox News Channel hosted by Matt Drudge. Drudge left the show in 1999 after network executives refused to let him show a picture of 21-week old fetus."
+    },
+    {
+      "id": "tt0106064",
+      "type": "series",
+      "name": "Power Rangers",
+      "poster": "https://image.tmdb.org/t/p/w500/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i01wnWz0Z3rMATqbkAVLHEaGbNP.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters."
+    }
+  ]
+}

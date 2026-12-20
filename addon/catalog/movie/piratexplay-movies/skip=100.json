@@ -1,0 +1,287 @@
+{
+  "metas": [
+    {
+      "id": "tt0208453",
+      "type": "movie",
+      "name": "The Snowy Day",
+      "poster": "https://image.tmdb.org/t/p/w500/7UXMN24AAmCnifqcdxKKH49jaew.jpg",
+      "releaseInfo": "1965",
+      "imdbRating": "10.0",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "description": "A small boy's enchantment with a city's snowfall has him making snow angels and snowballs, sliding down snow mountains - and looking forward to going outside again."
+    },
+    {
+      "id": "tt1282228",
+      "type": "movie",
+      "name": "Strawberry Shortcake: Rockaberry Roll",
+      "poster": "https://image.tmdb.org/t/p/w500/nxf5jblrefnYOi5VuahjkVb8wxI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fVotgQIuasaTiFF6OL1gtesL5Cn.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "description": "There's music in the air - and lots of fun, too - for Strawberry Shortcake and all her friends! Strawberry and her pals form their own band, Strawberry Jam, and enter the Strawberryland Talent Show. But when they start playing, no one listens to each other, and they don't make the cut. When the band gets a second chance to audition, the girls discover that with a little teamwork, they can make beautiful music together. And when Peppermint Fizz wants to join the group, her trumpet only hits sour notes. But Strawberry shows Peppermint that if you keep on practicing, those sour notes can turn berry sweet!"
+    },
+    {
+      "id": "tt0439567",
+      "type": "movie",
+      "name": "Felix the Cat Saves Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/lnN1xVW2ia0KVKN3IWTgFEnxdOo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6FZGyR9eb9AlZ9DE0E4dQLoiXfU.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "5.8",
+      "genres": [
+        "Family",
+        "Drama",
+        "Music",
+        "Animation"
+      ],
+      "description": "When the Professor and Rock Bottom plot to create the world's biggest blizzard in order to ruin Christmas, Felix the Cat and Poindexter must travel to the North Pole to help Santa Claus and save Christmas."
+    },
+    {
+      "id": "tt14230226",
+      "type": "movie",
+      "name": "Pets 3",
+      "poster": "https://image.tmdb.org/t/p/w500/oesQnZf83r2Zwj6hzir5t27C29M.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "4.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "description": "Cute, furry, funny, these pets have it all. Join Bella the cat, Bagel the dog, and Alvin the loud-mouthed parrot and get ready for a pet-astic extravaganza. It's time for Pets 3"
+    },
+    {
+      "id": "tt5834410",
+      "type": "movie",
+      "name": "The Tiger's Apprentice",
+      "poster": "https://image.tmdb.org/t/p/w500/64ZktFMmTzsm47wdsaMOID0DzcY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jXDIBCyGPEqdxGi5M6eC0fL3xf4.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "After the death of his grandmother, Tom Lee discovers he is part of a long lineage of magical protectors known as the Guardians. With guidance from a mythical tiger named Hu and the other Zodiac animal warriors, Tom trains to take on an evil force that threatens humanity."
+    },
+    {
+      "id": "tt5371572",
+      "type": "movie",
+      "name": "LEGO Marvel Super Heroes: Avengers Reassembled!",
+      "poster": "https://image.tmdb.org/t/p/w500/2PMcA3X5rhBuQbiavLQLDqkXYfi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4vWtpIyqdakMEwqEpNhjW2TLjJR.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.6",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Action"
+      ],
+      "description": "The Avengers are forced to “party” with Ultron when he seeks to disassemble the team by taking control of Iron Man’s armor and enact a nefarious scheme to take over the world."
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Horror"
+      ],
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
+      "id": "tt23572848",
+      "type": "movie",
+      "name": "The SpongeBob Movie: Search for SquarePants",
+      "poster": "https://image.tmdb.org/t/p/w500/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pMxO1beNNFYMDM7RcDyKW5Wheuz.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Animation",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman—a mysterious swashbuckling ghost pirate—on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before."
+    },
+    {
+      "id": "tt3322904",
+      "type": "movie",
+      "name": "LEGO Marvel Super Heroes: Maximum Overload",
+      "poster": "https://image.tmdb.org/t/p/w500/ry0N6rxZCuhCPUJRSzF8l3gcwqY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g6517HyIuqqB8go3A3DzktjVyLF.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
+    },
+    {
+      "id": "tt0837113",
+      "type": "movie",
+      "name": "Codename: Kids Next Door: Operation Z.E.R.O.",
+      "poster": "https://image.tmdb.org/t/p/w500/fwgLVVHcDT2XtR3I9ozHN2CwC0v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5VZ3GramsLcNS8RjypzmLU4h5hH.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "TV Movie",
+        "Adventure",
+        "Family",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Action"
+      ],
+      "description": "The villains of the Kids Next Door, lead by Father, join forces to resurrect the Ultimate Evil, Grandfather, a tyrant who once ruled the world many years ago when most of the villains were themselves kids. However, Father disgraced him that he can't even try to destroy the KND and the Villains were quickly betrayed when they are turned into Senior Citizombies, creatures that are immortal and can transform any living creature into one of them and slaves who are forced to make Tapioca to refuel Grandfather so he can find and destroy the Book of K.N.D."
+    },
+    {
+      "id": "tt0041380",
+      "type": "movie",
+      "name": "For Scent-imental Reasons",
+      "poster": "https://image.tmdb.org/t/p/w500/1nW8WIg7vjSk90GzFkKim2qHqH3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ta1qIxgBLXSJU5Gon3iKiqNqffg.jpg",
+      "releaseInfo": "1949",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Pepé Le Pew invades a Parisian perfumery, where he sniffs the various scents. The shopkeeper runs in horror and recruits a female cat to run the skunk out of the shop. She tosses the cat inside, and a bottle of dye falls over, accidentally painting a white stripe down the cat's back. Pepé gives chase..."
+    },
+    {
+      "id": "tt0043564",
+      "type": "movie",
+      "name": "French Rarebit",
+      "poster": "https://image.tmdb.org/t/p/w500/aSeVLNNop7XoE73pngxklbPAMEy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wHbNS7bpmoY0fOwYnLVUY0wIue1.jpg",
+      "releaseInfo": "1951",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "While visiting Paris, Bugs Bunny wanders past the restaurants of Louie and Francois, rival chefs who fight to cook him until he promises to teach them the recipe for 'Louisiana Back-bay Bayou Bunny Bordelaise à la Antoine'."
+    },
+    {
+      "id": "tt25041020",
+      "type": "movie",
+      "name": "Violet Evergarden: Recollections",
+      "poster": "https://image.tmdb.org/t/p/w500/yNrfz5Mc7IFszxAbivV1Kq0gZrW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cU6bUvTPChu5zI1xSII8eo4tnFE.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Fantasy",
+        "Animation",
+        "Romance"
+      ],
+      "description": "An emotionally scarred former child soldier becomes a letter writer in this condensed recap of the moving, gorgeously animated award-winning series."
+    },
+    {
+      "id": "tt3896100",
+      "type": "movie",
+      "name": "Capture the Flag",
+      "poster": "https://image.tmdb.org/t/p/w500/vHzwrSVDnu6Uza6GL0WYzkeXHS1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2dPQkvanMbrO1yNDYoQjZhPkCNe.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.1",
+      "genres": [
+        "Comedy",
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "description": "When the brave and determined 12-year-old Mike Goldwing discovers that an eccentric billionaire plans to fly to the moon, steal its vast, valuable natural resources, and destroy the American flag planted by the Apollo XI astronauts during man's historic moon landing, the countdown to a spectacular adventure begins! Mike, teamed with his grandfather, best friends Amy and Marty, and a clever chameleon, blasts off on an incredible moon-bound mission, determined to thwart the billionaire's evil plan, capture the flag, and reunite his family."
+    },
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family."
+    },
+    {
+      "id": "tt22667880",
+      "type": "movie",
+      "name": "The Boy, the Mole, the Fox and the Horse",
+      "poster": "https://image.tmdb.org/t/p/w500/wAKBWRhMmBtrCCuqmFwPm2RGTph.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wO0MIGcA7w7tBI9Ey80Q4Z7qnPm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Family",
+        "Drama",
+        "Adventure"
+      ],
+      "description": "The unlikely friendship of a boy, a mole, a fox and a horse traveling together in the boy's search for home."
+    },
+    {
+      "id": "tt38177224",
+      "type": "movie",
+      "name": "Yellow Cat with Blue Eyes",
+      "poster": "https://image.tmdb.org/t/p/w500/bsjJ3Sq0jOYXx6TJPl0XuCtvdxX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x1AnU3QnoB1ACFeEsv87yNQ83fE.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Adventure"
+      ],
+      "description": "A gray world filled with black animals, gray everyday life, and damp weather, where suddenly a yellow cat with blue eyes climbs out of its shabby cathouse."
+    },
+    {
+      "id": "tt8115900",
+      "type": "movie",
+      "name": "The Bad Guys",
+      "poster": "https://image.tmdb.org/t/p/w500/7qop80YfuO0BwJa1uXk1DXUUEwv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a8w3luV9uCjveB8v7grHfvXVOFJ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Crime",
+        "Family"
+      ],
+      "description": "When the Bad Guys, a crew of criminal animals, are finally caught after years of heists and being the world’s most-wanted villains, Mr. Wolf brokers a deal to save them all from prison."
+    }
+  ]
+}

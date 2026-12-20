@@ -13,6 +13,19 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 
 3. Enable the scrapers you want.
 
+### Catalogs (Home / Discover Rows)
+
+Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalogues are published as a static Stremio-protocol addon under `addon/` (auto-refreshed every 6 hours via GitHub Actions):
+
+1. Open **Nuvio** → **Settings → Addons → Add Addon**.
+2. Paste the catalog manifest URL:
+
+   ```
+   https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
+   ```
+
+3. Adds combined **Latest Movies** & **Latest Series** rows plus dedicated per-provider rows for all 9 providers (`AnimeSalt`, `AnimeWorld`, `PirateXPlay`, `Ls2allAnimes`, `ThengaMoodi`, `TamilGun`, `TamilYogi`, `TamilCrow`, `Einthusan`).
+
 ## Providers
 
 | Provider | Source | Types | Format | Languages |
@@ -89,6 +102,7 @@ Providers may use `cheerio-without-node-native` and `crypto-js`, which Nuvio sup
 ```powershell
 npm install
 npm run build                                   # src/providers -> providers (what Nuvio loads)
+npm run sync-catalogs                           # refresh addon/ catalogs for all 9 providers
 npm run validate
 npm run sandbox -- piratexplay 31910 tv 1 1     # run a provider the way Nuvio does (QuickJS rules, 60 s limit)
 ```

@@ -1,0 +1,91 @@
+{
+  "updatedAt": "2026-12-20T15:34:42.700Z",
+  "providers": {
+    "einthusan": {
+      "name": "Einthusan",
+      "reachable": true,
+      "counts": {
+        "movie": 195
+      },
+      "lastSuccess": "2026-12-20T15:33:18.574Z",
+      "error": null
+    },
+    "thengamoodi": {
+      "name": "ThengaMoodi",
+      "reachable": true,
+      "counts": {
+        "series": 10
+      },
+      "lastSuccess": "2026-12-20T15:33:19.758Z",
+      "error": null
+    },
+    "tamilcrow": {
+      "name": "TamilCrow",
+      "reachable": false,
+      "counts": {
+        "movie": 0
+      },
+      "lastSuccess": null,
+      "error": "fetch failed"
+    },
+    "animesalt": {
+      "name": "AnimeSalt",
+      "reachable": true,
+      "counts": {
+        "movie": 40,
+        "series": 46
+      },
+      "lastSuccess": "2026-12-20T15:33:34.746Z",
+      "error": null
+    },
+    "animeworld": {
+      "name": "AnimeWorld",
+      "reachable": true,
+      "counts": {
+        "movie": 37,
+        "series": 38
+      },
+      "lastSuccess": "2026-12-20T15:33:34.824Z",
+      "error": null
+    },
+    "ls2allanimes": {
+      "name": "Ls2allAnimes",
+      "reachable": true,
+      "counts": {
+        "movie": 100,
+        "series": 100
+      },
+      "lastSuccess": "2026-12-20T15:33:36.627Z",
+      "error": null
+    },
+    "piratexplay": {
+      "name": "PirateXPlay",
+      "reachable": true,
+      "counts": {
+        "movie": 118,
+        "series": 59
+      },
+      "lastSuccess": "2026-12-20T15:33:38.025Z",
+      "error": null
+    },
+    "tamilyogi": {
+      "name": "TamilYogi",
+      "reachable": true,
+      "counts": {
+        "movie": 55,
+        "series": 1
+      },
+      "lastSuccess": "2026-12-20T15:34:50.546Z",
+      "error": null
+    },
+    "tamilgun": {
+      "name": "TamilGun",
+      "reachable": true,
+      "counts": {
+        "movie": 64
+      },
+      "lastSuccess": "2026-12-20T15:34:42.517Z",
+      "error": null
+    }
+  }
+}
