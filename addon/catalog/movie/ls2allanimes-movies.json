@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
@@ -1225,12 +1225,13 @@
       "description": "With the help of an ancient Kryptonian power, Lex Luthor unites the world’s Super-Villains to capture all of Earth's Super Heroes, until…only the DC Super Hero Girls are left to stop the Legion of Doom. Our heroes must cross dimensions to rescue their fellow Super Heroes from the Phantom Zone, but a fortuitous wrong turn leads them to Titans Tower – where they find much-needed allies in the Teen Titans!"
     },
     {
-      "id": "tmdb:1011985",
+      "id": "tt21692408",
       "type": "movie",
       "name": "Kung Fu Panda 4",
       "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
       "releaseInfo": "2024",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
         "Comedy",
@@ -1241,12 +1242,13 @@
       "description": "Po is gearing up to become the spiritual leader of his Valley of Peace, but also needs someone to take his place as Dragon Warrior. As such, he will train a new kung fu practitioner for the spot and will encounter a villain called the Chameleon who conjures villains from the past."
     },
     {
-      "id": "tmdb:140300",
+      "id": "tt2267968",
       "type": "movie",
       "name": "Kung Fu Panda 3",
       "poster": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s3FiHTdpQVpqIqdBxLLiy40wGut.jpg",
       "releaseInfo": "2016",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
         "Action",
@@ -1345,12 +1347,13 @@
       "description": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt."
     },
     {
-      "id": "tmdb:829402",
+      "id": "tt9471678",
       "type": "movie",
       "name": "Ultraman: Rising",
       "poster": "https://image.tmdb.org/t/p/w500/j886YEkIUsiImY53px5VHKD4lRa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wdUnHg8bOmTkHzkvxSY9sCeqJ6q.jpg",
       "releaseInfo": "2024",
+      "imdbRating": "8.0",
       "genres": [
         "Animation",
         "Science Fiction",
@@ -1507,12 +1510,13 @@
       "description": "It has been thirteen years since the Androids began their killing rampage and Son Gohan is the only person fighting back. He takes Bulma's son Trunks as a student and even gives his own life to save Trunks's. Now Trunks must figure out a way to change this apocalyptic future"
     },
     {
-      "id": "tmdb:9016",
+      "id": "tt0133240",
       "type": "movie",
       "name": "Treasure Planet",
       "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
       "releaseInfo": "2002",
+      "imdbRating": "7.6",
       "genres": [
         "Science Fiction",
         "Adventure",

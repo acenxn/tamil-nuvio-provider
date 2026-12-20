@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto Shippūden",
+      "poster": "https://image.tmdb.org/t/p/w500/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z0YhJvomqedHF85bplUJEotkN5l.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work. It will not be easy though as he has amassed a few more dangerous enemies, in the likes of the shinobi organization; Akatsuki."
+    },
+    {
       "id": "tt43691418",
       "type": "series",
       "name": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
@@ -28,21 +43,6 @@
         "Drama"
       ],
       "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!"
-    },
-    {
-      "id": "tt0988824",
-      "type": "series",
-      "name": "Naruto Shippūden",
-      "poster": "https://image.tmdb.org/t/p/w500/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z0YhJvomqedHF85bplUJEotkN5l.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work. It will not be easy though as he has amassed a few more dangerous enemies, in the likes of the shinobi organization; Akatsuki."
     },
     {
       "id": "tt33258199",
@@ -122,7 +122,7 @@
       "id": "tt39395275",
       "type": "series",
       "name": "Dragon Ball Super: Beerus",
-      "poster": "https://image.tmdb.org/t/p/w500/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3brrJ6mSESdGh1uo2YON9tDVXXB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
       "releaseInfo": "2026",
       "imdbRating": "9.6",
@@ -1059,12 +1059,16 @@
       "description": "A young lawyer, brilliant with case details, struggles to find her place within the legal fraternity. Her two opponents: her celebrated father and her stammer."
     },
     {
-      "id": "tmdb:332943",
+      "id": "tt44841089",
       "type": "series",
       "name": "Part-Timers",
       "poster": "https://image.tmdb.org/t/p/w500/7JAvG06DB9UMw6TXDUwuLomTgDu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/soTC8X3htUjNxU5SjEd7IQ0NVRA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/soTC8X3htUjNxU5SjEd7IQ0NVRA.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "genres": [
+        "Drama"
+      ],
       "description": "Two roommates, worlds apart, barely stay together. But these two women share one grand dream: a start-up."
     },
     {
@@ -1083,10 +1087,10 @@
       "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future."
     },
     {
-      "id": "tmdb:325690",
+      "id": "tt43596903",
       "type": "series",
       "name": "Kappi Squad",
-      "poster": "https://image.tmdb.org/t/p/w500/rMJvHecWS0ra4I4ZyEBczB2PU8x.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iqWtRYRTxEqfJOEd9kdwqNj8VXY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qNqkaHK4HYmWcJNdygrseBzxNBc.jpg",
       "releaseInfo": "2026",
       "genres": [
@@ -1096,12 +1100,13 @@
       "description": "Four emotionally unfinished young adults turn their insecurit ego and wounded pride into an unlikely café business. How will these four go for validation?"
     },
     {
-      "id": "tmdb:321214",
+      "id": "tt39216452",
       "type": "series",
       "name": "Batchmates",
       "poster": "https://image.tmdb.org/t/p/w500/o04GVavxTuTWCNrtbllGrQiRvbp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qyecRYsEVQ5Pq5Nt0AQ70wl8OOi.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "6.0",
       "genres": [
         "Drama"
       ],
@@ -1179,12 +1184,13 @@
       "description": "An ordinary office worker wins the lottery – the amount isn't enough for him to quit his job, but it's enough to give him a new outlook on life."
     },
     {
-      "id": "tmdb:63401",
+      "id": "tt4839610",
       "type": "series",
       "name": "We Bare Bears",
       "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
       "releaseInfo": "2015",
+      "imdbRating": "7.7",
       "genres": [
         "Animation",
         "Comedy",
@@ -1193,12 +1199,13 @@
       "description": "Three brother bears awkwardly attempt to find their place in civilized  society, whether they're looking for food, trying to make human friends,  or scheming to become famous on the internet. Grizzly, Panda and Ice  Bear stack atop one another when they leave their cave and explore the  hipster environs of the San Francisco Bay Area, and it's clear the  siblings have a lot to learn about a technologically driven world. By  their side on many adventures are best friend Chloe (the only human  character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka  Bigfoot."
     },
     {
-      "id": "tmdb:337806",
+      "id": "tt48242205",
       "type": "series",
       "name": "Least Eligible Bachelor",
       "poster": "https://image.tmdb.org/t/p/w500/92JTzrsDpqPlXCv6O1u3DIxDAso.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/y7jCp3fZuKEyw6F3I8tseyJyl2L.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "7.5",
       "genres": [
         "Comedy",
         "Drama"

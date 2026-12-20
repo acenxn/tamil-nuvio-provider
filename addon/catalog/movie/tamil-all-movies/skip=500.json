@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt33988385",
-      "type": "movie",
-      "name": "Karuppu",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33988385.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "By day, he fights with the law. By night, he is possessed by a god. [Karuppu] follows a brilliant lawyer turned divine avenger who takes a stand for the marginalized, proving that when human courts fail, the gods step in."
-    },
-    {
       "id": "tt26559813",
       "type": "movie",
       "name": "Momacu",

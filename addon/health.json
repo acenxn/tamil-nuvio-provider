@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:34:42.700Z",
+  "updatedAt": "2026-12-20T21:06:29.047Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-20T15:33:18.574Z",
+      "lastSuccess": "2026-12-20T21:06:30.138Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-20T15:33:19.758Z",
+      "lastSuccess": "2026-12-20T21:06:29.966Z",
       "error": null
     },
     "tamilcrow": {
@@ -30,23 +30,23 @@
     },
     "animesalt": {
       "name": "AnimeSalt",
-      "reachable": true,
+      "reachable": false,
       "counts": {
         "movie": 40,
         "series": 46
       },
       "lastSuccess": "2026-12-20T15:33:34.746Z",
-      "error": null
+      "error": "HTTP 403 for https://animesalt.cx/series/"
     },
     "animeworld": {
       "name": "AnimeWorld",
-      "reachable": true,
+      "reachable": false,
       "counts": {
         "movie": 37,
         "series": 38
       },
       "lastSuccess": "2026-12-20T15:33:34.824Z",
-      "error": null
+      "error": "HTTP 403 for https://watchanimeworld.one/series/"
     },
     "ls2allanimes": {
       "name": "Ls2allAnimes",
@@ -55,7 +55,7 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-20T15:33:36.627Z",
+      "lastSuccess": "2026-12-20T21:06:43.083Z",
       "error": null
     },
     "piratexplay": {
@@ -65,7 +65,7 @@
         "movie": 118,
         "series": 59
       },
-      "lastSuccess": "2026-12-20T15:33:38.025Z",
+      "lastSuccess": "2026-12-20T21:06:43.794Z",
       "error": null
     },
     "tamilyogi": {
@@ -75,7 +75,7 @@
         "movie": 55,
         "series": 1
       },
-      "lastSuccess": "2026-12-20T15:34:50.546Z",
+      "lastSuccess": "2026-12-20T21:06:44.293Z",
       "error": null
     },
     "tamilgun": {
@@ -84,7 +84,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-20T15:34:42.517Z",
+      "lastSuccess": "2026-12-20T21:06:44.837Z",
       "error": null
     }
   }

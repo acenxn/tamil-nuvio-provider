@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
@@ -385,97 +385,99 @@
       "description": "The Z Warriors discover an unopenable music box and are told to open it with the Dragon Balls. The contents turn out to be a warrior named Tapion who had sealed himself inside along with a monster called Hildegarn. Goku must now perfect a new technique to defeat the evil monster."
     },
     {
-      "id": "tt8015080",
+      "id": "tt0070608",
       "type": "movie",
-      "name": "Godzilla: City on the Edge of Battle",
-      "poster": "https://image.tmdb.org/t/p/w500/2ly3TlqtlKzuhCmMuvAlXZA46e9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yv7jikZJrSa6MbogIns6m1sYwUC.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5",
+      "name": "Robin Hood",
+      "poster": "https://image.tmdb.org/t/p/w500/x9AvkYek0bGdxQSZ8W3lAjGrREm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3WeFPoPVIGgMumjgLn0EPIfq53A.jpg",
+      "releaseInfo": "1973",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Science Fiction"
-      ],
-      "description": "Humanity's desperate battle to reclaim the Earth from Godzilla continues. The key to defeating the King of the Monsters may be Mechagodzilla, a robotic weapon thought to have been lost nearly 20,000 years ago."
-    },
-    {
-      "id": "tmdb:808264",
-      "type": "movie",
-      "name": "The Jungle Bunch: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/2o5ergZ22IM9lHmXHUMjZ1EmAsx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rZbSih1Md4Cvtt7M9t8epWV0iJZ.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "4.8",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "description": "At the South Pole, the walruses install a rule of terror for the penguins. Tommy and his sister travel to the Equator, where legend says a jungle 'penguin warrior' and his six companions live, who can come rescue them. Tiger-striped bird 'tiger' Maurice is flattered and accepts the task. After recruiting gorilla Miguel, warthog Fred, frogs Bob and Al plus tarsier Gilbert, they set out. On the way they meet and recruit bat Batricia. After a long journey, they arrive in Antarctica and take on the giant bullies."
-    },
-    {
-      "id": "tt0085542",
-      "type": "movie",
-      "name": "Fire and Ice",
-      "poster": "https://image.tmdb.org/t/p/w500/lmuw7qp5ldc0hOYx8HykhzAi8gH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4yFQG3MSIAriY02pMg0BpgZjUA5.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Science Fiction",
+        "Family",
         "Adventure"
       ],
-      "description": "The villainous Nekron and his mother, Queen Juliana, plot against the human race from their frigid fortress. Creating mass destruction with huge glaciers, mother and son incur the wrath of Larn, a warrior whose entire village was destroyed by ice. When Nekron's underlings kidnap the beautiful Princess Teegra, Larn sets out to rescue her, assisted by the fierce and enigmatic Darkwolf."
+      "description": "With King Richard off to the Crusades, Prince John and his slithering minion, Sir Hiss, set about taxing Nottingham's citizens with support from the corrupt sheriff - and staunch opposition by the wily Robin Hood and his band of merry men."
     },
     {
-      "id": "tt0472219",
+      "id": "tt0106364",
       "type": "movie",
-      "name": "The Batman vs. Dracula",
-      "poster": "https://image.tmdb.org/t/p/w500/8uKIqZBXfxhflenI2LkNZIHUp7I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/326o6Tw8QHP6TtIXqU56dDYgnzL.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.0",
+      "name": "Batman: Mask of the Phantasm",
+      "poster": "https://image.tmdb.org/t/p/w500/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea."
+    },
+    {
+      "id": "tt21197740",
+      "type": "movie",
+      "name": "Batman and Superman: Battle of the Super Sons",
+      "poster": "https://image.tmdb.org/t/p/w500/mvffaexT5kA3chOnGxwBSlRoshh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VSaa8ZCy43zm7aRzsyCnKOfarm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
       "genres": [
         "Animation",
         "Action",
-        "Fantasy",
-        "Mystery"
+        "Science Fiction"
       ],
-      "description": "Gotham City is terrorized not only by recent escapees Joker and Penguin, but by the original creature of the night, Dracula! Can Batman stop the ruthless vampire before he turns everyone in the city, including The Caped Crusader, Joker and Penguin, into his mindless minions?"
+      "description": "After discovering he has powers, 11-year-old Jonathan Kent and assassin-turned-Boy-Wonder Damian Wayne must join forces to rescue their fathers (Superman & Batman) and save the planet from the malevolent alien force known as Starro."
     },
     {
-      "id": "tt1206585",
+      "id": "tt15547806",
       "type": "movie",
-      "name": "Winx Club: The Secret of the Lost Kingdom",
-      "poster": "https://image.tmdb.org/t/p/w500/9T37TmZ7WV8qgJNoE1mTQchUXug.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pz5iPl72ORLQiS6Z5tBe8BGoC5d.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3",
+      "name": "Finnick",
+      "poster": "https://image.tmdb.org/t/p/w500/gmZGAbI42ecAoixyvZI0Se4Qiau.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cH5mdqHFVUuZ7Votxfkki4pd4HT.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
       "genres": [
-        "Fantasy",
+        "Comedy",
+        "Adventure",
         "Animation",
+        "Fantasy",
         "Family"
       ],
-      "description": "Sixteen years ago the most powerful warrior wizards of the Magic Dimension sacrificed themselves to fight against absolute evil. Now the fate of a kingdom is in the hands of a young girl - Bloom, the fairy of the Dragon's flame. Accompanied by her Winx Club girlfriends, Bloom must overcome the greatest challenge of all: enter the depths of the obscure dimension, fight against evil to bring her parents back to life and reveal the mystery linked to her origins. The destiny of the entire Magic Dimension depends on the outcome of this conflict."
+      "description": "Not many people know that every house is secretly inhabited by little monsters! These furry creatures take care of a family’s house but cannot be seen. Finnick is a little monster, who doesn’t seem to care about his responsibility of making a home out of the house. But everything changes after a new family comes to his house. When Finn meets 13-year-old Christine, inexplicable events begin to happen in the city and life will never be the same again!"
     },
     {
-      "id": "tt15091284",
+      "id": "tt21810762",
       "type": "movie",
-      "name": "Pil's Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/s460WnGrUOm2v18k39ZfjJF21MU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fofQL71uayzxmHj3YS9HeLoo4SH.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.7",
+      "name": "The Jungle Bunch: Operation Meltdown",
+      "poster": "https://image.tmdb.org/t/p/w500/uxkvv9KAhJFeIRDtg7OKtYsHziC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pPiSOLhGcwgfvtzWLU4hDNSg35N.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
         "Adventure",
-        "Fantasy",
         "Comedy",
         "Family"
       ],
-      "description": "Pil, a little vagabond girl, lives on the streets of the medieval city of Roc-en-Brume, along with her three tame weasels. She survives of food stolen from the castle of the sinister Regent Tristain. One day, to escape his guards, Pil disguises herself as a princess. Thus she embarks upon a mad, delirious adventure, together with Crobar, a big clumsy guard who thinks she's a noble, and Rigolin, a young crackpot jester. Pil is going to have to save Roland, rightful heir to the throne under the curse of a spell. This adventure will turn the entire kingdom upside down, and teach Pil that nobility can be found in all of us."
+      "description": "A vicious beaver blankets the jungle with a dangerous pink substance that explodes when coming into contact with water. With the rainy season approaching, the miscellaneous team of animals must hurry to find the antidote."
+    },
+    {
+      "id": "tt3469046",
+      "type": "movie",
+      "name": "Despicable Me 3",
+      "poster": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "description": "Gru and his wife Lucy must stop former '80s child star Balthazar Bratt from achieving world domination."
     },
     {
       "id": "tt0837562",
@@ -858,82 +860,98 @@
       "description": "It's been ten years since the creation of the Great Truce, an elaborate joint-species surveillance system designed and monitored by cats and dogs to keep the peace when conflicts arise. But when a tech-savvy villain hacks into wireless networks to use frequencies only heard by cats and dogs, he manipulates them into conflict and the worldwide battle between cats and dogs is BACK ON. Now, a team of inexperienced and untested agents will have to use their old-school animal instincts to restore order and peace between cats and dogs everywhere."
     },
     {
-      "id": "tt8096846",
+      "id": "tt1488589",
       "type": "movie",
-      "name": "White Plastic Sky",
-      "poster": "https://image.tmdb.org/t/p/w500/qLQh0vlLZSR5VmFlO3AIuuaekei.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tIw0BWPKJSfkEHcj2tT3EIQNwXx.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Drama",
-        "Science Fiction"
-      ],
-      "description": "2123. Faced with diminishing resources, the human race can only survive through a trade-off: at the age of 50, every citizen is gradually turned into a tree. When Stefan discovers that his beloved wife Nora has voluntarily signed up for donating her own body before her time, he sets out on an adventurous journey to save her at all costs."
-    },
-    {
-      "id": "tt2290828",
-      "type": "movie",
-      "name": "Road to Ninja: Naruto the Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/xLal6fXNtiJN6Zw6qk21xAtdOeN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hBIZ6RiaCWszRbdvHAy6RWHyT3c.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.4",
+      "name": "Guillermo del Toro's Pinocchio",
+      "poster": "https://image.tmdb.org/t/p/w500/vx1u0uwxdlhV2MUzj4VlcMB0N6m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
       "genres": [
         "Animation",
         "Fantasy",
-        "Action"
+        "Adventure"
       ],
-      "description": "Sixteen years ago, a mysterious masked ninja unleashes a powerful creature known as the Nine-Tailed Demon Fox on the Hidden Leaf Village Konoha, killing many people. In response, the Fourth Hokage Minato Namikaze and his wife Kushina Uzumaki, the Demon Fox's living prison or Jinchūriki, manage to seal the creature inside their newborn son Naruto Uzumaki. With the Tailed Beast sealed, things continued as normal. However, in the present day, peace ended when a group of ninja called the Akatsuki attack Konoha under the guidance of Tobi, the mysterious masked man behind Fox's rampage years ago who intends on executing his plan to rule the world by shrouding it in illusions."
+      "description": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations."
     },
     {
-      "id": "tt0481499",
+      "id": "tt25041020",
       "type": "movie",
-      "name": "The Croods",
-      "poster": "https://image.tmdb.org/t/p/w500/27zvjVOtOi5ped1HSlJKNsKXkFH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wFN8llYh215M8i2fqWAcPV8CSyL.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.0",
+      "name": "Violet Evergarden: Recollections",
+      "poster": "https://image.tmdb.org/t/p/w500/yNrfz5Mc7IFszxAbivV1Kq0gZrW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cU6bUvTPChu5zI1xSII8eo4tnFE.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Fantasy",
+        "Animation",
+        "Romance"
+      ],
+      "description": "An emotionally scarred former child soldier becomes a letter writer in this condensed recap of the moving, gorgeously animated award-winning series."
+    },
+    {
+      "id": "tt5471154",
+      "type": "movie",
+      "name": "Boonie Bears: The Big Top Secret",
+      "poster": "https://image.tmdb.org/t/p/w500/l1Dbx1PkO3SPgsYyf0C8QqoL6X1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/imbk0EIc7nmEt07Rc9LbJWn2cOy.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
         "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "description": "The prehistoric Croods family live in a particularly dangerous moment in time. Patriarch Grug, his mate Ugga, teenage daughter Eep, son Thunk, and feisty Gran gather food by day and huddle together in a cave at night. When a more evolved caveman named Guy arrives on the scene, Grug is distrustful, but it soon becomes apparent that Guy is correct about the impending destruction of their world."
-    },
-    {
-      "id": "tt27712788",
-      "type": "movie",
-      "name": "Babylon 5: The Road Home",
-      "poster": "https://image.tmdb.org/t/p/w500/qlXLiFKf2kvJ4K2VDBC5Z048vm3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rev96QptaplZCFAW9U3rLSwg3Em.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "description": "Travel across the galaxy with John Sheridan as he unexpectedly finds himself transported through multiple timelines and alternate realities in a quest to find his way back home. Along the way he reunites with some familiar faces, while discovering cosmic new revelations about the history, purpose, and meaning of the Universe."
-    },
-    {
-      "id": "tt5042436",
-      "type": "movie",
-      "name": "Barbie: Spy Squad",
-      "poster": "https://image.tmdb.org/t/p/w500/rP33Urpto9Ftea7MtNPKgxCGJtu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bTU64xL4uToTjQZwICPZzMb4yZt.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Animation",
+        "Comedy",
         "Family"
       ],
-      "description": "Barbie and her best friends Teresa and Renee transform from hard-working gymnasts to undercover secret agents. When their amazing gymnastics skills catch the eye of a top-secret spy agency, the girls are soon following clues to a gem-stealing cat burglar, using high-tech gadgets, glam disguises and cute robo-pets to save the day."
+      "description": "Frustrated with his pals, Briar joins a traveling circus, where new friends and fame keep the homesickness away... for a while."
+    },
+    {
+      "id": "tt0832449",
+      "type": "movie",
+      "name": "One Piece: Clockwork Island Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/phrVSY5cpUkybc0gU41crWi2XIP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pmMdke4HG8xq6Tu4gfE4QFM7OQp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Animation",
+        "Adventure"
+      ],
+      "description": "Relaxing on a cozy beach, the Straw Hat Pirates are taking a rest from their quest. Right until Luffy noticed the Going Merry has been hijacked and sailed off from the beach. This leads them to search the ship and find the thief who took it from them. They ran into a duo named the Theif Brothers, who informed them that their ship was stolen by a group of pirates called the Trump Kyoudai. When they encountered the Trump Pirates, Nami ended up getting kidnapped as well as Luffy's hat. They tracked down the pirates to their base on Clockwork Island. Now Luffy, Zoro, Sanji, Usopp, and the Theif Brothers must reclaim the Going Merry, Save Nami, and get back Shank's straw hat."
+    },
+    {
+      "id": "tt12615474",
+      "type": "movie",
+      "name": "Two by Two: Overboard!",
+      "poster": "https://image.tmdb.org/t/p/w500/ckcn7tYzqVUABxMZhqHUbaSeLKf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oi9k7RySgadRwl8bAdXt7ehnt2f.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "description": "Two misfit castaways struggle to reunite an unorthodox family, out-run a volcano, and negotiate a peace deal on a creaking Ark."
+    },
+    {
+      "id": "tt0087544",
+      "type": "movie",
+      "name": "Warriors of the Wind",
+      "poster": "https://image.tmdb.org/t/p/w500/tcrkfB8SRPQCgwI88hQScua6nxh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z2jsAbXWGdJvadhovznjGg33VND.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "7.9",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Fantasy"
+      ],
+      "description": "After a global war, the seaside kingdom known as the Valley of the Wind remains one of the last strongholds on Earth untouched by a poisonous jungle and the powerful insects that guard it. Led by the courageous Princess Nausicaä, the people of the Valley engage in an epic struggle to restore the bond between humanity and Earth."
     },
     {
       "id": "tt0089272",
@@ -1077,25 +1095,19 @@
       "description": "A gifted young writer in 19th-century Mexico journeys into her subconscious and comes face to face with characters from her own spooky stories."
     },
     {
-      "id": "tt5471154",
+      "id": "tt10112232",
       "type": "movie",
-      "name": "Boonie Bears: The Big Top Secret",
-      "poster": "https://image.tmdb.org/t/p/w500/l1Dbx1PkO3SPgsYyf0C8QqoL6X1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/imbk0EIc7nmEt07Rc9LbJWn2cOy.jpg",
-      "releaseInfo": "2016",
+      "name": "Re:ZERO -Starting Life in Another World- The Frozen Bond",
+      "poster": "https://image.tmdb.org/t/p/w500/ca2ZsUa4Qeik2IwlXFzV51hdxh0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9K1zhrS8jZ3NFZwzc5RgtwxskLT.jpg",
+      "releaseInfo": "2019",
       "imdbRating": "7.4",
       "genres": [
         "Animation",
-        "Adventure",
-        "Comedy",
-        "Family"
+        "Drama",
+        "Fantasy"
       ],
-      "description": "Frustrated with his pals, Briar joins a traveling circus, where new friends and fame keep the homesickness away... for a while."
-    },
-    {
-      "id": "tmdb:566451",
-      "type": "movie",
-      "name": "re zero starting life in another world the frozen bond"
+      "description": "A prequel story set seven years before the beginning of the Re:ZERO series. Emilia lives in a secluded forest covered in snow with the spirit Puck. The forest holds a secret: the elves who once lived there have been frozen into ice. Emilia is feared by the people living on the outskirts of the forest, but makes a humble living selling magic stones and warding off Magic Beasts. One day, however, her peaceful life is disrupted when the Great Spirit of Fire Melakuera decides to lay his judgment upon her."
     },
     {
       "id": "tt8565186",
@@ -1162,9 +1174,21 @@
       "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
     },
     {
-      "id": "tmdb:1327819",
+      "id": "tt26443616",
       "type": "movie",
-      "name": "hoppers"
+      "name": "Hoppers",
+      "poster": "https://image.tmdb.org/t/p/w500/oxOjJQJ2t1ceB7ZWPf9dGf7HSNi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
     },
     {
       "id": "tt29313285",
@@ -1228,9 +1252,20 @@
       "description": "After falling for BC Freedom High’s clever deception, the Oarai Girl’s High tank-maidens find themselves faced with an entirely different battlefront than expected. However, Yukari suspects that any bluff that could have been carried out so easily by so many people must have some basis in fact. So, as the other school teams prepare for combat across the competition, Oarai digs down with a plan to undermine the groundwork beneath their opposition."
     },
     {
-      "id": "tmdb:882878",
+      "id": "tt14422108",
       "type": "movie",
-      "name": "ben 10 alien x tinction"
+      "name": "Ben 10: Alien X-Tinction",
+      "poster": "https://image.tmdb.org/t/p/w500/pgL3pJEPv1K4Bb1isw5PFlA1MJ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gG8At6y4p89KJsKYx1kYZIBdOz4.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "4.9",
+      "genres": [
+        "Animation",
+        "Family",
+        "TV Movie",
+        "Action"
+      ],
+      "description": "After the Tennysons are attacked by a villainous, dimension-hopping Omni-alien known only as Alien X, they meet a parallel universe version of Max, who opens the door to hosting multiple Bens and Gwens, forming an army to combat this threat. Based on the 2016 reboot."
     },
     {
       "id": "tt14317168",
@@ -1263,100 +1298,98 @@
       "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home."
     },
     {
-      "id": "tt0193163",
+      "id": "tt4007502",
       "type": "movie",
-      "name": "A Flintstone Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/ju3DMlm7cgQNIuWpY2UfZ201xxm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f6CVFnfzcoC6u6c9srDZu7CXF3G.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "TV Movie",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Santa has an accident at Fred's house on Christmas Eve, Fred and Barney have to continue his run for him."
-    },
-    {
-      "id": "tt32176689",
-      "type": "movie",
-      "name": "My Hero Academia: You're Next",
-      "poster": "https://image.tmdb.org/t/p/w500/1B38Y9KEkxImsZdTAAMKkABNGQE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tUbwMOYP4cuGL1sQ0edz5943rBY.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "description": "In a society devastated by the effects of an all-out war between heroes and villains, a mysterious giant fortress suddenly appears, engulfing towns and people one after another. Then, a man reminiscent of All Might, the 'symbol of peace', stands in front of Izuku and his friends..."
-    },
-    {
-      "id": "tt4324274",
-      "type": "movie",
-      "name": "Batman vs. Robin",
-      "poster": "https://image.tmdb.org/t/p/w500/aGp9XDXmVM5lCKHWtgBC15S7XLr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g2XhZJhFiHcczWcXEEldItG53gd.jpg",
+      "name": "Frozen Fever",
+      "poster": "https://image.tmdb.org/t/p/w500/mPrDJ7puYzPLG5kPM96iNszF2sM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tQNop6scGYjapYo8j4wCSoVls0i.jpg",
       "releaseInfo": "2015",
-      "imdbRating": "7.2",
-      "genres": [
-        "Crime",
-        "Action",
-        "Adventure",
-        "Animation"
-      ],
-      "description": "Damian Wayne is having a hard time coping with his father's \"no killing\" rule. Meanwhile, Gotham is going through hell with threats such as the insane Dollmaker, and the secretive Court of Owls."
-    },
-    {
-      "id": "tt0775425",
-      "type": "movie",
-      "name": "Barbie Fairytopia: Mermaidia",
-      "poster": "https://image.tmdb.org/t/p/w500/uBCvRThFwjvwNQeS3Vy7xMPc0Rh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c2wkRgqYlWdT3yejyO8kdwgepSd.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Animation",
         "Family",
-        "Adventure",
+        "Comedy",
         "Fantasy"
       ],
-      "description": "In this animated follow-up to Fairytopia, Elina enlists the help of a mermaid, Nori, to save her friend Nalu, a merman prince who has been captured by the wicked Laverna."
+      "description": "On Anna's birthday, Elsa and Kristoff are determined to give her the best celebration ever, but Elsa's icy powers may put more than just the party at risk."
     },
     {
-      "id": "tt28504880",
+      "id": "tt0220099",
       "type": "movie",
-      "name": "Ready, Jet, Go! Space Camp",
-      "poster": "https://image.tmdb.org/t/p/w500/yExMJfz2XEQ6CHXnkeC01I4nz7u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mBdtGdb75b1PDK3lNadIc9SZNYS.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
+      "name": "The Tigger Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/9OdZKUdGfaBAUwRLbtWpFWKbILO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/60JMvMGuLHSlVjoUpi86UiB5Lmq.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.7",
       "genres": [
         "Animation",
         "Family",
-        "Science Fiction",
-        "Adventure"
+        "Comedy"
       ],
-      "description": "Jet and his friends Sean, Sydney and Mindy attend a space camp, where they put their skills to the test. Along the way, Sunspot develops an allergic reaction that causes him to shrink. Team Propulsion must leave the camp and find the cure, \"Dehshrinkulum,\" without Mitchell discovering just what they're doing."
+      "description": "Winnie the Pooh, Piglet, Owl, Kanga, Roo, and Rabbit are preparing a suitable winter home for Eeyore, the perennially dejected donkey, but Tigger's continual bouncing interrupts their efforts. Rabbit suggests that Tigger go find others of his kind to bounce with, but Tigger thinks \"the most wonderful thing about tiggers is\" he's \"the only one!\" Just in case though, the joyously jouncy feline sets out to see if he can find relatives."
     },
     {
-      "id": "tt2423422",
+      "id": "tt5817548",
       "type": "movie",
-      "name": "Tom and Jerry: Robin Hood and His Merry Mouse",
-      "poster": "https://image.tmdb.org/t/p/w500/qVFVRLNrccHdPHqrrqtKT0L6oWs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cXI35VgXZ0RtrNlnOnxp7wzXv1E.jpg",
-      "releaseInfo": "2012",
+      "name": "Tabaluga",
+      "poster": "https://image.tmdb.org/t/p/w500/5lcW5zKaIdQzUMHzWHij8P3Yq0z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/COpgFYPkUhXOFfRISotkjEithK.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Family",
+        "Animation"
+      ],
+      "description": "When the brave fire dragon Tabaluga meets beautiful ice princess Lilli, it’s love together at first sight. To save their world from a tyrannical snowman, they have to stick and embark on their biggest adventure."
+    },
+    {
+      "id": "tt19757204",
+      "type": "movie",
+      "name": "New Gods: Yang Jian",
+      "poster": "https://image.tmdb.org/t/p/w500/tW5dFOemV4d7hxTcVI2bu4u0C9z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zxIXvhF5PSZwQ9tvlLIzhcwi7IO.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Comedy"
+      ],
+      "description": "Fifteen hundred years after the war of gods, the heaven declined. Yang Jian, the God of Erlang, made a living by working as a catcher. One day, Yang Jian was ordered to hunt down a young man, his own nephew."
+    },
+    {
+      "id": "tt2357291",
+      "type": "movie",
+      "name": "Rio 2",
+      "poster": "https://image.tmdb.org/t/p/w500/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+      "releaseInfo": "2014",
       "imdbRating": "6.5",
       "genres": [
         "Animation",
-        "Comedy",
         "Adventure",
+        "Comedy",
         "Family"
       ],
-      "description": "Robin Hood steals from the rich and give to the poor, and needs the help of Tom and Jerry! Your favorite daring duo aims to beloved medieval tale in a new film is all for one and one for all!"
+      "description": "It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel, and meets the most fearsome adversary of all: his father-in-law."
+    },
+    {
+      "id": "tt21223380",
+      "type": "movie",
+      "name": "Doraemon: Nobita's Sky Utopia",
+      "poster": "https://image.tmdb.org/t/p/w500/uux6M8z3hxLDkq8LXSzq8528mrq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6qZd49Sg1os0xuOA9yOugnWkHKF.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "description": "Doraemon, Nobita and his friends go to find Utopia, a perfect land in the sky where everyone lives with happiness, using an airship having a time warp function."
     },
     {
       "id": "tt0259534",

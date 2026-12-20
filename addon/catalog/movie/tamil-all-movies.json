@@ -38,7 +38,7 @@
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
@@ -159,7 +159,7 @@
       "id": "tt38354266",
       "type": "movie",
       "name": "Chor Nikal Ke Bhaga 2",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/txbD-83d5.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38354266.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "On a cruise ship, an invaluable crown becomes the center of a dangerous game of deception as characters navigate the ultimate heist at sea."
     },
@@ -223,7 +223,7 @@
         "Comedy",
         "Drama"
       ],
-      "description": "After their first film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams."
+      "description": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams."
     },
     {
       "id": "tt49855692",
@@ -244,7 +244,7 @@
       "id": "tt50107649",
       "type": "movie",
       "name": "Dilwali Diwali",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4f7d-16fd.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50107649.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Ansh Sikkha returns to his Punjabi family home for Diwali after years working abroad. As the Sikkas gather for the festival, their clashing views on what constitutes a fulfilling life create friction and connection."
     },
@@ -332,7 +332,7 @@
       "id": "tt39528902",
       "type": "movie",
       "name": "Don't Be Shy",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/6vmS-3b3a.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39528902.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Shyamili 'Shy' Das, a 20-year-old who believes she has life figured out, watches her carefully planned existence take an unexpected turn as everything starts spiraling beyond her control."
     },
@@ -420,7 +420,7 @@
       "id": "tt43986787",
       "type": "movie",
       "name": "Orijinal",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/2KNQ-55b0.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43986787.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Orijinal is a time-travel story that blends humour, fantasy, thriller, and emotion. At its heart is the unusual bond between two versions of the same person from different timelines."
     },
@@ -519,7 +519,7 @@
       "id": "tt35434009",
       "type": "movie",
       "name": "Delivery Boy",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/2rGz-90ab.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35434009.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A delivery rider who dreams of becoming a police officer steals money to save his critically injured mother. Months later, he discovers the man he robbed has been falsely accused of murder and risks everything to save him."
     },
@@ -799,7 +799,7 @@
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/7ztU-cbbb.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34515768.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "An emotional drama set in a gritty world ruled by lawbreakers and law-enforcers in close proximity where Greed, Power and Poverty unleash cruelty, criminality, violence and bloodshed."
     },
@@ -901,7 +901,7 @@
       "id": "tt40855841",
       "type": "movie",
       "name": "Nayyi Navelli",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/vgYF-9938.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40855841.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A picture-perfect bride transforms a chaotic Meerut household into paradise. But when her brother-in-law grows suspicious, he begins to wonder: is the ideal daughter-in-law actually an evil force from another world?"
     },
@@ -1170,7 +1170,7 @@
       "id": "tt43738410",
       "type": "movie",
       "name": "Donga Naa Koduku",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/21hU-b694.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43738410.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions."
     },
@@ -1265,7 +1265,7 @@
       "id": "tt39131708",
       "type": "movie",
       "name": "Itllu Arjuna",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4HYI-e130.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39131708.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows a mute man with exceptional skills who falls in love, proving that true feelings do not always need words."
     },
@@ -1348,7 +1348,7 @@
       "id": "tt33056753",
       "type": "movie",
       "name": "Bhogi",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/2oME-3c85.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33056753.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him."
     },

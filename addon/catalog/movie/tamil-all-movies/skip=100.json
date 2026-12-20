@@ -125,7 +125,7 @@
       "id": "tt44878818",
       "type": "movie",
       "name": "Bouma",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/5wpc-fd3b.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44878818.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Bound to an estate shrouded in tragic secrets, a struggling singer journeys to a place she barely remembers, only to find the line between her past and present blurring."
     },
@@ -210,7 +210,7 @@
       "id": "tt38589436",
       "type": "movie",
       "name": "Black Gold",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/24rK-bcb0.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38589436.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "The value of human hair is skyrocketing day by day. dark color, length, and strength of Indian women's hair are highly prized in the global market. Millions of dollars circulate in this industry, which is controlled by commercial mafias. It is a well-known fact that wherever there is money, bloodshed, rivalry, and envy inevitably follow."
     },
@@ -298,7 +298,7 @@
       "id": "tt43089752",
       "type": "movie",
       "name": "Summer Holidays",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4u7J-0f3b.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43089752.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond"
     },
@@ -397,7 +397,7 @@
       "id": "tt39390582",
       "type": "movie",
       "name": "Hanuman Ansh",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4zt2-ccbb.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39390582.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba."
     },
@@ -480,7 +480,7 @@
       "id": "tt43681681",
       "type": "movie",
       "name": "Enemy of the Smuggler",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4ex8-442f.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43681681.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows Amar and Dheena, two youngsters from Chennai slums who work for a Customs agent and join smuggling kingpin Lingam to clear a drug consignment, finding themselves caught in a web of crime and betrayal."
     },
@@ -562,7 +562,7 @@
       "id": "tt38192494",
       "type": "movie",
       "name": "Scene",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/9toC-d222.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38192494.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride."
     },
@@ -647,7 +647,7 @@
       "id": "tt30768979",
       "type": "movie",
       "name": "Aadarsha Kutumbam House No: 47 - AK 47",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4R8s-b075.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt30768979.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A seemingly flawless family at House No. 47 unravels after an incident reveals hidden tensions. As secrets emerge and bonds fray, each member faces the truth behind their perfect facade in this tale of appearances versus reality."
     },
@@ -687,18 +687,19 @@
       "description": "After accepting an invitation from a mysterious trainer, Ash, Misty and Brock meet Mewtwo, an artificially created Pokémon who wants to do battle."
     },
     {
-      "id": "tt8015080",
+      "id": "tt0070608",
       "type": "movie",
-      "name": "Godzilla: City on the Edge of Battle",
-      "poster": "https://image.tmdb.org/t/p/w500/2ly3TlqtlKzuhCmMuvAlXZA46e9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yv7jikZJrSa6MbogIns6m1sYwUC.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5",
+      "name": "Robin Hood",
+      "poster": "https://image.tmdb.org/t/p/w500/x9AvkYek0bGdxQSZ8W3lAjGrREm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3WeFPoPVIGgMumjgLn0EPIfq53A.jpg",
+      "releaseInfo": "1973",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Science Fiction"
+        "Family",
+        "Adventure"
       ],
-      "description": "Humanity's desperate battle to reclaim the Earth from Godzilla continues. The key to defeating the King of the Monsters may be Mechagodzilla, a robotic weapon thought to have been lost nearly 20,000 years ago."
+      "description": "With King Richard off to the Crusades, Prince John and his slithering minion, Sir Hiss, set about taxing Nottingham's citizens with support from the corrupt sheriff - and staunch opposition by the wily Robin Hood and his band of merry men."
     },
     {
       "id": "tt38489752",
@@ -718,7 +719,7 @@
       "id": "tt37645628",
       "type": "movie",
       "name": "Garividi Lakshmi",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/3hYb-9f63.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37645628.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs."
     },
@@ -757,19 +758,19 @@
       "description": "Ash and his friends must stop a greedy media mogul from using the shape-shifting Zoroark to capture the time-travelling Celebi."
     },
     {
-      "id": "tmdb:808264",
+      "id": "tt0106364",
       "type": "movie",
-      "name": "The Jungle Bunch: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/2o5ergZ22IM9lHmXHUMjZ1EmAsx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rZbSih1Md4Cvtt7M9t8epWV0iJZ.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "4.8",
+      "name": "Batman: Mask of the Phantasm",
+      "poster": "https://image.tmdb.org/t/p/w500/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.5",
       "genres": [
         "Animation",
-        "Adventure",
-        "Family"
+        "Crime",
+        "Mystery"
       ],
-      "description": "At the South Pole, the walruses install a rule of terror for the penguins. Tommy and his sister travel to the Equator, where legend says a jungle 'penguin warrior' and his six companions live, who can come rescue them. Tiger-striped bird 'tiger' Maurice is flattered and accepts the task. After recruiting gorilla Miguel, warthog Fred, frogs Bob and Al plus tarsier Gilbert, they set out. On the way they meet and recruit bat Batricia. After a long journey, they arrive in Antarctica and take on the giant bullies."
+      "description": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea."
     },
     {
       "id": "tt0142241",
@@ -805,7 +806,7 @@
       "id": "tt32909364",
       "type": "movie",
       "name": "Mookuthi Amman 2",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/6j6T-f9db.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32909364.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A queen sacrifices herself to save her son, the prince, from invading enemies. Mookuthi Amman returns to save the child and confronts a mysterious woman who represents a new evil power."
     },
@@ -845,20 +846,19 @@
       "description": "When the sadness of her father's disappearance gets to Molly Hale, she unknowingly uses the Unown to create her own dream world along with Entei, who she believes to be her father. When Entei kidnaps Ash's mother, Ash — alongside Misty and Brock — invade the mansion looking for his mom and trying to stop the mysteries of Molly's Dream World and Entei!"
     },
     {
-      "id": "tt0085542",
+      "id": "tt21197740",
       "type": "movie",
-      "name": "Fire and Ice",
-      "poster": "https://image.tmdb.org/t/p/w500/lmuw7qp5ldc0hOYx8HykhzAi8gH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4yFQG3MSIAriY02pMg0BpgZjUA5.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "6.7",
+      "name": "Batman and Superman: Battle of the Super Sons",
+      "poster": "https://image.tmdb.org/t/p/w500/mvffaexT5kA3chOnGxwBSlRoshh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VSaa8ZCy43zm7aRzsyCnKOfarm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
       "genres": [
         "Animation",
-        "Fantasy",
-        "Science Fiction",
-        "Adventure"
+        "Action",
+        "Science Fiction"
       ],
-      "description": "The villainous Nekron and his mother, Queen Juliana, plot against the human race from their frigid fortress. Creating mass destruction with huge glaciers, mother and son incur the wrath of Larn, a warrior whose entire village was destroyed by ice. When Nekron's underlings kidnap the beautiful Princess Teegra, Larn sets out to rescue her, assisted by the fierce and enigmatic Darkwolf."
+      "description": "After discovering he has powers, 11-year-old Jonathan Kent and assassin-turned-Boy-Wonder Damian Wayne must join forces to rescue their fathers (Superman & Batman) and save the planet from the malevolent alien force known as Starro."
     },
     {
       "id": "tt17081112",
@@ -896,7 +896,7 @@
       "id": "tt3686130",
       "type": "movie",
       "name": "1 by Two",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4ubl-1a65.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt3686130.jpg?fallback=true",
       "releaseInfo": "2014",
       "description": "Hari and Ravi are identical twins who share a very delicate and special emotional bond. When Hari dies in an accident, Ravi goes into a strange state of psychosis. Yousuf, a cop tries to uncover the mystery involved in the case."
     },
@@ -933,20 +933,21 @@
       "description": "Ash meets the Mythical Pokémon Volcanion when it crashes down from the sky, creating a cloud of dust—and a mysterious force binds the two of them together! Volcanion despises humans and tries to get away, but it’s forced to drag Ash along as it continues its rescue mission. They arrive in a city of cogs and gears, where a corrupt official has stolen the ultimate invention: the Artificial Pokémon Magearna, created 500 years ago. He plans to use its mysterious power to take control of this mechanical kingdom! Can Ash and Volcanion work together to rescue Magearna? One of the greatest battles in Pokémon history is about to unfold!"
     },
     {
-      "id": "tt0472219",
+      "id": "tt15547806",
       "type": "movie",
-      "name": "The Batman vs. Dracula",
-      "poster": "https://image.tmdb.org/t/p/w500/8uKIqZBXfxhflenI2LkNZIHUp7I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/326o6Tw8QHP6TtIXqU56dDYgnzL.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.0",
+      "name": "Finnick",
+      "poster": "https://image.tmdb.org/t/p/w500/gmZGAbI42ecAoixyvZI0Se4Qiau.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cH5mdqHFVUuZ7Votxfkki4pd4HT.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
       "genres": [
+        "Comedy",
+        "Adventure",
         "Animation",
-        "Action",
         "Fantasy",
-        "Mystery"
+        "Family"
       ],
-      "description": "Gotham City is terrorized not only by recent escapees Joker and Penguin, but by the original creature of the night, Dracula! Can Batman stop the ruthless vampire before he turns everyone in the city, including The Caped Crusader, Joker and Penguin, into his mindless minions?"
+      "description": "Not many people know that every house is secretly inhabited by little monsters! These furry creatures take care of a family’s house but cannot be seen. Finnick is a little monster, who doesn’t seem to care about his responsibility of making a home out of the house. But everything changes after a new family comes to his house. When Finn meets 13-year-old Christine, inexplicable events begin to happen in the city and life will never be the same again!"
     },
     {
       "id": "tt34375721",
@@ -982,7 +983,7 @@
       "id": "tt39378361",
       "type": "movie",
       "name": "Mayookha",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/21ms-3d3f.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39378361.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target."
     },
@@ -1017,19 +1018,20 @@
       "description": "A young athlete whose running days might be behind her, a compulsive liar, a shy researcher, a bitter old woman, and a little girl with a big secret—the only thing they have in common is the annual Wind Festival in Fula City.  The festival celebrates the Legendary Pokémon Lugia, who brings the wind that powers this seaside city. When a series of threats endangers not just the festival, but all the people and Pokémon of Fula City, it’ll take more than just Satoshi and Pikachu to save the day! Can everyone put aside their differences and work together—or will it all end in destruction?"
     },
     {
-      "id": "tt1206585",
+      "id": "tt21810762",
       "type": "movie",
-      "name": "Winx Club: The Secret of the Lost Kingdom",
-      "poster": "https://image.tmdb.org/t/p/w500/9T37TmZ7WV8qgJNoE1mTQchUXug.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pz5iPl72ORLQiS6Z5tBe8BGoC5d.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3",
+      "name": "The Jungle Bunch: Operation Meltdown",
+      "poster": "https://image.tmdb.org/t/p/w500/uxkvv9KAhJFeIRDtg7OKtYsHziC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pPiSOLhGcwgfvtzWLU4hDNSg35N.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
       "genres": [
-        "Fantasy",
         "Animation",
+        "Adventure",
+        "Comedy",
         "Family"
       ],
-      "description": "Sixteen years ago the most powerful warrior wizards of the Magic Dimension sacrificed themselves to fight against absolute evil. Now the fate of a kingdom is in the hands of a young girl - Bloom, the fairy of the Dragon's flame. Accompanied by her Winx Club girlfriends, Bloom must overcome the greatest challenge of all: enter the depths of the obscure dimension, fight against evil to bring her parents back to life and reveal the mystery linked to her origins. The destiny of the entire Magic Dimension depends on the outcome of this conflict."
+      "description": "A vicious beaver blankets the jungle with a dangerous pink substance that explodes when coming into contact with water. With the rainy season approaching, the miscellaneous team of animals must hurry to find the antidote."
     },
     {
       "id": "tt4633694",
@@ -1080,7 +1082,7 @@
       "id": "tt39239818",
       "type": "movie",
       "name": "Haiku",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/5oa1-a53c.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39239818.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "One young man, a swirl of handwritten poems, and a partner worth every word. This quirky, feel-good romance turns everyday affection into an unforgettable, verse-filled love story."
     },
@@ -1117,21 +1119,21 @@
       "description": "On their way through the Battle Frontier, Ash and friends meet up with a Pokémon Ranger who's mission is to deliever the egg of Manaphy to a temple on the ocean's floor. However, a greedy pirate wants the power of Manaphy to himself."
     },
     {
-      "id": "tt15091284",
+      "id": "tt3469046",
       "type": "movie",
-      "name": "Pil's Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/s460WnGrUOm2v18k39ZfjJF21MU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fofQL71uayzxmHj3YS9HeLoo4SH.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.7",
+      "name": "Despicable Me 3",
+      "poster": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.5",
       "genres": [
+        "Action",
         "Animation",
-        "Adventure",
-        "Fantasy",
         "Comedy",
-        "Family"
+        "Family",
+        "Adventure"
       ],
-      "description": "Pil, a little vagabond girl, lives on the streets of the medieval city of Roc-en-Brume, along with her three tame weasels. She survives of food stolen from the castle of the sinister Regent Tristain. One day, to escape his guards, Pil disguises herself as a princess. Thus she embarks upon a mad, delirious adventure, together with Crobar, a big clumsy guard who thinks she's a noble, and Rigolin, a young crackpot jester. Pil is going to have to save Roland, rightful heir to the throne under the curse of a spell. This adventure will turn the entire kingdom upside down, and teach Pil that nobility can be found in all of us."
+      "description": "Gru and his wife Lucy must stop former '80s child star Balthazar Bratt from achieving world domination."
     },
     {
       "id": "tt0459080",
@@ -1181,7 +1183,7 @@
       "id": "tt43723233",
       "type": "movie",
       "name": "Drones",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/6UNx-d779.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43723233.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a dollhouse holding trapped souls, and a love-cursed cop find their fates entwined in a surreal realm of mystery and the supernatural."
     },
@@ -1312,7 +1314,7 @@
       "id": "tt35682855",
       "type": "movie",
       "name": "Anbil Avan",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/1Wmj-47c3.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35682855.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival."
     },
@@ -1382,7 +1384,7 @@
       "id": "tt32644729",
       "type": "movie",
       "name": "Andharan",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/5mRF-a98d.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32644729.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Karthika's fiancés mysteriously die before marriage. Officer Chezhiyan investigates the deaths and discovers dark secrets from her past, revealing the hidden forces haunting her life as truth and fear collide."
     },

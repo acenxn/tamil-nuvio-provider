@@ -1,12 +1,13 @@
 {
   "metas": [
     {
-      "id": "tmdb:9016",
+      "id": "tt0133240",
       "type": "movie",
       "name": "Treasure Planet",
       "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
       "releaseInfo": "2002",
+      "imdbRating": "7.6",
       "genres": [
         "Science Fiction",
         "Adventure",
@@ -35,7 +36,7 @@
       "id": "tt39368916",
       "type": "movie",
       "name": "Vengeance",
-      "poster": "https://cdn2.einthusan.io/etv/s3/moviecovers/4udT-e2bf.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39368916.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A young woman with a mysterious past is driven by unrelenting purpose, transforming into someone who will cross any boundary to fulfill her mission. Each obstacle sharpens her resolve, pulling her deeper into a ruthless path."
     },
@@ -372,23 +373,6 @@
       "description": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges."
     },
     {
-      "id": "tt25041020",
-      "type": "movie",
-      "name": "Violet Evergarden: Recollections",
-      "poster": "https://image.tmdb.org/t/p/w500/yNrfz5Mc7IFszxAbivV1Kq0gZrW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cU6bUvTPChu5zI1xSII8eo4tnFE.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.4",
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Fantasy",
-        "Animation",
-        "Romance"
-      ],
-      "description": "An emotionally scarred former child soldier becomes a letter writer in this condensed recap of the moving, gorgeously animated award-winning series."
-    },
-    {
       "id": "tt43123022",
       "type": "movie",
       "name": "Mister Middle Class",
@@ -397,20 +381,19 @@
       "description": "Crushed by unexpected hurdles that threaten to derail his lifelong dreams, a humble middle-class man must navigate mounting hardship and strained bonds to discover that true success lies in perseverance, self-worth, and family."
     },
     {
-      "id": "tt3896100",
+      "id": "tt0142235",
       "type": "movie",
-      "name": "Capture the Flag",
-      "poster": "https://image.tmdb.org/t/p/w500/vHzwrSVDnu6Uza6GL0WYzkeXHS1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2dPQkvanMbrO1yNDYoQjZhPkCNe.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.1",
+      "name": "Dragon Ball Z: Dead Zone",
+      "poster": "https://image.tmdb.org/t/p/w500/ywtyEDTM2YO7qod7USNNwhrAfvA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6SFrBoiuioqljN42pbTmyRKccTp.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "6.9",
       "genres": [
-        "Comedy",
         "Animation",
-        "Adventure",
-        "Family"
+        "Action",
+        "Fantasy"
       ],
-      "description": "When the brave and determined 12-year-old Mike Goldwing discovers that an eccentric billionaire plans to fly to the moon, steal its vast, valuable natural resources, and destroy the American flag planted by the Apollo XI astronauts during man's historic moon landing, the countdown to a spectacular adventure begins! Mike, teamed with his grandfather, best friends Amy and Marty, and a clever chameleon, blasts off on an incredible moon-bound mission, determined to thwart the billionaire's evil plan, capture the flag, and reunite his family."
+      "description": "In order to wish for immortality and avenge his father, Garlic Jr. collects the dragon balls, kidnapping Goku's son Gohan in the process. Goku, Kami, Piccolo, and Krillin unite to rescue Gohan and save the world from being sucked into a dead zone."
     },
     {
       "id": "tt39300072",
@@ -421,6 +404,23 @@
       "description": "Set in vibrant Perambur, a conservative Telugu boy and a spirited Anglo-Indian woman fall in love, sparking a chaotic cross-cultural romance that pits deep-rooted family traditions against the unpredictable test of true connection."
     },
     {
+      "id": "tt0892791",
+      "type": "movie",
+      "name": "Shrek Forever After",
+      "poster": "https://image.tmdb.org/t/p/w500/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.4",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Animation",
+        "Family"
+      ],
+      "description": "A midlife-crisis burdened Shrek, longing for the days of when he felt like a real ogre, makes a pact with magic deal-maker Rumpelstiltskin. But when he's duped and sent to a twisted version of Far Far Away—where Rumpelstiltskin is king, ogres are hunted, and he and Fiona have never met—he sets out to restore his world and reclaim his true love."
+    },
+    {
       "id": "tt31417054",
       "type": "movie",
       "name": "KJQ: King Jackie Queen",
@@ -429,20 +429,20 @@
       "description": "Two close friends become entangled in a high-stakes conflict driven by power, ego, and vengeance, exploring how circumstances shape human nature."
     },
     {
-      "id": "tt22667880",
+      "id": "tt4191054",
       "type": "movie",
-      "name": "The Boy, the Mole, the Fox and the Horse",
-      "poster": "https://image.tmdb.org/t/p/w500/wAKBWRhMmBtrCCuqmFwPm2RGTph.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wO0MIGcA7w7tBI9Ey80Q4Z7qnPm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
+      "name": "Strange Magic",
+      "poster": "https://image.tmdb.org/t/p/w500/vjCdrK8gGRFnyuZb1j9BzgN2RaY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aUbyQhWcPS7S0Su2d9Tgk3NxdPk.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
       "genres": [
+        "Music",
         "Animation",
         "Family",
-        "Drama",
-        "Adventure"
+        "Fantasy"
       ],
-      "description": "The unlikely friendship of a boy, a mole, a fox and a horse traveling together in the boy's search for home."
+      "description": "A love potion works its devious charms on fairies, elves and the swamp-dwelling Bog King as they all try to possess the potion for themselves."
     },
     {
       "id": "tt39398861",
@@ -453,18 +453,19 @@
       "description": "Caught in a hilarious tangled web of his own making, a charming college student secretly juggles three girlfriends—until love, lust, and chaos collide in a wild, unpredictable mess where keeping the truth hidden becomes impossible."
     },
     {
-      "id": "tt38177224",
+      "id": "tt5755238",
       "type": "movie",
-      "name": "Yellow Cat with Blue Eyes",
-      "poster": "https://image.tmdb.org/t/p/w500/bsjJ3Sq0jOYXx6TJPl0XuCtvdxX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x1AnU3QnoB1ACFeEsv87yNQ83fE.jpg",
-      "releaseInfo": "2025",
+      "name": "Leo",
+      "poster": "https://image.tmdb.org/t/p/w500/gSOVog7ydsaF1YpgAqBqnKYFGY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/auXrHU6O17n9Tz11SHReoorjrU6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Drama",
-        "Adventure"
+        "Comedy",
+        "Family"
       ],
-      "description": "A gray world filled with black animals, gray everyday life, and damp weather, where suddenly a yellow cat with blue eyes climbs out of its shabby cathouse."
+      "description": "Jaded 74-year-old reptile Leo has been stuck in the same Florida classroom for decades with his terrarium-mate turtle. When he learns he only has one year left to live, he plans to escape to experience life on the outside but instead gets caught up in the problems of his anxious students — including an impossibly mean substitute teacher."
     },
     {
       "id": "tt39818587",
@@ -473,24 +474,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39818587.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows an investigation into a double murder in 1999, with unexpected characters roped into the case as they search for justice amid intrigue and secrets."
-    },
-    {
-      "id": "tt8115900",
-      "type": "movie",
-      "name": "The Bad Guys",
-      "poster": "https://image.tmdb.org/t/p/w500/7qop80YfuO0BwJa1uXk1DXUUEwv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a8w3luV9uCjveB8v7grHfvXVOFJ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Crime",
-        "Family"
-      ],
-      "description": "When the Bad Guys, a crew of criminal animals, are finally caught after years of heists and being the world’s most-wanted villains, Mr. Wolf brokers a deal to save them all from prison."
     },
     {
       "id": "tt26445387",
@@ -963,6 +946,14 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35518410.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A police officer arrives at a seemingly peaceful station but faces pressure when human remains are discovered. Given one week to solve the murder, he must navigate demands from his department and an anxious public seeking swift justice."
+    },
+    {
+      "id": "tt33988385",
+      "type": "movie",
+      "name": "Karuppu",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33988385.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "By day, he fights with the law. By night, he is possessed by a god. [Karuppu] follows a brilliant lawyer turned divine avenger who takes a stand for the marginalized, proving that when human courts fail, the gods step in."
     }
   ]
 }
