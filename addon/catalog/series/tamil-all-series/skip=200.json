@@ -1,0 +1,182 @@
+{
+  "metas": [
+    {
+      "id": "tt38646611",
+      "type": "series",
+      "name": "Hana-Kimi",
+      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!"
+    },
+    {
+      "id": "tt11540908",
+      "type": "series",
+      "name": "Carrie",
+      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence."
+    },
+    {
+      "id": "tt47657304",
+      "type": "series",
+      "name": "Panthadikkaam",
+      "poster": "https://image.tmdb.org/t/p/w500/kMopd84DM1nAW8beYMKMie9bL6U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysOeCHAdEuMnfAcAxwCovOh3gTu.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Talk"
+      ],
+      "description": "The series traces Kerala's raw, emotional passion for football, looking at how the sport functions almost like a religion across local streets, villages, and generations during global tournaments like the FIFA World Cup."
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Lanterns",
+      "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
+    },
+    {
+      "id": "tt3432210",
+      "type": "series",
+      "name": "Yo-kai Watch",
+      "poster": "https://image.tmdb.org/t/p/w500/k8EM9rl22UAGtR2YUHNHsnMWggn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wuhvEfQpyPC82NdGqGutWsHPDlO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "After elementary schooler Keita Amano (Nate Adams) frees a Yo-kai butler named Whisper, he is granted a special watch that allows him to see the Yo-kai causing trouble all around him."
+    },
+    {
+      "id": "tt39640519",
+      "type": "series",
+      "name": "Chumbak",
+      "poster": "https://image.tmdb.org/t/p/w500/r2TJ9s9uhfxTssar1gBAWcxIXx7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "description": "Five quirky families navigate life as neighbors in Chumbak Colony, where chaotic conflicts and hilarious antics turn each day into a new chapter."
+    },
+    {
+      "id": "tt13311344",
+      "type": "series",
+      "name": "TSUKIMICHI -Moonlit Fantasy-",
+      "poster": "https://image.tmdb.org/t/p/w500/7XQ2dMEARAdUZQscnIJFPI54q3r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ciPDoPMqd3icCBHsIlhIb3UyOd2.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "Makoto Misumi is just an ordinary high school student living a regular life, but all of a sudden gets summoned to the other world to become a \"hero.\" The goddess of the other world, however, insults him for being different and strips his \"hero\" title, before casting him off to the wilderness at the edge of the world. As he wanders the wilderness, Makoto encounters dragons, spiders, orcs, dwarves, and all sorts of non-human tribes. Because Makoto comes from a different world, he is able to unleash unimaginable magical powers and combat skills. But just how will he handle his encounters with various species and survive in his new environment. In this fantasy, Makoto tries to transform the other world into a better place despite the humans and gods having turned their backs on him."
+    },
+    {
+      "id": "tt21097264",
+      "type": "series",
+      "name": "East of Eden",
+      "poster": "https://image.tmdb.org/t/p/w500/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama"
+      ],
+      "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations."
+    },
+    {
+      "id": "tt5045900",
+      "type": "series",
+      "name": "She Was Pretty",
+      "poster": "https://image.tmdb.org/t/p/w500/sIsUgKIFYAASpvvV5Aaip2xa7Zd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5auQnyJ0jQfiYlg88lsW0pCLBRJ.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A former ugly duckling tries to track down his childhood first love. But what will happen when a case of false identities backfires?"
+    },
+    {
+      "id": "tt32991344",
+      "type": "series",
+      "name": "Clevatess",
+      "poster": "https://image.tmdb.org/t/p/w500/8D13BxQUrtU6ORMpl8loY6Pukq7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nmg2cEZxA09VyDvioAuqd5jOW0.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "One of the Lords of Dark Beasts, Clevatess’s reign shatters when he revives a hero he personally slayed and adopts an orphaned humanoid baby—the last hope to save a dying world. Now bound together, what fate awaits this unlikely trio?"
+    },
+    {
+      "id": "tt2455514",
+      "type": "series",
+      "name": "Marvel's Hulk and the Agents of S.M.A.S.H.",
+      "poster": "https://image.tmdb.org/t/p/w500/gkGIiIIkHOeVXzwjBNFTRqTCnqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7p0QLfjFx1iJzJ6iB82mp7E9qIH.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.3",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Joined by the Agents of S.M.A.S.H., a humorously dysfunctional group of teammates who double as family, Hulk tackles threats that are too enormous for any other heroes to handle."
+    },
+    {
+      "id": "tt26228426",
+      "type": "series",
+      "name": "The Heavenly Idol",
+      "poster": "https://image.tmdb.org/t/p/w500/bJCgCO3NkBpRr7KPTVYrtva9daj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/14jnC8s55jqQA0OhlD9h5OifMJm.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Rembrary, a priest from a supernatural world, is about to defeat the Evil One, but suddenly finds himself incarnated in the body of a K-pop idol."
+    }
+  ]
+}
