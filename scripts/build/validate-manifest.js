@@ -1,6 +1,6 @@
 // Checks every manifest entry points at an existing file that exports getStreams.
 const fs = require("fs"), path = require("path");
-const root = path.join(__dirname, "..");
+const root = path.join(__dirname, "..", "..");
 const m = JSON.parse(fs.readFileSync(path.join(root, "manifest.json"), "utf8"));
 let bad = 0;
 for (const s of m.scrapers) {

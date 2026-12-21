@@ -4,11 +4,11 @@
   "description": "Local scraper providers for Nuvio",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.js",
-    "validate": "node scripts/validate-manifest.js",
-    "test": "node scripts/test-provider.js",
-    "sandbox": "node scripts/nuvio-sandbox.js",
-    "sync-catalogs": "node scripts/sync-catalogs.js"
+    "build": "node scripts/build/build.js",
+    "validate": "node scripts/build/validate-manifest.js",
+    "test": "node scripts/test/test-provider.js",
+    "sandbox": "node scripts/test/nuvio-sandbox.js",
+    "sync-catalogs": "node scripts/catalogs/sync-catalogs.js"
   },
   "devDependencies": {
     "cheerio-without-node-native": "*",

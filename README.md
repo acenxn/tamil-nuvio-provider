@@ -58,25 +58,47 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 
 ```
 tamil-nuvio-provider/
-├── manifest.json        # provider index read by Nuvio
-├── providers/
+├── manifest.json              # provider index read by Nuvio
+├── providers/                 # built ES2016 bundles loaded by Nuvio
 │   ├── animesalt.js
-│   ├── thengamoodi.js
+│   ├── animeworld.js
+│   ├── einthusan.js
+│   ├── ls2allanimes.js
 │   ├── piratexplay.js
+│   ├── tamilcrow.js
 │   ├── tamilgun.js
 │   ├── tamilyogi.js
-│   ├── tamilcrow.js
-│   ├── ls2allanimes.js
-│   ├── einthusan.js
-│   └── animeworld.js
+│   └── thengamoodi.js
+├── addon/                     # static Stremio-protocol catalog addon
+│   ├── manifest.json
+│   ├── health.json
+│   └── catalog/
+│       ├── movie/
+│       └── series/
+├── src/
+│   └── providers/             # provider source files (transpiled to providers/)
 ├── scripts/
-│   ├── build.js               # transpile src/providers -> providers
-│   ├── nuvio-sandbox.js       # emulate the Nuvio plugin runtime
-│   ├── test-provider.js       # run one provider from the CLI
-│   └── validate-manifest.js   # check manifest ↔ files
+│   ├── build/
+│   │   ├── build.js           # transpile src/providers -> providers
+│   │   └── validate-manifest.js # check manifest, providers, and catalogs
+│   ├── test/
+│   │   ├── test-provider.js   # run one provider from the CLI
+│   │   └── nuvio-sandbox.js   # emulate the Nuvio plugin runtime
+│   └── catalogs/
+│       ├── sync-catalogs.js   # refresh addon/ catalogs for all providers
+│       ├── providers.js       # per-provider catalog definitions
+│       └── tmdb.js            # TMDB lookup and deduplication helpers
 ├── tools/
-│   ├── animesalt-python/      # standalone Python client for animesalt.cx (not loaded by Nuvio)
-│   └── piratexplay-python/    # standalone Python client for piratexplay.cc + thengamoodi (not loaded by Nuvio)
+│   └── python/                # standalone Python API clients (not loaded by Nuvio)
+│       ├── animesalt/
+│       ├── piratexplay/
+│       ├── tamilcrow/
+│       └── tamilyogi/
+├── .github/
+│   └── workflows/
+│       └── sync-catalogs.yml  # scheduled 6-hour catalog refresh
+├── .agents/
+│   └── environment.json       # automatic environment setup
 ├── package.json
 └── README.md
 ```
