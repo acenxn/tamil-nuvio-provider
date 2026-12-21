@@ -379,31 +379,38 @@ async function scrapeTamilYogi() {
   return { movie, series };
 }
 
-// ── 8. TamilCrow (movies) ────────────────────────────────────────────────────
+// ── 8. MovieRulz (movies) ────────────────────────────────────────────────────
 
-async function scrapeTamilCrow() {
-  const baseUrl = "https://www.1tamilcrow.net";
+async function scrapeMovieRulz() {
+  const baseUrl = "https://www.5movierulz.boutique";
+  const urls = [
+    `${baseUrl}/category/tamil-featured`,
+    `${baseUrl}/category/tamil-featured/page/2`,
+  ];
   const raw = [];
   const seen = new Set();
 
-  for (let page = 1; page <= 4; page++) {
-    const url = page === 1 ? `${baseUrl}/` : `${baseUrl}/page/${page}/`;
+  for (let i = 0; i < urls.length; i++) {
     let html;
     try {
-      html = await fetchText(url, { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
+      html = await fetchText(urls[i], { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
     } catch (e) {
-      if (page === 1) throw e;
+      if (i === 0) throw e;
       break;
     }
-    const re = /class="post-listing-title"\s+href="(https?:\/\/(?:www\.)?1tamilcrow\.net\/[^"]+)"\s+title="([^"]+)"/gi;
+    const cardRe = /<div\s+class="cont_display">[\s\S]*?<a\b([^>]+)>/gi;
     let m;
     let count = 0;
-    while ((m = re.exec(html))) {
-      const href = m[1];
-      if (seen.has(href)) continue;
+    while ((m = cardRe.exec(html))) {
+      const attrs = m[1];
+      const hrefM = attrs.match(/\bhref="([^"]+)"/i);
+      if (!hrefM) continue;
+      const href = hrefM[1];
+      if (!/^https?:\/\/(?:www\.)?5movierulz\.boutique\/[^"]+\.html$/i.test(href) || seen.has(href)) continue;
       seen.add(href);
-      const title = decodeEntities(m[2]);
-      if (/episode|season|day \d+|live stream|vijay tv|serial/i.test(title)) continue;
+      const titleM = attrs.match(/\btitle="([^"]*)"/i);
+      const title = decodeEntities(titleM ? titleM[1] : "").replace(/\s+/g, " ").trim();
+      if (!title) continue;
       raw.push({ title });
       count++;
     }
@@ -460,7 +467,7 @@ const PROVIDER_CATALOGS = [
   { id: "thengamoodi",  name: "ThengaMoodi",  types: ["series"],          scrape: scrapeThengaMoodi },
   { id: "tamilgun",     name: "TamilGun",     types: ["movie"],           scrape: scrapeTamilGun },
   { id: "tamilyogi",    name: "TamilYogi",    types: ["movie", "series"], scrape: scrapeTamilYogi },
-  { id: "tamilcrow",    name: "TamilCrow",    types: ["movie"],           scrape: scrapeTamilCrow },
+  { id: "movierulz",    name: "MovieRulz",    types: ["movie"],           scrape: scrapeMovieRulz },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
 

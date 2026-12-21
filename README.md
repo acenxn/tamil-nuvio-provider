@@ -24,7 +24,7 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
    https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
    ```
 
-3. Adds combined **Latest Movies** & **Latest Series** rows plus dedicated per-provider rows for all 9 providers (`AnimeSalt`, `AnimeWorld`, `PirateXPlay`, `Ls2allAnimes`, `ThengaMoodi`, `TamilGun`, `TamilYogi`, `TamilCrow`, `Einthusan`).
+3. Adds combined **Latest Movies** & **Latest Series** rows plus dedicated per-provider rows for all 9 providers (`AnimeSalt`, `AnimeWorld`, `PirateXPlay`, `Ls2allAnimes`, `ThengaMoodi`, `TamilGun`, `TamilYogi`, `MovieRulz`, `Einthusan`).
 
 ## Providers
 
@@ -35,7 +35,7 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 | **PirateXPlay** | piratexplay.cc | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
 | **TamilGun** | tamilgun.now | movie | HLS (m3u8) | Tamil |
 | **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS (m3u8), 480p/720p/1080p | Tamil |
-| **TamilCrow** | 1tamilcrow.net | movie | MP4 480p/720p/1080p (OK.ru), HLS (VidHide, VOE) | Tamil |
+| **MovieRulz** | 5movierulz.boutique | movie | HLS (m3u8) (StreamVin multi-audio, Streamlare, Filelions) | Tamil, Telugu, Malayalam, Hindi, English |
 | **Ls2allAnimes** | ls2allanimes.fun | movie, tv | MKV 480p/720p/1080p (some 2160p) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
 | **Einthusan** | einthusan.tv (via einthusan.asaddon.com) | movie | MP4 720p/1080p | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
 | **AnimeWorld** | watchanimeworld.one | movie, tv | HLS (m3u8) | Hindi, Tamil, Telugu, English, Japanese |
@@ -46,7 +46,7 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 - **PirateXPlay**: matches titles by TMDB id. Returns Ravok and Vidmoly HLS streams. Abyss/Hydrax servers are skipped because their links only play inside Abyss's own web player. Handles shows that keep absolute episode numbers inside seasons (e.g. Naruto Shippuden).
 - **TamilGun**: movies only; resolves the spirituallifewell (Next.js) and playallu (AES-signed API) players to HLS URLs. Needs the stream's `Referer`/`Origin` headers.
 - **TamilYogi**: movies and web-series episodes. Resolves Vidara, Vidmoly, VidHide and Uqload embeds and lists each rendition (1080p/720p/480p) as its own stream. Abyss, player4me and dintezuvio uploads are skipped. Vidara links are tied to the IP that requested them.
-- **TamilCrow**: movies only. Each film has OK.ru, VidHide and VOE players; OK.ru gives separate 1080p/720p/480p MP4s, VidHide and VOE give HLS. OK.ru and VOE links are tied to the IP that requested them and expire after a few hours.
+- **MovieRulz**: movies only (Tamil, Telugu, Malayalam, Hindi, English). Because the site's search endpoint is behind a Cloudflare challenge, it discovers titles via the open category listing pages (`/category/<lang>-featured` and `/category/<lang>-movies-<year>`) selected from TMDB's language and release year. Resolves StreamVin (FirePlayer multi-audio HLS), Streamlare (`vcdnlare`), and Filelions/VidHide embeds. Magnet links, EasySyncr, Uperbox and HGLink are skipped.
 - **Ls2allAnimes**: anime movies and series. The site's API (a Hugging Face Space) is keyed by TMDB id and lists one Telegram-backed file per quality; each is served as a plain range-capable MKV, so every quality is its own stream. Fan dubs that share a TMDB id show up tagged `[Fan Dub]`. Series that number episodes straight through on the site (Naruto S2 = episodes 27-52) are mapped from TMDB season/episode. All files come from one shared Telegram-backed server: when it is busy it can drop below the bitrate even 480p needs, and playback buffers; 480p/720p start most reliably.
 - **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
 - **Ravok CDN fix (AnimeSalt, PirateXPlay)**: Ravok spreads video segments over several `as-cdnNN.top` hosts, and some ISPs block one of them (e.g. `as-cdn28.top`), which stops playback seconds in or with a connection reset / HTTP 403. Both providers test each host from the device; if any is unreachable they return `CDN fix` streams (1080p/720p/480p, all audio tracks) whose playlists are rewritten to use only reachable hosts, delivered as `data:` URLs (~270 KB per episode, ~1 MB per movie). The original link is kept as `(HLS, direct)`. On unblocked networks (or with WARP) only the direct link is returned.

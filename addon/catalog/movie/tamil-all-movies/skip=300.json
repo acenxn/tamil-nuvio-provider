@@ -1,6 +1,62 @@
 {
   "metas": [
     {
+      "id": "tt1757678",
+      "type": "movie",
+      "name": "Avatar: Fire and Ash",
+      "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
+    },
+    {
+      "id": "tt34792531",
+      "type": "movie",
+      "name": "Avaraachan & Sons",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34792531.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows Avarachan, his children and the various family and social relationships that shape their lives."
+    },
+    {
+      "id": "tt28508231",
+      "type": "movie",
+      "name": "Scooby-Doo! and Krypto, Too!",
+      "poster": "https://image.tmdb.org/t/p/w500/ntMOnvlYYnio7Fx3xqBu9B1Sz7f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7cdyAkpOCwRSbPF0S3HzVrfJCLi.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Family",
+        "Mystery",
+        "Fantasy",
+        "Comedy"
+      ],
+      "description": "When the Justice League goes missing and villains overrun Metropolis, there's only one team that can solve this mystery: Scooby-Doo and the gang! But wait, there's a new dog in town – Krypto – Superman's Superdog with Super Powers. Mystery Inc. will need all the help it can get when phantoms menace the Justice League's headquarters."
+    },
+    {
+      "id": "tt0438097",
+      "type": "movie",
+      "name": "Ice Age: The Meltdown",
+      "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "description": "Diego, Manny and Sid return in this sequel to the hit animated movie Ice Age. This time around, the deep freeze is over, and the ice-covered earth is starting to melt, which will destroy the trio's cherished valley. The impending disaster prompts them to reunite and warn all the other beasts about the desperate situation."
+    },
+    {
       "id": "tt0332452",
       "type": "movie",
       "name": "Troy",
@@ -1278,62 +1334,6 @@
         "TV Movie"
       ],
       "description": "Marinette's class is headed to New York, the city of superheroes, for French-American Friendship Week. But the arrival of Hawk Moth will complicate everything."
-    },
-    {
-      "id": "tt23063732",
-      "type": "movie",
-      "name": "Saving Bikini Bottom: The Sandy Cheeks Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/30YnfZdMNIV7noWLdvmcJS0cbnQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gcW8rMiA9OKbetpjAVAAdbGrDd8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Animation"
-      ],
-      "description": "When Bikini Bottom is scooped from the ocean, scientific squirrel Sandy Cheeks and her pal SpongeBob SquarePants saddle up for Texas to save their town."
-    },
-    {
-      "id": "tt12816634",
-      "type": "movie",
-      "name": "Miraculous World: Shanghai - The Legend of Ladydragon",
-      "poster": "https://image.tmdb.org/t/p/w500/ouUf9zIq8PzGROyWunyEhubfFMS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rlNnwObbMu5G2FaOUlacnUIdIIA.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animation",
-        "Family",
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "On school break, Marinette heads to Shanghai to meet Adrien. But after arriving, Marinette loses all her stuff, including the Miraculous that allows her to turn into Ladybug!"
-    },
-    {
-      "id": "tt39667834",
-      "type": "movie",
-      "name": "Lust Stories 3",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39667834.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Multiple narratives delve into contemporary relationships, portraying desire in its many forms while examining how vulnerability and unspoken tensions influence the ways people connect."
-    },
-    {
-      "id": "tt15478768",
-      "type": "movie",
-      "name": "Sharkdog’s Fintastic Halloween",
-      "poster": "https://image.tmdb.org/t/p/w500/llKx3r1iKqkojnAhQpED0GZwqKL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n9ikn33MeCpYyHN7apLj7QgQv0V.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.2",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Family"
-      ],
-      "description": "The Sharkpack gets ready for Halloween with the spooky legend of the \"Fearsome Fog\" — and Sharkdog must save trick-or-treating from a slimy sea monster!"
     }
   ]
 }

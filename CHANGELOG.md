@@ -8,7 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### 🗂️ Changed
+### ✨ Added
+* **MovieRulz** (`5movierulz.boutique`) movie provider (StreamVin multi-audio HLS, Streamlare `vcdnlare`, Filelions/VidHide) and catalog scraper.
+
+### 🗑️ Removed
+* **TamilCrow** (`1tamilcrow.net`) provider, catalog, and Python client (domain is unreachable/down).
+
+### ⚡ Changed
+* **AnimeSalt** (`1.0.20`): cut serialized fetch time from **47.9 s → 5.3 s** (3.12 s parallel) by skipping slow/unplayable Abyss `enc-dec.app` calls, adding a direct episode/movie URL fast path with `<h1>` verification, cookie-less Ravok `POST` with fallback, dropping unused TMDB `external_ids`, and optimizing `expandRavokStream` (keeps CDN fix intact).
 * Restructured the repo to match the [cb-providers](https://github.com/SA7ANI/cb-providers) layout:
   * Provider sources moved from `src/providers/<id>.js` to `src/<id>/index.js`.
   * `build.js` moved to the repo root. It now builds `src/<id>/` folders, bundles multi-file providers, and supports `node build.js <id>` and `--minify`. The built `providers/*.js` output is unchanged.

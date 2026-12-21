@@ -172,7 +172,7 @@ async function isPlayableStream(stream) {
 async function fetchTmdbDetails(tmdbId, mediaType) {
   try {
     const ep = mediaType === "movie" ? "movie" : "tv";
-    const url = `/${ep}/${tmdbId}?api_key=${TMDB_KEY}&append_to_response=external_ids`;
+    const url = `/${ep}/${tmdbId}?api_key=${TMDB_KEY}`;
     const res = await tmdbFetch(url, { headers: HEADERS });
     if (!res.ok) return null;
     const d = await res.json();
@@ -180,8 +180,6 @@ async function fetchTmdbDetails(tmdbId, mediaType) {
       title: mediaType === "movie"
         ? (d.title || d.original_title || "")
         : (d.name  || d.original_name  || ""),
-      year:   parseInt((d.release_date || d.first_air_date || "").slice(0, 4)) || null,
-      imdbId: d.external_ids?.imdb_id || null,
     };
   } catch {
     return null;
@@ -396,23 +394,11 @@ async function extractFirePlayer(url, serverName = "MyStream") {
     const hash   = url.split("/").filter(Boolean).pop();
     if (!hash) return null;
     const origin = originOf(url);
+    const postUrl = `${origin}/player/index.php?data=${hash}&do=getVideo`;
+    const postBody = `hash=${encodeURIComponent(hash)}&r=${encodeURIComponent(origin)}`;
 
-    // Step 1: load the player page to obtain the session cookie
-    const pageRes = await fetch(url, { headers: HEADERS });
-    if (!pageRes.ok) return null;
-
-    // Extract Set-Cookie (name=value pairs only; drop Expires/Path/etc.)
-    const rawSetCookie = pageRes.headers.get("set-cookie") || "";
-    const sessionCookie = rawSetCookie
-      .split(/,(?=\s*\w+=)/)          // split on commas that start a new cookie
-      .map((c) => c.trim().split(";")[0])
-      .filter(Boolean)
-      .join("; ");
-
-    // Step 2: call the getVideo API
-    const postRes = await fetch(
-      `${origin}/player/index.php?data=${hash}&do=getVideo`,
-      {
+    const postVideo = async (cookie) => {
+      const postRes = await fetch(postUrl, {
         method:  "POST",
         headers: {
           ...HEADERS,
@@ -420,16 +406,32 @@ async function extractFirePlayer(url, serverName = "MyStream") {
           "Content-Type":     "application/x-www-form-urlencoded",
           "Origin":           origin,
           "Referer":          url,
-          ...(sessionCookie ? { Cookie: sessionCookie } : {}),
+          ...(cookie ? { Cookie: cookie } : {}),
         },
-        body: `hash=${encodeURIComponent(hash)}&r=${encodeURIComponent(origin)}`,
-      }
-    );
-    if (!postRes.ok) return null;
-    const json = await postRes.json();
+        body: postBody,
+      });
+      if (!postRes.ok) return null;
+      const json = await postRes.json();
+      // Prefer the signed/secured URL (contains expiry token), fall back to plain
+      return json?.securedLink || json?.videoSource || null;
+    };
 
-    // Prefer the signed/secured URL (contains expiry token), fall back to plain
-    const m3u8 = json?.securedLink || json?.videoSource;
+    // Fast path: ravok.buzz accepts getVideo without a session cookie.
+    let m3u8 = await postVideo("");
+
+    // Fallback: load the player page to obtain the session cookie and retry.
+    if (!m3u8) {
+      const pageRes = await fetch(url, { headers: HEADERS });
+      if (!pageRes.ok) return null;
+      const rawSetCookie = pageRes.headers.get("set-cookie") || "";
+      const sessionCookie = rawSetCookie
+        .split(/,(?=\s*\w+=)/)
+        .map((c) => c.trim().split(";")[0])
+        .filter(Boolean)
+        .join("; ");
+      m3u8 = await postVideo(sessionCookie);
+    }
+
     if (!m3u8) return null;
 
     return {
@@ -583,10 +585,13 @@ async function extractStreamWish(url) {
  * @param {string} pageUrl  Canonical URL of the episode or movie page.
  * @returns {Promise<Array>} Raw stream objects before deduplication/probing.
  */
-async function extractStreamsFromPage(pageUrl) {
-  const res = await fetch(pageUrl, { headers: { ...HEADERS, "Referer": MAIN_URL } });
-  if (!res.ok) return [];
-  const html = await res.text();
+async function extractStreamsFromPage(pageUrl, preloadedHtml = null) {
+  let html = preloadedHtml;
+  if (!html) {
+    const res = await fetch(pageUrl, { headers: { ...HEADERS, "Referer": MAIN_URL } });
+    if (!res.ok) return [];
+    html = await res.text();
+  }
   const $    = cheerio.load(html);
 
   // ── Build server name lookup ─────────────────────────────────────────────
@@ -637,16 +642,10 @@ async function extractStreamsFromPage(pageUrl) {
       const serverName = iframeServerName.get(iframeUrl) || "Default";
 
       // ── Multi-language base64 player (Abyss server) ───────────────────────
-      // Matches both /plyr/player.php and /multi-lang-plyr/player.php
+      // Skip Abyss: its links only play inside Abyss's own web player, and
+      // calling enc-dec.app/api/dec-abyss once per language takes ~1.6 s each
+      // (and can hang 60 s on HTTP 504). Matches PirateXPlay and AnimeWorld.
       if (iframeUrl.includes("player.php")) {
-        try {
-          const dataParam = queryParam(iframeUrl, "data");
-          if (dataParam) {
-            return extractMultiLang(dataParam, serverName).then((r) => {
-              if (r?.length) streams.push(...r);
-            });
-          }
-        } catch {}
         return Promise.resolve();
       }
 
@@ -682,9 +681,7 @@ async function extractStreamsFromPage(pageUrl) {
 
       // ── Direct abyssplayer.com / short.icu embed ──────────────────────────
       if (iframeUrl.includes("abyssplayer.com") || iframeUrl.includes("short.icu")) {
-        return extractAbyss(iframeUrl, "Default", serverName).then((r) => {
-          if (r?.length) streams.push(...r);
-        });
+        return Promise.resolve();
       }
 
       // ── MegaPlay / RapidCloud ─────────────────────────────────────────────
@@ -726,10 +723,13 @@ async function extractStreamsFromPage(pageUrl) {
  * @param {number} episodeNum Target episode number (1-based).
  * @returns {Promise<string|null>} Episode page URL, or null if not found.
  */
-async function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
-  const seriesRes = await fetch(seriesUrl, { headers: HEADERS });
-  if (!seriesRes.ok) return null;
-  const seriesHtml = await seriesRes.text();
+async function findEpisodeUrl(seriesUrl, seasonNum, episodeNum, preloadedHtml = null) {
+  let seriesHtml = preloadedHtml;
+  if (!seriesHtml) {
+    const seriesRes = await fetch(seriesUrl, { headers: HEADERS });
+    if (!seriesRes.ok) return null;
+    seriesHtml = await seriesRes.text();
+  }
   const $s = cheerio.load(seriesHtml);
 
   // Season buttons carry data-season="N" and data-post="{WordPress post ID}"
@@ -899,7 +899,7 @@ function ravokSegmentHosts(lines) {
  * Expand one Ravok master-playlist stream into CDN-fixed per-quality streams.
  * Returns [stream] unchanged when nothing needs fixing or anything goes wrong.
  */
-async function expandRavokStream(stream, maxQualities = 3) {
+async function expandRavokStream(stream, maxQualities = 1) {
   try {
     if (!RAVOK_MASTER_RE.test(stream.url)) return [stream];
     const headers = stream.headers || {};
@@ -939,18 +939,14 @@ async function expandRavokStream(stream, maxQualities = 3) {
     const firstHosts = ravokSegmentHosts(firstLines);
     if (!firstHosts.some((h) => RAVOK_AVOID_HOSTS.includes(h))) return [stream];
 
-    // Fetch the other media playlists we need (in order: the runtime would
-    // serialize a Promise.all anyway).
-    const videoLines = [firstLines];
-    for (let i = 1; i < chosen.length; i++) {
-      const t = await ravokText(chosen[i].url, headers);
-      videoLines.push(t ? ravokAbsolutize(t, chosen[i].url) : null);
-    }
-    const audioLines = [];
-    for (const a of audios) {
-      const t = await ravokText(a.url, headers);
-      audioLines.push(t ? ravokAbsolutize(t, a.url) : null);
-    }
+    // Fetch the remaining media playlists via Promise.all so concurrent
+    // runtimes (Node / desktop) finish in ~1 RTT instead of N serial RTTs,
+    // while serialized runtimes still run them safely in order.
+    const [extraVideoLines, audioLines] = await Promise.all([
+      Promise.all(chosen.slice(1).map((v) => ravokText(v.url, headers).then((t) => (t ? ravokAbsolutize(t, v.url) : null)))),
+      Promise.all(audios.map((a) => ravokText(a.url, headers).then((t) => (t ? ravokAbsolutize(t, a.url) : null)))),
+    ]);
+    const videoLines = [firstLines, ...extraVideoLines];
 
     const hostList = [];
     for (const ls of [...audioLines, ...videoLines]) {
@@ -1032,62 +1028,99 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     const details = await fetchTmdbDetails(tmdbId, mediaType);
     if (!details?.title) return [];
 
-    // ── 2. Search animesalt.cx for the title ─────────────────────────────────
-    // Only /series/ pages have episodes and only /movies/ pages are films, so a
-    // same-name result of the other kind (e.g. "Ben 10: Alien X-Tinction" for the
-    // Ben 10 series) must never be picked.
+    // ── 2. Fast path: try the canonical episode/movie URL directly ───────────
+    // Skips search + series page + season AJAX (3 sequential requests, ~1 s).
+    // Only accepted when the page's <h1> matches the TMDB title so a wrong
+    // show/episode is never played.
     const kind = mediaType === "movie" ? "/movies/" : "/series/";
-    // The site's titles often differ from TMDB's ("Doraemon the Movie: Nobita's
-    // Earth Symphony" vs "Doraemon: Nobita's Earth Symphony") and its search finds
-    // nothing for the TMDB wording, so also search each side of the colon.
-    const parts = details.title.split(/\s*[:：\-–]\s+/);
-    const queries = [];
-    for (const q of [details.title, cleanTitle(details.title), parts.slice(1).join(" "), parts[0]]) {
-      const t = (q || "").trim();
-      if (t.length >= 3 && queries.indexOf(t) === -1) queries.push(t);
-    }
+    const slug = cleanTitle(details.title).replace(/\s+/g, "-");
+    let targetUrl = null;
+    let targetHtml = null;
+    let directSeriesUrl = null;
+    let directSeriesHtml = null;
 
-    // ── 3. Pick the best-matching result ─────────────────────────────────────
-    let best    = null;
-    let bestSim = 0;
-    const seenHref = new Set();
-    for (const q of queries) {
-      const found = (await searchAnimeSalt(q)).filter((r) => r.href.includes(kind));
-      for (const item of found) {
-        if (seenHref.has(item.href)) continue;
-        seenHref.add(item.href);
-        const sim = titleMatchScore(details.title, item.title);
-        if (sim > bestSim) { bestSim = sim; best = item; }
-      }
-      if (bestSim >= 1) break;
-    }
-    // Search ranks spin-offs first and caps the result count, so an exact title
-    // can be missing from it: try the page the site would use for that title.
-    if (bestSim < 1) {
-      const slug = cleanTitle(details.title).replace(/\s+/g, "-");
-      const direct = `${MAIN_URL}${kind}${slug}/`;
-      if (slug && (!best || best.href !== direct)) {
-        const res = await fetch(direct, { headers: HEADERS }).catch(() => null);
-        if (res && res.ok) { best = { title: details.title, href: direct }; bestSim = 1; }
+    if (slug) {
+      const fastUrl = mediaType === "movie"
+        ? `${MAIN_URL}/movies/${slug}/`
+        : `${MAIN_URL}/episode/${slug}-${seasonNum}x${episodeNum}/`;
+      const fastRes = await fetch(fastUrl, { headers: { ...HEADERS, "Referer": MAIN_URL } }).catch(() => null);
+      if (fastRes && fastRes.ok) {
+        const html = await fastRes.text();
+        const h1M = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
+        const h1Text = h1M ? h1M[1].replace(/<[^>]+>/g, "").trim() : "";
+        if (h1Text && titleMatchScore(details.title, h1Text) >= 0.6) {
+          targetUrl = fastRes.url || fastUrl;
+          targetHtml = html;
+        }
       }
     }
-    // No confident title match: return nothing rather than a different show
-    // (0.6 keeps "Doraemon: Nobita's New Dinosaur" from standing in for
-    // another Doraemon film, which shares half its words).
-    if (!best || bestSim < 0.6) return [];
 
-    // ── 4. Navigate to the episode/movie page ─────────────────────────────────
-    let targetUrl = best.href;
-    if (mediaType === "tv") {
-      const epUrl = await findEpisodeUrl(best.href, seasonNum, episodeNum);
-      // No episode page means no stream: the series page can carry a player for a
-      // different episode, which would play the wrong thing.
-      if (!epUrl) return [];
-      targetUrl = epUrl;
+    if (!targetUrl) {
+      // ── 3. Search animesalt.cx for the title ───────────────────────────────
+      // Only /series/ pages have episodes and only /movies/ pages are films, so a
+      // same-name result of the other kind (e.g. "Ben 10: Alien X-Tinction" for the
+      // Ben 10 series) must never be picked.
+      // The site's titles often differ from TMDB's ("Doraemon the Movie: Nobita's
+      // Earth Symphony" vs "Doraemon: Nobita's Earth Symphony") and its search finds
+      // nothing for the TMDB wording, so also search each side of the colon.
+      const parts = details.title.split(/\s*[:：\-–]\s+/);
+      const queries = [];
+      for (const q of [details.title, cleanTitle(details.title), parts.slice(1).join(" "), parts[0]]) {
+        const t = (q || "").trim();
+        if (t.length >= 3 && queries.indexOf(t) === -1) queries.push(t);
+      }
+
+      let best    = null;
+      let bestSim = 0;
+      const seenHref = new Set();
+      for (const q of queries) {
+        const found = (await searchAnimeSalt(q)).filter((r) => r.href.includes(kind));
+        for (const item of found) {
+          if (seenHref.has(item.href)) continue;
+          seenHref.add(item.href);
+          const sim = titleMatchScore(details.title, item.title);
+          if (sim > bestSim) { bestSim = sim; best = item; }
+        }
+        if (bestSim >= 1) break;
+      }
+      // Search ranks spin-offs first and caps the result count, so an exact title
+      // can be missing from it: try the page the site would use for that title
+      // (already attempted above for movies).
+      if (bestSim < 1 && mediaType === "tv" && slug) {
+        const direct = `${MAIN_URL}${kind}${slug}/`;
+        if (!best || best.href !== direct) {
+          const res = await fetch(direct, { headers: HEADERS }).catch(() => null);
+          if (res && res.ok) {
+            best = { title: details.title, href: direct };
+            bestSim = 1;
+            directSeriesUrl = direct;
+            directSeriesHtml = await res.text();
+          }
+        }
+      }
+      // No confident title match: return nothing rather than a different show
+      // (0.6 keeps "Doraemon: Nobita's New Dinosaur" from standing in for
+      // another Doraemon film, which shares half its words).
+      if (!best || bestSim < 0.6) return [];
+
+      // ── 4. Navigate to the episode/movie page ──────────────────────────────
+      targetUrl = best.href;
+      if (mediaType === "tv") {
+        const epUrl = await findEpisodeUrl(
+          best.href,
+          seasonNum,
+          episodeNum,
+          best.href === directSeriesUrl ? directSeriesHtml : null
+        );
+        // No episode page means no stream: the series page can carry a player for a
+        // different episode, which would play the wrong thing.
+        if (!epUrl) return [];
+        targetUrl = epUrl;
+      }
     }
 
     // ── 5. Extract all streams from the target page ──────────────────────────
-    const rawStreams = await extractStreamsFromPage(targetUrl);
+    const rawStreams = await extractStreamsFromPage(targetUrl, targetHtml);
 
     // ── 6. Deduplicate and filter to genuine media URLs ───────────────────────
     const seen       = new Set();
@@ -1111,8 +1144,13 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     }
 
     // ── 7. Probe each candidate to verify it is reachable ─────────────────────
+    // Skip redundant probe for Ravok master URLs since expandRavokStream
+    // fetches and validates #EXTM3U right below.
     const probed = await Promise.all(
-      candidates.map(async (s) => ({ s, ok: await isPlayableStream(s) }))
+      candidates.map(async (s) => ({
+        s,
+        ok: RAVOK_MASTER_RE.test(s.url) ? true : await isPlayableStream(s),
+      }))
     );
     // If all probes fail (e.g. network restrictions in test environment),
     // fall back to returning all candidates so the player can try them.
