@@ -1,7 +1,7 @@
 // Runs a built provider the way the Nuvio app does (QuickJS plugin runtime),
 // so API mismatches show up locally instead of silently returning no streams.
 //
-//   node scripts/nuvio-sandbox.js <provider> <tmdbId> <movie|tv> [season] [episode]
+//   node scripts/test/nuvio-sandbox.js <provider> <tmdbId> <movie|tv> [season] [episode]
 //
 // Mirrors NuvioMobile composeApp/.../plugins/runtime:
 //   - code is wrapped in `var module = {exports:{}}; (function(){ ... })();`
@@ -19,7 +19,7 @@ const CryptoJS = require("crypto-js");
 
 const [name, tmdbId, mediaType = "tv", season, episode] = process.argv.slice(2);
 if (!name || !tmdbId) {
-  console.error("Usage: node scripts/nuvio-sandbox.js <provider> <tmdbId> <movie|tv> [season] [episode]");
+  console.error("Usage: node scripts/test/nuvio-sandbox.js <provider> <tmdbId> <movie|tv> [season] [episode]");
   process.exit(1);
 }
 
@@ -171,7 +171,7 @@ const sandbox = {
 sandbox.globalThis = sandbox;
 vm.createContext(sandbox);
 
-const code = fs.readFileSync(path.join(__dirname, "..", "providers", `${name}.js`), "utf8");
+const code = fs.readFileSync(path.join(__dirname, "..", "..", "providers", `${name}.js`), "utf8");
 vm.runInContext(`var module = { exports: {} };\nvar exports = module.exports;\n(function() {\n${code}\n})();`, sandbox, { filename: `${name}.js` });
 
 const getStreams = vm.runInContext("module.exports.getStreams || globalThis.getStreams", sandbox);

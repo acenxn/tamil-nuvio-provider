@@ -1,3 +1,13 @@
 node_modules/
 *.log
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+

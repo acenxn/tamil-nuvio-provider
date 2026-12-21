@@ -2,8 +2,8 @@
  * Syncs Stremio/Nuvio-compatible static catalog JSON files for all 9 providers.
  *
  * Usage:
- *   node scripts/sync-catalogs.js                  # sync all providers
- *   node scripts/sync-catalogs.js --provider tamilgun
+ *   node scripts/catalogs/sync-catalogs.js                  # sync all providers
+ *   node scripts/catalogs/sync-catalogs.js --provider tamilgun
  *
  * Output layout (installable directly in Nuvio via Addons -> Add Addon):
  *   addon/manifest.json
@@ -17,10 +17,10 @@
 
 const fs = require("fs");
 const path = require("path");
-const { PROVIDER_CATALOGS } = require("./catalogs/providers");
-const { dedupeMetas } = require("./catalogs/tmdb");
+const { PROVIDER_CATALOGS } = require("./providers");
+const { dedupeMetas } = require("./tmdb");
 
-const ROOT = path.join(__dirname, "..");
+const ROOT = path.join(__dirname, "..", "..");
 const ADDON_DIR = path.join(ROOT, "addon");
 const CATALOG_DIR = path.join(ADDON_DIR, "catalog");
 const PAGE_SIZE = 100;
