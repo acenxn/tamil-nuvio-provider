@@ -8,7 +8,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 2. Add this repository URL:
 
    ```
-   https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
+   https://raw.githubusercontent.com/mr-robot-archive/tamil-nuvio-provider/refs/heads/main/manifest.json
    ```
 
 3. Enable the scrapers you want.
@@ -21,7 +21,7 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 2. Paste the catalog manifest URL:
 
    ```
-   https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
+   https://raw.githubusercontent.com/mr-robot-archive/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
    ```
 
 3. Adds combined **Latest Movies** & **Latest Series** rows plus dedicated per-provider rows for all 9 providers (`AnimeSalt`, `AnimeWorld`, `PirateXPlay`, `Ls2allAnimes`, `ThengaMoodi`, `TamilGun`, `TamilYogi`, `MovieRulz`, `Einthusan`).
@@ -48,8 +48,8 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 - **TamilYogi**: movies and web-series episodes. Resolves Vidara, Vidmoly, VidHide and Uqload embeds and lists each rendition (1080p/720p/480p) as its own stream. Abyss, player4me and dintezuvio uploads are skipped. Vidara links are tied to the IP that requested them.
 - **MovieRulz**: movies only (Tamil, Telugu, Malayalam, Hindi, English). Because the site's search endpoint is behind a Cloudflare challenge, it discovers titles via the open category listing pages (`/category/<lang>-featured` and `/category/<lang>-movies-<year>`) selected from TMDB's language and release year. Resolves StreamVin (FirePlayer multi-audio HLS), Streamlare (`vcdnlare`), and Filelions/VidHide embeds. Magnet links, EasySyncr, Uperbox and HGLink are skipped.
 - **Ls2allAnimes**: anime movies and series. The site's API (a Hugging Face Space) is keyed by TMDB id and lists one Telegram-backed file per quality; each is served as a plain range-capable MKV, so every quality is its own stream. Fan dubs that share a TMDB id show up tagged `[Fan Dub]`. Series that number episodes straight through on the site (Naruto S2 = episodes 27-52) are mapped from TMDB season/episode. All files come from one shared Telegram-backed server: when it is busy it can drop below the bitrate even 480p needs, and playback buffers; 480p/720p start most reliably.
-- **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Not every title is available.
-- **Ravok CDN fix (AnimeSalt, PirateXPlay)**: Ravok spreads video segments over several `as-cdnNN.top` hosts, and some ISPs block one of them (e.g. `as-cdn28.top`), which stops playback seconds in or with a connection reset / HTTP 403. Both providers test each host from the device; if any is unreachable they return `CDN fix` streams (1080p/720p/480p, all audio tracks) whose playlists are rewritten to use only reachable hosts, delivered as `data:` URLs (~270 KB per episode, ~1 MB per movie). The original link is kept as `(HLS, direct)`. On unblocked networks (or with WARP) only the direct link is returned.
+- **AnimeSalt**: streams only play when the player sends the `Referer` / `Origin` headers included on each stream object (`ravok.buzz`). Uses a direct episode/movie URL fast path (verified via `<h1>`) before falling back to search, skips unplayable Abyss embeds, and sends cookie-less Ravok `POST` requests with a GET+cookie fallback. Not every title is available.
+- **Ravok CDN fix (AnimeSalt, PirateXPlay, AnimeWorld)**: Ravok spreads video segments over several `as-cdnNN.top` hosts, and some ISPs block `as-cdn28.top`, which stops playback seconds in or with a connection reset / HTTP 403. Without slow live host probes, these providers rewrite playlists to route `as-cdn28.top` segments onto the other `as-cdnNN.top` hosts and return self-contained `data:` playlists (AnimeSalt returns the top quality CDN fix plus the original `(HLS, direct)` link).
 - **ThengaMoodi**: classic Tamil-dubbed cartoons. Only titles with a matching Blogspot mirror return streams (e.g. Pokémon, Avatar work; Ben 10 may not). Links are googlevideo URLs that expire after roughly 8 hours.
 - **Einthusan**: movies only, looked up by IMDb id through the public EinthusanTV Stremio addon, one stream per available dub (original language first). Links are signed `cdn1.einthusan.io` MP4s that expire after a while; they must be used unchanged.
 - **AnimeWorld**: same site theme and Zephyrix player as AnimeSalt, so it shares AnimeSalt's extractors and the Ravok/as-cdn CDN fix. The Zephyrix embed only answers when the site is sent as `Referer`. Shows the site numbers straight through (Naruto: site S1 = eps 1-57, TMDB S1 = 1-52) are mapped by absolute episode number. The per-language Abyss "dub player" is skipped (Abyss links only play in its own web player).
