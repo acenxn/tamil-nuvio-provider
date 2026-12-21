@@ -94,6 +94,21 @@
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
     },
     {
+      "id": "tt1764551",
+      "type": "movie",
+      "name": "Psycho Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined."
+    },
+    {
       "id": "tt41296534",
       "type": "movie",
       "name": "Melcow Pondicherry",
@@ -179,6 +194,18 @@
       "description": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people."
     },
     {
+      "id": "tt39978615",
+      "type": "movie",
+      "name": "Flag",
+      "poster": "https://image.tmdb.org/t/p/w500/dqkqJJcH8sWbc8J4AcCd6aLxBYa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkuIElBzaQ4bkqBX2jYtSmRX0Rc.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Flag transforms the tricolor into a living symbol of India's journey. Through the eyes of a boy, it becomes the story of every citizen a stirring reminder of courage, unity, and the pride that binds us together as a nation."
+    },
+    {
       "id": "tt38354266",
       "type": "movie",
       "name": "Chor Nikal Ke Bhaga 2",
@@ -249,6 +276,21 @@
         "Thriller"
       ],
       "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town."
+    },
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana: Rise of a Legend",
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
     },
     {
       "id": "tt50107649",
@@ -425,6 +467,19 @@
       "description": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two."
     },
     {
+      "id": "tt35434009",
+      "type": "movie",
+      "name": "Delivery Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/simwM18UKG0DSZXvzdKYM6ihUch.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever."
+    },
+    {
       "id": "tt43986787",
       "type": "movie",
       "name": "Orijinal",
@@ -478,21 +533,6 @@
       "description": "With the first anniversary of her wedding to Tarzan beckoning, Jane ponders how to make it the perfect English celebration."
     },
     {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana: Rise of a Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
-    },
-    {
       "id": "tt38984184",
       "type": "movie",
       "name": "418",
@@ -507,12 +547,19 @@
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain."
     },
     {
-      "id": "tt35434009",
+      "id": "tt39460608",
       "type": "movie",
-      "name": "Delivery Boy",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35434009.jpg?fallback=true",
+      "name": "Aaram",
+      "poster": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
       "releaseInfo": "2026",
-      "description": "A delivery rider who dreams of becoming a police officer steals money to save his critically injured mother. Months later, he discovers the man he robbed has been falsely accused of murder and risks everything to save him."
+      "imdbRating": "5.0",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide."
     },
     {
       "id": "tt2981768",
@@ -607,6 +654,21 @@
       "description": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them."
     },
     {
+      "id": "tt34515768",
+      "type": "movie",
+      "name": "O.M: Operation Mole",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Crime",
+        "Action",
+        "Thriller"
+      ],
+      "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within."
+    },
+    {
       "id": "tt26931203",
       "type": "movie",
       "name": "Barbie: Skipper and the Big Babysitting Adventure",
@@ -697,6 +759,21 @@
         "Drama"
       ],
       "description": "In 1980s Secunderabad, a marginalized tribe battles discrimination and fights for citizenship under an unexpected leader's guidance, challenging systemic oppression."
+    },
+    {
+      "id": "tt41687980",
+      "type": "movie",
+      "name": "Appa Kutty",
+      "poster": "https://image.tmdb.org/t/p/w500/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action."
     },
     {
       "id": "tt19770970",
@@ -790,14 +867,6 @@
       "description": "Olivizhiyaal, from the u.s., dreams of introducing her soulmate kavinSamson, a phd scholar, to the two people she admires most — her parents inIndia. She wants to share a happy news to them. But her smile fades when she learns that her parents, dr. Gautam raja, aSurgeon, and thara, an architect, a fiery social activist, have separated. A buried secret. A shattered trust. A photograph in a paris café that brings thePast crashing back. What did dr. Gautam do? Why did thara, a woman of unshakable ideals, walk away? As oli and kavin dive into the mystery, they uncover a hidden sin, a cry forJustice, and a chance for redemption. A family broken by truth... A daughter determined to heal it. In the end, will forgiveness light the way?"
     },
     {
-      "id": "tt34515768",
-      "type": "movie",
-      "name": "O.M: Operation Mole",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34515768.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "An emotional drama set in a gritty world ruled by lawbreakers and law-enforcers in close proximity where Greed, Power and Poverty unleash cruelty, criminality, violence and bloodshed."
-    },
-    {
       "id": "tt12093860",
       "type": "movie",
       "name": "Detective Conan: The Scarlet Bullet",
@@ -889,6 +958,19 @@
         "Drama"
       ],
       "description": "After heartbreak and turmoil, Jeeva uncovers his father's quiet sacrifices, inspiring him to chase his musical dreams and make his family proud."
+    },
+    {
+      "id": "tt38677070",
+      "type": "movie",
+      "name": "Niram",
+      "poster": "https://image.tmdb.org/t/p/w500/fFZwdY8GDMhJGfuszV5rJv5bW9B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cwd5HBPJlf7WCasrAUbLyTMs2yJ.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "description": "When a medical student mysteriously disappears, Dr. Krish becomes the prime suspect. His search for the truth draws him into a dangerous web of secrets, hidden operations and betrayal, where nothing is as it seems."
     },
     {
       "id": "tt40855841",
@@ -990,12 +1072,18 @@
       "description": "A daring treasure hunter throws caution to the wind, outwitting deadly traps and treacherous allies with sheer nerve and cunning."
     },
     {
-      "id": "tt41687980",
+      "id": "tt44878818",
       "type": "movie",
-      "name": "Appa Kutty",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41687980.jpg?fallback=true",
+      "name": "Bouma",
+      "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
       "releaseInfo": "2026",
-      "description": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action."
+      "imdbRating": "6.2",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A struggling singer returns to an isolated, secret-shrouded estate tied to her own forgotten past. Simultaneously, a police investigation into a series of missing women intersects with the estate, blurring past memories and active crime."
     },
     {
       "id": "tt5692622",
@@ -1078,6 +1166,18 @@
       "description": "A powerful drug cartel pulls the strings behind a facade of sun-soaked beaches as a gritty, violent underworld power struggle emerges during the crumbling of Portuguese colonial rule."
     },
     {
+      "id": "tt49856518",
+      "type": "movie",
+      "name": "Singgaramm",
+      "poster": "https://image.tmdb.org/t/p/w500/kToV4pTGJKn14mYEdzCkVZ9GYGK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/puBiVZrDkQdMhl5DWRqn2hEOLhw.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "An ordinary man finds himself cornered by a world that demands his surrender. Refusing to bow down, he summons the courage to stand his ground and sets out on a path that will rewrite his destiny."
+    },
+    {
       "id": "tt4954660",
       "type": "movie",
       "name": "Detective Conan: The Darkest Nightmare",
@@ -1153,6 +1253,20 @@
       "description": "Siddharth, an atheist and skeptic, is drawn into a mysterious journey surrounding the ancient Varahi temple at Mahendragiri. As he uncovers secrets connected to the sacred site, he is forced to confront forces beyond his understanding, challenging his beliefs and changing his perception of faith, destiny, and the supernatural."
     },
     {
+      "id": "tt32758159",
+      "type": "movie",
+      "name": "Once More",
+      "poster": "https://image.tmdb.org/t/p/w500/ljk9oaU1AtLYZWULmNLtJdtAKzX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nO6FYYAH71vOk6MKNiYzY3akBdM.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures."
+    },
+    {
       "id": "tt43738410",
       "type": "movie",
       "name": "Donga Naa Koduku",
@@ -1223,19 +1337,6 @@
       "description": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?"
     },
     {
-      "id": "tt38677070",
-      "type": "movie",
-      "name": "Niram",
-      "poster": "https://image.tmdb.org/t/p/w500/fFZwdY8GDMhJGfuszV5rJv5bW9B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cwd5HBPJlf7WCasrAUbLyTMs2yJ.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "description": "When a medical student mysteriously disappears, Dr. Krish becomes the prime suspect. His search for the truth draws him into a dangerous web of secrets, hidden operations and betrayal, where nothing is as it seems."
-    },
-    {
       "id": "tt35323618",
       "type": "movie",
       "name": "The India Story",
@@ -1247,6 +1348,21 @@
         "Thriller"
       ],
       "description": "A community confronts the devastating impact of pesticide contamination as industrial negligence threatens public health. The fight for accountability exposes systemic failures in regulatory oversight and corporate responsibility."
+    },
+    {
+      "id": "tt43089752",
+      "type": "movie",
+      "name": "Summer Holidays",
+      "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sQAoKRO5v5HppUopvGq8Z52TFC4.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond."
     },
     {
       "id": "tt39131708",
@@ -1321,21 +1437,6 @@
       "description": "In a magical faraway land, in a picturesque little village nestled among green meadows and rolling hills, lives a flock of carefree sheep. But their pastoral and stress-free life is interrupted when a pack of wolves sets up camp in the nearby ravine."
     },
     {
-      "id": "tt39460608",
-      "type": "movie",
-      "name": "Aaram",
-      "poster": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide."
-    },
-    {
       "id": "tt28541577",
       "type": "movie",
       "name": "Sardar 2",
@@ -1350,108 +1451,18 @@
       "description": "When the mysterious Black Dagger threatens national security, Inspector Vijay embarks on his most dangerous mission yet. As the battle unfolds, the extraordinary origin of legendary spy Sardar is finally revealed, uncovering the sacrifices that forged a legend and the secrets that could shape the future."
     },
     {
-      "id": "tt33056753",
+      "id": "tt38589436",
       "type": "movie",
-      "name": "Bhogi",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33056753.jpg?fallback=true",
+      "name": "Black Gold",
+      "poster": "https://image.tmdb.org/t/p/w500/vbgDuy8pddcNGhUUhYFy30N8EL3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fammMIgzXw8OtG4Sv8SfFkyarqx.jpg",
       "releaseInfo": "2026",
-      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him."
-    },
-    {
-      "id": "tt3303446",
-      "type": "movie",
-      "name": "Detective Conan: Private Eye in the Distant Sea",
-      "poster": "https://image.tmdb.org/t/p/w500/4QtpfeGuxWbfLMgBiP3u3MVws9M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xACr1uSjnqRzw8COb7UUmPca1ZZ.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animation",
-        "Action",
-        "Drama"
-      ],
-      "description": "It’s a high-stakes mystery on the high seas! Enjoying a free prize cruise on a military ship, Conan and his friends find their relaxation interrupted by the threat of possible explosives on board! It’s a race against time to find the culprit and save the ship — and potentially the whole country!"
-    },
-    {
-      "id": "tt0347791",
-      "type": "movie",
-      "name": "Pokémon Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/eySv5rdYLW1k6LxepxCNl8ND26R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6nfEmbfWMuMBenYMOY6Vdho3Ycg.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Action",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "description": "Ash, Pikachu and the gang try and stop a pair of thieves hiding out in the canals and alleyways of Altomare, the age-old water capital. Joining the adventure are two new legendary Pokémon, a pair of siblings named Latias and Latios, who serve as peacekeepers and protectors of the Soul Dew — a priceless treasure with a mysterious power."
-    },
-    {
-      "id": "tt5562070",
-      "type": "movie",
-      "name": "Wish Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/lnPf6hzANL6pVQTxUlsNYSuhT5l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4kIRrW1AlHP5Idne8CPHeQt8nR5.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Adventure"
-      ],
-      "description": "Determined teen Din is longing to reconnect with his childhood best friend when he meets a wish-granting dragon who shows him the magic of possibilities."
-    },
-    {
-      "id": "tt0448694",
-      "type": "movie",
-      "name": "Puss in Boots",
-      "poster": "https://image.tmdb.org/t/p/w500/7a5Jzjr9TmffGy76y1SZhn3sCiz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.6",
       "genres": [
         "Action",
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
+        "Drama",
+        "Thriller"
       ],
-      "description": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots."
-    },
-    {
-      "id": "tt33029123",
-      "type": "movie",
-      "name": "Hi :)",
-      "poster": "https://image.tmdb.org/t/p/w500/9Vgmpa0tcCzkbXf9AY0zXrai1oi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rGj0Td5ncKiTRCAw5OSDGV3kz1D.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "description": "Two individuals initially exchange a simple \"Hi,\" but through a series of chance encounters, shared experiences, and deep conversations, they gradually develop a strong connection and eventually fall in love."
-    },
-    {
-      "id": "tt2131586",
-      "type": "movie",
-      "name": "Detective Conan: The Eleventh Striker",
-      "poster": "https://image.tmdb.org/t/p/w500/9wUk85WRQrAxTOgxjdPwrmVQ2Se.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3O9mTh4gtFe4hBE4xNMdjQDkZ7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Action"
-      ],
-      "description": "Kogoro's detective agency receives a mysterious phone call. Someone on the other end warns about a bomb and leaves behind a code, which if Conan can decipher the riddle, he can stop the bomb. An adventure begins for Conan and the Detective Boys, taking place at a soccer match between Hideo Akagi of the Tokyo Spirits and Ryusuke Higo of Big Osaka."
+      "description": "The value of human hair is skyrocketing day by day.  dark color, length, and strength of Indian women's hair are highly prized in the global market. Millions of dollars circulate in this industry, which is controlled by commercial mafias. It is a well-known fact that wherever there is money, bloodshed, rivalry, and envy inevitably follow"
     }
   ]
 }

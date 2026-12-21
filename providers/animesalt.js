@@ -139,17 +139,14 @@ function isPlayableStream(stream) {
 }
 function fetchTmdbDetails(tmdbId, mediaType) {
   return __async(this, null, function* () {
-    var _a;
     try {
       const ep = mediaType === "movie" ? "movie" : "tv";
-      const url = `/${ep}/${tmdbId}?api_key=${TMDB_KEY}&append_to_response=external_ids`;
+      const url = `/${ep}/${tmdbId}?api_key=${TMDB_KEY}`;
       const res = yield tmdbFetch(url, { headers: HEADERS });
       if (!res.ok) return null;
       const d = yield res.json();
       return {
-        title: mediaType === "movie" ? d.title || d.original_title || "" : d.name || d.original_name || "",
-        year: parseInt((d.release_date || d.first_air_date || "").slice(0, 4)) || null,
-        imdbId: ((_a = d.external_ids) == null ? void 0 : _a.imdb_id) || null
+        title: mediaType === "movie" ? d.title || d.original_title || "" : d.name || d.original_name || ""
       };
     } catch (e) {
       return null;
@@ -294,26 +291,31 @@ function extractFirePlayer(url, serverName = "MyStream") {
       const hash = url.split("/").filter(Boolean).pop();
       if (!hash) return null;
       const origin = originOf(url);
-      const pageRes = yield fetch(url, { headers: HEADERS });
-      if (!pageRes.ok) return null;
-      const rawSetCookie = pageRes.headers.get("set-cookie") || "";
-      const sessionCookie = rawSetCookie.split(/,(?=\s*\w+=)/).map((c) => c.trim().split(";")[0]).filter(Boolean).join("; ");
-      const postRes = yield fetch(
-        `${origin}/player/index.php?data=${hash}&do=getVideo`,
-        {
+      const postUrl = `${origin}/player/index.php?data=${hash}&do=getVideo`;
+      const postBody = `hash=${encodeURIComponent(hash)}&r=${encodeURIComponent(origin)}`;
+      const postVideo = (cookie) => __async(null, null, function* () {
+        const postRes = yield fetch(postUrl, {
           method: "POST",
           headers: __spreadValues(__spreadProps(__spreadValues({}, HEADERS), {
             "x-requested-with": "XMLHttpRequest",
             "Content-Type": "application/x-www-form-urlencoded",
             "Origin": origin,
             "Referer": url
-          }), sessionCookie ? { Cookie: sessionCookie } : {}),
-          body: `hash=${encodeURIComponent(hash)}&r=${encodeURIComponent(origin)}`
-        }
-      );
-      if (!postRes.ok) return null;
-      const json = yield postRes.json();
-      const m3u8 = (json == null ? void 0 : json.securedLink) || (json == null ? void 0 : json.videoSource);
+          }), cookie ? { Cookie: cookie } : {}),
+          body: postBody
+        });
+        if (!postRes.ok) return null;
+        const json = yield postRes.json();
+        return (json == null ? void 0 : json.securedLink) || (json == null ? void 0 : json.videoSource) || null;
+      });
+      let m3u8 = yield postVideo("");
+      if (!m3u8) {
+        const pageRes = yield fetch(url, { headers: HEADERS });
+        if (!pageRes.ok) return null;
+        const rawSetCookie = pageRes.headers.get("set-cookie") || "";
+        const sessionCookie = rawSetCookie.split(/,(?=\s*\w+=)/).map((c) => c.trim().split(";")[0]).filter(Boolean).join("; ");
+        m3u8 = yield postVideo(sessionCookie);
+      }
       if (!m3u8) return null;
       return {
         name: `AnimeSalt [${serverName}] (HLS 1080p)`,
@@ -425,11 +427,14 @@ function extractStreamWish(url) {
     return null;
   });
 }
-function extractStreamsFromPage(pageUrl) {
+function extractStreamsFromPage(pageUrl, preloadedHtml = null) {
   return __async(this, null, function* () {
-    const res = yield fetch(pageUrl, { headers: __spreadProps(__spreadValues({}, HEADERS), { "Referer": MAIN_URL }) });
-    if (!res.ok) return [];
-    const html = yield res.text();
+    let html = preloadedHtml;
+    if (!html) {
+      const res = yield fetch(pageUrl, { headers: __spreadProps(__spreadValues({}, HEADERS), { "Referer": MAIN_URL }) });
+      if (!res.ok) return [];
+      html = yield res.text();
+    }
     const $ = cheerio.load(html);
     const serverNames = [];
     $(".server-btn").each((i, el) => {
@@ -461,15 +466,6 @@ function extractStreamsFromPage(pageUrl) {
       [...iframeUrls].map((iframeUrl) => {
         const serverName = iframeServerName.get(iframeUrl) || "Default";
         if (iframeUrl.includes("player.php")) {
-          try {
-            const dataParam = queryParam(iframeUrl, "data");
-            if (dataParam) {
-              return extractMultiLang(dataParam, serverName).then((r) => {
-                if (r == null ? void 0 : r.length) streams.push(...r);
-              });
-            }
-          } catch (e) {
-          }
           return Promise.resolve();
         }
         if (iframeUrl.includes("ravok.buzz") || iframeUrl.includes("play.zephyrix.org")) {
@@ -490,9 +486,7 @@ function extractStreamsFromPage(pageUrl) {
           });
         }
         if (iframeUrl.includes("abyssplayer.com") || iframeUrl.includes("short.icu")) {
-          return extractAbyss(iframeUrl, "Default", serverName).then((r) => {
-            if (r == null ? void 0 : r.length) streams.push(...r);
-          });
+          return Promise.resolve();
         }
         if (iframeUrl.includes("megaplay.buzz") || iframeUrl.includes("rapid-cloud.co")) {
           return extractMegaPlay(iframeUrl).then((r) => {
@@ -510,11 +504,14 @@ function extractStreamsFromPage(pageUrl) {
     return streams;
   });
 }
-function findEpisodeUrl(seriesUrl, seasonNum, episodeNum) {
+function findEpisodeUrl(seriesUrl, seasonNum, episodeNum, preloadedHtml = null) {
   return __async(this, null, function* () {
-    const seriesRes = yield fetch(seriesUrl, { headers: HEADERS });
-    if (!seriesRes.ok) return null;
-    const seriesHtml = yield seriesRes.text();
+    let seriesHtml = preloadedHtml;
+    if (!seriesHtml) {
+      const seriesRes = yield fetch(seriesUrl, { headers: HEADERS });
+      if (!seriesRes.ok) return null;
+      seriesHtml = yield seriesRes.text();
+    }
     const $s = cheerio.load(seriesHtml);
     let seasonBtn = $s(`[data-season="${seasonNum}"]`).first();
     if (!seasonBtn.length && seasonNum === 1) seasonBtn = $s("[data-season]").first();
@@ -636,7 +633,7 @@ function ravokSegmentHosts(lines) {
   }
   return hosts;
 }
-function expandRavokStream(stream, maxQualities = 3) {
+function expandRavokStream(stream, maxQualities = 1) {
   return __async(this, null, function* () {
     try {
       if (!RAVOK_MASTER_RE.test(stream.url)) return [stream];
@@ -670,16 +667,11 @@ function expandRavokStream(stream, maxQualities = 3) {
       const firstLines = ravokAbsolutize(firstText, chosen[0].url);
       const firstHosts = ravokSegmentHosts(firstLines);
       if (!firstHosts.some((h) => RAVOK_AVOID_HOSTS.includes(h))) return [stream];
-      const videoLines = [firstLines];
-      for (let i = 1; i < chosen.length; i++) {
-        const t = yield ravokText(chosen[i].url, headers);
-        videoLines.push(t ? ravokAbsolutize(t, chosen[i].url) : null);
-      }
-      const audioLines = [];
-      for (const a of audios) {
-        const t = yield ravokText(a.url, headers);
-        audioLines.push(t ? ravokAbsolutize(t, a.url) : null);
-      }
+      const [extraVideoLines, audioLines] = yield Promise.all([
+        Promise.all(chosen.slice(1).map((v) => ravokText(v.url, headers).then((t) => t ? ravokAbsolutize(t, v.url) : null))),
+        Promise.all(audios.map((a) => ravokText(a.url, headers).then((t) => t ? ravokAbsolutize(t, a.url) : null)))
+      ]);
+      const videoLines = [firstLines, ...extraVideoLines];
       const hostList = [];
       for (const ls of [...audioLines, ...videoLines]) {
         if (!ls) continue;
@@ -733,47 +725,73 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       const details = yield fetchTmdbDetails(tmdbId, mediaType);
       if (!(details == null ? void 0 : details.title)) return [];
       const kind = mediaType === "movie" ? "/movies/" : "/series/";
-      const parts = details.title.split(/\s*[:：\-–]\s+/);
-      const queries = [];
-      for (const q of [details.title, cleanTitle(details.title), parts.slice(1).join(" "), parts[0]]) {
-        const t = (q || "").trim();
-        if (t.length >= 3 && queries.indexOf(t) === -1) queries.push(t);
-      }
-      let best = null;
-      let bestSim = 0;
-      const seenHref = /* @__PURE__ */ new Set();
-      for (const q of queries) {
-        const found = (yield searchAnimeSalt(q)).filter((r) => r.href.includes(kind));
-        for (const item of found) {
-          if (seenHref.has(item.href)) continue;
-          seenHref.add(item.href);
-          const sim = titleMatchScore(details.title, item.title);
-          if (sim > bestSim) {
-            bestSim = sim;
-            best = item;
-          }
-        }
-        if (bestSim >= 1) break;
-      }
-      if (bestSim < 1) {
-        const slug = cleanTitle(details.title).replace(/\s+/g, "-");
-        const direct = `${MAIN_URL}${kind}${slug}/`;
-        if (slug && (!best || best.href !== direct)) {
-          const res = yield fetch(direct, { headers: HEADERS }).catch(() => null);
-          if (res && res.ok) {
-            best = { title: details.title, href: direct };
-            bestSim = 1;
+      const slug = cleanTitle(details.title).replace(/\s+/g, "-");
+      let targetUrl = null;
+      let targetHtml = null;
+      let directSeriesUrl = null;
+      let directSeriesHtml = null;
+      if (slug) {
+        const fastUrl = mediaType === "movie" ? `${MAIN_URL}/movies/${slug}/` : `${MAIN_URL}/episode/${slug}-${seasonNum}x${episodeNum}/`;
+        const fastRes = yield fetch(fastUrl, { headers: __spreadProps(__spreadValues({}, HEADERS), { "Referer": MAIN_URL }) }).catch(() => null);
+        if (fastRes && fastRes.ok) {
+          const html = yield fastRes.text();
+          const h1M = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
+          const h1Text = h1M ? h1M[1].replace(/<[^>]+>/g, "").trim() : "";
+          if (h1Text && titleMatchScore(details.title, h1Text) >= 0.6) {
+            targetUrl = fastRes.url || fastUrl;
+            targetHtml = html;
           }
         }
       }
-      if (!best || bestSim < 0.6) return [];
-      let targetUrl = best.href;
-      if (mediaType === "tv") {
-        const epUrl = yield findEpisodeUrl(best.href, seasonNum, episodeNum);
-        if (!epUrl) return [];
-        targetUrl = epUrl;
+      if (!targetUrl) {
+        const parts = details.title.split(/\s*[:：\-–]\s+/);
+        const queries = [];
+        for (const q of [details.title, cleanTitle(details.title), parts.slice(1).join(" "), parts[0]]) {
+          const t = (q || "").trim();
+          if (t.length >= 3 && queries.indexOf(t) === -1) queries.push(t);
+        }
+        let best = null;
+        let bestSim = 0;
+        const seenHref = /* @__PURE__ */ new Set();
+        for (const q of queries) {
+          const found = (yield searchAnimeSalt(q)).filter((r) => r.href.includes(kind));
+          for (const item of found) {
+            if (seenHref.has(item.href)) continue;
+            seenHref.add(item.href);
+            const sim = titleMatchScore(details.title, item.title);
+            if (sim > bestSim) {
+              bestSim = sim;
+              best = item;
+            }
+          }
+          if (bestSim >= 1) break;
+        }
+        if (bestSim < 1 && mediaType === "tv" && slug) {
+          const direct = `${MAIN_URL}${kind}${slug}/`;
+          if (!best || best.href !== direct) {
+            const res = yield fetch(direct, { headers: HEADERS }).catch(() => null);
+            if (res && res.ok) {
+              best = { title: details.title, href: direct };
+              bestSim = 1;
+              directSeriesUrl = direct;
+              directSeriesHtml = yield res.text();
+            }
+          }
+        }
+        if (!best || bestSim < 0.6) return [];
+        targetUrl = best.href;
+        if (mediaType === "tv") {
+          const epUrl = yield findEpisodeUrl(
+            best.href,
+            seasonNum,
+            episodeNum,
+            best.href === directSeriesUrl ? directSeriesHtml : null
+          );
+          if (!epUrl) return [];
+          targetUrl = epUrl;
+        }
       }
-      const rawStreams = yield extractStreamsFromPage(targetUrl);
+      const rawStreams = yield extractStreamsFromPage(targetUrl, targetHtml);
       const seen = /* @__PURE__ */ new Set();
       const candidates = [];
       for (const s of rawStreams) {
@@ -793,7 +811,10 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       }
       const probed = yield Promise.all(
         candidates.map((s) => __async(null, null, function* () {
-          return { s, ok: yield isPlayableStream(s) };
+          return {
+            s,
+            ok: RAVOK_MASTER_RE.test(s.url) ? true : yield isPlayableStream(s)
+          };
         }))
       );
       let final = probed.filter((r) => r.ok).map((r) => r.s);

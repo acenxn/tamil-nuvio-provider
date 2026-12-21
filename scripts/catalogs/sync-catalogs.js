@@ -153,7 +153,7 @@ function buildManifest() {
     id: "org.acenxn.tamilnuvio.catalog",
     version: rootManifest.version || "1.0.0",
     name: "Tamil Nuvio Catalogs",
-    description: "Movies & Series catalogs for all Tamil Nuvio providers (AnimeSalt, AnimeWorld, PirateXPlay, Ls2allAnimes, ThengaMoodi, TamilGun, TamilYogi, TamilCrow, Einthusan).",
+    description: "Movies & Series catalogs for all Tamil Nuvio providers (AnimeSalt, AnimeWorld, PirateXPlay, Ls2allAnimes, ThengaMoodi, TamilGun, TamilYogi, MovieRulz, Einthusan).",
     logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
     resources: ["catalog"],
     types: ["movie", "series"],

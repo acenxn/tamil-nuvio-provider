@@ -1,6 +1,118 @@
 {
   "metas": [
     {
+      "id": "tt41740111",
+      "type": "movie",
+      "name": "Kiku Chiranjeevi",
+      "poster": "https://image.tmdb.org/t/p/w500/uAlTYjwLAX9VCP8mSbKDiKzkqcS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gKq0JtdFQy1vp3A6nb0Tx264wYH.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "description": "A young man named Chiru, born with dextrocardia-a rare condition where his heart is on the right side of his chest faces struggles and challenges as he works to overcome his condition and achieve his goals."
+    },
+    {
+      "id": "tt0831848",
+      "type": "movie",
+      "name": "Crayon Shinchan the Movie: The Storm Called: The Adult Empire Strikes Back",
+      "poster": "https://image.tmdb.org/t/p/w500/heJkgOCx4pHqdooYA1h7B65ghvf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xGGqwdWOrCfOpwK6RGqswbihwxY.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Adventure"
+      ],
+      "description": "Shin-chan must rescue the adults of Kasukabe when they mysteriously abandon their responsibilities to relive their youth at the new 20th-century expo."
+    },
+    {
+      "id": "tt0875609",
+      "type": "movie",
+      "name": "Pokémon: Lucario and the Mystery of Mew",
+      "poster": "https://image.tmdb.org/t/p/w500/mh5RLos1JKaswUF12jbSUQt0arm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7qzuPx3ukGxCyLR9j0Ahg3fFI7r.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.0",
+      "genres": [
+        "Family",
+        "Adventure",
+        "Animation",
+        "Fantasy",
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "In the legendary past, before Poké Balls were invented, an aura-guiding hero Pokémon named Lucario sensed two groups of armies about to clash, and a threat of a massive war in front of Oldoran Castle in Kanto that would leave no survivors. He transferred this message to his master, the legendary hero Arlon, while he was being attacked by a violent group of Hellgar. During the battle, his sense of sight was lost and he was rendered unable to see. He used the detection of his Aura, and so with the offensive Wave Bomb, he eliminated them. Though by the threat, the queen of Rota, Lady Rin was resolute to die with her civilians, and so Arlon made a choice."
+    },
+    {
+      "id": "tt1172587",
+      "type": "movie",
+      "name": "Delhi Safari",
+      "poster": "https://image.tmdb.org/t/p/w500/lOHkT0UMej8KXKqm0VxQMysSvDw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/DV10WFsEWzShPhgMdVnckQUovH.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "5.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "description": "A group of animals in Sanjay Gandhi National Park plans to stop humans from building an apartment complex on their land."
+    },
+    {
+      "id": "tt0459080",
+      "type": "movie",
+      "name": "Beyblade the Movie: Fierce Battle",
+      "poster": "https://image.tmdb.org/t/p/w500/9EK8idfXyLGbMmUvcg2cX51Vxsx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vCzOuT343wXpbDemaDOFlUNkkUb.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "5.7",
+      "genres": [
+        "Adventure",
+        "Animation"
+      ],
+      "description": "Immediately after winning the National Championships, Tyson is challenged by a mysterious boy named Daichi, who is determined to become the next Beyblading champion. But when they battle, their Beyblades awaken ancient dark forces that take human form and become the evil Shadow-Bladers who vow to destroy mankind! Now it's up to Tyson and the Bladebreakers to defeat the Shadow-Bladers before they carry out their destructive plan. Will they succeed... or is this the end of the Bladebreakers?"
+    },
+    {
+      "id": "tt39389929",
+      "type": "movie",
+      "name": "The Investigation of Lucy Letby",
+      "poster": "https://image.tmdb.org/t/p/w500/jgZWsr8W1raLdxzuznUJ0ExgNHz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qhSfXdkrIzwYsyQ3Z9ehFmO3zjy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "An engaging and thought-provoking look at Lucy Letby, the former nurse serving life in prison after being convicted of the murders of seven infants and the attempted murders of seven others."
+    },
+    {
+      "id": "tt32644729",
+      "type": "movie",
+      "name": "Andharan",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32644729.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Karthika's fiancés mysteriously die before marriage. Officer Chezhiyan investigates the deaths and discovers dark secrets from her past, revealing the hidden forces haunting her life as truth and fear collide."
+    },
+    {
+      "id": "tt22695064",
+      "type": "movie",
+      "name": "Barbie: Epic Road Trip",
+      "poster": "https://image.tmdb.org/t/p/w500/a2a1Y6a6UriLJ0U7cGjphPOWQPK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jp9PSILtTJRz58bjpXfWRYC1XS4.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.4",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Animation"
+      ],
+      "description": "In this interactive adventure, Barbie goes on a cross-country trek with friends and makes big decisions about the future. Which dream will she choose?"
+    },
+    {
       "id": "tt2549540",
       "type": "movie",
       "name": "Pokémon the Movie: Kyurem vs. the Sword of Justice",
@@ -123,14 +235,6 @@
         "Mystery"
       ],
       "description": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart."
-    },
-    {
-      "id": "tt39309264",
-      "type": "movie",
-      "name": "Crazy Kalyanam",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39309264.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A father searches for a groom for his career-focused daughter, who confesses she loves someone else. Meanwhile, his unpredictable son-in-law creates chaos, switching between sober mornings and drunken nights."
     },
     {
       "id": "tt0110989",
@@ -293,14 +397,6 @@
       "description": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings."
     },
     {
-      "id": "tt41740111",
-      "type": "movie",
-      "name": "Kiku Chiranjeevi",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41740111.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A young man named Chiru, born with dextrocardia-a rare condition where his heart is on the right side of his chest faces struggles and challenges as he works to overcome his condition and achieve his goals."
-    },
-    {
       "id": "tt1517268",
       "type": "movie",
       "name": "Barbie",
@@ -361,14 +457,6 @@
         "Adventure"
       ],
       "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
-    },
-    {
-      "id": "tt33381528",
-      "type": "movie",
-      "name": "Premada Oorali",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33381528.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A Quirky and self-absorbed father-son duo's lives from a remote village, take an unexpected turn when an unconventional Daughter in Law enters their family, challenging societal judgment."
     },
     {
       "id": "tmdb:850818",
@@ -980,20 +1068,6 @@
       "description": "The Teen Titans are visited by the Nerdlucks, the Space Jam villains who tried to capture Michael Jordan and the Looney Tunes. Astonished to discover his fellow Titans have never seen Space Jam, Cyborg organizes an exclusive watch party."
     },
     {
-      "id": "tt27541778",
-      "type": "movie",
-      "name": "Anomie",
-      "poster": "https://image.tmdb.org/t/p/w500/j0ZLUMdBimCAkblfcaBlrGzzYoq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l76qBudwAJ3TfK4W2Fu6iWbDlhO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.3",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Zaara, a relentless sister seeking answers in her brother's unresolved case, confronts a police officer after days of failed investigation. As faith in the system erodes, she pursues the truth on parallel paths, leading to a haunting revelation."
-    },
-    {
       "id": "tt21158854",
       "type": "movie",
       "name": "Slasher",
@@ -1354,62 +1428,6 @@
         "Adventure"
       ],
       "description": "Times are changing for Manny the moody mammoth, Sid the motor mouthed sloth and Diego the crafty saber-toothed tiger. Life heats up for our heroes when they meet some new and none-too-friendly neighbors – the mighty dinosaurs."
-    },
-    {
-      "id": "tt1757678",
-      "type": "movie",
-      "name": "Avatar: Fire and Ash",
-      "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
-    },
-    {
-      "id": "tt34792531",
-      "type": "movie",
-      "name": "Avaraachan & Sons",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34792531.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows Avarachan, his children and the various family and social relationships that shape their lives."
-    },
-    {
-      "id": "tt28508231",
-      "type": "movie",
-      "name": "Scooby-Doo! and Krypto, Too!",
-      "poster": "https://image.tmdb.org/t/p/w500/ntMOnvlYYnio7Fx3xqBu9B1Sz7f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7cdyAkpOCwRSbPF0S3HzVrfJCLi.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animation",
-        "Family",
-        "Mystery",
-        "Fantasy",
-        "Comedy"
-      ],
-      "description": "When the Justice League goes missing and villains overrun Metropolis, there's only one team that can solve this mystery: Scooby-Doo and the gang! But wait, there's a new dog in town – Krypto – Superman's Superdog with Super Powers. Mystery Inc. will need all the help it can get when phantoms menace the Justice League's headquarters."
-    },
-    {
-      "id": "tt0438097",
-      "type": "movie",
-      "name": "Ice Age: The Meltdown",
-      "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
-      ],
-      "description": "Diego, Manny and Sid return in this sequel to the hit animated movie Ice Age. This time around, the deep freeze is over, and the ice-covered earth is starting to melt, which will destroy the trio's cherished valley. The impending disaster prompts them to reunite and warn all the other beasts about the desperate situation."
     }
   ]
 }

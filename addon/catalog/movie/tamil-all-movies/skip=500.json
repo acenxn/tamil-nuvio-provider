@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt28351240",
+      "type": "movie",
+      "name": "The Rise of Ashoka",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28351240.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "In a nation on the brink, rebellion is the only choice. [The Rise of Ashoka] follows a young student's gripping transformation from an angry campus protester into India’s most wanted revolutionary icon, proving that a single spark can ignite an entire country."
+    },
+    {
+      "id": "tt40601101",
+      "type": "movie",
+      "name": "Sattendru Maarudhu Vaanilai",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40601101.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A carefree orphan and a minister's runaway daughter marry on impulse. Their love is tested by financial struggles and powerful enemies-from corrupt politicians to jealous rivals-as they uncover hidden truths and fight to survive."
+    },
+    {
+      "id": "tt29026239",
+      "type": "movie",
+      "name": "Cheena Trophy",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29026239.jpg?fallback=true",
+      "releaseInfo": "2023",
+      "description": "Rajesh a struggling entrepreneur who runs a bakeshop, the arrival of Zheng, a woman from China. Her presence somewhat disrupts the rhythm of the village, leaving the audience curious about her identity and the reasons behind her visit."
+    },
+    {
+      "id": "tt14113634",
+      "type": "movie",
+      "name": "Drishyam 3",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14113634.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "The grave cannot keep a secret forever. Four-and-a-half years later, Georgekutty’s flawless cover-up begins to unravel, forcing a desperate father to script one final, mind-bending move to outsmart the law and save his family from ruin."
+    },
+    {
       "id": "tt38693803",
       "type": "movie",
       "name": "The Dark Satan",
