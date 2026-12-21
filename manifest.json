@@ -24,6 +24,16 @@
         "te",
         "en",
         "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Anime",
+        "Multi-Audio",
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "M3U8"
       ]
     },
     {
@@ -43,6 +53,13 @@
       "logo": "https://www.google.com/s2/favicons?domain=thengamoodi.blogspot.com&sz=128",
       "contentLanguage": [
         "ta"
+      ],
+      "category": "cartoons",
+      "maxResolution": "360p",
+      "tags": [
+        "Cartoons",
+        "Tamil Dubbed",
+        "MP4"
       ]
     },
     {
@@ -67,6 +84,16 @@
         "te",
         "en",
         "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Anime",
+        "Multi-Audio",
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "M3U8"
       ]
     },
     {
@@ -86,6 +113,13 @@
       "logo": "https://www.google.com/s2/favicons?domain=tamilgun.now&sz=128",
       "contentLanguage": [
         "ta"
+      ],
+      "category": "tamil",
+      "maxResolution": "1080p",
+      "tags": [
+        "Tamil",
+        "Movies",
+        "M3U8"
       ]
     },
     {
@@ -106,6 +140,14 @@
       "logo": "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
       "contentLanguage": [
         "ta"
+      ],
+      "category": "tamil",
+      "maxResolution": "1080p",
+      "tags": [
+        "Tamil",
+        "Movies",
+        "Web Series",
+        "M3U8"
       ]
     },
     {
@@ -126,6 +168,14 @@
       "logo": "https://www.google.com/s2/favicons?domain=1tamilcrow.net&sz=128",
       "contentLanguage": [
         "ta"
+      ],
+      "category": "tamil",
+      "maxResolution": "1080p",
+      "tags": [
+        "Tamil",
+        "Movies",
+        "MP4",
+        "M3U8"
       ]
     },
     {
@@ -152,6 +202,15 @@
         "en",
         "ml",
         "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "4K",
+      "tags": [
+        "Anime",
+        "Multi-Audio",
+        "Tamil",
+        "Telugu",
+        "MKV"
       ]
     },
     {
@@ -178,6 +237,16 @@
         "bn",
         "mr",
         "pa"
+      ],
+      "category": "indian",
+      "maxResolution": "1080p",
+      "tags": [
+        "Indian Cinema",
+        "Tamil",
+        "Hindi",
+        "Telugu",
+        "Malayalam",
+        "MP4"
       ]
     },
     {
@@ -202,6 +271,16 @@
         "te",
         "en",
         "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Anime",
+        "Multi-Audio",
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "M3U8"
       ]
     }
   ]

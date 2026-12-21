@@ -1,6 +1,6 @@
 # Tamil Nuvio Provider
 
-Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), structured like the All-in-One-Nuvio repository: a `manifest.json` index plus one self-contained JS file per provider.
+Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), structured like [cb-providers](https://github.com/SA7ANI/cb-providers): a `manifest.json` registry, provider sources in `src/<id>/`, and one self-contained bundle per provider in `providers/`.
 
 ## Install
 
@@ -54,87 +54,64 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 - **Einthusan**: movies only, looked up by IMDb id through the public EinthusanTV Stremio addon, one stream per available dub (original language first). Links are signed `cdn1.einthusan.io` MP4s that expire after a while; they must be used unchanged.
 - **AnimeWorld**: same site theme and Zephyrix player as AnimeSalt, so it shares AnimeSalt's extractors and the Ravok/as-cdn CDN fix. The Zephyrix embed only answers when the site is sent as `Referer`. Shows the site numbers straight through (Naruto: site S1 = eps 1-57, TMDB S1 = 1-52) are mapped by absolute episode number. The per-language Abyss "dub player" is skipped (Abyss links only play in its own web player).
 
-## Repository layout
+## 🛠️ Project Structure
 
-```
+```text
 tamil-nuvio-provider/
-├── manifest.json              # provider index read by Nuvio
-├── providers/                 # built ES2016 bundles loaded by Nuvio
+├── providers/                 # Production-ready, standalone provider bundles (what Nuvio loads)
 │   ├── animesalt.js
-│   ├── animeworld.js
-│   ├── einthusan.js
-│   ├── ls2allanimes.js
-│   ├── piratexplay.js
-│   ├── tamilcrow.js
 │   ├── tamilgun.js
 │   ├── tamilyogi.js
-│   └── thengamoodi.js
-├── addon/                     # static Stremio-protocol catalog addon
-│   ├── manifest.json
-│   ├── health.json
-│   └── catalog/
-│       ├── movie/
-│       └── series/
-├── src/
-│   └── providers/             # provider source files (transpiled to providers/)
+│   └── ... (9 modules)
+├── src/                       # Provider source, one folder per provider
+│   ├── _template/             # Starter provider (index.js, extractor.js, http.js)
+│   ├── animesalt/index.js
+│   ├── tamilgun/index.js
+│   └── ... (9 providers)
+├── addon/                     # Static Stremio-protocol catalog addon (Home / Discover rows)
 ├── scripts/
-│   ├── build/
-│   │   ├── build.js           # transpile src/providers -> providers
-│   │   └── validate-manifest.js # check manifest, providers, and catalogs
-│   ├── test/
-│   │   ├── test-provider.js   # run one provider from the CLI
-│   │   └── nuvio-sandbox.js   # emulate the Nuvio plugin runtime
-│   └── catalogs/
-│       ├── sync-catalogs.js   # refresh addon/ catalogs for all providers
-│       ├── providers.js       # per-provider catalog definitions
-│       └── tmdb.js            # TMDB lookup and deduplication helpers
-├── tools/
-│   └── python/                # standalone Python API clients (not loaded by Nuvio)
-│       ├── animesalt/
-│       ├── piratexplay/
-│       ├── tamilcrow/
-│       └── tamilyogi/
-├── .github/
-│   └── workflows/
-│       └── sync-catalogs.yml  # scheduled 6-hour catalog refresh
-├── .agents/
-│   └── environment.json       # automatic environment setup
-├── package.json
-└── README.md
+│   ├── validate-manifest.js   # Check manifest ↔ providers ↔ catalogs
+│   ├── test/                  # test-provider.js, nuvio-sandbox.js (Nuvio runtime emulator)
+│   └── catalogs/              # sync-catalogs.js + catalog definitions / TMDB helpers
+├── tools/python/              # Standalone Python API clients (not loaded by Nuvio)
+├── Assets/                    # Logos and images
+├── manifest.json              # Provider plugin registry (Nuvio standard)
+├── build.js                   # esbuild bundler & ES2016 transpiler for Hermes
+├── server.js                  # Local static server for testing in Nuvio over LAN
+├── DOCUMENTATION.md           # Provider development guide
+├── CHANGELOG.md
+├── LICENSE
+└── package.json
 ```
 
-## Provider contract
+---
 
-Each file in `providers/` exports:
+## 💻 Provider Development
 
-```js
-getStreams(tmdbId, mediaType, season, episode) // → Promise<Stream[]>
-```
-
-`mediaType` is `"movie"` or `"tv"`; `season`/`episode` are used for `tv`. Each stream is an object like:
-
-```js
-{ name, title, url, quality, headers?, provider }
-```
-
-Providers may use `cheerio-without-node-native` and `crypto-js`, which Nuvio supplies at runtime.
-
-## Development
-
-```powershell
+```bash
 npm install
-npm run build                                   # src/providers -> providers (what Nuvio loads)
-npm run sync-catalogs                           # refresh addon/ catalogs for all 9 providers
-npm run validate
+npm run build                                   # src/<id>/ -> providers/<id>.js (what Nuvio loads)
+npm run build:provider -- tamilgun              # build a single provider
+npm run build:watch                             # rebuild on every change in src/
+npm run validate                                # check manifest, providers, and catalogs
 npm run sandbox -- piratexplay 31910 tv 1 1     # run a provider the way Nuvio does (QuickJS rules, 60 s limit)
+npm run sync-catalogs                           # refresh addon/ catalogs for all 9 providers
+npm start                                       # serve manifest.json on your LAN for testing in Nuvio
 ```
 
-## Adding a provider
+Each provider exports `getStreams(tmdbId, mediaType, season, episode)` and resolves to a list of `{ name, title, url, quality, headers?, provider }` objects. Providers may use `cheerio-without-node-native` and `crypto-js`, which Nuvio supplies at runtime.
 
-1. Add `src/providers/<id>.js` exporting `getStreams`, then `npm run build`.
-2. Add an entry to `manifest.json` (`id`, `name`, `description`, `version`, `supportedTypes`, `filename`, `enabled`, `formats`, `logo`, `contentLanguage`).
+### Adding a provider
+
+1. Copy `src/_template/` to `src/<id>/` and implement `extractor.js`, then run `npm run build:provider -- <id>`.
+2. Register it in `manifest.json` (`id`, `name`, `description`, `version`, `author`, `supportedTypes`, `filename`, `enabled`, `formats`, `logo`, `contentLanguage`, `category`, `maxResolution`, `tags`).
 3. Run `npm run validate`, commit and push. Bump the entry's `version` when you change a provider so Nuvio refreshes it.
 
-## Disclaimer
+See [DOCUMENTATION.md](DOCUMENTATION.md) for the full guide.
 
-For educational use. These scrapers only read publicly reachable pages; no content is hosted here.
+---
+
+## ⚖️ License & Disclaimer
+
+- **License**: Licensed under the **GNU General Public License v3.0** (see [LICENSE](LICENSE)).
+- **Disclaimer**: For educational use. These scrapers only read publicly reachable pages; no content is hosted here.
