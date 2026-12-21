@@ -1,6 +1,30 @@
 {
   "metas": [
     {
+      "id": "tt31455863",
+      "type": "movie",
+      "name": "Kenatha Kanom",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31455863.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A dying village digs for water, but uncovers a nightmare. As a community unites to fight a severe shortage, their investigation cracks open a massive, life-threatening conspiracy, proving that the truth is far more dangerous than the drought."
+    },
+    {
+      "id": "tt35518410",
+      "type": "movie",
+      "name": "Dridam",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35518410.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A police officer arrives at a seemingly peaceful station but faces pressure when human remains are discovered. Given one week to solve the murder, he must navigate demands from his department and an anxious public seeking swift justice."
+    },
+    {
+      "id": "tt33988385",
+      "type": "movie",
+      "name": "Karuppu",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33988385.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "By day, he fights with the law. By night, he is possessed by a god. [Karuppu] follows a brilliant lawyer turned divine avenger who takes a stand for the marginalized, proving that when human courts fail, the gods step in."
+    },
+    {
       "id": "tt26559813",
       "type": "movie",
       "name": "Momacu",

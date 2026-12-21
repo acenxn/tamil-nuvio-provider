@@ -187,96 +187,98 @@
       "description": "While visiting Paris, Bugs Bunny wanders past the restaurants of Louie and Francois, rival chefs who fight to cook him until he promises to teach them the recipe for 'Louisiana Back-bay Bayou Bunny Bordelaise à la Antoine'."
     },
     {
-      "id": "tt9310328",
+      "id": "tt9174358",
       "type": "movie",
-      "name": "Altered Carbon: Resleeved",
-      "poster": "https://image.tmdb.org/t/p/w500/vlIYzx7cc4Wvaoh7ShjF2HZG45.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x6Dxc9Z17Yt9gtq7Dq6uCPbPcxD.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "name": "Monster Hunter: Legends of the Guild",
+      "poster": "https://image.tmdb.org/t/p/w500/nQnsD1u1n2aFq8qfu4dQrhLzaUp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zkPheFJAk0xjGW9IC3rAxjNuDSB.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.7",
       "genres": [
         "Animation",
-        "Science Fiction"
-      ],
-      "description": "On the planet Latimer, Takeshi Kovacs must protect a tattooist while investigating the death of a yakuza boss alongside a no-nonsense CTAC."
-    },
-    {
-      "id": "tt0142235",
-      "type": "movie",
-      "name": "Dragon Ball Z: Dead Zone",
-      "poster": "https://image.tmdb.org/t/p/w500/ywtyEDTM2YO7qod7USNNwhrAfvA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6SFrBoiuioqljN42pbTmyRKccTp.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animation",
+        "Adventure",
         "Action",
         "Fantasy"
       ],
-      "description": "In order to wish for immortality and avenge his father, Garlic Jr. collects the dragon balls, kidnapping Goku's son Gohan in the process. Goku, Kami, Piccolo, and Krillin unite to rescue Gohan and save the world from being sucked into a dead zone."
+      "description": "In a world where humans and fearsome monsters live in an uneasy balance, young hunter Aiden fights to save his village from destruction by a dragon."
     },
     {
-      "id": "tt0892791",
+      "id": "tt4007502",
       "type": "movie",
-      "name": "Shrek Forever After",
-      "poster": "https://image.tmdb.org/t/p/w500/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.4",
-      "genres": [
-        "Comedy",
-        "Adventure",
-        "Fantasy",
-        "Animation",
-        "Family"
-      ],
-      "description": "A midlife-crisis burdened Shrek, longing for the days of when he felt like a real ogre, makes a pact with magic deal-maker Rumpelstiltskin. But when he's duped and sent to a twisted version of Far Far Away—where Rumpelstiltskin is king, ogres are hunted, and he and Fiona have never met—he sets out to restore his world and reclaim his true love."
-    },
-    {
-      "id": "tt4191054",
-      "type": "movie",
-      "name": "Strange Magic",
-      "poster": "https://image.tmdb.org/t/p/w500/vjCdrK8gGRFnyuZb1j9BzgN2RaY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aUbyQhWcPS7S0Su2d9Tgk3NxdPk.jpg",
+      "name": "Frozen Fever",
+      "poster": "https://image.tmdb.org/t/p/w500/mPrDJ7puYzPLG5kPM96iNszF2sM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tQNop6scGYjapYo8j4wCSoVls0i.jpg",
       "releaseInfo": "2015",
-      "imdbRating": "7.2",
+      "imdbRating": "6.8",
       "genres": [
-        "Music",
         "Animation",
         "Family",
+        "Comedy",
         "Fantasy"
       ],
-      "description": "A love potion works its devious charms on fairies, elves and the swamp-dwelling Bog King as they all try to possess the potion for themselves."
+      "description": "On Anna's birthday, Elsa and Kristoff are determined to give her the best celebration ever, but Elsa's icy powers may put more than just the party at risk."
     },
     {
-      "id": "tt5755238",
+      "id": "tt1147527",
       "type": "movie",
-      "name": "Leo",
-      "poster": "https://image.tmdb.org/t/p/w500/gSOVog7ydsaF1YpgAqBqnKYFGY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/auXrHU6O17n9Tz11SHReoorjrU6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
+      "name": "Doraemon: Nobita and the Knights on Dinosaurs",
+      "poster": "https://image.tmdb.org/t/p/w500/4AMuQBdwHAGYDRgU8Ao3x4mR7cu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r32j1J9fPBCFtYNsTUDa2K0Jzcr.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "6.7",
       "genres": [
         "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "Nobita tries to prove to Doraemon and his friends that dinosaurs are still alive, and, after finding an underground cave, discovers a hollow earth civilization of knights and saurian steeds that Suneo must be rescued from."
+    },
+    {
+      "id": "tt0193163",
+      "type": "movie",
+      "name": "A Flintstone Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/ju3DMlm7cgQNIuWpY2UfZ201xxm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f6CVFnfzcoC6u6c9srDZu7CXF3G.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "TV Movie",
         "Comedy",
         "Family"
       ],
-      "description": "Jaded 74-year-old reptile Leo has been stuck in the same Florida classroom for decades with his terrarium-mate turtle. When he learns he only has one year left to live, he plans to escape to experience life on the outside but instead gets caught up in the problems of his anxious students — including an impossibly mean substitute teacher."
+      "description": "Santa has an accident at Fred's house on Christmas Eve, Fred and Barney have to continue his run for him."
     },
     {
-      "id": "tt1985966",
+      "id": "tt26684398",
       "type": "movie",
-      "name": "Cloudy with a Chance of Meatballs 2",
-      "poster": "https://image.tmdb.org/t/p/w500/ss5NcK2NWFg2YcKKYXLrk8q1myS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vWriOBVlgW0XWdgbOiijhyLW7B8.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.5",
+      "name": "SPY x FAMILY CODE: White",
+      "poster": "https://image.tmdb.org/t/p/w500/xlIQf4y9eB14iYzNN142tROIWON.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zVDJ4cRgSpHlILSm7kGiklHQ6O7.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
       "genres": [
         "Animation",
-        "Family",
-        "Comedy"
+        "Comedy",
+        "Adventure",
+        "Action"
       ],
-      "description": "After the disastrous food storm in the first film, Flint and his friends are forced to leave the town. Flint accepts the invitation from his idol Chester V to join The Live Corp Company, which has been tasked to clean the island, and where the best inventors in the world create technologies for the betterment of mankind. When Flint discovers that his machine still operates and now creates mutant food beasts like living pickles, hungry tacodiles, shrimpanzees and apple pie-thons, he and his friends must return to save the world."
+      "description": "While under the guise of taking his family on a weekend winter getaway, Loid's attempt to make progress on his current mission Operation Strix proves difficult when Anya mistakenly gets involved and triggers events that threaten world peace."
+    },
+    {
+      "id": "tmdb:1330269",
+      "type": "movie",
+      "name": "Upstream",
+      "poster": "https://image.tmdb.org/t/p/w500/zh878WBy7ovKuZiUdvD34CcpOSo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tjsWndjBKyE4mURD16aqIsnzgfx.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Upstream is the fully developed version of the short original song featured in the credits of my animated short film “Noose” (2016)"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:06:29.047Z",
+  "updatedAt": "2026-12-21T03:58:29.630Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-20T21:06:30.138Z",
+      "lastSuccess": "2026-12-21T03:58:32.214Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-20T21:06:29.966Z",
+      "lastSuccess": "2026-12-21T03:58:32.043Z",
       "error": null
     },
     "tamilcrow": {
@@ -46,7 +46,7 @@
         "series": 38
       },
       "lastSuccess": "2026-12-20T15:33:34.824Z",
-      "error": "HTTP 403 for https://watchanimeworld.one/series/"
+      "error": "HTTP 403 for https://watchanimeworld.one/movies/"
     },
     "ls2allanimes": {
       "name": "Ls2allAnimes",
@@ -55,7 +55,7 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-20T21:06:43.083Z",
+      "lastSuccess": "2026-12-21T03:58:45.224Z",
       "error": null
     },
     "piratexplay": {
@@ -63,9 +63,9 @@
       "reachable": true,
       "counts": {
         "movie": 118,
-        "series": 59
+        "series": 57
       },
-      "lastSuccess": "2026-12-20T21:06:43.794Z",
+      "lastSuccess": "2026-12-21T03:58:45.026Z",
       "error": null
     },
     "tamilyogi": {
@@ -75,7 +75,7 @@
         "movie": 55,
         "series": 1
       },
-      "lastSuccess": "2026-12-20T21:06:44.293Z",
+      "lastSuccess": "2026-12-21T03:58:44.993Z",
       "error": null
     },
     "tamilgun": {
@@ -84,7 +84,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-20T21:06:44.837Z",
+      "lastSuccess": "2026-12-21T03:58:46.631Z",
       "error": null
     }
   }

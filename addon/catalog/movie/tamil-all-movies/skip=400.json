@@ -1,21 +1,35 @@
 {
   "metas": [
     {
-      "id": "tt0133240",
+      "id": "tt33384612",
       "type": "movie",
-      "name": "Treasure Planet",
-      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.6",
+      "name": "VIRGIN PUNK Clockwork Girl",
+      "poster": "https://image.tmdb.org/t/p/w500/2Dn39hUknCFPcgNBk1YBeGdCDGx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qNkLpxlGkNCGb68VpuFzoIY67Bj.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
       "genres": [
-        "Science Fiction",
-        "Adventure",
         "Animation",
-        "Family",
-        "Fantasy"
+        "Action",
+        "Science Fiction"
       ],
-      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure."
+      "description": "In an unforgiving world, Ubu Kamigori hunts criminals as a bounty hunter. But one day, waiting in her home is the man she shares a sordid history with—Mr. Elegance. And so, her destiny begins to unravel."
+    },
+    {
+      "id": "tt2936864",
+      "type": "movie",
+      "name": "Buddha 2: The Endless Journey",
+      "poster": "https://image.tmdb.org/t/p/w500/gG6c8TA6VsH5iDqAey8YNcwhQPt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t4zre7QdIQPtM1khpn0b5TGFDvU.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Drama",
+        "History",
+        "Horror"
+      ],
+      "description": "2500 years ago, in India, Siddhartha was born as a prince of the Shakya clan, but he gives up his position as a prince to see the world. He meets a strange boy named Assaji, who can predict the future, a monk with only one eye and Depa. Siddhartha continues traveling. Siddhartha is overwhelmed by the sufferings he witnesses around him. Meanwhile, Prince Ruri of Kosara begins his attack on the Shakya clan.  Second Buddha movie from Tezuka Productions."
     },
     {
       "id": "tt0113799",
@@ -31,6 +45,23 @@
         "Science Fiction"
       ],
       "description": "Three back-to-back anime films by three different directors make up this sci-fi trilogy three years in the making."
+    },
+    {
+      "id": "tt0117705",
+      "type": "movie",
+      "name": "Space Jam",
+      "poster": "https://image.tmdb.org/t/p/w500/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "6.8",
+      "genres": [
+        "Family",
+        "Science Fiction",
+        "Fantasy",
+        "Comedy",
+        "Animation"
+      ],
+      "description": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens."
     },
     {
       "id": "tt39368916",
@@ -55,22 +86,6 @@
       "description": "A gifted runner trains a determined but unskilled classmate, unaware he's creating a rival who will challenge him on the track for years to come."
     },
     {
-      "id": "tt0166792",
-      "type": "movie",
-      "name": "Scooby-Doo on Zombie Island",
-      "poster": "https://image.tmdb.org/t/p/w500/7EdvFUGvT5Pn8rUFRKCrdUzNthf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jiWfL7ilvshB5i9wUhVRZZNJb5l.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Family",
-        "Horror"
-      ],
-      "description": "After going their separate ways, Scooby-Doo, Shaggy, Velma, Daphne, and Fred reunite to investigate the ghost of Moonscar the pirate on a haunted bayou island, but it turns out the swashbuckler's spirit isn't the only creepy character on the island. The sleuths also meet up with cat creatures and zombies... and it looks like for the first time in their lives, these ghouls might actually be real."
-    },
-    {
       "id": "tt37963237",
       "type": "movie",
       "name": "Varavu",
@@ -91,6 +106,23 @@
         "Romance"
       ],
       "description": "Yamada is a shy second-year high school girl who is a member of the greenery committee. Kase from the class next to hers is a beautiful girl who is the ace of the school's track team. As a result of the morning glories planted by Yamada, the distance between the two people who have never exchanged words shrinks little by little."
+    },
+    {
+      "id": "tt0133240",
+      "type": "movie",
+      "name": "Treasure Planet",
+      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.6",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure."
     },
     {
       "id": "tt43665767",
@@ -373,6 +405,22 @@
       "description": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges."
     },
     {
+      "id": "tt9174358",
+      "type": "movie",
+      "name": "Monster Hunter: Legends of the Guild",
+      "poster": "https://image.tmdb.org/t/p/w500/nQnsD1u1n2aFq8qfu4dQrhLzaUp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zkPheFJAk0xjGW9IC3rAxjNuDSB.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.7",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "description": "In a world where humans and fearsome monsters live in an uneasy balance, young hunter Aiden fights to save his village from destruction by a dragon."
+    },
+    {
       "id": "tt43123022",
       "type": "movie",
       "name": "Mister Middle Class",
@@ -381,19 +429,20 @@
       "description": "Crushed by unexpected hurdles that threaten to derail his lifelong dreams, a humble middle-class man must navigate mounting hardship and strained bonds to discover that true success lies in perseverance, self-worth, and family."
     },
     {
-      "id": "tt0142235",
+      "id": "tt4007502",
       "type": "movie",
-      "name": "Dragon Ball Z: Dead Zone",
-      "poster": "https://image.tmdb.org/t/p/w500/ywtyEDTM2YO7qod7USNNwhrAfvA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6SFrBoiuioqljN42pbTmyRKccTp.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "6.9",
+      "name": "Frozen Fever",
+      "poster": "https://image.tmdb.org/t/p/w500/mPrDJ7puYzPLG5kPM96iNszF2sM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tQNop6scGYjapYo8j4wCSoVls0i.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.8",
       "genres": [
         "Animation",
-        "Action",
+        "Family",
+        "Comedy",
         "Fantasy"
       ],
-      "description": "In order to wish for immortality and avenge his father, Garlic Jr. collects the dragon balls, kidnapping Goku's son Gohan in the process. Goku, Kami, Piccolo, and Krillin unite to rescue Gohan and save the world from being sucked into a dead zone."
+      "description": "On Anna's birthday, Elsa and Kristoff are determined to give her the best celebration ever, but Elsa's icy powers may put more than just the party at risk."
     },
     {
       "id": "tt39300072",
@@ -404,21 +453,21 @@
       "description": "Set in vibrant Perambur, a conservative Telugu boy and a spirited Anglo-Indian woman fall in love, sparking a chaotic cross-cultural romance that pits deep-rooted family traditions against the unpredictable test of true connection."
     },
     {
-      "id": "tt0892791",
+      "id": "tt1147527",
       "type": "movie",
-      "name": "Shrek Forever After",
-      "poster": "https://image.tmdb.org/t/p/w500/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.4",
+      "name": "Doraemon: Nobita and the Knights on Dinosaurs",
+      "poster": "https://image.tmdb.org/t/p/w500/4AMuQBdwHAGYDRgU8Ao3x4mR7cu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r32j1J9fPBCFtYNsTUDa2K0Jzcr.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "6.7",
       "genres": [
-        "Comedy",
-        "Adventure",
-        "Fantasy",
         "Animation",
-        "Family"
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Science Fiction"
       ],
-      "description": "A midlife-crisis burdened Shrek, longing for the days of when he felt like a real ogre, makes a pact with magic deal-maker Rumpelstiltskin. But when he's duped and sent to a twisted version of Far Far Away—where Rumpelstiltskin is king, ogres are hunted, and he and Fiona have never met—he sets out to restore his world and reclaim his true love."
+      "description": "Nobita tries to prove to Doraemon and his friends that dinosaurs are still alive, and, after finding an underground cave, discovers a hollow earth civilization of knights and saurian steeds that Suneo must be rescued from."
     },
     {
       "id": "tt31417054",
@@ -429,20 +478,20 @@
       "description": "Two close friends become entangled in a high-stakes conflict driven by power, ego, and vengeance, exploring how circumstances shape human nature."
     },
     {
-      "id": "tt4191054",
+      "id": "tt0193163",
       "type": "movie",
-      "name": "Strange Magic",
-      "poster": "https://image.tmdb.org/t/p/w500/vjCdrK8gGRFnyuZb1j9BzgN2RaY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aUbyQhWcPS7S0Su2d9Tgk3NxdPk.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.2",
+      "name": "A Flintstone Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/ju3DMlm7cgQNIuWpY2UfZ201xxm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f6CVFnfzcoC6u6c9srDZu7CXF3G.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
       "genres": [
-        "Music",
         "Animation",
-        "Family",
-        "Fantasy"
+        "TV Movie",
+        "Comedy",
+        "Family"
       ],
-      "description": "A love potion works its devious charms on fairies, elves and the swamp-dwelling Bog King as they all try to possess the potion for themselves."
+      "description": "Santa has an accident at Fred's house on Christmas Eve, Fred and Barney have to continue his run for him."
     },
     {
       "id": "tt39398861",
@@ -453,27 +502,25 @@
       "description": "Caught in a hilarious tangled web of his own making, a charming college student secretly juggles three girlfriends—until love, lust, and chaos collide in a wild, unpredictable mess where keeping the truth hidden becomes impossible."
     },
     {
-      "id": "tt5755238",
-      "type": "movie",
-      "name": "Leo",
-      "poster": "https://image.tmdb.org/t/p/w500/gSOVog7ydsaF1YpgAqBqnKYFGY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/auXrHU6O17n9Tz11SHReoorjrU6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Jaded 74-year-old reptile Leo has been stuck in the same Florida classroom for decades with his terrarium-mate turtle. When he learns he only has one year left to live, he plans to escape to experience life on the outside but instead gets caught up in the problems of his anxious students — including an impossibly mean substitute teacher."
-    },
-    {
       "id": "tt39818587",
       "type": "movie",
       "name": "Newton's 3rd Law",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39818587.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows an investigation into a double murder in 1999, with unexpected characters roped into the case as they search for justice amid intrigue and secrets."
+    },
+    {
+      "id": "tmdb:1330269",
+      "type": "movie",
+      "name": "Upstream",
+      "poster": "https://image.tmdb.org/t/p/w500/zh878WBy7ovKuZiUdvD34CcpOSo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tjsWndjBKyE4mURD16aqIsnzgfx.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Upstream is the fully developed version of the short original song featured in the credits of my animated short film “Noose” (2016)"
     },
     {
       "id": "tt26445387",
@@ -930,30 +977,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38693803.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "During the East India Company era, a botched witchcraft ritual curses Asthinapuram village for generations. Years later, a young man battles this dark legacy to rescue his beloved from its fatal hold."
-    },
-    {
-      "id": "tt31455863",
-      "type": "movie",
-      "name": "Kenatha Kanom",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31455863.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A dying village digs for water, but uncovers a nightmare. As a community unites to fight a severe shortage, their investigation cracks open a massive, life-threatening conspiracy, proving that the truth is far more dangerous than the drought."
-    },
-    {
-      "id": "tt35518410",
-      "type": "movie",
-      "name": "Dridam",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35518410.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A police officer arrives at a seemingly peaceful station but faces pressure when human remains are discovered. Given one week to solve the murder, he must navigate demands from his department and an anxious public seeking swift justice."
-    },
-    {
-      "id": "tt33988385",
-      "type": "movie",
-      "name": "Karuppu",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33988385.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "By day, he fights with the law. By night, he is possessed by a god. [Karuppu] follows a brilliant lawyer turned divine avenger who takes a stand for the marginalized, proving that when human courts fail, the gods step in."
     }
   ]
 }

@@ -1,34 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt11540908",
-      "type": "series",
-      "name": "Carrie",
-      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence."
-    },
-    {
-      "id": "tt47657304",
-      "type": "series",
-      "name": "Panthadikkaam",
-      "poster": "https://image.tmdb.org/t/p/w500/kMopd84DM1nAW8beYMKMie9bL6U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysOeCHAdEuMnfAcAxwCovOh3gTu.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Talk"
-      ],
-      "description": "The series traces Kerala's raw, emotional passion for football, looking at how the sport functions almost like a religion across local streets, villages, and generations during global tournaments like the FIFA World Cup."
-    },
-    {
       "id": "tt26545992",
       "type": "series",
       "name": "Lanterns",
