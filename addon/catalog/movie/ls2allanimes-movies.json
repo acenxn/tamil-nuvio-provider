@@ -87,7 +87,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Adventure",
@@ -749,7 +749,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/xBOipwFIZS2uLk0FwmKpysCx4HD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1MxdxiUvKCbuKDoeiuq668eIKb8.jpg",
       "releaseInfo": "2021",
-      "imdbRating": "6.2",
+      "imdbRating": "6.1",
       "genres": [
         "Animation",
         "Comedy",
@@ -986,12 +986,13 @@
       "description": "Police officers around Tokyo are being murdered by an unknown assailant. When Ran witnesses an attempt on the life of one of her friends in the police, she loses her memory. Now, Conan and Inspector Megure must find the murderer while Ran attempts to regain her lost memories."
     },
     {
-      "id": "tmdb:316873",
+      "id": "tt3737650",
       "type": "movie",
       "name": "Detective Conan: Sunflowers of Inferno",
       "poster": "https://image.tmdb.org/t/p/w500/phTv5vD6nLCLrtUKWRHMBJGU7Bi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3iMg59ZgBxm9Qm4fdRawnZLI4Vo.jpg",
       "releaseInfo": "2015",
+      "imdbRating": "6.2",
       "genres": [
         "Animation",
         "Crime",
@@ -1050,12 +1051,13 @@
       "description": "Phineas and Ferb get trapped in an alternate dimension where the evil Doofenshmirtz rules the tri-state area. They must find a way back home with the help of their pet platypus named Perry, who they discover is a secret agent."
     },
     {
-      "id": "tmdb:284019",
+      "id": "tt33336639",
       "type": "movie",
       "name": "Phineas and Ferb: Mission Marvel",
       "poster": "https://image.tmdb.org/t/p/w500/da2AREjdecPInHzWeZ550X1aYDU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cmQdrAsmZomfAl3v7WurDvZM7UK.jpg",
       "releaseInfo": "2013",
+      "imdbRating": "6.6",
       "genres": [
         "Animation",
         "Family",

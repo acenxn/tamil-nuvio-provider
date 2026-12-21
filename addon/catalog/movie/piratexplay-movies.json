@@ -330,7 +330,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/gdllrWFb9ffvGkCDQAflrdnTaAg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.8",
       "genres": [
         "Animation",
         "Adventure",
@@ -385,95 +385,99 @@
       "description": "The Z Warriors discover an unopenable music box and are told to open it with the Dragon Balls. The contents turn out to be a warrior named Tapion who had sealed himself inside along with a monster called Hildegarn. Goku must now perfect a new technique to defeat the evil monster."
     },
     {
-      "id": "tt14903892",
+      "id": "tt0769760",
       "type": "movie",
-      "name": "Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog",
-      "poster": "https://image.tmdb.org/t/p/w500/rlQJnQfPgaSGQtyMw35VOIqoIsj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/26LIw3oKGPUEGUpb8AXZ64dZZt8.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animation",
-        "Mystery"
-      ],
-      "description": "With Mystery, Inc. on the tail of a strange object in Nowhere, Kansas, the strange hometown of Eustace, Muriel, and Courage, the gang soon find themselves contending with a giant cicada monster and her winged warriors."
-    },
-    {
-      "id": "tt28485522",
-      "type": "movie",
-      "name": "My Freaky Family",
-      "poster": "https://image.tmdb.org/t/p/w500/qmgPN5vfCSk2UkI4VCrPc0S1MLd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qDAvAUsnRrvkFO5EtNq1XFfyYTL.jpg",
-      "releaseInfo": "2024",
+      "name": "Crayon Shinchan the Movie: The Storm Called: The Kasukabe Boys of the Evening Sun",
+      "poster": "https://image.tmdb.org/t/p/w500/XJuVMEuVD8HSlQ32ZiyfgPvn0n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvoACuXwhmOCr0I29QflIhYGPjd.jpg",
+      "releaseInfo": "2004",
       "imdbRating": "7.0",
       "genres": [
+        "Animation",
+        "Comedy",
+        "Western"
+      ],
+      "description": "At a strange movie theater, everyone gets sucked into the film they're watching. The longer they stay, the less they remember about the real world!"
+    },
+    {
+      "id": "tt0338348",
+      "type": "movie",
+      "name": "The Polar Express",
+      "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.7",
+      "genres": [
+        "Adventure",
         "Animation",
         "Family",
         "Fantasy"
       ],
-      "description": "On the cusp of her 13th birthday, Betty Flood – budding musician and magical being – just wants to be like the rest of her fabulous, but very ‘different’ family… So why is her magical Mum so against it? As Betty wrestles with this, she also learns the amazing truth about her family and discovers that the not so normal, the magical and the musical are all a part of her fabulous freaky family."
+      "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
     },
     {
-      "id": "tt12441478",
+      "id": "tt4618398",
       "type": "movie",
-      "name": "Earwig and the Witch",
-      "poster": "https://image.tmdb.org/t/p/w500/9oK820JieICOcfUhI6mkpFrcA9m.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qMxpGzmmnY1jLd4p7EhhoW43wWF.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.9",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Family",
-        "Music",
-        "Comedy"
-      ],
-      "description": "A headstrong orphan discovers a world of spells and potions while living with a selfish witch."
-    },
-    {
-      "id": "tt0106364",
-      "type": "movie",
-      "name": "Batman: Mask of the Phantasm",
-      "poster": "https://image.tmdb.org/t/p/w500/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
-      "releaseInfo": "1993",
+      "name": "Boruto: Naruto the Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/1k6iwC4KaPvTBt1JuaqXy3noZRY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vEiDUw5a1wDZVR3PjZaq8AXhF3r.jpg",
+      "releaseInfo": "2015",
       "imdbRating": "7.5",
       "genres": [
+        "Adventure",
+        "Action",
         "Animation",
-        "Crime",
-        "Mystery"
+        "Comedy",
+        "Fantasy"
       ],
-      "description": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea."
+      "description": "The spirited Boruto Uzumaki, son of Seventh Hokage Naruto, is a skilled ninja who possesses the same brashness and passion his father once had. However, the constant absence of his father, who is busy with his Hokage duties, puts a damper on Boruto's fire. He ends up meeting his father's friend Sasuke, and requests to become... his apprentice!? The curtain on the story of the new generation rises!"
     },
     {
-      "id": "tt2077908",
+      "id": "tt12745164",
       "type": "movie",
-      "name": "Zarafa",
-      "poster": "https://image.tmdb.org/t/p/w500/4h8bXfUY81fim7Pq8prTOOlG3La.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wu1ZfK910bxCUtyne1bL1s9lOLj.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.9",
+      "name": "Cats & Dogs 3: Paws Unite",
+      "poster": "https://image.tmdb.org/t/p/w500/4BgSWFMW2MJ0dT5metLzsRWO7IJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bLDpDWS67GVtfK35XfH3kCsliQR.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.1",
       "genres": [
         "Family",
-        "Animation"
+        "Comedy",
+        "Action"
       ],
-      "description": "Inspired by the true story of the first giraffe to visit France, Zarafa is a sumptuously animated and stirring adventure, and a throwback to a bygone era of hand-drawn animation and epic storytelling set among sweeping CinemaScope vistas of parched desert, wind-swept mountains and open skies.  Under the cover of darkness a small boy, Maki, loosens the shackles that bind him and escapes into the desert night. Pursued by slavers across the moon-lit savannah, Maki meets Zarafa, a baby giraffe – and an orphan, just like him – as well as the nomad Hassan, Prince of the Desert. Hassan takes them to Alexandria for an audience with the Pasha of Egypt, who orders him to deliver the exotic animal as a gift to King Charles of France."
+      "description": "It's been ten years since the creation of the Great Truce, an elaborate joint-species surveillance system designed and monitored by cats and dogs to keep the peace when conflicts arise. But when a tech-savvy villain hacks into wireless networks to use frequencies only heard by cats and dogs, he manipulates them into conflict and the worldwide battle between cats and dogs is BACK ON. Now, a team of inexperienced and untested agents will have to use their old-school animal instincts to restore order and peace between cats and dogs everywhere."
     },
     {
-      "id": "tt8478602",
+      "id": "tt1185834",
       "type": "movie",
-      "name": "Godzilla: The Planet Eater",
-      "poster": "https://image.tmdb.org/t/p/w500/fOA44BITFth0u4hMSOUgpK0kM6t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q3j4OQFFDKM6fdQt9gE56kfDBNG.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5",
+      "name": "Star Wars: The Clone Wars",
+      "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.2",
       "genres": [
         "Animation",
-        "Science Fiction",
         "Action",
+        "Science Fiction",
         "Adventure"
       ],
-      "description": "With no means for defeating Godzilla Earth, mankind watches as King Ghidorah, clad in a golden light, descends on the planet. The heavens and earth shake once again as the war moves to a higher dimension."
+      "description": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt."
+    },
+    {
+      "id": "tt7531096",
+      "type": "movie",
+      "name": "StarDog and TurboCat",
+      "poster": "https://image.tmdb.org/t/p/w500/aM0Ksnnuc7NtRibMUhXGmAYAMrx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nqOxPXfCR8hyPyYtfESOQsZULSy.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "description": "When vigilante cat, Felix, and loyal canine, Buddy, set out to find Buddy’s lost owner, they discover not only the power of friendship, but their inner superpowers along the way."
     },
     {
       "id": "tt0837562",
@@ -841,89 +845,6 @@
       "description": "The Woodlies leave the forest to scavenge food for winter from a nearby campsite. But first, they must battle their enemies so that they can bring home some food."
     },
     {
-      "id": "tt12745164",
-      "type": "movie",
-      "name": "Cats & Dogs 3: Paws Unite",
-      "poster": "https://image.tmdb.org/t/p/w500/4BgSWFMW2MJ0dT5metLzsRWO7IJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bLDpDWS67GVtfK35XfH3kCsliQR.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action"
-      ],
-      "description": "It's been ten years since the creation of the Great Truce, an elaborate joint-species surveillance system designed and monitored by cats and dogs to keep the peace when conflicts arise. But when a tech-savvy villain hacks into wireless networks to use frequencies only heard by cats and dogs, he manipulates them into conflict and the worldwide battle between cats and dogs is BACK ON. Now, a team of inexperienced and untested agents will have to use their old-school animal instincts to restore order and peace between cats and dogs everywhere."
-    },
-    {
-      "id": "tt4695548",
-      "type": "movie",
-      "name": "Bad Cat",
-      "poster": "https://image.tmdb.org/t/p/w500/4Z7HdaTw7M2sqGjZzjncE4YPRNV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3XRdZTizomKAFtWNa1MaOktxkKB.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Animation",
-        "Action"
-      ],
-      "description": "A foul-mouthed cat and its gang cross paths with humans."
-    },
-    {
-      "id": "tt0093066",
-      "type": "movie",
-      "name": "G.I. Joe: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/gADRX5uks0nIsgEzwNpkCIHukBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3NMZmMZqtAAf814XDUOYxxg36f9.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animation",
-        "Action",
-        "Science Fiction",
-        "Family",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "G.I. Joe faces a new enemy as an ancient society of snake people known as Cobra-La try to forcefully take back the earth from those who drove them underground eons ago."
-    },
-    {
-      "id": "tt5912470",
-      "type": "movie",
-      "name": "Doraemon: Nobita's Great Adventure in the Antarctic Kachi Kochi",
-      "poster": "https://image.tmdb.org/t/p/w500/hcydn0Lr3DAixZFOaUmjoqoIFU6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1Kf9029cZV4uSUf9OX6wGbDyeKs.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
-        "Family",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "description": "Doraemon and Nobita discover a mysterious golden ring far beneath the ice in Antarctica, leading them to uncover an ancient, ruined city."
-    },
-    {
-      "id": "tt0113198",
-      "type": "movie",
-      "name": "A Goofy Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/bycmMhO3iIoEDzP768sUjq2RV4T.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hMS9zdDOB7jLocxVb9wsOHK3Psv.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.0",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Romance",
-        "Animation",
-        "Family"
-      ],
-      "description": "Goofy’s teenage son Max is desperate to impress his crush and fit in at school. After well-meaning but ignorant Goofy suddenly whisks him away on a cross-country road trip—messing up Max’s first date plans in the process—Goofy’s old-school parenting and Max’s desire for independence lead to a vacation of hilarious mishaps, as they both learn to see eye to eye and listen to each other."
-    },
-    {
       "id": "tt0034492",
       "type": "movie",
       "name": "Bambi",
@@ -939,22 +860,85 @@
       "description": "Bambi's tale unfolds from season to season as the young prince of the forest learns about life, love, and friends."
     },
     {
-      "id": "tt33839105",
+      "id": "tt28508231",
       "type": "movie",
-      "name": "Dongeng Sang Kancil",
-      "poster": "https://image.tmdb.org/t/p/w500/m1X8iZWhe5zhcOQQAHGkcN9IsTS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6gosP7LCkXWWUHr6DWReRp0vYsl.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.9",
+      "name": "Scooby-Doo! and Krypto, Too!",
+      "poster": "https://image.tmdb.org/t/p/w500/ntMOnvlYYnio7Fx3xqBu9B1Sz7f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7cdyAkpOCwRSbPF0S3HzVrfJCLi.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Family",
+        "Mystery",
+        "Fantasy",
+        "Comedy"
+      ],
+      "description": "When the Justice League goes missing and villains overrun Metropolis, there's only one team that can solve this mystery: Scooby-Doo and the gang! But wait, there's a new dog in town – Krypto – Superman's Superdog with Super Powers. Mystery Inc. will need all the help it can get when phantoms menace the Justice League's headquarters."
+    },
+    {
+      "id": "tt26448350",
+      "type": "movie",
+      "name": "Dogs at the Opera",
+      "poster": "https://image.tmdb.org/t/p/w500/rnzipb1QxFs40xKNwPaJMjeskO1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7y5JTDJYEyK9L498yyVz7tbJ8yU.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.7",
       "genres": [
         "Animation",
         "Adventure",
+        "Family"
+      ],
+      "description": "Moscow, early 20th century: Stray dog Samson, fleeing from animal catchers, finds himself in the Bolshoy Theater, where he meets charming Margot, a pet of prima ballerina Anastasia. The plot thickens as the unique tiara that belonged to the Queen of Great Britain and that Anastasia has to wear in the fourth act, is stolen from the dressing room. Without the tiara, the show cannot go on, so Margot and Samson have to save the day to the sounds of the great Georges Bizet."
+    },
+    {
+      "id": "tt0118692",
+      "type": "movie",
+      "name": "Beauty and the Beast: The Enchanted Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/l1Tb0fvnj9wnCgm5qnTRoO6OxDT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cJb3cXT8Zx3VdXTKDyR3O5SbVKv.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.2",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family",
+        "Romance"
+      ],
+      "description": "Astonished to find the Beast has a deep-seated hatred for the Christmas season, Belle endeavors to change his mind on the matter."
+    },
+    {
+      "id": "tt1001526",
+      "type": "movie",
+      "name": "Megamind",
+      "poster": "https://image.tmdb.org/t/p/w500/uZ9ytt3sPTx62XTfN56ILSuYWRe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/irpJXGiVr539uuspcQcNdkhS2lq.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Action",
         "Comedy",
         "Family",
-        "Fantasy",
-        "Music"
+        "Science Fiction"
       ],
-      "description": "A mouse-deer, Sang Kancil, small in figure but cunning and wise. With his intelligence, Sang Kancil often escapes dangers and sometimes helps other animals that are in trouble with bigger and more fierce animals."
+      "description": "After Megamind, a highly intelligent alien supervillain, defeats his long-time nemesis Metro Man, Megamind creates a new hero to fight, but must act to save the city when his \"creation\" becomes an even worse villain than he was."
+    },
+    {
+      "id": "tt6772524",
+      "type": "movie",
+      "name": "Trouble",
+      "poster": "https://image.tmdb.org/t/p/w500/yfTXk9T3iNxuOcnA72AirzueLxL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dAWoR2TMUJHzpEEuxSmElsRO1av.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "description": "A pampered dog named Trouble must learn to live in the real world while trying to escape from his former owner's greedy children and must learn how to survive on the big-city streets."
     },
     {
       "id": "tt0089272",
@@ -993,7 +977,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rLyDvszQJi6mvs1Lykr0D7VTzkK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zVBaDSCDFCebkjqghnh4B4ZZ4fo.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "8.2",
+      "imdbRating": "8.3",
       "genres": [
         "Animation",
         "Comedy",
@@ -1317,93 +1301,115 @@
       "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home."
     },
     {
-      "id": "tt0024660",
+      "id": "tt6315800",
       "type": "movie",
-      "name": "Three Little Pigs",
-      "poster": "https://image.tmdb.org/t/p/w500/fKIjJa7N58Wx2MqXZZkiyRzdL1Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/19kbfE5zM3dOAzKVwOVquRiEVFR.jpg",
-      "releaseInfo": "1933",
-      "imdbRating": "6.9",
-      "genres": [
-        "Music",
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "The two pigs building houses of hay and sticks scoff at their brother, building the brick house. But when the wolf comes around and blows their houses down (after trickery like dressing as a foundling sheep fails), they run to their brother's house. And throughout, they sing the classic song, \"Who's Afraid of the Big Bad Wolf?\"."
-    },
-    {
-      "id": "tt10954718",
-      "type": "movie",
-      "name": "Dog Man",
-      "poster": "https://image.tmdb.org/t/p/w500/89wNiexZdvLQ41OQWIsQy4O6jAQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iXU87IdtNsYt7n6OigPJBDdbFf1.jpg",
-      "releaseInfo": "2025",
+      "name": "Teen Titans: The Judas Contract",
+      "poster": "https://image.tmdb.org/t/p/w500/nuGIlNAJUati4qEAH1nrYKUA3xa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lanjolLsav0NxKPZDpPTmoZPYSv.jpg",
+      "releaseInfo": "2017",
       "imdbRating": "7.3",
       "genres": [
-        "Family",
-        "Comedy",
-        "Adventure",
+        "Science Fiction",
         "Animation",
         "Action"
       ],
-      "description": "When a faithful police dog and his human police officer owner are injured together on the job, a harebrained but life-saving surgery fuses the two of them together and Dog Man is born. Dog Man is sworn to protect and serve—and fetch, sit and roll over. As Dog Man embraces his new identity and strives to impress his Chief, he must stop the pretty evil plots of feline supervillain Petey the Cat."
+      "description": "Tara Markov is a girl who has power over earth and stone; she is also more than she seems. Is the newest Teen Titan an ally or a threat? And what are the mercenary Deathstroke's plans for the Titans?"
     },
     {
-      "id": "tt1599351",
+      "id": "tt1753496",
       "type": "movie",
-      "name": "Scooby-Doo! Abracadabra-Doo",
-      "poster": "https://image.tmdb.org/t/p/w500/1cKL7mZW5shP9r9TlTNQX4doMQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4m99oWQglMXNSLTrtXU6f9j9fGT.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.6",
+      "name": "Resident Evil: Damnation",
+      "poster": "https://image.tmdb.org/t/p/w500/zkHSURVCrt7rpvDDgUXO75CV1v4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xbjOkrAaT4CAIrNJ38oQSBomHvg.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.9",
       "genres": [
+        "Action",
         "Animation",
-        "Comedy",
-        "Family",
-        "Mystery",
-        "Fantasy"
-      ],
-      "description": "The gang goes on a trip to check on Velma's younger sister, Madelyn. She's been studying stage magic at the Whirlen Merlin Magic Academy, where apparently there have been sightings of a giant griffin. The gang decides to investigate."
-    },
-    {
-      "id": "tt0385880",
-      "type": "movie",
-      "name": "Monster House",
-      "poster": "https://image.tmdb.org/t/p/w500/zCRPr4bkO3ae0U1134vJ39xZnAG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aDnCTWpWMHcQxOeGWsITmoLuEGy.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Fantasy",
+        "Science Fiction",
         "Horror"
       ],
-      "description": "Monsters under the bed are scary enough, but what happens when an entire house is out to get you? Three teens aim to find out when they go up against a decrepit neighboring home and unlock its frightening secrets."
+      "description": "U.S. federal agent Leon S. Kennedy sneaks into the \"East Slavic Republic\" to verify rumors that Bio-Organic Weapons (BOWs) are being used in the country's civil war, which the U.S. and Russia are making preparations to jointly intervene in. Right after his infiltration, the U.S. government orders him to leave immediately. Determined to uncover the truth, Leon ignores the order and enters the battlefield to end the chain of tragedies caused by the BOWs."
     },
     {
-      "id": "tt0897387",
+      "id": "tt0090633",
       "type": "movie",
-      "name": "Shrek the Halls",
-      "poster": "https://image.tmdb.org/t/p/w500/nBfeTZ5ftAbkZXCnGMaCsiA3vOa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lUaKCo9ypmXbuVeZqKQ9gm8zk4.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "6.4",
+      "name": "An American Tail",
+      "poster": "https://image.tmdb.org/t/p/w500/51pLurrIQDhXZab4cv8lHP32UiR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/WRgAzhlujb9BRnSj97TZVMIvpz.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "6.8",
       "genres": [
         "Adventure",
         "Animation",
         "Comedy",
-        "Fantasy",
+        "Drama",
         "Family"
       ],
-      "description": "The Christmas tree isn't the only thing green in this new holiday classic. Shrek is back and trying to get into the spirit of the season. After promising Fiona and the kids a Christmas they'll remember, he is forced to take a crash course in the holiday. But just when he thinks he has everything for their quiet family Christmas just right, there is a knock at the door."
+      "description": "A young mouse named Fievel and his family decide to migrate to America, a \"land without cats,\" at the turn of the 20th century. But somehow, Fievel ends up in the New World alone and must fend off not only the felines he never thought he'd have to deal with again but also the loneliness of being away from home."
     },
     {
-      "id": "tmdb:84092",
+      "id": "tt4006794",
       "type": "movie",
-      "name": "ramayana the legend of prince rama"
+      "name": "Tom and Jerry: The Lost Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/s2Tegfa5IOUkFx988FgTFZth189.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Y2hqJteEvE5DD0j99QTXqF9MZ8.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "Tom and Jerry find a dragon egg, and help the baby dragon find its mother."
+    },
+    {
+      "id": "tt4955162",
+      "type": "movie",
+      "name": "Barbie in Rock 'N Royals",
+      "poster": "https://image.tmdb.org/t/p/w500/aCKWWQpEijagMEfIOz0vW0aTDmv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4nOShZSE5V5MWZgZs4NjDcDHiSo.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animation",
+        "Music",
+        "Family"
+      ],
+      "description": "When royal Princess Courtney trades places with famous rock star Erika, two worlds collide while both learn to appreciate new friends and experiences."
+    },
+    {
+      "id": "tt8478602",
+      "type": "movie",
+      "name": "Godzilla: The Planet Eater",
+      "poster": "https://image.tmdb.org/t/p/w500/fOA44BITFth0u4hMSOUgpK0kM6t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q3j4OQFFDKM6fdQt9gE56kfDBNG.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "description": "With no means for defeating Godzilla Earth, mankind watches as King Ghidorah, clad in a golden light, descends on the planet. The heavens and earth shake once again as the war moves to a higher dimension."
+    },
+    {
+      "id": "tt0259534",
+      "type": "movie",
+      "name": "Ramayana: The Legend of Prince Rama",
+      "poster": "https://image.tmdb.org/t/p/w500/yqcdzIgsYdaIY2CNtDyWshuLdq0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zVlDCh5ets2dBcpM1ic6zButigo.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "In Ayodhya, the royal palace of Kosala Kingdom in Ancient India, four princes were born to three queens, each of whom grew to great stature. Banished for 14 years due to court intrigue, Prince Rama retreated to the forest with his beautiful wife Sita. When Rama vanquishes the demons of the forest, he invites the wrath of the demon king Ravana, who kidnaps Sita. Based on the Indian epic the Ramayana."
     },
     {
       "id": "tmdb:1578514",

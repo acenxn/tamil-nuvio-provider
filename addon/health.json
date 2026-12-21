@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:58:29.630Z",
+  "updatedAt": "2026-12-21T14:15:05.429Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-21T03:58:32.214Z",
+      "lastSuccess": "2026-12-21T14:15:07.122Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-21T03:58:32.043Z",
+      "lastSuccess": "2026-12-21T14:15:06.471Z",
       "error": null
     },
     "tamilcrow": {
@@ -55,7 +55,7 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-21T03:58:45.224Z",
+      "lastSuccess": "2026-12-21T14:15:20.101Z",
       "error": null
     },
     "piratexplay": {
@@ -65,7 +65,7 @@
         "movie": 118,
         "series": 57
       },
-      "lastSuccess": "2026-12-21T03:58:45.026Z",
+      "lastSuccess": "2026-12-21T14:15:19.029Z",
       "error": null
     },
     "tamilyogi": {
@@ -75,7 +75,7 @@
         "movie": 55,
         "series": 1
       },
-      "lastSuccess": "2026-12-21T03:58:44.993Z",
+      "lastSuccess": "2026-12-21T14:15:19.942Z",
       "error": null
     },
     "tamilgun": {
@@ -84,7 +84,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-21T03:58:46.631Z",
+      "lastSuccess": "2026-12-21T14:15:22.059Z",
       "error": null
     }
   }

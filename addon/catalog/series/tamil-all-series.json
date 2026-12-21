@@ -129,7 +129,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/deFPIrhtwbVp1juu0b5Vi94DVLN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.5",
+      "imdbRating": "8.0",
       "genres": [
         "Animation",
         "Comedy",
@@ -346,19 +346,19 @@
       "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future."
     },
     {
-      "id": "tt0312255",
+      "id": "tt10777610",
       "type": "series",
-      "name": "Whatever Happened to... Robot Jones?",
-      "poster": "https://image.tmdb.org/t/p/w500/pLl9mC1Kkb0VLAmsJqJletKexv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Iu6f6OcKpwsiunwBp0JVpNywa5.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
+      "name": "Toilet-Bound Hanako-kun",
+      "poster": "https://image.tmdb.org/t/p/w500/h1X1G8Q9Ba9Vy1YIgXHduenP8nv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhRhddxhSInMAuIqcx2rP61FmlS.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
       "genres": [
-        "Comedy",
         "Animation",
-        "Kids"
+        "Mystery",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Robot Jones, a robotic teenager, attends a suburban middle school."
+      "description": "To be united with her crush, a hopeless romantic summons the ghost in the girls' bathroom at her school. But she's shocked when the ghost is a boy!"
     },
     {
       "id": "tt26743760",
@@ -422,21 +422,19 @@
       "description": "Banished to the mortal realm to exorcise ghosts, an eight-century-old deity reckons with a demon and slowly uncovers dark secrets behind the many heavenly gods."
     },
     {
-      "id": "tt0094531",
+      "id": "tt2070571",
       "type": "series",
-      "name": "A Pup Named Scooby-Doo",
-      "poster": "https://image.tmdb.org/t/p/w500/1KLZCKbql421IIORH1GGQn1R5Qh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tnGkk8SH68n6DbcFg3J4oVKA5Ml.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.5",
+      "name": "X-Men",
+      "poster": "https://image.tmdb.org/t/p/w500/j4MRuaMIpbq8jpXt864R9ebzzuS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q0jeVdA1KL4Lp6kalYNfObKfxGW.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.3",
       "genres": [
+        "Action & Adventure",
         "Animation",
-        "Mystery",
-        "Comedy",
-        "Family",
-        "Kids"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "The world's favorite chicken-hearted canine, as a puppy? That's right! And the old gang is back with him. Shaggy, Daphne, Velma, and Freddy are all here as gangly kids — goofing off, solving kid-size mysteries, and having run-ins with ghouls, ghosts, and goblins."
+      "description": "X-Men, still grieving over the death of Phoenix (Jean Grey), are investigating a case of a missing mutant girl in Northern Japan. This leads them to a mysterious virus that turns mutants into monsters. U-Men and the Inner Circle want it."
     },
     {
       "id": "tt0417299",
@@ -486,17 +484,19 @@
       "description": "In the story, Kagami Taiga has just enrolled into Seirin High School when he meets Kuroko Tetsuya of the school's basketball team. Kuroko happens to be the shadowy sixth member of the legendary Generation of Miracles basketball team. Together, Kagami and Kuroko aim to take their team to the inter-high school championship - against Kuroko's former teammates."
     },
     {
-      "id": "tt29612962",
+      "id": "tt0126170",
       "type": "series",
-      "name": "Krish, Trish and Baltiboy: Bharat Hain Hum",
-      "poster": "https://image.tmdb.org/t/p/w500/13IQWHhJU7CAGoeZn229WchQIjf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gvoqJ20fo5gMDXBleHjPp0UnbS1.jpg",
-      "releaseInfo": "2023",
+      "name": "Recess",
+      "poster": "https://image.tmdb.org/t/p/w500/nRKCxiZROeNaC5H80hVqSqWMYZr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/PJSgscE4Es0TXmgIqp3X6ey8Ux.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
-        "Kids"
+        "Kids",
+        "Comedy"
       ],
-      "description": "Three animal storytellers called Krish, Trish and Baltiboy tell the story of India's fierce struggle for freedom through great moments of courage and sacrifice."
+      "description": "Join a group of six fourth-grade best friends at Third Street Elementary School on their fun-filled adventures in their school playground. Through the ups-and-downs of adolescence, they must wrestle with authority, avoid the school snitch, and try their best to win at kick-ball."
     },
     {
       "id": "tt39123061",
@@ -558,20 +558,19 @@
       "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
     },
     {
-      "id": "tt0112197",
+      "id": "tt32832435",
       "type": "series",
-      "name": "Timon and Pumbaa",
-      "poster": "https://image.tmdb.org/t/p/w500/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/px5mLaDKXmRAp9MxVGaXswmzDyh.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.2",
+      "name": "Good Bye, Dragon Life",
+      "poster": "https://image.tmdb.org/t/p/w500/n15iwXmYASiAEWUvkfoVKEIoqWq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hsoWrZar4SnF4yltUjajkoy2ueL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
-        "Comedy",
-        "Kids",
-        "Family"
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "description": "Set after the events of the \"The Lion King,\" follow Timon and Pumbaa as they go on misadventures in the jungle, as well as across the globe in various."
+      "description": "Long ago, the most ancient of divine dragons was slain by a human. The mighty dragon accepted its death when suddenly, it was reborn as Dolan, a man who lives in a quiet village. While spending another peaceful day toiling in the fields, he meets Celina, a half-human, half-snake creature looking for a partner. The unlikely duo become friends, but challenges lie ahead that threaten their new bond."
     },
     {
       "id": "tt39395275",
@@ -626,21 +625,6 @@
       "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing."
     },
     {
-      "id": "tt36592820",
-      "type": "series",
-      "name": "Scooped Up by an S-Rank Adventurer!",
-      "poster": "https://image.tmdb.org/t/p/w500/6QZie7hNdSvqPSIsZtMiX2CRbYY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oPiZmkOlew1IGJWJ5HBKmqekuvR.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Lloyd is a white mage who was unexpectedly banished from the hero's party. As he was lost and uncertain, he happened to cross paths with an S-rank adventurer party in need of a white mage, so he joined them on their quest. Little did anyone know at the time that the hero's party would fall apart and Lloyd would rise to fame."
-    },
-    {
       "id": "tt0106064",
       "type": "series",
       "name": "Power Rangers",
@@ -686,19 +670,19 @@
       "description": "In an alternate past, an unlikely duo team up to look for a missing catalog that could bring electricity to the smoke-filled streets of Kyoto."
     },
     {
-      "id": "tt0845738",
+      "id": "tt11034066",
       "type": "series",
-      "name": "Higurashi: When They Cry",
-      "poster": "https://image.tmdb.org/t/p/w500/7SGQ6TiOlm0inQ5PBvaATAxZfh1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j5ZQl9Ji3MotR7mjqPN9maCJ98f.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.7",
+      "name": "Welcome to Demon School! Iruma-kun",
+      "poster": "https://image.tmdb.org/t/p/w500/msqjiRwQiaGQpPdnG0Y4OYjDqL9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
       "genres": [
         "Animation",
-        "Drama",
-        "Mystery"
+        "Comedy",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "After moving into the quiet town of Hinamizawa, Maebara Keiichi spends his days blissfully in school often playing games with his local friends. However, appearances can be deceiving. One fateful day, Keiichi stumbles upon news of a murder that had occurred in Hinamizawa. From this point on, horrific events unfold in front of Keiichi, as he soon learns his close friends may not be all that they seem."
+      "description": "Fourteen-year-old Iruma Suzuki has just been abandoned and sold to a demon by his irresponsible parents! Surprisingly, the next thing he knows he's living with the demon who has adopted him as his new grandson and has been transferred into a school in the Netherworld where his new demon grandfather works as the principal. Thus begins the cowardly Iruma-kun's extraordinary school life among the otherworldly as he faces his true self, takes on challenges, and rises to become someone great."
     },
     {
       "id": "tt4083422",
@@ -1405,19 +1389,19 @@
       "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again."
     },
     {
-      "id": "tt2575708",
+      "id": "tt32469108",
       "type": "series",
-      "name": "Unlimited Psychic Squad",
-      "poster": "https://image.tmdb.org/t/p/w500/rq8JOQgLfZ9LIC9FmcRrA1nWlyr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNclYHhYcMBm5UOBpfFl45xTrq7.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.8",
+      "name": "Failure Frame: I Became the Strongest and Annihilated Everything with Low-Level Spells",
+      "poster": "https://image.tmdb.org/t/p/w500/vsbcM6ImjctW0bLaj1SStaTmVT5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wnOyzCLRiTAdmoY8V1Dmk3AWyHg.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "description": "You don't have to be psychic to know that Hyobu Kyosuke is trouble waiting to happen, but having psychic powers of your own may be your only chance if you want to stand against him. One of the most powerful espers on the planet, Hyobu's incredible range of abilities extends as far as controlling his own aging process, and the potential strength of all his talents combined is so terrifying that he wears a device that limits their use except in cases of extreme emergency. The time is coming, however, when Hyobu will need to unleash everything he has.\n\nSometimes it takes a villain to do what heroes can't, and as the leader of the secret organization P.A.N.D.R.A., Hyobu's dedicated his life to fighting those who would entrap, enslave, or kill anyone with psychic powers. Now P.A.N.D.R.A. itself is in danger and, to combat that deadly threat, the gloves and limiter are coming off!"
+      "description": "Touka always faded into the background at school. And when he’s summoned to another world with his classmates, that still doesn’t change! They all acquire top-rank skills, except Touka, who’s deemed a failure and cast to ancient ruins by the goddess Vicius. Turns out, his low-rank skills may not be so useless after all. Now, he seeks revenge against the goddess, and his true nature is revealed."
     },
     {
       "id": "tmdb:373587",
@@ -1441,20 +1425,20 @@
       "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths."
     },
     {
-      "id": "tt33084834",
+      "id": "tt2575684",
       "type": "series",
-      "name": "The Red Ranger Becomes an Adventurer in Another World",
-      "poster": "https://image.tmdb.org/t/p/w500/ZkvF2ASZD3gLDnn2ZJ7L7RGSBc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqNpGjXAqRVIDzNEfjpxfJbU5gl.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
+      "name": "Date A Live",
+      "poster": "https://image.tmdb.org/t/p/w500/xEwKIg7m8TzjFTY5T4Yj3beR7rH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lyam6zw2aNwSM6h6sn0wTLgygj6.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
+        "Sci-Fi & Fantasy",
         "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Action & Adventure"
       ],
-      "description": "Togo Asagaki was the Red Ranger in a heroic Ranger squad. During their final battle against an evil organization, he gave his life to guarantee their triumph. But fate had other plans, and he found himself reborn in an entirely different world. Embracing his new role as an adventurer, he transforms into Kizuna Red and continues his pursuit of justice, helping those in need."
+      "description": "Thirty years ago a strange phenomenon called a \"spacequake\" devastated the center of Eurasia, claiming the lives of at least 150 million people. Since then, smaller spacequakes plague the world on an irregular basis. Shido Itsuka, a seemingly ordinary high schooler comes across a mysterious girl at the ground zero of a spacequake and learns she is one of the \"Spirits\" who are the real cause of the spacequakes that occur when they manifest themselves in the world. He is recruited to make use of his mysterious ability to seal the Spirits' powers thus stopping them from being a threat to mankind. However, there is a catch: to seal a Spirit's power, he must make her fall in love with him and kiss him."
     },
     {
       "id": "tt4215734",
@@ -1487,6 +1471,20 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Legendary half-vampire, half-human vampire hunter Blade is tracking Deacon Frost, a very powerful and influential vampire who killed his mother and who heads Existence, a secretive vampire organization that operates in Southeast Asia."
+    },
+    {
+      "id": "tt39229633",
+      "type": "series",
+      "name": "LIAR GAME",
+      "poster": "https://image.tmdb.org/t/p/w500/w8yyntTxZlDlZ2TR8kb4C92pmcO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Ag6VnSAb1g02YWHYxYFKRUiBtnc.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "When Nao Kanzaki receives a strange letter and a suitcase containing 100 million yen, she learns that she has been selected to participate in the LIAR GAME. In this high-stakes psychological battle, lies, deception, and betrayal reign supreme. Naïve and honest, Nao turns to Shinichi Akiyama, a brilliant former con artist, to survive the twisted game. In a game built on lies, can honesty prevail?"
     }
   ]
 }

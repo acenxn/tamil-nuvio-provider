@@ -109,19 +109,6 @@
       "description": "A knight framed for a tragic crime teams with a scrappy, shape-shifting teen to prove his innocence."
     },
     {
-      "id": "tt36823912",
-      "type": "movie",
-      "name": "The Child",
-      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Drama"
-      ],
-      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial."
-    },
-    {
       "id": "tt33046197",
       "type": "movie",
       "name": "The Wrecking Crew",
@@ -176,17 +163,17 @@
       "description": "Ash Ketchum wakes up late one morning after having broken his alarm clock in his sleep. He eventually makes it to Professor Oak's lab, but is told that the three starter Pokémon, Bulbasaur, Squirtle, and Charmander, have already been taken by Trainers who were on time. However, Oak reveals that he has one more Pokémon, an Electric-type named Pikachu. Despite its volatile and feisty personality, as well as its refusal to get inside a Poké Ball, Ash happily takes Pikachu for his journey."
     },
     {
-      "id": "tt37267166",
+      "id": "tt36823912",
       "type": "movie",
-      "name": "The Hunchback, Soul of Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "name": "The Child",
+      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "imdbRating": "7.5",
       "genres": [
         "Drama"
       ],
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love."
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial."
     },
     {
       "id": "tt1210027",
@@ -278,6 +265,19 @@
       "description": "After a guardian of magical jewels turns an awkward girl and a popular boy into superheroes, they can never reveal their identities — deleted scenes"
     },
     {
+      "id": "tt37267166",
+      "type": "movie",
+      "name": "The Hunchback, Soul of Paris",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love."
+    },
+    {
       "id": "tt6604188",
       "type": "movie",
       "name": "Tron: Ares",
@@ -346,17 +346,6 @@
         "Science Fiction"
       ],
       "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
-    },
-    {
-      "id": "tmdb:1481012",
-      "type": "movie",
-      "name": "Born at Night",
-      "poster": "https://image.tmdb.org/t/p/w500/pWpSgNoYocKxVsnfkHn3cYOsoUx.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A rebirth in the middle of the night through the first encounter between Saó and Juliana, where vulnerability and seduction intertwine to pave the way for a promising tomorrow."
     },
     {
       "id": "tt31227572",
@@ -428,6 +417,17 @@
         "Adventure"
       ],
       "description": "In the underground world, there are not only terracotta warriors and horses, but also a variety of bronze relics, resurrected bronze beasts and an underground creature called the \"Earth Horn\". The hero, Meng Yuan, is an odd-job figurine in the underground Qin tombs. He works with the mysterious girl Shi Yu to capture the Earth Horn and goes through dangerous situations, but unexpectedly discovers the mystery of the endless battle between the Earth Horn and the terracotta warriors"
+    },
+    {
+      "id": "tmdb:1481012",
+      "type": "movie",
+      "name": "Born at Night",
+      "poster": "https://image.tmdb.org/t/p/w500/pWpSgNoYocKxVsnfkHn3cYOsoUx.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A rebirth in the middle of the night through the first encounter between Saó and Juliana, where vulnerability and seduction intertwine to pave the way for a promising tomorrow."
     },
     {
       "id": "tt9619824",
@@ -560,21 +560,6 @@
       "description": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way."
     },
     {
-      "id": "tt36893729",
-      "type": "movie",
-      "name": "Ice Cream Man",
-      "poster": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "genres": [
-        "Horror",
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results."
-    },
-    {
       "id": "tt29343289",
       "type": "movie",
       "name": "The Bayou",
@@ -621,18 +606,19 @@
       "description": "Not paying attention to his job, a young demon allows the evil cleansing machine to overflow and explode, turning the young demon into the infamous monster Janemba. Goku and Vegeta make solo attempts to defeat the monster, but realize their only option is fusion."
     },
     {
-      "id": "tt39316936",
+      "id": "tt36893729",
       "type": "movie",
-      "name": "Clashing Through the Snow",
-      "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "name": "Ice Cream Man",
+      "poster": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "5.2",
       "genres": [
-        "Romance",
-        "Comedy"
+        "Horror",
+        "Comedy",
+        "Thriller"
       ],
-      "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
+      "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results."
     },
     {
       "id": "tt2071571",
@@ -693,6 +679,20 @@
       "description": "After a battle with Dr. Animo in a power plant, Ben notices something strange is happening with the Omnitrix but doesn't tell anyone. Tetrax arrives and tells them the Omnitrix is broadcasting a self-destruct signal. Tetrax and Ben go to find the creator of the Omnitrix to fix it before it destroys itself and the universe along with it. Gwen stows away to help her cousin."
     },
     {
+      "id": "tt39316936",
+      "type": "movie",
+      "name": "Clashing Through the Snow",
+      "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
+    },
+    {
       "id": "tt26252546",
       "type": "movie",
       "name": "Skal: Fight for Survival",
@@ -751,20 +751,6 @@
       "description": "Based on the original animated series Ben 10.  Ben becomes targeted by an evil Mechamorph Warrior, named \"Retaliator,\" who mistakenly blames Ben for something he did not do and attempts to destroy all aliens."
     },
     {
-      "id": "tt38123579",
-      "type": "movie",
-      "name": "Sathyavan Savithiri",
-      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice."
-    },
-    {
       "id": "tt31050620",
       "type": "movie",
       "name": "Inheritance",
@@ -817,6 +803,20 @@
       "description": "Ben and a mysterious girl from his past must prevent an alien threat from destroying the world."
     },
     {
+      "id": "tt38123579",
+      "type": "movie",
+      "name": "Sathyavan Savithiri",
+      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice."
+    },
+    {
       "id": "tt4853290",
       "type": "movie",
       "name": "Out Come the Wolves",
@@ -854,19 +854,6 @@
         "Horror"
       ],
       "description": "In this feature-length film combining footage from classic Warner Brothers cartoon shorts with newly animated bridging sequences, Daffy Duck, after having induced laughter in an ailing millionaire and forestalled the millionaire's death for a time (as chronicled in Daffy Dilly (1948), is the beneficiary for the deceased millionaire's assets. But the millionaire's will clearly stipulates that Daffy must use the money for the common good, by providing a service, and should Daffy think of pursuing selfish aims, the millionaire's ghost will \"repossess\" his millions by making them disappear from Earthly existence. Under the pretense of community service, Daffy opens an exorcism agency and employs Porky Pig, Sylvester Cat, and Bugs Bunny to track and eliminate ghosts, ghouls, and other monsters, while Daffy secretly schemes to use his learned \"ghost-busting\" talents to rid himself of the millionaire's nagging spirit."
-    },
-    {
-      "id": "tt36474012",
-      "type": "movie",
-      "name": "Our Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/8g8kx20bZCJ2nqCwORfRLTbKYWf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oSG5OOrS5nmuwwyjscduRZnSVTF.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama"
-      ],
-      "description": "For years, two couples have shared the perfect holiday home in the Alps and enjoyed each other’s company every summer. But when their teenage daughters are involved in a shocking accident, their long-standing friendship is put to a new, unthinkable test. As each couple works to uncover the truth and save their own daughter, long buried tensions and uncomfortable truths erupt, forcing them to abandon any pretense of decency and to question all of their certainties as spouses, parents and friends. When it comes to saving your child, is there any line you wouldn’t cross, or is it true that anything goes?"
     },
     {
       "id": "tt9777462",
@@ -925,18 +912,17 @@
       "description": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging Western town of Dirt, the theater-loving lizard suddenly finds himself the newly appointed sheriff. Welcomed as the last hope the town has been waiting for, Rango is forced to play his new role to the hilt and uncover the truth behind a looming water crisis—before his act catches up with him."
     },
     {
-      "id": "tt27541778",
+      "id": "tt36474012",
       "type": "movie",
-      "name": "Anomie",
-      "poster": "https://image.tmdb.org/t/p/w500/j0ZLUMdBimCAkblfcaBlrGzzYoq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l76qBudwAJ3TfK4W2Fu6iWbDlhO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.3",
+      "name": "Our Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/8g8kx20bZCJ2nqCwORfRLTbKYWf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oSG5OOrS5nmuwwyjscduRZnSVTF.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
       "genres": [
-        "Crime",
-        "Thriller"
+        "Drama"
       ],
-      "description": "Zaara, a relentless sister seeking answers in her brother's unresolved case, confronts a police officer after days of failed investigation. As faith in the system erodes, she pursues the truth on parallel paths, leading to a haunting revelation."
+      "description": "For years, two couples have shared the perfect holiday home in the Alps and enjoyed each other’s company every summer. But when their teenage daughters are involved in a shocking accident, their long-standing friendship is put to a new, unthinkable test. As each couple works to uncover the truth and save their own daughter, long buried tensions and uncomfortable truths erupt, forcing them to abandon any pretense of decency and to question all of their certainties as spouses, parents and friends. When it comes to saving your child, is there any line you wouldn’t cross, or is it true that anything goes?"
     },
     {
       "id": "tt5773112",
@@ -983,7 +969,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/xBOipwFIZS2uLk0FwmKpysCx4HD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1MxdxiUvKCbuKDoeiuq668eIKb8.jpg",
       "releaseInfo": "2021",
-      "imdbRating": "6.2",
+      "imdbRating": "6.1",
       "genres": [
         "Animation",
         "Comedy",
@@ -994,19 +980,18 @@
       "description": "The Teen Titans are visited by the Nerdlucks, the Space Jam villains who tried to capture Michael Jordan and the Looney Tunes. Astonished to discover his fellow Titans have never seen Space Jam, Cyborg organizes an exclusive watch party."
     },
     {
-      "id": "tt18351090",
+      "id": "tt27541778",
       "type": "movie",
-      "name": "Perfect Liars",
-      "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+      "name": "Anomie",
+      "poster": "https://image.tmdb.org/t/p/w500/j0ZLUMdBimCAkblfcaBlrGzzYoq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l76qBudwAJ3TfK4W2Fu6iWbDlhO.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "5.3",
       "genres": [
-        "Drama",
-        "Romance",
+        "Crime",
         "Thriller"
       ],
-      "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face."
+      "description": "Zaara, a relentless sister seeking answers in her brother's unresolved case, confronts a police officer after days of failed investigation. As faith in the system erodes, she pursues the truth on parallel paths, leading to a haunting revelation."
     },
     {
       "id": "tt21158854",
@@ -1064,20 +1049,19 @@
       "description": "Ben Tennyson falls through a wormhole and encounters Rex. The two heroes must unite against a foe that can absorb their powers."
     },
     {
-      "id": "tt28590661",
+      "id": "tt18351090",
       "type": "movie",
-      "name": "Drone",
-      "poster": "https://image.tmdb.org/t/p/w500/flIYY0q6x5k6XpYSGtZz3hlOoBP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cgOZCBWVp2MqYiBOfrcAb3p2NuN.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.2",
+      "name": "Perfect Liars",
+      "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
       "genres": [
         "Drama",
         "Romance",
-        "Thriller",
-        "Science Fiction"
+        "Thriller"
       ],
-      "description": "Émilie lives in a world of surveillance: her camgirl work; the camera phone lingering on a crush from afar; the headset affording her a drone’s perspective. The same drone that stalks each move she makes, offering inspiration, noting rivals. An unsolicited companion is conspiring with or against her. A financially strapped transplant now living in the Paris suburbs, Émilie is thrust into a high-powered world when she is chosen for a renovation workshop with a prestigious architect. Her classmates come mostly from “filthy rich” backgrounds, like cocky Olivier, who wants Émilie as his conquest. But Émilie has shy eyes only for self-sufficient Mina, whose music builds like a “helicoid.” A drone—unlike any known model—is watching her all along waiting for her next move and paying handily for the privilege."
+      "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face."
     },
     {
       "id": "tt34522287",
@@ -1114,6 +1098,22 @@
         "Family"
       ],
       "description": "When a greedy outlaw schemes to take possession of the \"Patch Of Heaven\" dairy farm, three determined cows, a karate-kicking stallion and a colorful corral of critters join forces to save their home. The stakes are sky-high as this unlikely animal alliance risk their hides and match wits with a mysterious band of bad guys."
+    },
+    {
+      "id": "tt28590661",
+      "type": "movie",
+      "name": "Drone",
+      "poster": "https://image.tmdb.org/t/p/w500/flIYY0q6x5k6XpYSGtZz3hlOoBP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cgOZCBWVp2MqYiBOfrcAb3p2NuN.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "5.2",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "description": "Émilie lives in a world of surveillance: her camgirl work; the camera phone lingering on a crush from afar; the headset affording her a drone’s perspective. The same drone that stalks each move she makes, offering inspiration, noting rivals. An unsolicited companion is conspiring with or against her. A financially strapped transplant now living in the Paris suburbs, Émilie is thrust into a high-powered world when she is chosen for a renovation workshop with a prestigious architect. Her classmates come mostly from “filthy rich” backgrounds, like cocky Olivier, who wants Émilie as his conquest. But Émilie has shy eyes only for self-sufficient Mina, whose music builds like a “helicoid.” A drone—unlike any known model—is watching her all along waiting for her next move and paying handily for the privilege."
     },
     {
       "id": "tt5950044",
@@ -1173,20 +1173,6 @@
       "description": "The fearless one-eyed weasel Buck teams up with mischievous possum brothers Crash & Eddie as they head off on a new adventure into Buck's home: The Dinosaur World."
     },
     {
-      "id": "tt6611324",
-      "type": "movie",
-      "name": "Guarding Stars",
-      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated."
-    },
-    {
       "id": "tt14442328",
       "type": "movie",
       "name": "Jurassic Hunt",
@@ -1243,18 +1229,18 @@
       "description": "Set after the events of Continental Drift, Scrat's epic pursuit of his elusive acorn catapults him outside of Earth, where he accidentally sets off a series of cosmic events that transform and threaten the planet. To save themselves from peril, Manny, Sid, Diego, and the rest of the herd leave their home and embark on a quest full of thrills and spills, highs and lows, laughter and adventure while traveling to exotic new lands and locations."
     },
     {
-      "id": "tt24818230",
+      "id": "tt6611324",
       "type": "movie",
-      "name": "Madden",
-      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "name": "Guarding Stars",
+      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.6",
       "genres": [
-        "Drama",
+        "Romance",
         "Comedy"
       ],
-      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
+      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated."
     },
     {
       "id": "tt14060232",
@@ -1303,6 +1289,20 @@
       "description": "Manny, Diego, and Sid embark upon another adventure after their continent is set adrift. Using an iceberg as a ship, they encounter sea creatures and battle pirates as they explore a new world."
     },
     {
+      "id": "tt24818230",
+      "type": "movie",
+      "name": "Madden",
+      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
+    },
+    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1",
@@ -1325,19 +1325,19 @@
       "description": "Small-time crook Suri kidnaps little Divya, unaware that she has supernatural powers. She mistakes Suri for a magician who can reunite her with her parents. The unlikely duo embarks on a chaotic, heartwarming adventure."
     },
     {
-      "id": "tt12745164",
+      "id": "tt0034492",
       "type": "movie",
-      "name": "Cats & Dogs 3: Paws Unite",
-      "poster": "https://image.tmdb.org/t/p/w500/4BgSWFMW2MJ0dT5metLzsRWO7IJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bLDpDWS67GVtfK35XfH3kCsliQR.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1",
+      "name": "Bambi",
+      "poster": "https://image.tmdb.org/t/p/w500/wV9e2y4myJ4KMFsyFfWYcUOawyK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rKgqYwlpU32ZO9UTCuXNdhdnU4B.jpg",
+      "releaseInfo": "1942",
+      "imdbRating": "7.0",
       "genres": [
-        "Family",
-        "Comedy",
-        "Action"
+        "Animation",
+        "Drama",
+        "Family"
       ],
-      "description": "It's been ten years since the creation of the Great Truce, an elaborate joint-species surveillance system designed and monitored by cats and dogs to keep the peace when conflicts arise. But when a tech-savvy villain hacks into wireless networks to use frequencies only heard by cats and dogs, he manipulates them into conflict and the worldwide battle between cats and dogs is BACK ON. Now, a team of inexperienced and untested agents will have to use their old-school animal instincts to restore order and peace between cats and dogs everywhere."
+      "description": "Bambi's tale unfolds from season to season as the young prince of the forest learns about life, love, and friends."
     },
     {
       "id": "tt1080016",
@@ -1354,20 +1354,6 @@
         "Adventure"
       ],
       "description": "Times are changing for Manny the moody mammoth, Sid the motor mouthed sloth and Diego the crafty saber-toothed tiger. Life heats up for our heroes when they meet some new and none-too-friendly neighbors – the mighty dinosaurs."
-    },
-    {
-      "id": "tt0332452",
-      "type": "movie",
-      "name": "Troy",
-      "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "description": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash. Paris, the Trojan prince, convinces Helen, Queen of Sparta, to leave her husband Menelaus, and sail with him back to Troy. After Menelaus finds out that his wife was taken by the Trojans, he asks his brother Agamemnon to help him get her back. Agamemnon sees this as an opportunity for power. They set off with 1,000 ships holding 50,000 Greeks to Troy."
     },
     {
       "id": "tt1757678",
@@ -1393,19 +1379,37 @@
       "description": "Follows Avarachan, his children and the various family and social relationships that shape their lives."
     },
     {
-      "id": "tt4695548",
+      "id": "tt28508231",
       "type": "movie",
-      "name": "Bad Cat",
-      "poster": "https://image.tmdb.org/t/p/w500/4Z7HdaTw7M2sqGjZzjncE4YPRNV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3XRdZTizomKAFtWNa1MaOktxkKB.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.9",
+      "name": "Scooby-Doo! and Krypto, Too!",
+      "poster": "https://image.tmdb.org/t/p/w500/ntMOnvlYYnio7Fx3xqBu9B1Sz7f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7cdyAkpOCwRSbPF0S3HzVrfJCLi.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
       "genres": [
-        "Comedy",
         "Animation",
-        "Action"
+        "Family",
+        "Mystery",
+        "Fantasy",
+        "Comedy"
       ],
-      "description": "A foul-mouthed cat and its gang cross paths with humans."
+      "description": "When the Justice League goes missing and villains overrun Metropolis, there's only one team that can solve this mystery: Scooby-Doo and the gang! But wait, there's a new dog in town – Krypto – Superman's Superdog with Super Powers. Mystery Inc. will need all the help it can get when phantoms menace the Justice League's headquarters."
+    },
+    {
+      "id": "tt0438097",
+      "type": "movie",
+      "name": "Ice Age: The Meltdown",
+      "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "description": "Diego, Manny and Sid return in this sequel to the hit animated movie Ice Age. This time around, the deep freeze is over, and the ice-covered earth is starting to melt, which will destroy the trio's cherished valley. The impending disaster prompts them to reunite and warn all the other beasts about the desperate situation."
     }
   ]
 }

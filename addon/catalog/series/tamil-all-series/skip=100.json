@@ -1,34 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt39229633",
+      "id": "tt8690728",
       "type": "series",
-      "name": "LIAR GAME",
-      "poster": "https://image.tmdb.org/t/p/w500/w8yyntTxZlDlZ2TR8kb4C92pmcO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Ag6VnSAb1g02YWHYxYFKRUiBtnc.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "name": "Goblin Slayer",
+      "poster": "https://image.tmdb.org/t/p/w500/x8ZQyxAFjz9jtCGivbOMYUC4Tp3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/65XyAN0PrUkkfqvGbFRLjk5x3wZ.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
       "genres": [
         "Animation",
-        "Drama"
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "When Nao Kanzaki receives a strange letter and a suitcase containing 100 million yen, she learns that she has been selected to participate in the LIAR GAME. In this high-stakes psychological battle, lies, deception, and betrayal reign supreme. Naïve and honest, Nao turns to Shinichi Akiyama, a brilliant former con artist, to survive the twisted game. In a game built on lies, can honesty prevail?"
-    },
-    {
-      "id": "tt0386176",
-      "type": "series",
-      "name": "Dave the Barbarian",
-      "poster": "https://image.tmdb.org/t/p/w500/ipzGJybXsUyqP78Wn6zC1XXbyRy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4M7hvMrltcE9NaNJShJpvaNni51.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "This animated comedy series is set in the Middle Ages and follows the title character, Dave, in his comedic adventures with his family (his sisters, Candy and Fang) as they protect themselves and their family from a world of oddball foes. Dave himself combines strength with an appreciation of the finer things in life, including origami, bird watching, and even gourmet cooking."
+      "description": "\"I'm not saving the world. I just kill goblins.\"\n\nRumor has it that, in a certain guild in the middle of nowhere, there is an extraordinary man who has climbed all the way to the Silver rank just by killing goblins. At the same guild, a priestess who's just become a new adventurer has formed her first party... and the man who ends up rescuing that party when they get into trouble is none other than the Goblin Slayer."
     },
     {
       "id": "tt5897304",
@@ -75,19 +60,19 @@
       "description": "Serafina, the West’s fiercest knight, expected torture when captured by barbarians. Instead, she got a marriage proposal! Marrying her sworn enemy is a hard no! But after seeing her wedding captor’s culture and very pretty face, she may be tempted to swap her sword for a wedding veil. Get ready for the ultimate enemies-to-maybe-lovers arc."
     },
     {
-      "id": "tt38977386",
+      "id": "tt21929398",
       "type": "series",
-      "name": "Easygoing Territory Defense by the Optimistic Lord",
-      "poster": "https://image.tmdb.org/t/p/w500/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "name": "The Ice Guy and His Cool Female Colleague",
+      "poster": "https://image.tmdb.org/t/p/w500/2nZrmcyMgYCHmNGKPX9NXfWEybH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nGwKfxQ6ewF8zszw5qKbnigGqAJ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
       "genres": [
         "Animation",
-        "Action & Adventure",
+        "Comedy",
         "Sci-Fi & Fantasy"
       ],
-      "description": "Reborn as a marquis’ fourth son, Van was once hailed as a genius prodigy until he’s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his “useless” power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!"
+      "description": "For Himuro, being a descendant of a snow spirit is tough at the workplace when your emotions can lead to snow blasts with snowmen and igloos. Any emotionally charged incident with coworkers can trigger it—conflict, fun, and in this case, romance. And with his lovely and calm coworker Fuyutsuki, he gets more frozen, literally. Get ready for a snow-white office romance that blows in like a blizzard."
     },
     {
       "id": "tmdb:414762",
@@ -127,17 +112,21 @@
       "description": "Yuru, a young hunter, lives in a small village deep in the mountains, hunting wild game and leading a humble life with Asa, his younger twin sister. Their peaceful lives are torn apart when a dragon’s roar echoes across the sky. What secrets lurk within their village? What fate awaits them?"
     },
     {
-      "id": "tt0278864",
+      "id": "tt3503520",
       "type": "series",
-      "name": "Hyper Police",
-      "poster": "https://image.tmdb.org/t/p/w500/8rkHrnGE00GAQA59opYQSbyANKG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nq0YzxZWWOKk82ldIviHq2XgZqj.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "9.2",
+      "name": "Ronja, the Robber's Daughter",
+      "poster": "https://image.tmdb.org/t/p/w500/tz62Z9XRmOa7NZlCZlh48tHwtX0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nKgHsTibflGgGv3QeEEu7jtzqjR.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.8",
       "genres": [
-        "Animation"
+        "Comedy",
+        "Animation",
+        "Family",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Sasahara Natsuki is a poor bounty hunter in a world where monsters and humans live together. Most of her cases involve monsters infringing upon the rights of humans, who are protected by law from their generally more powerful neighbors. Being half-human and half cat-beast, Natsuki straddles the two societies and tries to understand and respect both while enforcing the law. She is assisted by a werewolf named Batanen who is afraid to admit he loves her; another werewolf named Tommy; and a Kyubi fox demon named Sakura who has her own plans--which include eating Natsuki to complete her her nine tails and thereby her magical powers."
+      "description": "Ronja is the only daughter of Mattis, a bandit leader who lives in a castle in the middle of a large forest. When Ronja grows old enough, she ventures into the forest to interact the strange and magical creatures that live there. She learns to live in the forest through her own strength, with the occasional rescue from her parents. Ronja's life begins to change, however, when she happens upon a boy her own age named Birk."
     },
     {
       "id": "tt9679542",
@@ -185,21 +174,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Roland, a modern man reborn as a prince in the dangerous Border Town, rescues the witches Anna and Nana Pine from the Church. Harnessing their extraordinary powers, he fuses magic and technology to craft weapons, armies, and steam engines to defend his people. As the Demon Moon rises and conspiracies close in on his family, Roland must lead a revolution to protect his allies and reshape the world."
-    },
-    {
-      "id": "tt5249462",
-      "type": "series",
-      "name": "ERASED",
-      "poster": "https://image.tmdb.org/t/p/w500/EljUwZJhpuYfVuSfqY8Pt1xxpH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rRGnjRCHdDl3m3oCVSvo5z2E5c5.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Satoru Fujinuma is a struggling manga artist who has the ability to turn back time and prevent deaths. When his mother is killed he turns back time to solve the mystery, but ends up back in elementary school, just before the disappearance of his classmate Kayo."
     },
     {
       "id": "tt5626028",
@@ -262,6 +236,36 @@
       "description": "Alcohol, smoking, and stress—in the body subjected to these irritants, the cells responsible for maintaining life seem to fight a war that never ends. Due to a severe shortage of workers, Red Blood Cell AA2153 has to quickly learn to deliver oxygen and collect carbon dioxide, even in dangerous conditions. Meanwhile, White Blood Cell U-1196 has to do her part by dealing with germs and viruses during life-threatening situations. In the midst of these crises, they have to work together to keep the body healthy, despite not knowing if their sacrifices will be worthwhile. Cells at Work! Code Black takes a different approach by showing the grittier side of the jobs our cells perform."
     },
     {
+      "id": "tt38977386",
+      "type": "series",
+      "name": "Easygoing Territory Defense by the Optimistic Lord",
+      "poster": "https://image.tmdb.org/t/p/w500/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Reborn as a marquis’ fourth son, Van was once hailed as a genius prodigy until he’s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his “useless” power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!"
+    },
+    {
+      "id": "tt13293588",
+      "type": "series",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "poster": "https://image.tmdb.org/t/p/w500/lDS7WuWrq6i1XC1AaKlf9qvJBVi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!"
+    },
+    {
       "id": "tt21030032",
       "type": "series",
       "name": "【OSHI NO KO】",
@@ -292,19 +296,20 @@
       "description": "Kaede Honjou is invited by her friend Risa Shiramine to play a virtual reality MMO game with her. While Kaede doesn't dislike games, what she really, truly dislikes is being in pain. She creates a character named Maple, and decides to put all her points in VIT to minimize pain. As a result, she moves slowly, can't use magic, and even a rabbit can get the best of her. But as it turns out, she acquires a skill known as \"Absolute Defense\" as a result of her pumping points into VIT, as well as a \"Counter Skill\" that works against special moves. Now, with her ability to nullify all damage, she goes on adventures."
     },
     {
-      "id": "tt13293588",
+      "id": "tt43613803",
       "type": "series",
-      "name": "Mushoku Tensei: Jobless Reincarnation",
-      "poster": "https://image.tmdb.org/t/p/w500/lDS7WuWrq6i1XC1AaKlf9qvJBVi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.4",
+      "name": "Fool Night",
+      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
       "genres": [
-        "Action & Adventure",
         "Animation",
-        "Sci-Fi & Fantasy"
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
       ],
-      "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!"
+      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
     },
     {
       "id": "tt2918872",
@@ -340,20 +345,19 @@
       "description": "While on the verge of retirement, skater Yuri Katsuki meets Yuri Plisetsky and Victor Nikiforov, two skaters who rekindle his competitive fire."
     },
     {
-      "id": "tt43613803",
+      "id": "tt0434665",
       "type": "series",
-      "name": "Fool Night",
-      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "name": "Bleach",
+      "poster": "https://image.tmdb.org/t/p/w500/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
       "genres": [
+        "Action & Adventure",
         "Animation",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Mystery"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
+      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil."
     },
     {
       "id": "tmdb:2560140",
@@ -404,21 +408,6 @@
       "description": "Vash the Stampede's a joyful gunslinging pacifist, so why does he have a $$6 million bounty on his head?\n\nThat's what's puzzling rookie reporter Meryl Stryfe and her jaded veteran partner when looking into the vigilante only to find someone who hates blood."
     },
     {
-      "id": "tt0434665",
-      "type": "series",
-      "name": "Bleach",
-      "poster": "https://image.tmdb.org/t/p/w500/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil."
-    },
-    {
       "id": "tt2560140",
       "type": "series",
       "name": "Attack on Titan",
@@ -465,6 +454,21 @@
       "description": "After a traumatic incident ends his teaching career, Rei Hitoma is certain he hates humans. Yet when he sees a job for \"a teacher who truly cares for their students,\" he's compelled to apply. Before he knows it, he's hired—only to find out his students are demi-humans. What begins as a job becomes a journey for healing for both a teacher who's lost faith in humanity and students who dream of it."
     },
     {
+      "id": "tt39957390",
+      "type": "series",
+      "name": "Bass X Machina",
+      "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Western",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family."
+    },
+    {
       "id": "tmdb:279120",
       "type": "series",
       "name": "The Share House's Secret Rule",
@@ -495,19 +499,21 @@
       "description": "Flum wasn't chosen for her strength—she has none. No magic, no skill, only an ability called “Reversal” that even she doesn't understand. So why did God place her in the hero's party? After being betrayed and sold into slavery, Flum is abused and eventually thrown to monsters for entertainment. Now faced with death, Flum must choose: be devoured or take up a cursed sword said to kill its wielder."
     },
     {
-      "id": "tt39957390",
+      "id": "tt5607616",
       "type": "series",
-      "name": "Bass X Machina",
-      "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "name": "Re:ZERO -Starting Life in Another World-",
+      "poster": "https://image.tmdb.org/t/p/w500/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.1",
       "genres": [
+        "Drama",
         "Animation",
-        "Western",
-        "Sci-Fi & Fantasy"
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "description": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family."
+      "description": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for."
     },
     {
       "id": "tt0213363",
@@ -540,21 +546,17 @@
       "description": "This is the story of a boy, who became the lone Adam among four billion Eves. In a world where a pandemic has rendered all men impotent, high school student Itsuki is the exception who escaped it. In order to protect this secret, he transfers to a very special high school, which turns out to be composed of 90% girls! There, he encounters an upbeat and friendly senior, a sexually frustrated female teacher, a tomboyish school 'prince,' and an heiress from a wealthy family. For Itsuki, who has his pick of any woman in the world, the question remains: which one will he choose?"
     },
     {
-      "id": "tt5607616",
+      "id": "tt0925436",
       "type": "series",
-      "name": "Re:ZERO -Starting Life in Another World-",
-      "poster": "https://image.tmdb.org/t/p/w500/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.1",
+      "name": "Idaten Jump",
+      "poster": "https://image.tmdb.org/t/p/w500/2qPKd3mrEKWtHAMy6Nl40k7Mwm7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/16NzjpFaTi8zaWazCSabCRDkg7.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.2",
       "genres": [
-        "Drama",
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Animation"
       ],
-      "description": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for."
+      "description": "The show follows the exciting adventures of Sho Yamato, a boy who loves to race his Idaten bike and ends up getting lost, along with his friends, in a mysterious place called the X-Zone. The kids get involved in many action-packed racing adventures as they try to unlock the secret to getting home."
     },
     {
       "id": "tmdb:224263",
@@ -573,20 +575,20 @@
       "description": "Winter. Hawkins. 1985. Welcome back to a town crawling with secrets, where beloved heroes are facing fresh mysteries... and an all-new breed of strange."
     },
     {
-      "id": "tt4991910",
+      "id": "tt0376390",
       "type": "series",
-      "name": "The Deep",
-      "poster": "https://image.tmdb.org/t/p/w500/3aoRvpHjuRmn76P2AVXZIBDoCdg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ixSG9hAB54A1dlmBOW8qTExOyzw.jpg",
-      "releaseInfo": "2015",
+      "name": "Duck Dodgers",
+      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
+      "releaseInfo": "2003",
       "imdbRating": "7.5",
       "genres": [
-        "Kids",
-        "Family",
         "Animation",
-        "Action & Adventure"
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
       ],
-      "description": "The adventures of the Nekton family, a family of daring underwater explorers who live aboard a state-of-the-art submarine, The Aronnax, and explore uncharted areas of the earth's oceans to unravel the mysteries of the deep."
+      "description": "Duck Dodgers battles evil in the 24th century."
     },
     {
       "id": "tt1622696",
@@ -620,20 +622,19 @@
       "description": "Ye Jiayao is transported to ancient times, where she becomes Ye Jinxuan, the daughter of a magistrate. After being kidnapped by bandits, she meets their leader, Xia Chunyu, a former nobleman. Forced into a fake marriage, Ye Jiayao uses her modern cooking skills and sharp wits to win over those around her."
     },
     {
-      "id": "tt3257166",
+      "id": "tt0285368",
       "type": "series",
-      "name": "Black Bullet",
-      "poster": "https://image.tmdb.org/t/p/w500/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aVyL6XmD7wQMfTm6QIcpVsLRkfy.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
+      "name": "Ghost Stories",
+      "poster": "https://image.tmdb.org/t/p/w500/9muUVVBl5gpBzZTGUmvjzKWUge9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eAQKaLrdlfGk6yiILuCWIGUTaL0.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
       "genres": [
-        "Action & Adventure",
         "Animation",
-        "Mystery",
+        "Comedy",
         "Sci-Fi & Fantasy"
       ],
-      "description": "A near future, where humans have been defeated by the viral parasites named Gastrea. They have been exiled into a small territory and live in despair, side-by-side in terror.\n\nIn this world trapped in darkness—\n\nRentaro, a boy living near Tokyo and member of the \"Civil Security\"—an organization specializing in fighting against the Gastrea—is used to accomplishing dangerous tasks. His partner is Enju, a precocious young girl. They fight thanks to their peculiar powers until one day, when they receive a special assignment from the government. This top secret mission is to prevent the destruction of Tokyo...\n\nSet in a near future, this thrilling heroic-action story... starts now!"
+      "description": "When nearby construction disturbs a spiritual resting place, its disgruntled denizens do what any supernatural beings would do after a rude awakening: they terrorize the local school. And that means it’s up to a scruffy band of young ghostbusters to expel their satanic schoolmates before everyone gets sent to permanent detention! So join Satsuki, her crybaby brother, the resident class stud, the school nerd and \"physical researcher,\" a born-again beauty, and a resentful, demon-possessed cat in the funniest, scariest school you’ve ever enrolled in."
     },
     {
       "id": "tt1192169",
@@ -666,6 +667,21 @@
       "description": "Little Krishna, the darling of Vrindavan, defends the land of peace and tranquility from the evil king Kamsa. Kamsa sends ferocious demons to end Krishna, but Krishna is born to be a savoir and crushes them with heroic poise."
     },
     {
+      "id": "tt1223203",
+      "type": "series",
+      "name": "Ultraviolet: Code 044",
+      "poster": "https://image.tmdb.org/t/p/w500/kn3hzWSL3HIrrApz0UsXvnZFNHh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uYWXroHVYEEkaXjpOKua65yi1Xq.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "5.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "044 becomes the strongest female soldier excelling in combat through gene manipulation using a virus. However, in exchange for her abilities, her days become numbered."
+    },
+    {
       "id": "tt7278588",
       "type": "series",
       "name": "Because This Is My First Life",
@@ -696,19 +712,20 @@
       "description": "Barbie \"Malibu\" Roberts and Barbie \"Brooklyn\" Roberts chase their dreams of musical stardom."
     },
     {
-      "id": "tt35437780",
+      "id": "tt10483250",
       "type": "series",
-      "name": "ZatsuTabi -That's Journey-",
-      "poster": "https://image.tmdb.org/t/p/w500/gemDYCOLFZE8RGMxJi433bikPcD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rN555e3fN2oFTTt03aA52BYC6sw.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
+      "name": "Astra Lost in Space",
+      "poster": "https://image.tmdb.org/t/p/w500/1oWkjOncGp10NpMyS28DEIfFiFL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k8aRUvmyVkbJJgcfzpInZgEDRod.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
-        "Drama",
-        "Comedy"
+        "Action & Adventure",
+        "Mystery",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "When aspiring manga artist Chika’s storyboards get rejected, she ditches her desk for an adventure! Armed with a quirky social media poll, she sets off on a spontaneous journey of random crowdsourced destinations. From hilarious mishaps to heartwarming encounters, Chika discovers inspiration, friendship, and herself, one unpredictable stop at a time."
+      "description": "In the year 2063, eight high school students and a kid are flown out to Planet Camp, tasked with surviving on their own for a few days. But shortly after arriving, an ominous glowing orb warps them to an unknown quadrant of space, nearly 5,012 light years away. Now, the only way back home is a slow, dangerous trek across the universe—a journey that’ll test them in ways Planet Camp never could."
     },
     {
       "id": "tt6741278",
@@ -726,21 +743,20 @@
       "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
     },
     {
-      "id": "tt1877889",
+      "id": "tt27404658",
       "type": "series",
-      "name": "Teenage Mutant Ninja Turtles",
-      "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r2OD0vzsClTl3RD8H1zYjI0QqJ3.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.3",
+      "name": "The Aristocrat's Otherworldly Adventure: Serving Gods Who Go Too Far",
+      "poster": "https://image.tmdb.org/t/p/w500/aH3EKIPW9XRaIJQeF7EYlOe7SEK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k3V9eGCWmiOTKSQTBjG48pJhDHd.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
       "genres": [
-        "Kids",
         "Animation",
+        "Comedy",
         "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Comedy"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "The Teenage Mutant Ninja Turtles are back in an all-new animated series on Nickelodeon! Surfacing topside for the first time on their fifteenth birthday, the titular turtles, Leonardo, Michelangelo, Raphael and Donatello, find that life out of the sewers isn't exactly what they thought it would be. Now the turtles must work together as a team to take on new enemies that arise to take over New York City."
+      "description": "After dying in the act of stopping a crime in modern Japan, our hero is reincarnated as Cain von Silford, third son of a noble family in a world of swords and sorcery. In his new life, all children receive a blessing from the gods...but Cain is unexpectedly blessed with an absolutely enormous, over-the-top cornucopia of magical powers. If his dream of traveling the world as a free spirit is to come true, he can't reveal too much of his potential to the wrong people. A light-hearted, escapist adventure in another world begins!"
     },
     {
       "id": "tt0409591",
@@ -835,21 +851,6 @@
         "Drama"
       ],
       "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable."
-    },
-    {
-      "id": "tt11034066",
-      "type": "series",
-      "name": "Welcome to Demon School! Iruma-kun",
-      "poster": "https://image.tmdb.org/t/p/w500/msqjiRwQiaGQpPdnG0Y4OYjDqL9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Fourteen-year-old Iruma Suzuki has just been abandoned and sold to a demon by his irresponsible parents! Surprisingly, the next thing he knows he's living with the demon who has adopted him as his new grandson and has been transferred into a school in the Netherworld where his new demon grandfather works as the principal. Thus begins the cowardly Iruma-kun's extraordinary school life among the otherworldly as he faces his true self, takes on challenges, and rises to become someone great."
     },
     {
       "id": "tt5370118",
@@ -958,18 +959,19 @@
       "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family."
     },
     {
-      "id": "tt14400866",
+      "id": "tt16027014",
       "type": "series",
-      "name": "A Couple of Cuckoos",
-      "poster": "https://image.tmdb.org/t/p/w500/qamPyOJqKQUlVyChKv16D0z2Hhy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tC51lHaYqyMKUE1W4rcr2vhi9QG.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
+      "name": "Marvel Zombies",
+      "poster": "https://image.tmdb.org/t/p/w500/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
       "genres": [
+        "Sci-Fi & Fantasy",
         "Animation",
-        "Comedy"
+        "Action & Adventure"
       ],
-      "description": "16-year-old super-studier Nagi Umino, second-year student at the Megurogawa Academy high school, was switched at birth. On his way to a dinner to meet his birth parents, he accidentally meets the brash, outspoken, Erika Amano, who is determined to make Nagi her fake boyfriend as she never wants to actually marry. But once Nagi makes it to dinner, he finds his parents have decided to resolve the hospital switch by conveniently having him marry the daughter his birth parents raised...who turns out to be none other than Erika herself!"
+      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world."
     },
     {
       "id": "tt37539312",
@@ -985,18 +987,19 @@
       "description": "Sundaramoorthy, a timid lawyer, takes on the case of a man who sets himself on fire outside the court to protest his daughter's abduction. Can Sundaramoorthy confront his fears and reveal the truth?"
     },
     {
-      "id": "tt29141921",
+      "id": "tt9584920",
       "type": "series",
-      "name": "Tying the Knot with an Amagami Sister",
-      "poster": "https://image.tmdb.org/t/p/w500/werwTXBFyhlhBqDkGQzUaDolHt9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/txWtRO8QAxSh3tMriD1eT70U9m8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
+      "name": "The Quintessential Quintuplets",
+      "poster": "https://image.tmdb.org/t/p/w500/mrahUSmFjae8UHtlOcZ58ytmAGu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uuqVT15I6P4ow7NS0stu7aM2X5w.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
       "genres": [
         "Animation",
+        "Drama",
         "Comedy"
       ],
-      "description": "Uryu Kamihate is a high school student hoping to enroll in Kyoto University’s medical school. After being taken in by the chief priest at Amagami Shrine, he is told he must marry one of three maiden sisters—Yae, Yuna, or Asahi—to live at, and one day inherit, the Amagami Shrine. Kamihate will need to sweep one of the maidens off her feet in this story of romance, friendship, and fun."
+      "description": "Fuutarou Uesugi is a poor, antisocial ace student who one day meets the rich transfer student Itsuki Nakano. They argue but when Uesugi realizes he is to be her tutor, he tries to get on better terms. While trying to do so he meets four other girls."
     },
     {
       "id": "tt13854248",
@@ -1014,19 +1017,18 @@
       "description": "When the power-hungry Ravan tore through the world to unleash evil, in his way stood a humble vaanar awoken to his divinity to become an immortal legend. The series follows Hanuman and his transformation from a mighty warrior to a god and how Hanuman became the beacon of hope amidst the harrowing darkness."
     },
     {
-      "id": "tt16231800",
+      "id": "tt2309302",
       "type": "series",
-      "name": "More than a Married Couple, but Not Lovers",
-      "poster": "https://image.tmdb.org/t/p/w500/tEdCclmak7CHR5OzbusD94zdhUW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4MvUUdfM93CZP1ucanAZ2KQAecU.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
+      "name": "My Little Monster",
+      "poster": "https://image.tmdb.org/t/p/w500/qKCY7dUsEDdWvdftQJQoWkV3lFT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zHQ2ntgjx2xHMkyXFgI1tjcoHST.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
-        "Comedy",
-        "Drama"
+        "Comedy"
       ],
-      "description": "The story centers on third-year high school student Jiro Yakuin, who gets saddled with his gyaru classmate Akari Watanabe for the class's \"marriage training\" project about practicing to be a married couple. Jiro is the complete opposite of Akari, but the two know that if they do well they will be able to switch partners to end up with their respective crushes, and so they force themselves to act like the perfect married couple."
+      "description": "Mizutani Shizuku finds peace in her studies.  Working hard to stay at the top of the class, alone but focused.  When she is tasked with delivering class materials to Yoshida Haru, her world starts to rapidly expand.  With some new friends and feelings, will she be able to stay focused on her studies?"
     },
     {
       "id": "tt39010903",
@@ -1043,18 +1045,20 @@
       "description": "A romantic comedy about Joo In-ah, a charismatic audit department head with a secret, and Noh Ki-joon, the department's ace who is suddenly demoted to deal with the company's scandals."
     },
     {
-      "id": "tt7808344",
+      "id": "tt0126173",
       "type": "series",
-      "name": "Teasing Master Takagi-san",
-      "poster": "https://image.tmdb.org/t/p/w500/hKwpd9K5AXsDhcBhJ7hyP7iBJhN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1FWbkRMkGwvRldXnXBjZDGjqB2B.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.2",
+      "name": "SWAT Kats: The Radical Squadron",
+      "poster": "https://image.tmdb.org/t/p/w500/5Tcu6lFuRtXkbdrhmqqta1x9Np.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4kMbAmqrl8RMLXtnSUCFh15ZF8p.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.1",
       "genres": [
         "Animation",
-        "Comedy"
+        "Action & Adventure",
+        "Family",
+        "Kids"
       ],
-      "description": "\"If you blush, you lose.\" Living by this principle, the middle schooler Nishikata gets constantly made fun of by his seat neighbor Takagi-san. With his pride shattered to pieces, he vows to turn the tables and get back at her some day. And so, he attempts to tease her day after day, only to find himself victim to Takagi-san's ridicule again sooner than later. Will he be able to make Takagi-san blush from embarrassment even once in the end?"
+      "description": "In a world of anthropomorphic felines, two demoted fighter pilots battle evil as high flying masked vigilantes."
     },
     {
       "id": "tt49767049",
@@ -1068,21 +1072,6 @@
         "Comedy"
       ],
       "description": "12 celebrities with distinct personalities come together to compete in a series of exciting cooking challenges.With unexpected twists, drama, emotions and entertainment, they battle it out to become the ultimate Celebrity MasterChef."
-    },
-    {
-      "id": "tt6517102",
-      "type": "series",
-      "name": "Castlevania",
-      "poster": "https://image.tmdb.org/t/p/w500/WzFHnJY44uDERER0xi1jOdoafT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jLE5bsPA9xOKzBWOaOmKbp1DWQS.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "description": "A vampire hunter fights to save a besieged city from an army of otherworldly beasts controlled by Dracula himself."
     },
     {
       "id": "tt15087662",
@@ -1462,7 +1451,7 @@
       "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence."
     },
     {
-      "id": "tmdb:337062",
+      "id": "tt47657304",
       "type": "series",
       "name": "Panthadikkaam",
       "poster": "https://image.tmdb.org/t/p/w500/kMopd84DM1nAW8beYMKMie9bL6U.jpg",
@@ -1473,6 +1462,21 @@
         "Talk"
       ],
       "description": "The series traces Kerala's raw, emotional passion for football, looking at how the sport functions almost like a religion across local streets, villages, and generations during global tournaments like the FIFA World Cup."
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Lanterns",
+      "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
     }
   ]
 }

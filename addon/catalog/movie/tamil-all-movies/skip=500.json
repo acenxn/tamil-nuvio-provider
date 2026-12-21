@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt38693803",
+      "type": "movie",
+      "name": "The Dark Satan",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38693803.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "During the East India Company era, a botched witchcraft ritual curses Asthinapuram village for generations. Years later, a young man battles this dark legacy to rescue his beloved from its fatal hold."
+    },
+    {
       "id": "tt31455863",
       "type": "movie",
       "name": "Kenatha Kanom",

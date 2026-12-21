@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt42480032",
+      "type": "movie",
+      "name": "Love Bite",
+      "poster": "https://image.tmdb.org/t/p/w500/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bMJFTBP9lCpZFInqM5SWwBdWnAa.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "description": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival."
+    },
+    {
       "id": "tt41296534",
       "type": "movie",
       "name": "Melcow Pondicherry",
@@ -49,9 +62,9 @@
       "type": "movie",
       "name": "Avengers: Doomsday",
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "imdbRating": "6.7",
       "genres": [
         "Science Fiction",
         "Action",
@@ -66,7 +79,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Adventure",
@@ -168,7 +181,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Crime",
         "Action",
@@ -607,13 +620,13 @@
       "type": "movie",
       "name": "Mayookha",
       "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lT2AOvATspIyNrjGJjNYXDJ8r68.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "genres": [
         "Thriller"
       ],
-      "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target."
+      "description": "Mayookha, a young professional living alone in a bustling city, finds herself caught in a nightmare when a series of brutal murders targeting single women sends shockwaves through the city. As strange occurrences begin unfolding inside her apartment, she grows increasingly convinced that she is the killer's next target."
     },
     {
       "id": "tt38123579",
@@ -825,7 +838,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Mystery",
@@ -904,21 +917,6 @@
         "Drama"
       ],
       "description": "Vetri an IT employee  who wants to move abroad, and his harsh, demanding boss."
-    },
-    {
-      "id": "tt27512908",
-      "type": "movie",
-      "name": "The Third Murder",
-      "poster": "https://image.tmdb.org/t/p/w500/jNKwDvLdx81UqY4KVl0KybtSTqo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7UDUfWg5l3gvwO12yYLrPwGOals.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.0",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "When businessman Boban is murdered in the same manner as drug peddler Justin, DYSP Christy brings in ex-cop Swamy, an expert in serial killer cases. Their investigation leads to Aditya, a troubled teenager caught in conflict with his eccentric father, as hidden motives emerge and a deadly hunt begins to stop a third murder."
     }
   ]
 }

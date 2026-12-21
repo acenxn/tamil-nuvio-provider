@@ -187,98 +187,103 @@
       "description": "While visiting Paris, Bugs Bunny wanders past the restaurants of Louie and Francois, rival chefs who fight to cook him until he promises to teach them the recipe for 'Louisiana Back-bay Bayou Bunny Bordelaise à la Antoine'."
     },
     {
-      "id": "tt9174358",
+      "id": "tt2494376",
       "type": "movie",
-      "name": "Monster Hunter: Legends of the Guild",
-      "poster": "https://image.tmdb.org/t/p/w500/nQnsD1u1n2aFq8qfu4dQrhLzaUp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zkPheFJAk0xjGW9IC3rAxjNuDSB.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.7",
+      "name": "Justice League Dark",
+      "poster": "https://image.tmdb.org/t/p/w500/gWcTaDFXDrOAPfVzfBFz0Aya5BE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2idkeA6HJ9F7IxeP6zbU4xBU35y.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Adventure",
         "Action",
-        "Fantasy"
-      ],
-      "description": "In a world where humans and fearsome monsters live in an uneasy balance, young hunter Aiden fights to save his village from destruction by a dragon."
-    },
-    {
-      "id": "tt4007502",
-      "type": "movie",
-      "name": "Frozen Fever",
-      "poster": "https://image.tmdb.org/t/p/w500/mPrDJ7puYzPLG5kPM96iNszF2sM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tQNop6scGYjapYo8j4wCSoVls0i.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Fantasy"
-      ],
-      "description": "On Anna's birthday, Elsa and Kristoff are determined to give her the best celebration ever, but Elsa's icy powers may put more than just the party at risk."
-    },
-    {
-      "id": "tt1147527",
-      "type": "movie",
-      "name": "Doraemon: Nobita and the Knights on Dinosaurs",
-      "poster": "https://image.tmdb.org/t/p/w500/4AMuQBdwHAGYDRgU8Ao3x4mR7cu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r32j1J9fPBCFtYNsTUDa2K0Jzcr.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
         "Adventure",
-        "Family",
         "Fantasy",
         "Science Fiction"
       ],
-      "description": "Nobita tries to prove to Doraemon and his friends that dinosaurs are still alive, and, after finding an underground cave, discovers a hollow earth civilization of knights and saurian steeds that Suneo must be rescued from."
+      "description": "When innocent civilians begin committing unthinkable crimes across Metropolis, Gotham City and beyond, Batman must call upon mystical counterparts to eradicate this demonic threat to the planet; enter Justice League Dark. This team of Dark Arts specialists must unravel the mystery of Earth's supernatural plague and contend with the rising, powerful villainous forces behind the siege—before it's too late for all of mankind."
     },
     {
-      "id": "tt0193163",
+      "id": "tt11958344",
       "type": "movie",
-      "name": "A Flintstone Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/ju3DMlm7cgQNIuWpY2UfZ201xxm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f6CVFnfzcoC6u6c9srDZu7CXF3G.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.1",
+      "name": "A Whisker Away",
+      "poster": "https://image.tmdb.org/t/p/w500/6inkRM1XGBG5vRhclCPWfMenp7N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eHTZoXmB4vnDqANZXPZcdAiYQo5.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
-        "TV Movie",
-        "Comedy",
-        "Family"
+        "Drama",
+        "Romance",
+        "Fantasy"
       ],
-      "description": "Santa has an accident at Fred's house on Christmas Eve, Fred and Barney have to continue his run for him."
+      "description": "A peculiar girl transforms into a cat to catch her crush's attention. But before she realizes it, the line between human and animal starts to blur."
     },
     {
-      "id": "tt26684398",
+      "id": "tt1278060",
       "type": "movie",
-      "name": "SPY x FAMILY CODE: White",
-      "poster": "https://image.tmdb.org/t/p/w500/xlIQf4y9eB14iYzNN142tROIWON.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zVDJ4cRgSpHlILSm7kGiklHQ6O7.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.2",
+      "name": "The Garden of Sinners: Paradox Spiral",
+      "poster": "https://image.tmdb.org/t/p/w500/vScnbrMbDpuwbiRafOcuxHjDKsI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dQmxPgx2ymhGNnF9YjGBeilYEw2.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.6",
       "genres": [
+        "Action",
         "Animation",
+        "Drama",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "description": "Tomoe Enjou is attacked by bullies from his old school and saved by Shiki Ryougi. He asks her to hide him at her place and admits that he killed someone. Several days later, there are still no broadcasts about the murder as if it didn't happen... and when the victims are found, they're alive and unharmed."
+    },
+    {
+      "id": "tt0763304",
+      "type": "movie",
+      "name": "Doogal",
+      "poster": "https://image.tmdb.org/t/p/w500/4Z7h8xDBxQADSPFGj7vmMN76ynX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jpA9AzH4A1pVvaAfLr7HsUNRYzX.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "4.9",
+      "genres": [
         "Comedy",
+        "Family",
+        "Animation",
         "Adventure",
-        "Action"
+        "Fantasy"
       ],
-      "description": "While under the guise of taking his family on a weekend winter getaway, Loid's attempt to make progress on his current mission Operation Strix proves difficult when Anya mistakenly gets involved and triggers events that threaten world peace."
+      "description": "An adorable candy-loving mutt goes on a mission to save the world."
     },
     {
-      "id": "tmdb:1330269",
+      "id": "tt32214143",
       "type": "movie",
-      "name": "Upstream",
-      "poster": "https://image.tmdb.org/t/p/w500/zh878WBy7ovKuZiUdvD34CcpOSo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tjsWndjBKyE4mURD16aqIsnzgfx.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.0",
+      "name": "Gabby's Dollhouse: The Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/t6LLguAmu6iZUN8pWhT7Q0IcaQ5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4nBxazVPqf88v4omVqGJSUoX0lE.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
       "genres": [
-        "Animation"
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
       ],
-      "description": "Upstream is the fully developed version of the short original song featured in the credits of my animated short film “Noose” (2016)"
+      "description": "When her beloved dollhouse is accidentally claimed by an eccentric cat lady during a road trip to Cat Francisco, Gabby embarks on a real-world adventure to reunite the Gabby Cats and rescue her most prized possession before it is too late."
+    },
+    {
+      "id": "tmdb:1173900",
+      "type": "movie",
+      "name": "I Am Nezha 2",
+      "poster": "https://image.tmdb.org/t/p/w500/vHf7HD3DU7Zz5ZiW5NfxagFHmfg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9KjvUTlu9rvU89sBRBdtFv3IQ6A.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ]
     }
   ]
 }
