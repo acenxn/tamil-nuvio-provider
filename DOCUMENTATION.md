@@ -36,7 +36,7 @@ A provider can pass in Node and still fail in the app, so always run it through 
 ## 2. Getting Started
 
 ```bash
-git clone https://github.com/mr-robot-archive/tamil-nuvio-provider.git
+git clone https://github.com/acenxn/tamil-nuvio-provider.git
 cd tamil-nuvio-provider
 npm install          # Node 22+
 npm run build

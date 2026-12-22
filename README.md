@@ -8,7 +8,7 @@ Custom local scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming), s
 2. Add this repository URL:
 
    ```
-   https://raw.githubusercontent.com/mr-robot-archive/tamil-nuvio-provider/refs/heads/main/manifest.json
+   https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
    ```
 
 3. Enable the scrapers you want.
@@ -21,7 +21,7 @@ Nuvio local scrapers (`providers/*.js`) provide streams only, so provider catalo
 2. Paste the catalog manifest URL:
 
    ```
-   https://raw.githubusercontent.com/mr-robot-archive/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
+   https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
    ```
 
 3. Adds combined **Latest Movies** & **Latest Series** rows plus dedicated per-provider rows for all 9 providers (`AnimeSalt`, `AnimeWorld`, `PirateXPlay`, `Ls2allAnimes`, `ThengaMoodi`, `TamilGun`, `TamilYogi`, `MovieRulz`, `Einthusan`).
