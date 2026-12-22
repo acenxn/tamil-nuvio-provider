@@ -419,7 +419,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       seen[s.url] = true;
       streams.push(s);
     }
-    streams.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
+    streams.sort((a, b) => qRank(b.quality) - qRank(a.quality));
     return streams;
   } catch (e) {
     return [];
@@ -427,7 +427,8 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
 }
 
 const OVERALL_DEADLINE_MS = 25000;
-function byQuality(list) { return list.slice().sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0)); }
+function qRank(q) { return QUALITY_RANK[(String(q || "").match(/\b(2160p|1440p|1080p|720p|480p|360p|240p)\b/i) || [])[1]] || 0; }
+function byQuality(list) { return list.slice().sort((a, b) => qRank(b.quality) - qRank(a.quality)); }
 function getStreams(tmdbId, mediaType, season, episode) {
   const partial = [];
   return new Promise((resolve) => {

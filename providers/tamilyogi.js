@@ -328,8 +328,11 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
 }
 const OVERALL_DEADLINE_MS = 25e3;
 const RANK = { "2160p": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1 };
+function qRank(q) {
+  return RANK[(String(q || "").match(/\b(2160p|1440p|1080p|720p|480p|360p|240p)\b/i) || [])[1]] || 0;
+}
 function byQuality(list) {
-  return list.slice().sort((a, b) => (RANK[b.quality] || 0) - (RANK[a.quality] || 0));
+  return list.slice().sort((a, b) => qRank(b.quality) - qRank(a.quality));
 }
 function getStreams(tmdbId, mediaType, season, episode) {
   const partial = [];

@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "scrapers": [
     {
       "id": "animesalt",
@@ -100,7 +100,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -126,7 +126,7 @@
       "id": "tamilyogi",
       "name": "TamilYogi",
       "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Vidara, Vidmoly, VidHide, Uqload)",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -154,7 +154,7 @@
       "id": "movierulz",
       "name": "MovieRulz",
       "description": "MovieRulz (5movierulz.boutique) - Tamil, Telugu, Malayalam, Hindi & Hollywood movies; HLS via StreamVin (multi-audio), Streamlare and Filelions",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -187,7 +187,7 @@
       "id": "ls2allanimes",
       "name": "Ls2allAnimes",
       "description": "Ls2allAnimes (ls2allanimes.fun) - anime movies and series in Tamil/Telugu/Hindi/English and more; direct MKV in 480p/720p/1080p (up to 4K)",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",

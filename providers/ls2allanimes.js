@@ -185,7 +185,8 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
         });
       }
     }
-    streams.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
+    const qRank = (q) => QUALITY_RANK[(String(q || "").match(/\b(2160p|1440p|1080p|720p|480p|360p|240p)\b/i) || [])[1]] || 0;
+    streams.sort((a, b) => qRank(b.quality) - qRank(a.quality));
     return streams;
   });
 }
