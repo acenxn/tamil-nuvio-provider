@@ -1,0 +1,398 @@
+#!/usr/bin/env node
+
+/**
+ * Stremio / Nuvio HTTP Addon Server for tamil-nuvio-provider.
+ *
+ * Wraps the existing providers/*.js scrapers + addon/ catalogs into a fast,
+ * parallel, cached Stremio-protocol HTTP addon ready for Render Free Tier
+ * (or any Node.js host).
+ *
+ * Environment variables (all optional):
+ *   PORT                Server port (default: 7000; Render sets this automatically)
+ *   PROVIDER_TIMEOUT_MS Per-provider timeout in ms (default: 15000)
+ *   STREAM_CACHE_TTL_MS In-memory stream cache TTL in ms (default: 900000 = 15 min)
+ *   DISABLED_PROVIDERS  Comma-separated provider IDs to skip (e.g. "animesalt,animeworld")
+ */
+
+"use strict";
+
+const http = require("http");
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = __dirname;
+const PORT = Number(process.env.PORT) || 7000;
+const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 15000;
+const STREAM_CACHE_TTL_MS = Number(process.env.STREAM_CACHE_TTL_MS) || 15 * 60 * 1000;
+const TMDB_CACHE_TTL_MS = 24 * 60 * 60 * 1000;
+const MAX_CACHE_ENTRIES = 500;
+const DISABLED = new Set(
+  String(process.env.DISABLED_PROVIDERS || "")
+    .split(",")
+    .map((s) => s.trim().toLowerCase())
+    .filter(Boolean)
+);
+
+const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
+const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+// ── Load manifests & provider modules ────────────────────────────────────────
+
+const rootManifest = JSON.parse(fs.readFileSync(path.join(ROOT, "manifest.json"), "utf8"));
+const staticAddonManifest = fs.existsSync(path.join(ROOT, "addon", "manifest.json"))
+  ? JSON.parse(fs.readFileSync(path.join(ROOT, "addon", "manifest.json"), "utf8"))
+  : { catalogs: [] };
+
+const providers = [];
+for (const entry of rootManifest.scrapers || []) {
+  if (!entry.enabled || DISABLED.has(entry.id.toLowerCase())) continue;
+  const modPath = path.join(ROOT, entry.filename);
+  if (!fs.existsSync(modPath)) continue;
+  try {
+    const mod = require(modPath);
+    if (typeof mod.getStreams === "function") {
+      providers.push({
+        id: entry.id,
+        name: entry.name,
+        supportedTypes: entry.supportedTypes || ["movie", "tv"],
+        getStreams: mod.getStreams,
+      });
+    }
+  } catch (err) {
+    console.error(`[init] Failed to load provider ${entry.id}:`, err.message);
+  }
+}
+
+const ADDON_MANIFEST = {
+  id: "org.acenxn.tamilnuvio.addon",
+  version: rootManifest.version || "1.0.0",
+  name: "Tamil Nuvio Addon",
+  description: `Fast cached Tamil, Indian & multi-audio anime streams + catalogs (${providers.map((p) => p.name).join(", ")}).`,
+  logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+  resources: ["catalog", "stream"],
+  types: ["movie", "series"],
+  idPrefixes: ["tt", "tmdb:"],
+  catalogs: staticAddonManifest.catalogs || [],
+};
+
+// ── Simple bounded TTL cache ─────────────────────────────────────────────────
+
+function createCache(defaultTtlMs, maxEntries) {
+  const map = new Map();
+  return {
+    get(key) {
+      const hit = map.get(key);
+      if (!hit) return undefined;
+      if (Date.now() > hit.expiresAt) {
+        map.delete(key);
+        return undefined;
+      }
+      // Refresh LRU position
+      map.delete(key);
+      map.set(key, hit);
+      return hit.value;
+    },
+    set(key, value, ttlMs = defaultTtlMs) {
+      if (map.has(key)) map.delete(key);
+      map.set(key, { value, expiresAt: Date.now() + ttlMs });
+      while (map.size > maxEntries) {
+        const oldest = map.keys().next().value;
+        map.delete(oldest);
+      }
+    },
+    get size() {
+      return map.size;
+    },
+  };
+}
+
+const streamCache = createCache(STREAM_CACHE_TTL_MS, MAX_CACHE_ENTRIES);
+const tmdbCache = createCache(TMDB_CACHE_TTL_MS, 2000);
+const inFlight = new Map();
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+
+function withTimeout(promise, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(`timeout after ${ms}ms`)), ms);
+    promise.then(
+      (v) => { clearTimeout(timer); resolve(v); },
+      (e) => { clearTimeout(timer); reject(e); }
+    );
+  });
+}
+
+async function resolveTmdbId(rawId, mediaType) {
+  if (/^tmdb:\d+$/i.test(rawId)) return rawId.split(":")[1];
+  if (/^\d+$/.test(rawId)) return rawId;
+  if (!/^tt\d+$/i.test(rawId)) return null;
+
+  const cacheKey = `${mediaType}:${rawId}`;
+  const cached = tmdbCache.get(cacheKey);
+  if (cached !== undefined) return cached;
+
+  for (const host of TMDB_HOSTS) {
+    try {
+      const res = await withTimeout(
+        fetch(`${host}/find/${encodeURIComponent(rawId)}?api_key=${TMDB_KEY}&external_source=imdb_id`, {
+          headers: { "User-Agent": UA },
+        }),
+        6000
+      );
+      if (!res.ok) continue;
+      const data = await res.json();
+      const list = mediaType === "tv"
+        ? [...(data.tv_results || []), ...(data.movie_results || [])]
+        : [...(data.movie_results || []), ...(data.tv_results || [])];
+      const id = list[0] && list[0].id ? String(list[0].id) : null;
+      tmdbCache.set(cacheKey, id);
+      return id;
+    } catch (_) {}
+  }
+  return null;
+}
+
+const QUALITY_RANK = { "2160p": 7, "4k": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1, hd: 3, auto: 0 };
+
+function extractQualityToken(s) {
+  const src = `${s.quality || ""} ${s.name || ""}`;
+  const m = src.match(/\b(2160p|4K|1440p|1080p|720p|480p|360p|240p|HD)\b/i);
+  return m ? m[1].toUpperCase().replace("P", "p") : "Auto";
+}
+
+function qualityScore(s) {
+  const tok = extractQualityToken(s).toLowerCase();
+  return QUALITY_RANK[tok] ?? 0;
+}
+
+function toStremioStream(raw, providerName) {
+  if (!raw || typeof raw.url !== "string" || !raw.url.trim()) return null;
+  const qToken = extractQualityToken(raw);
+  const name = `🎬 ${providerName}\n${qToken}`;
+
+  const desc = raw.description || [
+    raw.title ? `🎬 ${raw.title}` : "",
+    `🎞️ ${qToken} • ${String(raw.type || "m3u8").toUpperCase()}`,
+    raw.size ? `📦 ${raw.size}` : "",
+    `⚡ Source: ${raw.name || providerName}`,
+  ].filter(Boolean).join("\n");
+
+  const stream = {
+    name,
+    description: desc,
+    url: raw.url,
+  };
+
+  const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
+  const hints = {};
+  if (reqHeaders) {
+    hints.notWebReady = true;
+    hints.proxyHeaders = { request: reqHeaders };
+  }
+  if (raw.size) hints.videoSize = undefined;
+  if (Object.keys(hints).length) stream.behaviorHints = hints;
+
+  if (Array.isArray(raw.subtitles) && raw.subtitles.length) {
+    stream.subtitles = raw.subtitles
+      .filter((sub) => sub && sub.url)
+      .map((sub, idx) => ({
+        id: `${raw.provider || providerName}-${idx}`,
+        url: sub.url,
+        lang: sub.lang || "eng",
+      }));
+  }
+
+  return { stream, score: qualityScore(raw), url: raw.url };
+}
+
+async function fetchAllStreams(stremioType, stremioId) {
+  const mediaType = stremioType === "series" ? "tv" : "movie";
+  const parts = stremioId.split(":");
+  let baseId = parts[0];
+  let season;
+  let episode;
+
+  if (baseId.toLowerCase() === "tmdb" && parts.length >= 2) {
+    baseId = `tmdb:${parts[1]}`;
+    if (mediaType === "tv") {
+      season = Number(parts[2]) || 1;
+      episode = Number(parts[3]) || 1;
+    }
+  } else if (mediaType === "tv") {
+    season = Number(parts[1]) || 1;
+    episode = Number(parts[2]) || 1;
+  }
+
+  const cacheKey = `${mediaType}:${baseId}:${season || 0}:${episode || 0}`;
+  const cached = streamCache.get(cacheKey);
+  if (cached) return { streams: cached, cached: true };
+
+  if (inFlight.has(cacheKey)) {
+    const streams = await inFlight.get(cacheKey);
+    return { streams, cached: false };
+  }
+
+  const work = (async () => {
+    const tmdbId = await resolveTmdbId(baseId, mediaType);
+    if (!tmdbId) return [];
+
+    const active = providers.filter((p) => p.supportedTypes.includes(mediaType));
+    const settled = await Promise.allSettled(
+      active.map((p) =>
+        withTimeout(
+          Promise.resolve(p.getStreams(tmdbId, mediaType, season, episode)),
+          PROVIDER_TIMEOUT_MS
+        ).then((list) => ({ provider: p, list: Array.isArray(list) ? list : [] }))
+      )
+    );
+
+    const seen = new Set();
+    const collected = [];
+    for (const res of settled) {
+      if (res.status !== "fulfilled") continue;
+      const { provider, list } = res.value;
+      for (const item of list) {
+        const mapped = toStremioStream(item, provider.name);
+        if (!mapped || seen.has(mapped.url)) continue;
+        seen.add(mapped.url);
+        collected.push(mapped);
+      }
+    }
+
+    collected.sort((a, b) => b.score - a.score);
+    const streams = collected.map((x) => x.stream);
+    if (streams.length) streamCache.set(cacheKey, streams);
+    return streams;
+  })();
+
+  inFlight.set(cacheKey, work);
+  try {
+    const streams = await work;
+    return { streams, cached: false };
+  } finally {
+    inFlight.delete(cacheKey);
+  }
+}
+
+// ── Catalog serving ──────────────────────────────────────────────────────────
+
+function readCatalogFile(type, id, extra) {
+  if (!/^(movie|series)$/.test(type) || !/^[a-z0-9-]+$/i.test(id)) return null;
+  let filePath;
+  if (extra) {
+    const skipM = extra.match(/^skip=(\d+)$/);
+    if (!skipM) return { metas: [] };
+    filePath = path.join(ROOT, "addon", "catalog", type, id, `skip=${skipM[1]}.json`);
+  } else {
+    filePath = path.join(ROOT, "addon", "catalog", type, `${id}.json`);
+  }
+  if (!fs.existsSync(filePath)) return { metas: [] };
+  try {
+    return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  } catch (_) {
+    return { metas: [] };
+  }
+}
+
+// ── HTTP Server ──────────────────────────────────────────────────────────────
+
+function sendJson(res, status, obj, cacheControl = "no-store") {
+  const body = JSON.stringify(obj);
+  res.writeHead(status, {
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": cacheControl,
+  });
+  res.end(body);
+}
+
+function landingHtml(hostHeader) {
+  const proto = hostHeader && !hostHeader.startsWith("localhost") && !hostHeader.startsWith("127.") ? "https" : "http";
+  const base = `${proto}://${hostHeader || `localhost:${PORT}`}`;
+  const manifestUrl = `${base}/manifest.json`;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tamil Nuvio Addon</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0f1115; color: #e8ecf1; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.5; }
+  code, pre { background: #1a1f29; padding: 10px 14px; border-radius: 8px; display: block; overflow-x: auto; color: #8be9fd; }
+  .pill { display: inline-block; background: #1e293b; padding: 4px 10px; border-radius: 999px; margin: 4px 4px 0 0; font-size: 13px; }
+</style>
+</head>
+<body>
+  <h1>Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
+  <p>Paste this URL into <strong>Nuvio → Settings → Addons → Add Addon</strong> (or Stremio):</p>
+  <pre>${manifestUrl}</pre>
+  <h3>Active Providers (${providers.length})</h3>
+  <div>${providers.map((p) => `<span class="pill">${p.name}</span>`).join("")}</div>
+  <p style="margin-top:24px;color:#94a3b8;font-size:13px;">Cached streams: ${streamCache.size} · Catalogs: ${ADDON_MANIFEST.catalogs.length} · <a href="/health" style="color:#8be9fd">/health</a></p>
+</body>
+</html>`;
+}
+
+const server = http.createServer(async (req, res) => {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, HEAD, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+
+  if (req.method === "OPTIONS") { res.writeHead(204); return res.end(); }
+  if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405); return res.end(); }
+
+  let pathname;
+  try {
+    pathname = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
+  } catch (_) {
+    return sendJson(res, 400, { error: "Bad request" });
+  }
+
+  if (pathname === "/" || pathname === "/configure") {
+    const html = landingHtml(req.headers.host);
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+    return res.end(req.method === "HEAD" ? undefined : html);
+  }
+
+  if (pathname === "/health") {
+    return sendJson(res, 200, {
+      ok: true,
+      version: ADDON_MANIFEST.version,
+      providers: providers.map((p) => p.id),
+      catalogs: ADDON_MANIFEST.catalogs.length,
+      cache: { streams: streamCache.size, tmdb: tmdbCache.size },
+      uptimeSec: Math.floor(process.uptime()),
+    });
+  }
+
+  if (pathname === "/manifest.json") {
+    return sendJson(res, 200, ADDON_MANIFEST, "public, max-age=3600");
+  }
+
+  const catMatch = pathname.match(/^\/catalog\/(movie|series)\/([^/]+?)(?:\/([^/]+))?\.json$/);
+  if (catMatch) {
+    const data = readCatalogFile(catMatch[1], catMatch[2], catMatch[3]);
+    if (!data) return sendJson(res, 404, { metas: [] });
+    return sendJson(res, 200, data, "public, max-age=1800");
+  }
+
+  const streamMatch = pathname.match(/^\/stream\/(movie|series)\/(.+)\.json$/);
+  if (streamMatch) {
+    const t0 = Date.now();
+    try {
+      const { streams, cached } = await fetchAllStreams(streamMatch[1], streamMatch[2]);
+      console.log(`[stream] ${streamMatch[1]}/${streamMatch[2]} -> ${streams.length} stream(s) in ${Date.now() - t0}ms${cached ? " (cache)" : ""}`);
+      return sendJson(res, 200, { streams }, "public, max-age=300");
+    } catch (err) {
+      console.error(`[stream] ${streamMatch[1]}/${streamMatch[2]} error:`, err.message);
+      return sendJson(res, 200, { streams: [] });
+    }
+  }
+
+  sendJson(res, 404, { error: "Not found" });
+});
+
+server.listen(PORT, "0.0.0.0", () => {
+  console.log(`Tamil Nuvio Addon v${ADDON_MANIFEST.version} listening on http://0.0.0.0:${PORT}`);
+  console.log(`Loaded ${providers.length} provider(s): ${providers.map((p) => p.id).join(", ")}`);
+});

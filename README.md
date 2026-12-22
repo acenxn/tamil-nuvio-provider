@@ -43,9 +43,11 @@ npm run validate                            # verify manifest, providers, and ca
 npm run sandbox -- piratexplay 31910 tv 1 1 # test under Nuvio runtime rules
 npm run sync-catalogs                       # refresh addon/ catalogs
 npm start                                   # serve locally over LAN for testing
+npm run start:addon                         # run cached Stremio/Nuvio HTTP addon (port 7000)
 ```
 
 - Sources live in `src/<id>/`, built bundles in `providers/`, and catalogs in `addon/`.
+- **Host on Render (Free Tier):** Connect this repo on [render.com](https://render.com) as a **Blueprint** (`render.yaml`) or **Web Service** (`node stremio-server.js`), then paste `https://<your-app>.onrender.com/manifest.json` into **Nuvio → Addons**.
 - Full guide: [DOCUMENTATION.md](DOCUMENTATION.md) · Changes: [CHANGELOG.md](CHANGELOG.md)
 
 ## License & Disclaimer

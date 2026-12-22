@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tamil-nuvio-addon
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: node stremio-server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PROVIDER_TIMEOUT_MS
+        value: "15000"
+      - key: STREAM_CACHE_TTL_MS
+        value: "900000"
