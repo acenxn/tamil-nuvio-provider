@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:40:47.169Z",
+  "updatedAt": "2026-12-22T22:44:11.982Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-21T14:15:07.122Z",
+      "lastSuccess": "2026-12-22T22:44:13.357Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-21T14:15:06.471Z",
+      "lastSuccess": "2026-12-22T22:44:13.213Z",
       "error": null
     },
     "animesalt": {
@@ -37,7 +37,7 @@
         "series": 38
       },
       "lastSuccess": "2026-12-20T15:33:34.824Z",
-      "error": "HTTP 403 for https://watchanimeworld.one/movies/"
+      "error": "HTTP 403 for https://watchanimeworld.one/series/"
     },
     "ls2allanimes": {
       "name": "Ls2allAnimes",
@@ -46,17 +46,17 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-21T14:15:20.101Z",
+      "lastSuccess": "2026-12-22T22:44:26.305Z",
       "error": null
     },
     "piratexplay": {
       "name": "PirateXPlay",
       "reachable": true,
       "counts": {
-        "movie": 118,
-        "series": 57
+        "movie": 117,
+        "series": 58
       },
-      "lastSuccess": "2026-12-21T14:15:19.029Z",
+      "lastSuccess": "2026-12-22T22:44:27.151Z",
       "error": null
     },
     "tamilyogi": {
@@ -66,7 +66,7 @@
         "movie": 55,
         "series": 1
       },
-      "lastSuccess": "2026-12-21T14:15:19.942Z",
+      "lastSuccess": "2026-12-22T22:44:27.264Z",
       "error": null
     },
     "tamilgun": {
@@ -75,7 +75,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-21T14:15:22.059Z",
+      "lastSuccess": "2026-12-22T22:44:27.197Z",
       "error": null
     },
     "movierulz": {
@@ -84,7 +84,7 @@
       "counts": {
         "movie": 32
       },
-      "lastSuccess": "2026-12-21T16:40:51.936Z",
+      "lastSuccess": "2026-12-22T22:44:19.837Z",
       "error": null
     }
   }

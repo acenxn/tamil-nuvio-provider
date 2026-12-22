@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
+    },
+    {
+      "id": "tt32430579",
+      "type": "movie",
+      "name": "Crime 101",
+      "poster": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKF4gEiBDArhONlCcunHVgBp3bA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher."
+    },
+    {
       "id": "tt41740111",
       "type": "movie",
       "name": "Kiku Chiranjeevi",
@@ -47,21 +77,6 @@
       "description": "In the legendary past, before Poké Balls were invented, an aura-guiding hero Pokémon named Lucario sensed two groups of armies about to clash, and a threat of a massive war in front of Oldoran Castle in Kanto that would leave no survivors. He transferred this message to his master, the legendary hero Arlon, while he was being attacked by a violent group of Hellgar. During the battle, his sense of sight was lost and he was rendered unable to see. He used the detection of his Aura, and so with the offensive Wave Bomb, he eliminated them. Though by the threat, the queen of Rota, Lady Rin was resolute to die with her civilians, and so Arlon made a choice."
     },
     {
-      "id": "tt1172587",
-      "type": "movie",
-      "name": "Delhi Safari",
-      "poster": "https://image.tmdb.org/t/p/w500/lOHkT0UMej8KXKqm0VxQMysSvDw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/DV10WFsEWzShPhgMdVnckQUovH.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "5.2",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "A group of animals in Sanjay Gandhi National Park plans to stop humans from building an apartment complex on their land."
-    },
-    {
       "id": "tt0459080",
       "type": "movie",
       "name": "Beyblade the Movie: Fierce Battle",
@@ -79,8 +94,8 @@
       "id": "tt39389929",
       "type": "movie",
       "name": "The Investigation of Lucy Letby",
-      "poster": "https://image.tmdb.org/t/p/w500/jgZWsr8W1raLdxzuznUJ0ExgNHz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qhSfXdkrIzwYsyQ3Z9ehFmO3zjy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vpKmOm4EPFHZwEtDuL9CMq5pQcb.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.3",
       "genres": [
@@ -88,14 +103,6 @@
         "Crime"
       ],
       "description": "An engaging and thought-provoking look at Lucy Letby, the former nurse serving life in prison after being convicted of the murders of seven infants and the attempted murders of seven others."
-    },
-    {
-      "id": "tt32644729",
-      "type": "movie",
-      "name": "Andharan",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32644729.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Karthika's fiancés mysteriously die before marriage. Officer Chezhiyan investigates the deaths and discovers dark secrets from her past, revealing the hidden forces haunting her life as truth and fear collide."
     },
     {
       "id": "tt22695064",
@@ -131,20 +138,35 @@
       "description": "Ash and his two friends Iris and Cilan help a Keldeo battle against a powerful Dragon-type Pokémon named Kyurem its his test to become a Sacred Swordsman."
     },
     {
-      "id": "tt18259538",
+      "id": "tt1172587",
       "type": "movie",
-      "name": "Avatar Aang: The Last Airbender",
-      "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.9",
+      "name": "Delhi Safari",
+      "poster": "https://image.tmdb.org/t/p/w500/lOHkT0UMej8KXKqm0VxQMysSvDw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/DV10WFsEWzShPhgMdVnckQUovH.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "5.2",
       "genres": [
         "Animation",
-        "Adventure",
-        "Fantasy",
-        "Action"
+        "Comedy",
+        "Family"
       ],
-      "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve."
+      "description": "A group of animals in Sanjay Gandhi National Park plans to stop humans from building an apartment complex on their land."
+    },
+    {
+      "id": "tt34375721",
+      "type": "movie",
+      "name": "Operation Kabul",
+      "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "History",
+        "Drama",
+        "War"
+      ],
+      "description": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city."
     },
     {
       "id": "tt33014583",
@@ -160,14 +182,6 @@
         "Thriller"
       ],
       "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within."
-    },
-    {
-      "id": "tt27512908",
-      "type": "movie",
-      "name": "The Third Murder",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27512908.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Businessman Boban is murdered like drug dealer Justin. DYSP Christy brings in ex-cop and serial-killer expert Swamy. The probe leads to troubled teen Aditya, his odd father, hidden motives, and a race to stop a third killing."
     },
     {
       "id": "tt8176578",
@@ -203,6 +217,22 @@
       "description": "Ash, May, Brock, and Max come upon the festival of the Wishing Star of Seven Nights. During their enjoyment, the legendary Pokemon--Jirachi, descends from the heavens and befriends Max. Jirachi, with the power to grant any wish, is sought after by many people wanting to claim its power. One man seeks to use its legendary power to revive an ancient Pokemon known as Groudon, unaware of the dangers hidden within Jirachi's powers"
     },
     {
+      "id": "tt18259538",
+      "type": "movie",
+      "name": "Avatar Aang: The Last Airbender",
+      "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve."
+    },
+    {
       "id": "tt19500164",
       "type": "movie",
       "name": "Nimona",
@@ -221,6 +251,21 @@
       "description": "A knight framed for a tragic crime teams with a scrappy, shape-shifting teen to prove his innocence."
     },
     {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants."
+    },
+    {
       "id": "tt33046197",
       "type": "movie",
       "name": "The Wrecking Crew",
@@ -235,6 +280,14 @@
         "Mystery"
       ],
       "description": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart."
+    },
+    {
+      "id": "tt32644729",
+      "type": "movie",
+      "name": "Andharan",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32644729.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Karthika's fiancés mysteriously die before marriage. Officer Chezhiyan investigates the deaths and discovers dark secrets from her past, revealing the hidden forces haunting her life as truth and fear collide."
     },
     {
       "id": "tt0110989",
@@ -267,17 +320,20 @@
       "description": "Ash Ketchum wakes up late one morning after having broken his alarm clock in his sleep. He eventually makes it to Professor Oak's lab, but is told that the three starter Pokémon, Bulbasaur, Squirtle, and Charmander, have already been taken by Trainers who were on time. However, Oak reveals that he has one more Pokémon, an Electric-type named Pikachu. Despite its volatile and feisty personality, as well as its refusal to get inside a Poké Ball, Ash happily takes Pikachu for his journey."
     },
     {
-      "id": "tt36823912",
+      "id": "tt16995302",
       "type": "movie",
-      "name": "The Child",
-      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "name": "The Man with the Bag",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "6.5",
       "genres": [
-        "Drama"
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
       ],
-      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial."
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
     },
     {
       "id": "tt1210027",
@@ -295,12 +351,12 @@
       "description": "Set against the backdrop of a postapocalyptic Earth whose Eastern Hemisphere was destroyed by a massive solar flare, leaving what life remains mutated from radiation and fallout. The story revolves around a group of treasure hunters who extract such objects as the Mona Lisa, the Rosetta Stone and the Crown Jewels while facing rival hunters, mutants and pirates."
     },
     {
-      "id": "tt36915004",
+      "id": "tt27512908",
       "type": "movie",
-      "name": "#Cult",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36915004.jpg?fallback=true",
+      "name": "The Third Murder",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27512908.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival."
+      "description": "Businessman Boban is murdered like drug dealer Justin. DYSP Christy brings in ex-cop and serial-killer expert Swamy. The probe leads to troubled teen Aditya, his odd father, hidden motives, and a race to stop a third killing."
     },
     {
       "id": "tmdb:378106",
@@ -337,21 +393,6 @@
       "description": "When Giratina is discovered to be able to create parallel dimensions, it's up to Ash and his friends to stop a mysterious stranger from using its powers for evil."
     },
     {
-      "id": "tt36282134",
-      "type": "movie",
-      "name": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
-      "poster": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bMDrznr5P9GcClJF0OeE4NxZn9.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Mystery"
-      ],
-      "description": "When tragedy strikes within the walls of the Ōoku, twisted human passions and festering grudges spawn the Medicine Seller's most fearsome opponent yet."
-    },
-    {
       "id": "tt10364034",
       "type": "movie",
       "name": "Miraculous: Ladybug & Cat Noir, The Movie",
@@ -369,17 +410,19 @@
       "description": "After a guardian of magical jewels turns an awkward girl and a popular boy into superheroes, they can never reveal their identities — deleted scenes"
     },
     {
-      "id": "tt37267166",
+      "id": "tt0485272",
       "type": "movie",
-      "name": "The Hunchback, Soul of Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "name": "Salaam-e-Ishq",
+      "poster": "https://image.tmdb.org/t/p/w500/85XY4iBEZrwow6IahGhrFvmtacX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ehum5WkxpFhIMxbi7BGWVtkP8YV.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "4.8",
       "genres": [
-        "Drama"
+        "Comedy",
+        "Drama",
+        "Romance"
       ],
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love."
+      "description": "Six couples who do not know each other are brought together by destiny, fate and love."
     },
     {
       "id": "tt6604188",
@@ -412,20 +455,19 @@
       "description": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans."
     },
     {
-      "id": "tt29355505",
+      "id": "tt36282134",
       "type": "movie",
-      "name": "Toy Story 5",
-      "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "name": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
+      "poster": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bMDrznr5P9GcClJF0OeE4NxZn9.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "8.4",
       "genres": [
         "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
+        "Fantasy",
+        "Mystery"
       ],
-      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
+      "description": "When tragedy strikes within the walls of the Ōoku, twisted human passions and festering grudges spawn the Medicine Seller's most fearsome opponent yet."
     },
     {
       "id": "tt9362722",
@@ -459,6 +501,14 @@
       "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
     },
     {
+      "id": "tt36915004",
+      "type": "movie",
+      "name": "#Cult",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36915004.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival."
+    },
+    {
       "id": "tmdb:850818",
       "type": "movie",
       "name": "Barbie: Big City, Big Dreams",
@@ -474,22 +524,20 @@
       "description": "Barbie meets another Barbie Roberts, forming a close friendship, nicknaming each other Malibu and Brooklyn when they both attend the Handlers, Performing Art School in NYC, over the summer, competing for a spot at the spotlight solo."
     },
     {
-      "id": "tt3355698",
+      "id": "tt29355505",
       "type": "movie",
-      "name": "Death Note Relight 2: L's Successors",
-      "poster": "https://image.tmdb.org/t/p/w500/uyez2cXhVwgEAakW5bHSscoFlF5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/an8OJ9L1TkNB5pLkzbyf0LNfoXz.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.5",
+      "name": "Toy Story 5",
+      "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
       "genres": [
-        "TV Movie",
-        "Thriller",
         "Animation",
-        "Crime",
-        "Drama",
-        "Fantasy"
+        "Family",
+        "Comedy",
+        "Adventure"
       ],
-      "description": "L's successor must ponder L's defeat if he hopes to succeed where his famed predecessor failed. At the headquarters of the SPK, he calls upon the Japanese task force to declare war on Light. A recap of Death Note episodes 27–37, with new footage."
+      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
     },
     {
       "id": "tt10075380",
@@ -507,17 +555,6 @@
       "description": "In the underground world, there are not only terracotta warriors and horses, but also a variety of bronze relics, resurrected bronze beasts and an underground creature called the \"Earth Horn\". The hero, Meng Yuan, is an odd-job figurine in the underground Qin tombs. He works with the mysterious girl Shi Yu to capture the Earth Horn and goes through dangerous situations, but unexpectedly discovers the mystery of the endless battle between the Earth Horn and the terracotta warriors"
     },
     {
-      "id": "tmdb:1481012",
-      "type": "movie",
-      "name": "Born at Night",
-      "poster": "https://image.tmdb.org/t/p/w500/pWpSgNoYocKxVsnfkHn3cYOsoUx.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A rebirth in the middle of the night through the first encounter between Saó and Juliana, where vulnerability and seduction intertwine to pave the way for a promising tomorrow."
-    },
-    {
       "id": "tt9619824",
       "type": "movie",
       "name": "Final Destination Bloodlines",
@@ -530,14 +567,6 @@
         "Mystery"
       ],
       "description": "Plagued by a violent recurring nightmare, college student Stefanie heads home to track down the one person who might be able to break the cycle and save her family from the grisly demise that inevitably awaits them all."
-    },
-    {
-      "id": "tt32324552",
-      "type": "movie",
-      "name": "Ranabaali",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32324552.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows a rebellious warrior in 1870s South India during the great famine who confronts a British commissioner while protecting his region and people."
     },
     {
       "id": "tt4215766",
@@ -558,22 +587,22 @@
       "description": "It's one giant step for dog-kind as Scooby-Doo and the Gang blast off for an epic, other-worldly adventure in this all-new original movie! After winning the last 5 seats in a lottery, Scooby-Doo, Shaggy, Fred, Daphne and Velma are off to space in billionaire Sly Baron's brand new ship, the Sly Star One. It's all gravity-free fun until a mysterious alien begins destroying the ship! As the ship breaks down, the crew is forced to land on Sly Baron's base... on the dark side of the moon! Will the gang unravel this alien mystery? Will Scooby-Doo and Shaggy find snacks on the moon? Will Fred ever take his space helmet off?! Journey to the outer limits with Scooby-Doo to find out!"
     },
     {
-      "id": "tt3355694",
+      "id": "tt3355698",
       "type": "movie",
-      "name": "Death Note Relight 1: Visions of a God",
-      "poster": "https://image.tmdb.org/t/p/w500/hNd4F5MzXcRJ35go07Ozbw3KUw2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lyQCUSslaE8fe4CHHKwXvTeudQf.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.9",
+      "name": "Death Note Relight 2: L's Successors",
+      "poster": "https://image.tmdb.org/t/p/w500/uyez2cXhVwgEAakW5bHSscoFlF5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/an8OJ9L1TkNB5pLkzbyf0LNfoXz.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.5",
       "genres": [
         "TV Movie",
+        "Thriller",
+        "Animation",
         "Crime",
         "Drama",
-        "Fantasy",
-        "Thriller",
-        "Animation"
+        "Fantasy"
       ],
-      "description": "When rogue shinigami Ryuk leaves his Death Note in the human world, he has no idea how far the one who finds it will take his new-found power. With the Death Note in hand, brilliant high school student Light Yagami vows to rid the world of evil. A recap of Death Note episodes 1–26, with alternate footage."
+      "description": "L's successor must ponder L's defeat if he hopes to succeed where his famed predecessor failed. At the headquarters of the SPK, he calls upon the Japanese task force to declare war on Light. A recap of Death Note episodes 27–37, with new footage."
     },
     {
       "id": "tt7717440",
@@ -607,12 +636,58 @@
       "description": "With tensions between North and South Korea, a US helicopter crashes on the North side. The survivors must work together to protect a civilian tech specialist and find their way out without the help of US military support."
     },
     {
-      "id": "tt40856286",
+      "id": "tt3355694",
       "type": "movie",
-      "name": "Vibe",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40856286.jpg?fallback=true",
+      "name": "Death Note Relight 1: Visions of a God",
+      "poster": "https://image.tmdb.org/t/p/w500/hNd4F5MzXcRJ35go07Ozbw3KUw2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lyQCUSslaE8fe4CHHKwXvTeudQf.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.9",
+      "genres": [
+        "TV Movie",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Thriller",
+        "Animation"
+      ],
+      "description": "When rogue shinigami Ryuk leaves his Death Note in the human world, he has no idea how far the one who finds it will take his new-found power. With the Death Note in hand, brilliant high school student Light Yagami vows to rid the world of evil. A recap of Death Note episodes 1–26, with alternate footage."
+    },
+    {
+      "id": "tt36823912",
+      "type": "movie",
+      "name": "The Child",
+      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "releaseInfo": "2026",
-      "description": "Two hapless friends who can barely manage their own lives accidentally stumble upon a terrorist plot and suddenly find themselves responsible for saving the nation despite being completely unprepared for the task."
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama"
+      ],
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial."
+    },
+    {
+      "id": "tt29343289",
+      "type": "movie",
+      "name": "The Bayou",
+      "poster": "https://image.tmdb.org/t/p/w500/sf6j1SbgDf7VTjL1MRq5MAQSOyE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y12HU18e5FHNeqkSZdvMBEOY6BU.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
+      "genres": [
+        "Thriller",
+        "Horror",
+        "Action"
+      ],
+      "description": "Vacation turns disaster when Houston grad Kyle and her friends survive a plane crash in the desolate Louisiana everglades, only to discover there's something way more dangerous lurking in the shallows."
+    },
+    {
+      "id": "tt32324552",
+      "type": "movie",
+      "name": "Ranabaali",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32324552.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows a rebellious warrior in 1870s South India during the great famine who confronts a British commissioner while protecting his region and people."
     },
     {
       "id": "tt32915652",
@@ -631,54 +706,6 @@
       "description": "Hathaway Noa plans his attack on the Adelaide Conference while Federation officer Kenneth Sleg prepares to defend it. With each man pursuing his own goal, Gigi Andalucia heads to Hong Kong to fulfill a role of her own."
     },
     {
-      "id": "tt8637498",
-      "type": "movie",
-      "name": "The Monkey King",
-      "poster": "https://image.tmdb.org/t/p/w500/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "description": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way."
-    },
-    {
-      "id": "tt29343289",
-      "type": "movie",
-      "name": "The Bayou",
-      "poster": "https://image.tmdb.org/t/p/w500/sf6j1SbgDf7VTjL1MRq5MAQSOyE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y12HU18e5FHNeqkSZdvMBEOY6BU.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
-      "genres": [
-        "Thriller",
-        "Horror",
-        "Action"
-      ],
-      "description": "Vacation turns disaster when Houston grad Kyle and her friends survive a plane crash in the desolate Louisiana everglades, only to discover there's something way more dangerous lurking in the shallows."
-    },
-    {
-      "id": "tt43749709",
-      "type": "movie",
-      "name": "Grand Theft Auto VI: An Extended Look",
-      "poster": "https://image.tmdb.org/t/p/w500/xTZuh9ziUjIyHBWO9OvqNIPqVWe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/po0uFYwWNByHQzHLCVJ6FetkN4M.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Crime"
-      ],
-      "description": "Captured entirely from in-game footage on PlayStation 5, this extended look at the next Grand Theft Auto showcases the biggest, most immersive evolution of the series yet."
-    },
-    {
       "id": "tt0142236",
       "type": "movie",
       "name": "Dragon Ball Z: Fusion Reborn",
@@ -694,19 +721,17 @@
       "description": "Not paying attention to his job, a young demon allows the evil cleansing machine to overflow and explode, turning the young demon into the infamous monster Janemba. Goku and Vegeta make solo attempts to defeat the monster, but realize their only option is fusion."
     },
     {
-      "id": "tt36893729",
+      "id": "tt37267166",
       "type": "movie",
-      "name": "Ice Cream Man",
-      "poster": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+      "name": "The Hunchback, Soul of Paris",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.2",
+      "imdbRating": "6.6",
       "genres": [
-        "Horror",
-        "Comedy",
-        "Thriller"
+        "Drama"
       ],
-      "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results."
+      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love."
     },
     {
       "id": "tt2071571",
@@ -724,29 +749,28 @@
       "description": "For generations, it was an urban legend that lived in the nightmares of children. Now, the season to rejuvenate the tale will revive a town's darkest fears. With the Scarecrow Festival on the horizon, school teacher Aaron Harris is doling out punishment for six students serving detention. Their task: help Aaron's girlfriend Amanda fix her family farm before it's sold. But the cornfields circling the farm come with a legend and Tyler takes macabre delight in recounting the tale: It never sleeps, it never dies, it can't be stopped, hear their cries."
     },
     {
-      "id": "tt33318732",
+      "id": "tt40856286",
       "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33318732.jpg?fallback=true",
+      "name": "Vibe",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40856286.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy."
+      "description": "Two hapless friends who can barely manage their own lives accidentally stumble upon a terrorist plot and suddenly find themselves responsible for saving the nation despite being completely unprepared for the task."
     },
     {
-      "id": "tt32890033",
+      "id": "tt43749709",
       "type": "movie",
-      "name": "Minions & Monsters",
-      "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+      "name": "Grand Theft Auto VI: An Extended Look",
+      "poster": "https://image.tmdb.org/t/p/w500/xTZuh9ziUjIyHBWO9OvqNIPqVWe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/po0uFYwWNByHQzHLCVJ6FetkN4M.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "8.7",
       "genres": [
-        "Adventure",
         "Animation",
-        "Comedy",
-        "Family",
-        "Fantasy"
+        "Action",
+        "Adventure",
+        "Crime"
       ],
-      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created."
+      "description": "Captured entirely from in-game footage on PlayStation 5, this extended look at the next Grand Theft Auto showcases the biggest, most immersive evolution of the series yet."
     },
     {
       "id": "tt1146431",
@@ -767,20 +791,6 @@
       "description": "After a battle with Dr. Animo in a power plant, Ben notices something strange is happening with the Omnitrix but doesn't tell anyone. Tetrax arrives and tells them the Omnitrix is broadcasting a self-destruct signal. Tetrax and Ben go to find the creator of the Omnitrix to fix it before it destroys itself and the universe along with it. Gwen stows away to help her cousin."
     },
     {
-      "id": "tt39316936",
-      "type": "movie",
-      "name": "Clashing Through the Snow",
-      "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
-    },
-    {
       "id": "tt26252546",
       "type": "movie",
       "name": "Skal: Fight for Survival",
@@ -797,28 +807,21 @@
       "description": "My name's Arthur, a huge Internet star who's just hit 3 million subs. While in the midst of throwing an epic party to celebrate, the universe had the balls to bring on the effing apocalypse and cut my night short. What was supposed to be a perfect hangover, has turned into an epic fight for survival."
     },
     {
-      "id": "tt39089210",
+      "id": "tt32890033",
       "type": "movie",
-      "name": "All Pass",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39089210.jpg?fallback=true",
+      "name": "Minions & Monsters",
+      "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
       "releaseInfo": "2026",
-      "description": "Three families in North Chennai share peaceful lives filled with joy and bonds until nature challenges them. Their response to this test becomes the story's heart."
-    },
-    {
-      "id": "tt42186253",
-      "type": "movie",
-      "name": "THE RIBBON HERO",
-      "poster": "https://image.tmdb.org/t/p/w500/nUCkV0iODxbULZQ5vRN1sDjPrpk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "7.5",
       "genres": [
+        "Adventure",
         "Animation",
-        "Fantasy",
-        "Drama",
-        "Action"
+        "Comedy",
+        "Family",
+        "Fantasy"
       ],
-      "description": "When the monstrous Nergal devastates her kingdom, Princess Sapphire reawakens as the Ribbon Hero and fights to save her new home from the same dark fate."
+      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created."
     },
     {
       "id": "tt2290147",
@@ -839,6 +842,17 @@
       "description": "Based on the original animated series Ben 10.  Ben becomes targeted by an evil Mechamorph Warrior, named \"Retaliator,\" who mistakenly blames Ben for something he did not do and attempts to destroy all aliens."
     },
     {
+      "id": "tmdb:1481012",
+      "type": "movie",
+      "name": "Born at Night",
+      "poster": "https://image.tmdb.org/t/p/w500/pWpSgNoYocKxVsnfkHn3cYOsoUx.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A rebirth in the middle of the night through the first encounter between Saó and Juliana, where vulnerability and seduction intertwine to pave the way for a promising tomorrow."
+    },
+    {
       "id": "tt31050620",
       "type": "movie",
       "name": "Inheritance",
@@ -852,12 +866,66 @@
       "description": "When Maya learns her father Sam was once a spy, she suddenly finds herself at the center of an international conspiracy. As she seeks answers, Maya herself becomes a target and must quickly learn the skills of her father."
     },
     {
-      "id": "tt18933846",
+      "id": "tt33318732",
       "type": "movie",
-      "name": "Nooru Kodi Vaanavil",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18933846.jpg?fallback=true",
+      "name": "Jailer 2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33318732.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "Nooru Kodi Vaanavil is a Tamil romantic drama film written and directed by Sasi, starring Harish Kalyan and Siddhi Idnani alongside Kovai Sarala, Thambi Ramaiah and Chinni Jayanth."
+      "description": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy."
+    },
+    {
+      "id": "tt42186253",
+      "type": "movie",
+      "name": "THE RIBBON HERO",
+      "poster": "https://image.tmdb.org/t/p/w500/nUCkV0iODxbULZQ5vRN1sDjPrpk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama",
+        "Action"
+      ],
+      "description": "When the monstrous Nergal devastates her kingdom, Princess Sapphire reawakens as the Ribbon Hero and fights to save her new home from the same dark fate."
+    },
+    {
+      "id": "tt1327701",
+      "type": "movie",
+      "name": "Ben 10: Alien Swarm",
+      "poster": "https://image.tmdb.org/t/p/w500/4emrSFOwIlx35OawRcqlwH66TZD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oK190JudMVb0C5773Vab0TKcBbv.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "TV Movie",
+        "Science Fiction"
+      ],
+      "description": "Ben and a mysterious girl from his past must prevent an alien threat from destroying the world."
+    },
+    {
+      "id": "tt4853290",
+      "type": "movie",
+      "name": "Out Come the Wolves",
+      "poster": "https://image.tmdb.org/t/p/w500/kDijoX2DQlymtUL44lCxJ1JLsGL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wtd9gdvK36y2D3yAAchArknbIQu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "5.3",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Horror"
+      ],
+      "description": "At a cabin deep in the wilderness, a weekend of hunting turns to mayhem and a fight for survival when a pack of wolves attack a man, his female best friend and her fiance."
+    },
+    {
+      "id": "tt39089210",
+      "type": "movie",
+      "name": "All Pass",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39089210.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Three families in North Chennai share peaceful lives filled with joy and bonds until nature challenges them. Their response to this test becomes the story's heart."
     },
     {
       "id": "tt0085390",
@@ -876,56 +944,27 @@
       "description": "Daffy Duck and Speedy Gonzales find a treasure map that leads them to a wishing well, which for a penny will grant any wish (through old cartoon footage). Daffy sets up a resort around the well and various Looney Tunes characters have their dreams come true. Meanwhile, Yosemite Sam and the Tasmanian Devil hunt for the varmints who stole their treasure map!"
     },
     {
-      "id": "tt1327701",
+      "id": "tt9777462",
       "type": "movie",
-      "name": "Ben 10: Alien Swarm",
-      "poster": "https://image.tmdb.org/t/p/w500/4emrSFOwIlx35OawRcqlwH66TZD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oK190JudMVb0C5773Vab0TKcBbv.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.2",
+      "name": "Two Sisters",
+      "poster": "https://image.tmdb.org/t/p/w500/oVkIP1QftfBpsVvoDWyhYWvLKfk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xAuX6utbvKpoOC8Q1r03q4rrJyR.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "3.5",
       "genres": [
-        "Action",
-        "TV Movie",
-        "Science Fiction"
-      ],
-      "description": "Ben and a mysterious girl from his past must prevent an alien threat from destroying the world."
-    },
-    {
-      "id": "tt38123579",
-      "type": "movie",
-      "name": "Sathyavan Savithiri",
-      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
+        "Mystery",
         "Drama",
-        "Crime"
-      ],
-      "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice."
-    },
-    {
-      "id": "tt4853290",
-      "type": "movie",
-      "name": "Out Come the Wolves",
-      "poster": "https://image.tmdb.org/t/p/w500/kDijoX2DQlymtUL44lCxJ1JLsGL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wtd9gdvK36y2D3yAAchArknbIQu.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.3",
-      "genres": [
-        "Thriller",
-        "Action",
         "Horror"
       ],
-      "description": "At a cabin deep in the wilderness, a weekend of hunting turns to mayhem and a fight for survival when a pack of wolves attack a man, his female best friend and her fiance."
+      "description": "Following a girl's release from an asylum, she is reunited with her older sister and together they return to their abandoned family home. However, the two sisters harbour a dark and tragic family secret, which begins to unfold after their return."
     },
     {
-      "id": "tt44917900",
+      "id": "tt18933846",
       "type": "movie",
-      "name": "7 Star Boys",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44917900.jpg?fallback=true",
+      "name": "Nooru Kodi Vaanavil",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18933846.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A group of boys passionate about football cleans up an abandoned field with help from a local hero. When a tournament is announced, a professional player arrives to coach them toward their dreams of victory."
+      "description": "Nooru Kodi Vaanavil is a Tamil romantic drama film written and directed by Sasi, starring Harish Kalyan and Siddhi Idnani alongside Kovai Sarala, Thambi Ramaiah and Chinni Jayanth."
     },
     {
       "id": "tt0094939",
@@ -942,45 +981,6 @@
         "Horror"
       ],
       "description": "In this feature-length film combining footage from classic Warner Brothers cartoon shorts with newly animated bridging sequences, Daffy Duck, after having induced laughter in an ailing millionaire and forestalled the millionaire's death for a time (as chronicled in Daffy Dilly (1948), is the beneficiary for the deceased millionaire's assets. But the millionaire's will clearly stipulates that Daffy must use the money for the common good, by providing a service, and should Daffy think of pursuing selfish aims, the millionaire's ghost will \"repossess\" his millions by making them disappear from Earthly existence. Under the pretense of community service, Daffy opens an exorcism agency and employs Porky Pig, Sylvester Cat, and Bugs Bunny to track and eliminate ghosts, ghouls, and other monsters, while Daffy secretly schemes to use his learned \"ghost-busting\" talents to rid himself of the millionaire's nagging spirit."
-    },
-    {
-      "id": "tt9777462",
-      "type": "movie",
-      "name": "Two Sisters",
-      "poster": "https://image.tmdb.org/t/p/w500/oVkIP1QftfBpsVvoDWyhYWvLKfk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xAuX6utbvKpoOC8Q1r03q4rrJyR.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "3.5",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Horror"
-      ],
-      "description": "Following a girl's release from an asylum, she is reunited with her older sister and together they return to their abandoned family home. However, the two sisters harbour a dark and tragic family secret, which begins to unfold after their return."
-    },
-    {
-      "id": "tt46023905",
-      "type": "movie",
-      "name": "The Grand Master",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt46023905.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A young chess prodigy and his mother navigate life's hardships and difficult choices as his passion for the game drives their shared journey towards a dream."
-    },
-    {
-      "id": "tt0248575",
-      "type": "movie",
-      "name": "Tweety's High Flying Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/aZH3zVisuVAg6Krx3V1i4JVo9rN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wOfReCgJQ61uYtiv489jn7espjM.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Fantasy"
-      ],
-      "description": "A full-length animated feature starring the little yellow bird. When Col. Rimfire announces at the Looney Club his belief that cats are the most intelligent animals, Granny, hoping to raise enough money to save a nearby children's park, makes a wager that her Tweety can fly around the world in 80 days, collecting the pawprints of 80 cats in the process. Sylvester, still hoping to make Tweety his personal snack, is incensed at the thought of some other cat getting the little bird first and vows to follow Tweety around the world and catch the canary himself."
     },
     {
       "id": "tt1192628",
@@ -1000,17 +1000,19 @@
       "description": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging Western town of Dirt, the theater-loving lizard suddenly finds himself the newly appointed sheriff. Welcomed as the last hope the town has been waiting for, Rango is forced to play his new role to the hilt and uncover the truth behind a looming water crisis—before his act catches up with him."
     },
     {
-      "id": "tt36474012",
+      "id": "tt36893729",
       "type": "movie",
-      "name": "Our Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/8g8kx20bZCJ2nqCwORfRLTbKYWf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oSG5OOrS5nmuwwyjscduRZnSVTF.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
+      "name": "Ice Cream Man",
+      "poster": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
       "genres": [
-        "Drama"
+        "Horror",
+        "Comedy",
+        "Thriller"
       ],
-      "description": "For years, two couples have shared the perfect holiday home in the Alps and enjoyed each other’s company every summer. But when their teenage daughters are involved in a shocking accident, their long-standing friendship is put to a new, unthinkable test. As each couple works to uncover the truth and save their own daughter, long buried tensions and uncomfortable truths erupt, forcing them to abandon any pretense of decency and to question all of their certainties as spouses, parents and friends. When it comes to saving your child, is there any line you wouldn’t cross, or is it true that anything goes?"
+      "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results."
     },
     {
       "id": "tt5773112",
@@ -1028,27 +1030,28 @@
       "description": "Voracious sharks use human bodies to build dams."
     },
     {
-      "id": "tt34284946",
+      "id": "tt44917900",
       "type": "movie",
-      "name": "I'm Game",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34284946.jpg?fallback=true",
+      "name": "7 Star Boys",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44917900.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A fearless gambler who trusts luck more than life gets caught in unexpected events that turn his world upside down, leading to a thrilling ride filled with surprises, action, and unforgettable moments."
+      "description": "A group of boys passionate about football cleans up an abandoned field with help from a local hero. When a tournament is announced, a professional player arrives to coach them toward their dreams of victory."
     },
     {
-      "id": "tt13968662",
+      "id": "tt0248575",
       "type": "movie",
-      "name": "A Magnificent Life",
-      "poster": "https://image.tmdb.org/t/p/w500/mnYryuWqCGPBggGDNHeY6dI6AWQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xPquMr2qgZcpV31dZl5T2Td1nBN.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "name": "Tweety's High Flying Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/aZH3zVisuVAg6Krx3V1i4JVo9rN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wOfReCgJQ61uYtiv489jn7espjM.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.6",
       "genres": [
         "Animation",
-        "History",
-        "Drama"
+        "Family",
+        "Comedy",
+        "Fantasy"
       ],
-      "description": "In 1955, 60-year-old Marcel Pagnol is a well-known and acclaimed playwright and filmmaker. When the editor-in-chief of ELLE magazine commissions a weekly column about Pagnol's childhood, he sees this as a great opportunity to go back to his artistic roots: writing. Realizing his memory is failing him and deeply affected by the disappointing results of his last two plays, Pagnol starts doubting his ability to pursue his work. That is until Little Marcel - the young boy he used to be - appears to him as if by magic. Together, they will explore Marcel Pagnol's incredible life and bring back to life his most cherished encounters and memories..."
+      "description": "A full-length animated feature starring the little yellow bird. When Col. Rimfire announces at the Looney Club his belief that cats are the most intelligent animals, Granny, hoping to raise enough money to save a nearby children's park, makes a wager that her Tweety can fly around the world in 80 days, collecting the pawprints of 80 cats in the process. Sylvester, still hoping to make Tweety his personal snack, is incensed at the thought of some other cat getting the little bird first and vows to follow Tweety around the world and catch the canary himself."
     },
     {
       "id": "tt14851194",
@@ -1068,6 +1071,20 @@
       "description": "The Teen Titans are visited by the Nerdlucks, the Space Jam villains who tried to capture Michael Jordan and the Looney Tunes. Astonished to discover his fellow Titans have never seen Space Jam, Cyborg organizes an exclusive watch party."
     },
     {
+      "id": "tt39316936",
+      "type": "movie",
+      "name": "Clashing Through the Snow",
+      "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
+    },
+    {
       "id": "tt21158854",
       "type": "movie",
       "name": "Slasher",
@@ -1082,12 +1099,65 @@
       "description": "Julio inherits a mask like his father used to kill. A group of young people will arrive at his town and cross his path. Julio must decide whether to continue the family tradition or embrace the love he has just known."
     },
     {
-      "id": "tt41110859",
+      "id": "tt46023905",
       "type": "movie",
-      "name": "Aakhri Sawal",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41110859.jpg?fallback=true",
+      "name": "The Grand Master",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt46023905.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "Brilliant but erratic scholar Vicky publicly accuses his esteemed mentor, Professor Gopal Nadkarni, of institutional bias, igniting national controversy. Their academic dispute escalates into a televised debate fueled by media and politics"
+      "description": "A young chess prodigy and his mother navigate life's hardships and difficult choices as his passion for the game drives their shared journey towards a dream."
+    },
+    {
+      "id": "tt13968662",
+      "type": "movie",
+      "name": "A Magnificent Life",
+      "poster": "https://image.tmdb.org/t/p/w500/mnYryuWqCGPBggGDNHeY6dI6AWQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xPquMr2qgZcpV31dZl5T2Td1nBN.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "History",
+        "Drama"
+      ],
+      "description": "In 1955, 60-year-old Marcel Pagnol is a well-known and acclaimed playwright and filmmaker. When the editor-in-chief of ELLE magazine commissions a weekly column about Pagnol's childhood, he sees this as a great opportunity to go back to his artistic roots: writing. Realizing his memory is failing him and deeply affected by the disappointing results of his last two plays, Pagnol starts doubting his ability to pursue his work. That is until Little Marcel - the young boy he used to be - appears to him as if by magic. Together, they will explore Marcel Pagnol's incredible life and bring back to life his most cherished encounters and memories..."
+    },
+    {
+      "id": "tt2123516",
+      "type": "movie",
+      "name": "Ben 10 / Generator Rex: Heroes United",
+      "poster": "https://image.tmdb.org/t/p/w500/mRMkd4e4oowrUyFC2kF9eQsFCDr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iuGC33vao0IhnZtAqxmGLW5XMCa.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Animation",
+        "Science Fiction",
+        "TV Movie"
+      ],
+      "description": "Ben Tennyson falls through a wormhole and encounters Rex. The two heroes must unite against a foe that can absorb their powers."
+    },
+    {
+      "id": "tt34522287",
+      "type": "movie",
+      "name": "King Kong is Coming Back",
+      "poster": "https://image.tmdb.org/t/p/w500/ypnufXKWHwDEU6wTpl6oE8mqJ0F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e6UhUPIg2ujRrfXpvgupwLpCMlg.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "1.0",
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "description": "After being lost in the forest as a child, Gu Yao is rescued by a kind-hearted giant gorilla and grows up isolated from human society. Fifteen years later, he encounters Ma Ke and her family during an expedition. As outside forces become aware of Gu Yao and the gorilla, tensions rise, leading to a dramatic series of events that explore the relationship between humans and nature."
+    },
+    {
+      "id": "tt34284946",
+      "type": "movie",
+      "name": "I'm Game",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34284946.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A fearless gambler who trusts luck more than life gets caught in unexpected events that turn his world upside down, leading to a thrilling ride filled with surprises, action, and unforgettable moments."
     },
     {
       "id": "tt1686865",
@@ -1107,89 +1177,6 @@
       "description": "Prince Siddhartha is heir to the Shakya kingdom, which is constantly at war with the more powerful Kosala kingdom. His father tries to raise as him as a warrior leader and to shield him from the miseries of the world. Meeting the young outcast girl Migaila, Siddhartha experiences love for the first time but also witnesses the suffering that afflicts humankind. Meanwhile, in Kosala, Chapra rises through the military, despite his lowly origins, to become a hero and general of the army. A final showdown between the two kingdoms forces Siddhartha to re-evaluate the path he is following."
     },
     {
-      "id": "tt2123516",
-      "type": "movie",
-      "name": "Ben 10 / Generator Rex: Heroes United",
-      "poster": "https://image.tmdb.org/t/p/w500/mRMkd4e4oowrUyFC2kF9eQsFCDr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iuGC33vao0IhnZtAqxmGLW5XMCa.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Animation",
-        "Science Fiction",
-        "TV Movie"
-      ],
-      "description": "Ben Tennyson falls through a wormhole and encounters Rex. The two heroes must unite against a foe that can absorb their powers."
-    },
-    {
-      "id": "tt18351090",
-      "type": "movie",
-      "name": "Perfect Liars",
-      "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Thriller"
-      ],
-      "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face."
-    },
-    {
-      "id": "tt34522287",
-      "type": "movie",
-      "name": "King Kong is Coming Back",
-      "poster": "https://image.tmdb.org/t/p/w500/ypnufXKWHwDEU6wTpl6oE8mqJ0F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e6UhUPIg2ujRrfXpvgupwLpCMlg.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "1.0",
-      "genres": [
-        "Science Fiction",
-        "Action"
-      ],
-      "description": "After being lost in the forest as a child, Gu Yao is rescued by a kind-hearted giant gorilla and grows up isolated from human society. Fifteen years later, he encounters Ma Ke and her family during an expedition. As outside forces become aware of Gu Yao and the gorilla, tensions rise, leading to a dramatic series of events that explore the relationship between humans and nature."
-    },
-    {
-      "id": "tt41977221",
-      "type": "movie",
-      "name": "Tula Pahata",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41977221.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A composer and chess grandmaster defy social norms to live together. When their families meet, secrets emerge. Across three generations, the tale examines love, feelings, and evolving family bonds."
-    },
-    {
-      "id": "tt0299172",
-      "type": "movie",
-      "name": "Home on the Range",
-      "poster": "https://image.tmdb.org/t/p/w500/cgKnkbO3fNWwKc9qLyLYdeZQ9Vj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Jghbo8U2XkmGjCfKD9NiMM70ha.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "description": "When a greedy outlaw schemes to take possession of the \"Patch Of Heaven\" dairy farm, three determined cows, a karate-kicking stallion and a colorful corral of critters join forces to save their home. The stakes are sky-high as this unlikely animal alliance risk their hides and match wits with a mysterious band of bad guys."
-    },
-    {
-      "id": "tt28590661",
-      "type": "movie",
-      "name": "Drone",
-      "poster": "https://image.tmdb.org/t/p/w500/flIYY0q6x5k6XpYSGtZz3hlOoBP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cgOZCBWVp2MqYiBOfrcAb3p2NuN.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.2",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "description": "Émilie lives in a world of surveillance: her camgirl work; the camera phone lingering on a crush from afar; the headset affording her a drone’s perspective. The same drone that stalks each move she makes, offering inspiration, noting rivals. An unsolicited companion is conspiring with or against her. A financially strapped transplant now living in the Paris suburbs, Émilie is thrust into a high-powered world when she is chosen for a renovation workshop with a prestigious architect. Her classmates come mostly from “filthy rich” backgrounds, like cocky Olivier, who wants Émilie as his conquest. But Émilie has shy eyes only for self-sufficient Mina, whose music builds like a “helicoid.” A drone—unlike any known model—is watching her all along waiting for her next move and paying handily for the privilege."
-    },
-    {
       "id": "tt5950044",
       "type": "movie",
       "name": "Superman",
@@ -1205,30 +1192,26 @@
       "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
     },
     {
-      "id": "tt41221277",
+      "id": "tt41110859",
       "type": "movie",
-      "name": "Anakapalli",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41221277.jpg?fallback=true",
+      "name": "Aakhri Sawal",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41110859.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "In rural Anakapalli, a young man enters the criminal underworld under a feared gangster. When love arrives, he faces a choice between power, loyalty, and his former dreams in this tale of action and destiny."
+      "description": "Brilliant but erratic scholar Vicky publicly accuses his esteemed mentor, Professor Gopal Nadkarni, of institutional bias, igniting national controversy. Their academic dispute escalates into a televised debate fueled by media and politics"
     },
     {
-      "id": "tt13740078",
+      "id": "tt0299172",
       "type": "movie",
-      "name": "Doraemon: Nobita's Little Star Wars 2021",
-      "poster": "https://image.tmdb.org/t/p/w500/u5sFU0Uw3qtFOeWNvnhLAt9JzbA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ogjNRGv28sMoWb4b01bWaw5tRin.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.6",
+      "name": "Home on the Range",
+      "poster": "https://image.tmdb.org/t/p/w500/cgKnkbO3fNWwKc9qLyLYdeZQ9Vj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Jghbo8U2XkmGjCfKD9NiMM70ha.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.1",
       "genres": [
         "Animation",
-        "Science Fiction",
-        "Adventure",
-        "Family",
-        "Fantasy",
-        "Comedy"
+        "Family"
       ],
-      "description": "During summer vacation Nobita picks up a small rocket containing Papi, a palm-sized alien president escaping rebels on his home planet Pirika."
+      "description": "When a greedy outlaw schemes to take possession of the \"Patch Of Heaven\" dairy farm, three determined cows, a karate-kicking stallion and a colorful corral of critters join forces to save their home. The stakes are sky-high as this unlikely animal alliance risk their hides and match wits with a mysterious band of bad guys."
     },
     {
       "id": "tt13634480",
@@ -1263,27 +1246,30 @@
       "description": "Female adventurer Parker joins a crew of male trophy hunters in a remote wilderness park. Their goal: slaughter genetically recreated dinosaurs for sport using rifles, arrows, and grenades. After their guide is killed by raptors, the team tries to escape the park – but the hunters quickly become the hunted. Even worse, the park’s manager suspects Parker of being a spy and sends a hit squad after her. This battle’s about to become primitive!"
     },
     {
-      "id": "tt38349121",
+      "id": "tt41977221",
       "type": "movie",
-      "name": "Cold Call",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38349121.jpg?fallback=true",
+      "name": "Tula Pahata",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41977221.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "n the winter of 2023, the Media is buzz with the kidnapping case of a 13-year-old boy. The Investigators find that a group of 4 Market Research Executive (MRE) are prime suspects."
+      "description": "A composer and chess grandmaster defy social norms to live together. When their families meet, secrets emerge. Across three generations, the tale examines love, feelings, and evolving family bonds."
     },
     {
-      "id": "tt1525803",
+      "id": "tt13740078",
       "type": "movie",
-      "name": "The Rebirth of Buddha",
-      "poster": "https://image.tmdb.org/t/p/w500/hfW73MekvyXmKJkPpOFeo2CSklh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/laVK5gndZvX0TUcIAIwZIdvYxCX.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "3.7",
+      "name": "Doraemon: Nobita's Little Star Wars 2021",
+      "poster": "https://image.tmdb.org/t/p/w500/u5sFU0Uw3qtFOeWNvnhLAt9JzbA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ogjNRGv28sMoWb4b01bWaw5tRin.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.6",
       "genres": [
-        "Romance",
+        "Animation",
+        "Science Fiction",
+        "Adventure",
+        "Family",
         "Fantasy",
-        "Animation"
+        "Comedy"
       ],
-      "description": "17 year-old Sayako Amanokawa aspires to become a journalist, just like Kanemoto, an elite newspaper writer she looks up to. But Kanemoto, shamed from an erroneous report about a corruption scandal, jumps in front of a train and commits suicide. Since that incident, Sayako suddenly becomes able to see spirits and almost loses her life. However, from that near-fatal incident she experiences something extraordinary. The journalist inside her stirred, she embarks to find out about the truth. But the forces that stand in her way turn out to be much formidable than she ever imagined. [from AnimeNewsNetwork]"
+      "description": "During summer vacation Nobita picks up a small rocket containing Papi, a palm-sized alien president escaping rebels on his home planet Pirika."
     },
     {
       "id": "tt3416828",
@@ -1303,18 +1289,17 @@
       "description": "Set after the events of Continental Drift, Scrat's epic pursuit of his elusive acorn catapults him outside of Earth, where he accidentally sets off a series of cosmic events that transform and threaten the planet. To save themselves from peril, Manny, Sid, Diego, and the rest of the herd leave their home and embark on a quest full of thrills and spills, highs and lows, laughter and adventure while traveling to exotic new lands and locations."
     },
     {
-      "id": "tt6611324",
+      "id": "tt36474012",
       "type": "movie",
-      "name": "Guarding Stars",
-      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "name": "Our Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/8g8kx20bZCJ2nqCwORfRLTbKYWf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oSG5OOrS5nmuwwyjscduRZnSVTF.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
       "genres": [
-        "Romance",
-        "Comedy"
+        "Drama"
       ],
-      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated."
+      "description": "For years, two couples have shared the perfect holiday home in the Alps and enjoyed each other’s company every summer. But when their teenage daughters are involved in a shocking accident, their long-standing friendship is put to a new, unthinkable test. As each couple works to uncover the truth and save their own daughter, long buried tensions and uncomfortable truths erupt, forcing them to abandon any pretense of decency and to question all of their certainties as spouses, parents and friends. When it comes to saving your child, is there any line you wouldn’t cross, or is it true that anything goes?"
     },
     {
       "id": "tt14060232",
@@ -1333,18 +1318,27 @@
       "description": "One woman's journey for self-discovery and turns into a harrowing tale of survival."
     },
     {
-      "id": "tt2959216",
+      "id": "tt41221277",
       "type": "movie",
-      "name": "The Woodlies Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/aZDz3zEpZ5oOhUlgvz8ZV0rZTnw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w7Jhv8HGCP5kMfkOnWW2gt3zwRh.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "5.7",
+      "name": "Anakapalli",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41221277.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "In rural Anakapalli, a young man enters the criminal underworld under a feared gangster. When love arrives, he faces a choice between power, loyalty, and his former dreams in this tale of action and destiny."
+    },
+    {
+      "id": "tt1525803",
+      "type": "movie",
+      "name": "The Rebirth of Buddha",
+      "poster": "https://image.tmdb.org/t/p/w500/hfW73MekvyXmKJkPpOFeo2CSklh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/laVK5gndZvX0TUcIAIwZIdvYxCX.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "3.7",
       "genres": [
-        "Animation",
-        "Family"
+        "Romance",
+        "Fantasy",
+        "Animation"
       ],
-      "description": "The Woodlies leave the forest to scavenge food for winter from a nearby campsite. But first, they must battle their enemies so that they can bring home some food."
+      "description": "17 year-old Sayako Amanokawa aspires to become a journalist, just like Kanemoto, an elite newspaper writer she looks up to. But Kanemoto, shamed from an erroneous report about a corruption scandal, jumps in front of a train and commits suicide. Since that incident, Sayako suddenly becomes able to see spirits and almost loses her life. However, from that near-fatal incident she experiences something extraordinary. The journalist inside her stirred, she embarks to find out about the truth. But the forces that stand in her way turn out to be much formidable than she ever imagined. [from AnimeNewsNetwork]"
     },
     {
       "id": "tt1667889",
@@ -1363,20 +1357,6 @@
       "description": "Manny, Diego, and Sid embark upon another adventure after their continent is set adrift. Using an iceberg as a ship, they encounter sea creatures and battle pirates as they explore a new world."
     },
     {
-      "id": "tt24818230",
-      "type": "movie",
-      "name": "Madden",
-      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
-    },
-    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1",
@@ -1391,27 +1371,26 @@
       "description": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory."
     },
     {
-      "id": "tt31841170",
+      "id": "tt38349121",
       "type": "movie",
-      "name": "Don't Trouble the Trouble",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31841170.jpg?fallback=true",
+      "name": "Cold Call",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38349121.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "Small-time crook Suri kidnaps little Divya, unaware that she has supernatural powers. She mistakes Suri for a magician who can reunite her with her parents. The unlikely duo embarks on a chaotic, heartwarming adventure."
+      "description": "n the winter of 2023, the Media is buzz with the kidnapping case of a 13-year-old boy. The Investigators find that a group of 4 Market Research Executive (MRE) are prime suspects."
     },
     {
-      "id": "tt0034492",
+      "id": "tt2959216",
       "type": "movie",
-      "name": "Bambi",
-      "poster": "https://image.tmdb.org/t/p/w500/wV9e2y4myJ4KMFsyFfWYcUOawyK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rKgqYwlpU32ZO9UTCuXNdhdnU4B.jpg",
-      "releaseInfo": "1942",
-      "imdbRating": "7.0",
+      "name": "The Woodlies Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/aZDz3zEpZ5oOhUlgvz8ZV0rZTnw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w7Jhv8HGCP5kMfkOnWW2gt3zwRh.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "5.7",
       "genres": [
         "Animation",
-        "Drama",
         "Family"
       ],
-      "description": "Bambi's tale unfolds from season to season as the young prince of the forest learns about life, love, and friends."
+      "description": "The Woodlies leave the forest to scavenge food for winter from a nearby campsite. But first, they must battle their enemies so that they can bring home some food."
     },
     {
       "id": "tt1080016",
@@ -1428,6 +1407,36 @@
         "Adventure"
       ],
       "description": "Times are changing for Manny the moody mammoth, Sid the motor mouthed sloth and Diego the crafty saber-toothed tiger. Life heats up for our heroes when they meet some new and none-too-friendly neighbors – the mighty dinosaurs."
+    },
+    {
+      "id": "tt18351090",
+      "type": "movie",
+      "name": "Perfect Liars",
+      "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face."
+    },
+    {
+      "id": "tt1757678",
+      "type": "movie",
+      "name": "Avatar: Fire and Ash",
+      "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
     }
   ]
 }

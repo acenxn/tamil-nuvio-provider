@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt43665767",
+      "type": "movie",
+      "name": "Maharaja Hostel",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43665767.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A city hostel like a haunted house, its warden MGR, and friends who move in drive this story. The teaser shows a horror-comedy blend that aims to thrill and amuse audiences."
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "Vishwanath and Sons",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35836025.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living."
+    },
+    {
       "id": "tt37563829",
       "type": "movie",
       "name": "Magudam",
@@ -743,22 +759,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt30956744.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Based on the incidents from the Sri Lankan civil war"
-    },
-    {
-      "id": "tt38781091",
-      "type": "movie",
-      "name": "Madhuvidhu",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38781091.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A newlywed couple's dreams of happiness fade as everyday pressures mount. What began with promise turns into a test of endurance, with each day requiring more effort to bridge the growing gap between them."
-    },
-    {
-      "id": "tt39708015",
-      "type": "movie",
-      "name": "Gaayapadda Simham",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39708015.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A group of Indians travel to the USA chasing big dreams, only to face unexpected struggles after arriving,as reality hits harder than expected, they are forced to rethink what success and survival truly mean."
     }
   ]
 }

@@ -1,20 +1,21 @@
 {
   "metas": [
     {
-      "id": "tt23063732",
+      "id": "tt12816348",
       "type": "movie",
-      "name": "Saving Bikini Bottom: The Sandy Cheeks Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/30YnfZdMNIV7noWLdvmcJS0cbnQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gcW8rMiA9OKbetpjAVAAdbGrDd8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
+      "name": "Miraculous World: New York, United HeroeZ",
+      "poster": "https://image.tmdb.org/t/p/w500/9YbyvcrHmY2SVbdfXpb8mC4Fy0g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2BZ7PC9aISswNXV2tugmjGiriaB.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
       "genres": [
+        "Animation",
         "Family",
-        "Comedy",
+        "Action",
         "Adventure",
-        "Animation"
+        "TV Movie"
       ],
-      "description": "When Bikini Bottom is scooped from the ocean, scientific squirrel Sandy Cheeks and her pal SpongeBob SquarePants saddle up for Texas to save their town."
+      "description": "Marinette's class is headed to New York, the city of superheroes, for French-American Friendship Week. But the arrival of Hawk Moth will complicate everything."
     },
     {
       "id": "tt12816634",
@@ -32,6 +33,22 @@
         "Fantasy"
       ],
       "description": "On school break, Marinette heads to Shanghai to meet Adrien. But after arriving, Marinette loses all her stuff, including the Miraculous that allows her to turn into Ladybug!"
+    },
+    {
+      "id": "tt2936864",
+      "type": "movie",
+      "name": "Buddha 2: The Endless Journey",
+      "poster": "https://image.tmdb.org/t/p/w500/gG6c8TA6VsH5iDqAey8YNcwhQPt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t4zre7QdIQPtM1khpn0b5TGFDvU.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Drama",
+        "History",
+        "Horror"
+      ],
+      "description": "2500 years ago, in India, Siddhartha was born as a prince of the Shakya clan, but he gives up his position as a prince to see the world. He meets a strange boy named Assaji, who can predict the future, a monk with only one eye and Depa. Siddhartha continues traveling. Siddhartha is overwhelmed by the sufferings he witnesses around him. Meanwhile, Prince Ruri of Kosara begins his attack on the Shakya clan.  Second Buddha movie from Tezuka Productions."
     },
     {
       "id": "tt39667834",
@@ -57,6 +74,23 @@
       "description": "The Sharkpack gets ready for Halloween with the spooky legend of the \"Fearsome Fog\" — and Sharkdog must save trick-or-treating from a slimy sea monster!"
     },
     {
+      "id": "tt0117705",
+      "type": "movie",
+      "name": "Space Jam",
+      "poster": "https://image.tmdb.org/t/p/w500/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "6.8",
+      "genres": [
+        "Family",
+        "Science Fiction",
+        "Fantasy",
+        "Comedy",
+        "Animation"
+      ],
+      "description": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens."
+    },
+    {
       "id": "tt33384612",
       "type": "movie",
       "name": "VIRGIN PUNK Clockwork Girl",
@@ -70,22 +104,6 @@
         "Science Fiction"
       ],
       "description": "In an unforgiving world, Ubu Kamigori hunts criminals as a bounty hunter. But one day, waiting in her home is the man she shares a sordid history with—Mr. Elegance. And so, her destiny begins to unravel."
-    },
-    {
-      "id": "tt2936864",
-      "type": "movie",
-      "name": "Buddha 2: The Endless Journey",
-      "poster": "https://image.tmdb.org/t/p/w500/gG6c8TA6VsH5iDqAey8YNcwhQPt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t4zre7QdIQPtM1khpn0b5TGFDvU.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Drama",
-        "History",
-        "Horror"
-      ],
-      "description": "2500 years ago, in India, Siddhartha was born as a prince of the Shakya clan, but he gives up his position as a prince to see the world. He meets a strange boy named Assaji, who can predict the future, a monk with only one eye and Depa. Siddhartha continues traveling. Siddhartha is overwhelmed by the sufferings he witnesses around him. Meanwhile, Prince Ruri of Kosara begins his attack on the Shakya clan.  Second Buddha movie from Tezuka Productions."
     },
     {
       "id": "tt0113799",
@@ -103,21 +121,21 @@
       "description": "Three back-to-back anime films by three different directors make up this sci-fi trilogy three years in the making."
     },
     {
-      "id": "tt0117705",
+      "id": "tt0133240",
       "type": "movie",
-      "name": "Space Jam",
-      "poster": "https://image.tmdb.org/t/p/w500/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.8",
+      "name": "Treasure Planet",
+      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.6",
       "genres": [
-        "Family",
         "Science Fiction",
-        "Fantasy",
-        "Comedy",
-        "Animation"
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
       ],
-      "description": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens."
+      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure."
     },
     {
       "id": "tt39368916",
@@ -162,23 +180,6 @@
         "Romance"
       ],
       "description": "Yamada is a shy second-year high school girl who is a member of the greenery committee. Kase from the class next to hers is a beautiful girl who is the ace of the school's track team. As a result of the morning glories planted by Yamada, the distance between the two people who have never exchanged words shrinks little by little."
-    },
-    {
-      "id": "tt0133240",
-      "type": "movie",
-      "name": "Treasure Planet",
-      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.6",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure."
     },
     {
       "id": "tt43665767",
@@ -365,29 +366,6 @@
       "description": "A con-comedy set in the metropolitan city of Mumbai, basing its narrative on how many of today's spiritual leaders use their influence to fool and misguide their followers and use them as a means for their black money operations."
     },
     {
-      "id": "tt3322904",
-      "type": "movie",
-      "name": "LEGO Marvel Super Heroes: Maximum Overload",
-      "poster": "https://image.tmdb.org/t/p/w500/ry0N6rxZCuhCPUJRSzF8l3gcwqY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g6517HyIuqqB8go3A3DzktjVyLF.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.2",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
-    },
-    {
-      "id": "tt41874413",
-      "type": "movie",
-      "name": "Vadhala",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41874413.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A seemingly perfect couple's life takes an unsettling turn when an unexpected presence enters their world. What begins as admiration slowly spirals into emotional chaos, blurring the lines between love, attachment, and obsession."
-    },
-    {
       "id": "tt0837113",
       "type": "movie",
       "name": "Codename: Kids Next Door: Operation Z.E.R.O.",
@@ -409,12 +387,12 @@
       "description": "The villains of the Kids Next Door, lead by Father, join forces to resurrect the Ultimate Evil, Grandfather, a tyrant who once ruled the world many years ago when most of the villains were themselves kids. However, Father disgraced him that he can't even try to destroy the KND and the Villains were quickly betrayed when they are turned into Senior Citizombies, creatures that are immortal and can transform any living creature into one of them and slaves who are forced to make Tapioca to refuel Grandfather so he can find and destroy the Book of K.N.D."
     },
     {
-      "id": "tt43685971",
+      "id": "tt41874413",
       "type": "movie",
-      "name": "Pallaburusu",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43685971.jpg?fallback=true",
+      "name": "Vadhala",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41874413.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "An aged father in rural Telangana takes his son to court after the son refuses to buy him a toothbrush recommended by a doctor. The dispute escalates, dividing the family and their properties."
+      "description": "A seemingly perfect couple's life takes an unsettling turn when an unexpected presence enters their world. What begins as admiration slowly spirals into emotional chaos, blurring the lines between love, attachment, and obsession."
     },
     {
       "id": "tt0041380",
@@ -431,6 +409,31 @@
       "description": "Pepé Le Pew invades a Parisian perfumery, where he sniffs the various scents. The shopkeeper runs in horror and recruits a female cat to run the skunk out of the shop. She tosses the cat inside, and a bottle of dye falls over, accidentally painting a white stripe down the cat's back. Pepé gives chase..."
     },
     {
+      "id": "tt43685971",
+      "type": "movie",
+      "name": "Pallaburusu",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43685971.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "An aged father in rural Telangana takes his son to court after the son refuses to buy him a toothbrush recommended by a doctor. The dispute escalates, dividing the family and their properties."
+    },
+    {
+      "id": "tt3823116",
+      "type": "movie",
+      "name": "A Stork's Journey",
+      "poster": "https://image.tmdb.org/t/p/w500/aKwgGlhdhdbx0duJhCRojkEZXgU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8SjSMwj3CyFvIYVJ7qX6UnPRzsw.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.1",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "Orphaned at birth and raised by storks, teenage sparrow Richard believes he is one of them. But when time comes to migrate to Africa, his stork family is forced to reveal his true identity and leave him behind in the forest, since he is not a migratory bird and would not survive the journey. Determined to prove he is a stork after all, Richard ventures south on his own. But only with the help of Olga, an eccentric owl with an imaginary friend and Kiki, a narcissistic, disco-singing parakeet, does he stand a chance to reach his goal and learn to accept who he really is."
+    },
+    {
       "id": "tt33083436",
       "type": "movie",
       "name": "Ananthan Kaadu",
@@ -439,18 +442,21 @@
       "description": "In a time of political upheaval and mounting conflict, presents a gripping narrative of authority, defiance, and endurance, where every decision deeply affects destinies."
     },
     {
-      "id": "tt0043564",
+      "id": "tt0129167",
       "type": "movie",
-      "name": "French Rarebit",
-      "poster": "https://image.tmdb.org/t/p/w500/aSeVLNNop7XoE73pngxklbPAMEy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wHbNS7bpmoY0fOwYnLVUY0wIue1.jpg",
-      "releaseInfo": "1951",
-      "imdbRating": "6.6",
+      "name": "The Iron Giant",
+      "poster": "https://image.tmdb.org/t/p/w500/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.0",
       "genres": [
         "Animation",
-        "Comedy"
+        "Drama",
+        "Family",
+        "Science Fiction",
+        "Adventure"
       ],
-      "description": "While visiting Paris, Bugs Bunny wanders past the restaurants of Louie and Francois, rival chefs who fight to cook him until he promises to teach them the recipe for 'Louisiana Back-bay Bayou Bunny Bordelaise à la Antoine'."
+      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
     },
     {
       "id": "tt34545743",
@@ -461,21 +467,20 @@
       "description": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges."
     },
     {
-      "id": "tt2494376",
+      "id": "tt20221460",
       "type": "movie",
-      "name": "Justice League Dark",
-      "poster": "https://image.tmdb.org/t/p/w500/gWcTaDFXDrOAPfVzfBFz0Aya5BE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2idkeA6HJ9F7IxeP6zbU4xBU35y.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
+      "name": "The Inseparables",
+      "poster": "https://image.tmdb.org/t/p/w500/dmftU2Rnmv9KTteMUwjalOuZHke.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x9rn8kXmI29hwra7FroKRzeyQR2.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
       "genres": [
         "Animation",
-        "Action",
         "Adventure",
-        "Fantasy",
-        "Science Fiction"
+        "Comedy",
+        "Family"
       ],
-      "description": "When innocent civilians begin committing unthinkable crimes across Metropolis, Gotham City and beyond, Batman must call upon mystical counterparts to eradicate this demonic threat to the planet; enter Justice League Dark. This team of Dark Arts specialists must unravel the mystery of Earth's supernatural plague and contend with the rising, powerful villainous forces behind the siege—before it's too late for all of mankind."
+      "description": "The animated buddy movie follows the misadventures of Don, a runaway puppet with boundless imaginations, and DJ Doggy Dog, an abandoned plush looking for a friend, who cross paths in Central Park and team up against all odds for a epic friendship adventure in New York."
     },
     {
       "id": "tt43123022",
@@ -486,20 +491,21 @@
       "description": "Crushed by unexpected hurdles that threaten to derail his lifelong dreams, a humble middle-class man must navigate mounting hardship and strained bonds to discover that true success lies in perseverance, self-worth, and family."
     },
     {
-      "id": "tt11958344",
+      "id": "tt2358911",
       "type": "movie",
-      "name": "A Whisker Away",
-      "poster": "https://image.tmdb.org/t/p/w500/6inkRM1XGBG5vRhclCPWfMenp7N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eHTZoXmB4vnDqANZXPZcdAiYQo5.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.9",
+      "name": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
+      "poster": "https://image.tmdb.org/t/p/w500/v7hlvcxxnhwIE2IG08IUwTse1IG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A34inrFSAIQNatFGc8qP5kfwDmV.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
+        "Action",
+        "Adventure",
         "Drama",
-        "Romance",
         "Fantasy"
       ],
-      "description": "A peculiar girl transforms into a cat to catch her crush's attention. But before she realizes it, the line between human and animal starts to blur."
+      "description": "The Band of the Hawk and their enigmatic leader Griffith continue winning battle after battle as their prestige throughout the kingdom of Midland grows. But their latest task is one that has seen failure from everyone who has attempted it: the subjugation of the impenetrable fortress of Doldrey."
     },
     {
       "id": "tt39300072",
@@ -510,22 +516,19 @@
       "description": "Set in vibrant Perambur, a conservative Telugu boy and a spirited Anglo-Indian woman fall in love, sparking a chaotic cross-cultural romance that pits deep-rooted family traditions against the unpredictable test of true connection."
     },
     {
-      "id": "tt1278060",
+      "id": "tt6185658",
       "type": "movie",
-      "name": "The Garden of Sinners: Paradox Spiral",
-      "poster": "https://image.tmdb.org/t/p/w500/vScnbrMbDpuwbiRafOcuxHjDKsI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dQmxPgx2ymhGNnF9YjGBeilYEw2.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.6",
+      "name": "Barbie Video Game Hero",
+      "poster": "https://image.tmdb.org/t/p/w500/rWQPf9Q8CAHIpBP8SVLE3uaSmf4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b4GZGBx90XXbkI8yr4Pq2uf2XyP.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
       "genres": [
-        "Action",
         "Animation",
-        "Drama",
-        "Mystery",
-        "Thriller",
-        "Fantasy"
+        "Family",
+        "Science Fiction"
       ],
-      "description": "Tomoe Enjou is attacked by bullies from his old school and saved by Shiki Ryougi. He asks her to hide him at her place and admits that he killed someone. Several days later, there are still no broadcasts about the murder as if it didn't happen... and when the victims are found, they're alive and unharmed."
+      "description": "When Barbie is accidentally pulled into her favourite game, she teams up with the roller skater Bella and her friend Cutie, to stop a mischievous emoji who is trying to take control of the game."
     },
     {
       "id": "tt31417054",
@@ -536,23 +539,6 @@
       "description": "Two close friends become entangled in a high-stakes conflict driven by power, ego, and vengeance, exploring how circumstances shape human nature."
     },
     {
-      "id": "tt0763304",
-      "type": "movie",
-      "name": "Doogal",
-      "poster": "https://image.tmdb.org/t/p/w500/4Z7h8xDBxQADSPFGj7vmMN76ynX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jpA9AzH4A1pVvaAfLr7HsUNRYzX.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "4.9",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "An adorable candy-loving mutt goes on a mission to save the world."
-    },
-    {
       "id": "tt39398861",
       "type": "movie",
       "name": "Sweety Naughty Crazy",
@@ -561,43 +547,12 @@
       "description": "Caught in a hilarious tangled web of his own making, a charming college student secretly juggles three girlfriends—until love, lust, and chaos collide in a wild, unpredictable mess where keeping the truth hidden becomes impossible."
     },
     {
-      "id": "tt32214143",
-      "type": "movie",
-      "name": "Gabby's Dollhouse: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/t6LLguAmu6iZUN8pWhT7Q0IcaQ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4nBxazVPqf88v4omVqGJSUoX0lE.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "When her beloved dollhouse is accidentally claimed by an eccentric cat lady during a road trip to Cat Francisco, Gabby embarks on a real-world adventure to reunite the Gabby Cats and rescue her most prized possession before it is too late."
-    },
-    {
       "id": "tt39818587",
       "type": "movie",
       "name": "Newton's 3rd Law",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39818587.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows an investigation into a double murder in 1999, with unexpected characters roped into the case as they search for justice amid intrigue and secrets."
-    },
-    {
-      "id": "tmdb:1173900",
-      "type": "movie",
-      "name": "I Am Nezha 2",
-      "poster": "https://image.tmdb.org/t/p/w500/vHf7HD3DU7Zz5ZiW5NfxagFHmfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9KjvUTlu9rvU89sBRBdtFv3IQ6A.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.8",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Drama"
-      ]
     },
     {
       "id": "tt26445387",
@@ -1014,6 +969,30 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38721131.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Driven by pure rebellion and a legendary love for campus life, an energetic student named Samkutty successfully revives his college’s long-banned annual festival. But the triumph is short-lived; the massive celebration reignites a fierce, deep-seated rivalry with a rival faction, turning a week of music and joy into a chaotic, out-of-control battleground for dominance."
+    },
+    {
+      "id": "tt28351240",
+      "type": "movie",
+      "name": "The Rise of Ashoka",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28351240.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "In a nation on the brink, rebellion is the only choice. [The Rise of Ashoka] follows a young student's gripping transformation from an angry campus protester into India’s most wanted revolutionary icon, proving that a single spark can ignite an entire country."
+    },
+    {
+      "id": "tt40601101",
+      "type": "movie",
+      "name": "Sattendru Maarudhu Vaanilai",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40601101.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A carefree orphan and a minister's runaway daughter marry on impulse. Their love is tested by financial struggles and powerful enemies-from corrupt politicians to jealous rivals-as they uncover hidden truths and fight to survive."
+    },
+    {
+      "id": "tt29026239",
+      "type": "movie",
+      "name": "Cheena Trophy",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29026239.jpg?fallback=true",
+      "releaseInfo": "2023",
+      "description": "Rajesh a struggling entrepreneur who runs a bakeshop, the arrival of Zheng, a woman from China. Her presence somewhat disrupts the rhythm of the village, leaving the audience curious about her identity and the reasons behind her visit."
     }
   ]
 }

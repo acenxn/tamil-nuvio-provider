@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt38123579",
+      "type": "movie",
+      "name": "Sathyavan Savithiri",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38123579.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice."
+    },
+    {
+      "id": "tt47656914",
+      "type": "movie",
+      "name": "Killer",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47656914.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot."
+    },
+    {
       "id": "tt41296534",
       "type": "movie",
       "name": "Melcow Pondicherry",
@@ -783,22 +799,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37963237.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A family falls victim to the powerful elite in a small town. Time passes, wounds fester. One man's return forces a confrontation that will expose decades of lies and corruption."
-    },
-    {
-      "id": "tt43665767",
-      "type": "movie",
-      "name": "Maharaja Hostel",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43665767.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A city hostel like a haunted house, its warden MGR, and friends who move in drive this story. The teaser shows a horror-comedy blend that aims to thrill and amuse audiences."
-    },
-    {
-      "id": "tt35836025",
-      "type": "movie",
-      "name": "Vishwanath and Sons",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35836025.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living."
     }
   ]
 }
