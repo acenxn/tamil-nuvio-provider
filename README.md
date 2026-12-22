@@ -20,6 +20,17 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ad
 
 ## Providers
 
+### Movies
+
+| Provider | Source | Types | Format | Languages |
+|---|---|---|---|---|
+| **MovieRulz** | 5movierulz.boutique | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
+| **TamilGun** | tamilgun.now | movie | HLS | Tamil |
+| **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS | Tamil |
+| **Einthusan** | einthusan.tv | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
+
+### Anime & Cartoons
+
 | Provider | Source | Types | Format | Languages |
 |---|---|---|---|---|
 | **AnimeSalt** | animesalt.cx | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
@@ -27,10 +38,6 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ad
 | **PirateXPlay** | piratexplay.cc | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
 | **Ls2allAnimes** | ls2allanimes.fun | movie, tv | MKV (up to 4K) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
 | **ThengaMoodi** | thengamoodi.blogspot.com | tv | MP4 (360p) | Tamil |
-| **MovieRulz** | 5movierulz.boutique | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
-| **TamilGun** | tamilgun.now | movie | HLS | Tamil |
-| **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS | Tamil |
-| **Einthusan** | einthusan.tv | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
 
 > **Notes:** Some hosts (`tamilgun.now`, Ravok `as-cdn28.top`) may be blocked on Indian ISPs — AnimeSalt, AnimeWorld, and PirateXPlay include a built-in CDN fix. Signed links from Vidara, Einthusan, and ThengaMoodi expire after a few hours.
 
