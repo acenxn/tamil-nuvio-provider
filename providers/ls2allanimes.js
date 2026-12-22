@@ -149,12 +149,14 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
           `\u26A1 Source: Ls2allAnimes${extra}`,
           langs ? `\u{1F3A7} Audio: ${langs}` : ""
         ].filter(Boolean).join("\n");
+        const displayQuality = langs ? `${quality} \u2022 MKV
+\u{1F3A7} ${langs}` : `${quality} \u2022 MKV`;
         streams.push({
           name: `Ls2allAnimes ${quality}${extra}`,
           title: [cleanName, [f.size, langs].filter(Boolean).join(" | ")].filter(Boolean).join("\n"),
           description: desc,
           url: `${API}/stream/${f.id}/${encodeURIComponent(name)}`,
-          quality,
+          quality: displayQuality,
           size: f.size || void 0,
           headers: { "User-Agent": UA },
           subtitles: [],

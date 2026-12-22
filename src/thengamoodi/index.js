@@ -760,7 +760,7 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
         title,
         description,
         url:         videoUrl,
-        quality:     "360p",
+        quality:     `360p • MP4\n🎧 ${entry.lang}`,
         headers:     {
           "Referer":    "https://www.blogger.com/",
           "Origin":     "https://www.blogger.com",

@@ -994,6 +994,11 @@ async function expandRavokStream(stream, maxQualities = 1) {
       stream.subtitles && stream.subtitles.length ? `📄 Subtitles: ${stream.subtitles.map((x) => x.lang).filter(Boolean).join(", ")}` : "",
     ].filter(Boolean).join("\n");
 
+    const mkQuality = (q, note) => [
+      `${q} • HLS • ${srvLabel}${note ? ` (${note})` : ""}`,
+      audioStr ? `🎧 ${audioStr}` : "",
+    ].filter(Boolean).join("\n");
+
     const fixed = [];
     chosen.forEach((v, i) => {
       if (!videoLines[i]) return;
@@ -1005,7 +1010,7 @@ async function expandRavokStream(stream, maxQualities = 1) {
         name: `${baseName} (HLS ${q}, CDN fix)`,
         description: mkDesc(q, "CDN fix"),
         url: ravokDataUri(masterText),
-        quality: q,
+        quality: mkQuality(q, "CDN fix"),
       });
     });
     if (!fixed.length) return [stream];
@@ -1015,6 +1020,7 @@ async function expandRavokStream(stream, maxQualities = 1) {
         ...stream,
         name: `${baseName} (HLS, direct)`,
         description: mkDesc(stream.quality || "Auto", "direct"),
+        quality: mkQuality(stream.quality || "Auto", "direct"),
       },
     ];
   } catch {

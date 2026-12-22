@@ -394,7 +394,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
         s.audio ? `🎧 Audio: ${s.audio}` : "",
       ].filter(Boolean).join("\n"),
       url: s.url,
-      quality: s.quality,
+      quality: s.audio ? `${s.quality} • HLS • ${s.host}\n🎧 ${s.audio}` : `${s.quality} • HLS • ${s.host}`,
       headers: s.headers,
       subtitles: [],
       provider: "movierulz",

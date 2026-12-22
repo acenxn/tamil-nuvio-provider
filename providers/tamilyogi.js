@@ -299,7 +299,8 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
           "\u{1F3A7} Audio: Tamil"
         ].join("\n"),
         url: s.url,
-        quality: s.quality,
+        quality: `${s.quality} \u2022 HLS \u2022 ${s.host}
+\u{1F3A7} Tamil`,
         headers: s.headers,
         subtitles: [],
         provider: "tamilyogi",

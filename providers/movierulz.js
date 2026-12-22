@@ -377,7 +377,8 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
           s.audio ? `\u{1F3A7} Audio: ${s.audio}` : ""
         ].filter(Boolean).join("\n"),
         url: s.url,
-        quality: s.quality,
+        quality: s.audio ? `${s.quality} \u2022 HLS \u2022 ${s.host}
+\u{1F3A7} ${s.audio}` : `${s.quality} \u2022 HLS \u2022 ${s.host}`,
         headers: s.headers,
         subtitles: [],
         provider: "movierulz",

@@ -314,7 +314,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
           "🎧 Audio: Tamil",
         ].join("\n"),
         url: s.url,
-        quality: q,
+        quality: `${q} • HLS${srv ? ` • ${srv}` : ""}\n🎧 Tamil`,
         headers: s.headers,
         subtitles: [],
         provider: "tamilgun",

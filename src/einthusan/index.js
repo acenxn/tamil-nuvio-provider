@@ -99,7 +99,7 @@ async function getStreams(tmdbId, mediaType) {
           title: `${title}${year ? ` (${year})` : ""}\n${lang}${size ? ` · ${size}` : ""}`,
           description: desc,
           url: s.url,
-          quality,
+          quality: `${quality} • MP4\n🎧 ${lang}`,
           size: size || undefined,
           headers: { "User-Agent": UA },
           provider: "einthusan",

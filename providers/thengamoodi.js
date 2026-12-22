@@ -555,7 +555,8 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
           title,
           description,
           url: videoUrl,
-          quality: "360p",
+          quality: `360p \u2022 MP4
+\u{1F3A7} ${entry.lang}`,
           headers: {
             "Referer": "https://www.blogger.com/",
             "Origin": "https://www.blogger.com",

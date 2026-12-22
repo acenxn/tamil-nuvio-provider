@@ -1,12 +1,12 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "scrapers": [
     {
       "id": "animesalt",
       "name": "AnimeSalt",
       "description": "AnimeSalt (animesalt.cx) - anime with Hindi/Tamil/Telugu/English audio, HLS streams",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -40,7 +40,7 @@
       "id": "thengamoodi",
       "name": "ThengaMoodi",
       "description": "ThengaMoodi - Tamil-dubbed classic cartoons (Pokemon, Ben 10, Avatar, Power Rangers...)",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "tv"
@@ -66,7 +66,7 @@
       "id": "piratexplay",
       "name": "PirateXPlay",
       "description": "PirateXPlay (piratexplay.cc) - multi-audio anime, series and movies (Hindi/Tamil/Telugu/English/Japanese)",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -100,7 +100,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -126,7 +126,7 @@
       "id": "tamilyogi",
       "name": "TamilYogi",
       "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Vidara, Vidmoly, VidHide, Uqload)",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -154,7 +154,7 @@
       "id": "movierulz",
       "name": "MovieRulz",
       "description": "MovieRulz (5movierulz.boutique) - Tamil, Telugu, Malayalam, Hindi & Hollywood movies; HLS via StreamVin (multi-audio), Streamlare and Filelions",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -187,7 +187,7 @@
       "id": "ls2allanimes",
       "name": "Ls2allAnimes",
       "description": "Ls2allAnimes (ls2allanimes.fun) - anime movies and series in Tamil/Telugu/Hindi/English and more; direct MKV in 480p/720p/1080p (up to 4K)",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -222,7 +222,7 @@
       "id": "einthusan",
       "name": "Einthusan",
       "description": "Einthusan (einthusan.tv) - Tamil/Hindi/Telugu/Malayalam/Kannada/Bengali movies, direct MP4 up to 1080p (via the EinthusanTV addon)",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -258,7 +258,7 @@
       "id": "animeworld",
       "name": "AnimeWorld",
       "description": "AnimeWorld India (watchanimeworld.one) - anime with Hindi/Tamil/Telugu/English/Japanese audio, HLS streams",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",

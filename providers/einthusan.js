@@ -108,7 +108,8 @@ function getStreams(tmdbId, mediaType) {
 ${lang}${size ? ` \xB7 ${size}` : ""}`,
             description: desc,
             url: s.url,
-            quality,
+            quality: `${quality} \u2022 MP4
+\u{1F3A7} ${lang}`,
             size: size || void 0,
             headers: { "User-Agent": UA },
             provider: "einthusan",
