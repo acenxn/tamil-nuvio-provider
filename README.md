@@ -4,19 +4,25 @@ Tamil, Indian, and multi-audio anime scrapers for [Nuvio](https://github.com/tap
 
 ## Install
 
-### Local Scrapers (Streams)
+### Hosted Addon (Streams + Catalogs — Recommended)
+**Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
+```text
+https://tamil-nuvio-addon.onrender.com/manifest.json
+```
+
+### Local Scrapers (On-Device Streams)
 **Nuvio → Settings → Local Scrapers** → add:
 ```text
 https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
 ```
 
-### Catalogs (Home / Discover Rows)
+### Static Catalogs Only (Home / Discover Rows)
 **Nuvio → Settings → Addons → Add Addon** → paste:
 ```text
 https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
 ```
 
-*Auto-refreshed every 6 hours via GitHub Actions.*
+*Catalogs auto-refresh every 6 hours via GitHub Actions.*
 
 ## Providers
 
@@ -54,7 +60,7 @@ npm run start:addon                         # run cached Stremio/Nuvio HTTP addo
 ```
 
 - Sources live in `src/<id>/`, built bundles in `providers/`, and catalogs in `addon/`.
-- **Host on Render (Free Tier):** Connect this repo on [render.com](https://render.com) as a **Blueprint** (`render.yaml`) or **Web Service** (`node stremio-server.js`), then paste `https://<your-app>.onrender.com/manifest.json` into **Nuvio → Addons**.
+- **Self-host on Render (Free Tier):** Connect this repo on [render.com](https://render.com) as a **Blueprint** (`render.yaml`) or **Web Service** (`node stremio-server.js`). Live instance: `https://tamil-nuvio-addon.onrender.com/manifest.json`.
 - Full guide: [DOCUMENTATION.md](DOCUMENTATION.md) · Changes: [CHANGELOG.md](CHANGELOG.md)
 
 ## License & Disclaimer
