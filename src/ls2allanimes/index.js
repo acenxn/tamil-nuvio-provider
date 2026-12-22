@@ -135,11 +135,21 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
       const quality = normQuality(f.quality, name);
       const langs = (f.languages || []).map((l) => LANGS[l] || l).join(", ");
       const extra = /fan ?dub/i.test(d.title || "") ? " [Fan Dub]" : "";
+      const cleanName = name.replace(/^\[[^\]]*\]\s*/, "");
+      const desc = [
+        `🎬 ${cleanName}`,
+        `🎞️ ${quality} • MKV`,
+        f.size ? `📦 ${f.size}` : "",
+        `⚡ Source: Ls2allAnimes${extra}`,
+        langs ? `🎧 Audio: ${langs}` : "",
+      ].filter(Boolean).join("\n");
       streams.push({
         name: `Ls2allAnimes ${quality}${extra}`,
-        title: [name.replace(/^\[[^\]]*\]\s*/, ""), [f.size, langs].filter(Boolean).join(" | ")].filter(Boolean).join("\n"),
+        title: [cleanName, [f.size, langs].filter(Boolean).join(" | ")].filter(Boolean).join("\n"),
+        description: desc,
         url: `${API}/stream/${f.id}/${encodeURIComponent(name)}`,
         quality,
+        size: f.size || undefined,
         headers: { "User-Agent": UA },
         subtitles: [],
         provider: "ls2allanimes",
@@ -148,10 +158,22 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
     }
     if (d.manual_stream_url && /^https?:\/\//.test(d.manual_stream_url) && !seen.has(d.manual_stream_url)) {
       seen.add(d.manual_stream_url);
+      const isHls = /m3u8/i.test(d.manual_stream_url);
+      const desc = [
+        d.title ? `🎬 ${d.title}` : "",
+        `🎞️ Auto • ${isHls ? "HLS" : "Direct"}`,
+        "⚡ Source: Ls2allAnimes",
+      ].filter(Boolean).join("\n");
       streams.push({
-        name: "Ls2allAnimes Auto", title: d.title || "", url: d.manual_stream_url, quality: "Auto",
-        headers: { "User-Agent": UA }, subtitles: [], provider: "ls2allanimes",
-        type: /m3u8/i.test(d.manual_stream_url) ? "hls" : "direct",
+        name: "Ls2allAnimes Auto",
+        title: d.title || "",
+        description: desc,
+        url: d.manual_stream_url,
+        quality: "Auto",
+        headers: { "User-Agent": UA },
+        subtitles: [],
+        provider: "ls2allanimes",
+        type: isHls ? "hls" : "direct",
       });
     }
   }

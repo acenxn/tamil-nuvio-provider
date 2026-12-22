@@ -87,9 +87,17 @@ async function getStreams(tmdbId, mediaType) {
         const quality = pick(/(\d{3,4}p)/i, s.title) || "1080p";
         const size = pick(/💾\s*([^\n]+)/, s.title);
         const lang = LANGS[code].label;
+        const desc = [
+          `🎬 ${title}${year ? ` (${year})` : ""}`,
+          `🎞️ ${quality} • MP4`,
+          size ? `📦 ${size}` : "",
+          "⚡ Source: Einthusan",
+          `🎧 Audio: ${lang}`,
+        ].filter(Boolean).join("\n");
         out.push({
           name: `Einthusan [${lang}] (MP4 ${quality})`,
           title: `${title}${year ? ` (${year})` : ""}\n${lang}${size ? ` · ${size}` : ""}`,
+          description: desc,
           url: s.url,
           quality,
           size: size || undefined,

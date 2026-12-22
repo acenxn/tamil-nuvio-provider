@@ -301,16 +301,26 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       } catch (e) { /* skip failed player */ }
     }
 
-    const fmt = (s) => ({
-      name: s.name,
-      title: best.title,
-      url: s.url,
-      quality: s.quality || best.quality || "HD",
-      headers: s.headers,
-      subtitles: [],
-      provider: "tamilgun",
-      type: "hls",
-    });
+    const fmt = (s) => {
+      const q = s.quality || best.quality || "HD";
+      const srv = String(s.name || "TamilGun").replace(/^TamilGun\s*/i, "").replace(/\s+(?:\d{3,4}p|4K|HD|Auto)$/i, "").trim();
+      return {
+        name: s.name,
+        title: best.title,
+        description: [
+          `🎬 ${best.title}`,
+          `🎞️ ${q} • HLS`,
+          `⚡ Source: TamilGun${srv ? ` • ${srv}` : ""}`,
+          "🎧 Audio: Tamil",
+        ].join("\n"),
+        url: s.url,
+        quality: q,
+        headers: s.headers,
+        subtitles: [],
+        provider: "tamilgun",
+        type: "hls",
+      };
+    };
     const tasks = [];
     for (const d of direct) {
       tasks.push((async () => {

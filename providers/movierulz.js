@@ -296,7 +296,11 @@ function extractStreamVin(embedUrl) {
       const q = qualityLabel(+rm[1], +rm[2]);
       if ((QUALITY_RANK[q] || 0) > (QUALITY_RANK[bestQ] || 0)) bestQ = q;
     }
-    return [{ url: master, quality: bestQ, headers, host: "StreamVin", kind: "m3u8" }];
+    const audioNames = [];
+    const aRe = /#EXT-X-MEDIA:[^\r\n]*TYPE=AUDIO[^\r\n]*NAME="([^"]+)"/gi;
+    let am;
+    while (am = aRe.exec(text)) if (audioNames.indexOf(am[1]) < 0) audioNames.push(am[1]);
+    return [{ url: master, quality: bestQ, headers, host: "StreamVin", kind: "m3u8", audio: audioNames.join(", ") }];
   });
 }
 function extractVcdnlare(embedUrl) {
@@ -366,6 +370,12 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       const fmt = (s) => ({
         name: `MovieRulz [${s.host}] (${s.quality})`,
         title: post.title,
+        description: [
+          `\u{1F3AC} ${post.title}`,
+          `\u{1F39E}\uFE0F ${s.quality} \u2022 HLS`,
+          `\u26A1 Source: MovieRulz \u2022 ${s.host}`,
+          s.audio ? `\u{1F3A7} Audio: ${s.audio}` : ""
+        ].filter(Boolean).join("\n"),
         url: s.url,
         quality: s.quality,
         headers: s.headers,

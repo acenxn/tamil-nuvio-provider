@@ -543,10 +543,17 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       const videoUrl = yield extractGoogleVideoUrl(token);
       if (!videoUrl) return [];
       const title = mediaType === "movie" ? details.title : `${details.title} - S${String(seasonNum).padStart(2, "0")}E${String(episodeNum).padStart(2, "0")}`;
+      const description = [
+        `\u{1F3AC} ${title}`,
+        "\u{1F39E}\uFE0F 360p \u2022 MP4",
+        "\u26A1 Source: ThengaMoodi",
+        `\u{1F3A7} Audio: ${entry.lang}`
+      ].join("\n");
       return [
         {
           name: `ThengaMoodi [${entry.lang}] (MP4 360p)`,
           title,
+          description,
           url: videoUrl,
           quality: "360p",
           headers: {

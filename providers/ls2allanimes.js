@@ -141,11 +141,21 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
         const quality = normQuality(f.quality, name);
         const langs = (f.languages || []).map((l) => LANGS[l] || l).join(", ");
         const extra = /fan ?dub/i.test(d.title || "") ? " [Fan Dub]" : "";
+        const cleanName = name.replace(/^\[[^\]]*\]\s*/, "");
+        const desc = [
+          `\u{1F3AC} ${cleanName}`,
+          `\u{1F39E}\uFE0F ${quality} \u2022 MKV`,
+          f.size ? `\u{1F4E6} ${f.size}` : "",
+          `\u26A1 Source: Ls2allAnimes${extra}`,
+          langs ? `\u{1F3A7} Audio: ${langs}` : ""
+        ].filter(Boolean).join("\n");
         streams.push({
           name: `Ls2allAnimes ${quality}${extra}`,
-          title: [name.replace(/^\[[^\]]*\]\s*/, ""), [f.size, langs].filter(Boolean).join(" | ")].filter(Boolean).join("\n"),
+          title: [cleanName, [f.size, langs].filter(Boolean).join(" | ")].filter(Boolean).join("\n"),
+          description: desc,
           url: `${API}/stream/${f.id}/${encodeURIComponent(name)}`,
           quality,
+          size: f.size || void 0,
           headers: { "User-Agent": UA },
           subtitles: [],
           provider: "ls2allanimes",
@@ -154,15 +164,22 @@ function getStreamsInner(tmdbId, mediaType, season, episode) {
       }
       if (d.manual_stream_url && /^https?:\/\//.test(d.manual_stream_url) && !seen.has(d.manual_stream_url)) {
         seen.add(d.manual_stream_url);
+        const isHls = /m3u8/i.test(d.manual_stream_url);
+        const desc = [
+          d.title ? `\u{1F3AC} ${d.title}` : "",
+          `\u{1F39E}\uFE0F Auto \u2022 ${isHls ? "HLS" : "Direct"}`,
+          "\u26A1 Source: Ls2allAnimes"
+        ].filter(Boolean).join("\n");
         streams.push({
           name: "Ls2allAnimes Auto",
           title: d.title || "",
+          description: desc,
           url: d.manual_stream_url,
           quality: "Auto",
           headers: { "User-Agent": UA },
           subtitles: [],
           provider: "ls2allanimes",
-          type: /m3u8/i.test(d.manual_stream_url) ? "hls" : "direct"
+          type: isHls ? "hls" : "direct"
         });
       }
     }

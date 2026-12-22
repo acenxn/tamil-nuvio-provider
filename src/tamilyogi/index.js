@@ -292,6 +292,12 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     const fmt = (s) => ({
       name: `TamilYogi ${s.host} ${s.quality}`,
       title: post.title,
+      description: [
+        `🎬 ${post.title}`,
+        `🎞️ ${s.quality} • HLS`,
+        `⚡ Source: TamilYogi • ${s.host}`,
+        "🎧 Audio: Tamil",
+      ].join("\n"),
       url: s.url,
       quality: s.quality,
       headers: s.headers,

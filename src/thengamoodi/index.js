@@ -747,20 +747,28 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
         ? details.title
         : `${details.title} - S${String(seasonNum).padStart(2, "0")}E${String(episodeNum).padStart(2, "0")}`;
 
+    const description = [
+      `🎬 ${title}`,
+      "🎞️ 360p • MP4",
+      "⚡ Source: ThengaMoodi",
+      `🎧 Audio: ${entry.lang}`,
+    ].join("\n");
+
     return [
       {
-        name:      `ThengaMoodi [${entry.lang}] (MP4 360p)`,
+        name:        `ThengaMoodi [${entry.lang}] (MP4 360p)`,
         title,
-        url:       videoUrl,
-        quality:   "360p",
-        headers:   {
+        description,
+        url:         videoUrl,
+        quality:     "360p",
+        headers:     {
           "Referer":    "https://www.blogger.com/",
           "Origin":     "https://www.blogger.com",
           "User-Agent": UA,
         },
-        subtitles: [],
-        provider:  "thengamoodi",
-        type:      "mp4",
+        subtitles:   [],
+        provider:    "thengamoodi",
+        type:        "mp4",
       },
     ];
   } catch {

@@ -832,6 +832,24 @@ async function expandRavokStream(stream, maxQualities = 3) {
     });
     const keepAudio = audioMedia.length > 0;
 
+    const audioNames = [];
+    audios.forEach((a, i) => {
+      if (!audioLines[i]) return;
+      const nm = a.line.match(/NAME="([^"]+)"/i);
+      if (nm && audioNames.indexOf(nm[1]) < 0) audioNames.push(nm[1]);
+    });
+    const audioStr = audioNames.join(", ");
+    const baseName = String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "");
+    const srvM = baseName.match(/\[([^\]]+)\]/);
+    const srvLabel = srvM ? srvM[1] : "Ravok";
+    const mkDesc = (q, note) => [
+      `🎬 ${stream.title}`,
+      `🎞️ ${q} • HLS`,
+      `⚡ Source: PirateXPlay • ${srvLabel}${note ? ` (${note})` : ""}`,
+      audioStr ? `🎧 Audio: ${audioStr}` : "",
+      stream.subtitles && stream.subtitles.length ? `📄 Subtitles: ${stream.subtitles.map((x) => x.lang).filter(Boolean).join(", ")}` : "",
+    ].filter(Boolean).join("\n");
+
     const fixed = [];
     chosen.forEach((v, i) => {
       if (!videoLines[i]) return;
@@ -840,7 +858,8 @@ async function expandRavokStream(stream, maxQualities = 3) {
       const q = v.height ? `${v.height}p` : (stream.quality || "Auto");
       fixed.push({
         ...stream,
-        name: String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "") + ` (HLS ${q}, CDN fix)`,
+        name: `${baseName} (HLS ${q}, CDN fix)`,
+        description: mkDesc(q, "CDN fix"),
         url: ravokDataUri(masterText),
         quality: q,
       });
@@ -848,7 +867,11 @@ async function expandRavokStream(stream, maxQualities = 3) {
     if (!fixed.length) return [stream];
     return [
       ...fixed,
-      { ...stream, name: String(stream.name || "Ravok").replace(/\s*\(HLS[^)]*\)\s*$/, "") + " (HLS, direct)" },
+      {
+        ...stream,
+        name: `${baseName} (HLS, direct)`,
+        description: mkDesc(stream.quality || "Auto", "direct"),
+      },
     ];
   } catch {
     return [stream];
@@ -892,11 +915,22 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     for (const s of raw) {
       if (!s?.url || seen.has(s.url) || !isRealStreamUrl(s.url)) continue;
       seen.add(s.url);
+      const q = s.quality || "Auto";
+      const fmtType = (s.type || "m3u8") === "mp4" ? "MP4" : "HLS";
+      const srvM = String(s.name || "").match(/\[([^\]]+)\]/);
+      const srvLabel = srvM ? srvM[1] : "";
+      const subs = (s.subtitles || []).map((x) => x.lang).filter(Boolean).join(", ");
       out.push({
         name: s.name || "PirateXPlay",
         title: label,
+        description: [
+          `🎬 ${label}`,
+          `🎞️ ${q} • ${fmtType}`,
+          `⚡ Source: PirateXPlay${srvLabel ? ` • ${srvLabel}` : ""}`,
+          subs ? `📄 Subtitles: ${subs}` : "",
+        ].filter(Boolean).join("\n"),
         url: s.url,
-        quality: s.quality || "Auto",
+        quality: q,
         headers: s.headers || {},
         subtitles: s.subtitles || [],
         provider: "piratexplay",
