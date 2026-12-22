@@ -16,7 +16,8 @@
   },
   "dependencies": {
     "cheerio-without-node-native": "*",
-    "crypto-js": "^4.2.0"
+    "crypto-js": "^4.2.0",
+    "telegram": "^2.26.22"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
