@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt2557478",
+      "type": "movie",
+      "name": "Pacific Rim: Uprising",
+      "poster": "https://image.tmdb.org/t/p/w500/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oMaj75G2WFw66xI1TREg1hrToSg.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.1",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "It has been ten years since The Battle of the Breach and the oceans are still, but restless. Vindicated by the victory at the Breach, the Jaeger program has evolved into the most powerful global defense force in human history. The PPDC now calls upon the best and brightest to rise up and become the next generation of heroes when the Kaiju threat returns."
+    },
+    {
+      "id": "tt1663662",
+      "type": "movie",
+      "name": "Pacific Rim",
+      "poster": "https://image.tmdb.org/t/p/w500/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "Using massive piloted robots to combat the alien threat, Earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as Earth's final hope against the mounting apocalypse."
+    },
+    {
       "id": "tt0923811",
       "type": "movie",
       "name": "Evangelion: 1.0 You Are (Not) Alone",
@@ -71,7 +101,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
         "Science Fiction",
@@ -1556,39 +1586,6 @@
         "Science Fiction"
       ],
       "description": "It has been thirteen years since the Androids began their killing rampage and Son Gohan is the only person fighting back. He takes Bulma's son Trunks as a student and even gives his own life to save Trunks's. Now Trunks must figure out a way to change this apocalyptic future"
-    },
-    {
-      "id": "tt0133240",
-      "type": "movie",
-      "name": "Treasure Planet",
-      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.6",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure."
-    },
-    {
-      "id": "tt19770970",
-      "type": "movie",
-      "name": "Detective Conan: The Bride of Halloween",
-      "poster": "https://image.tmdb.org/t/p/w500/zfsLhI6yAHH9pdhY6EConmUCumX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ypxG3qTIUSYKvobIZzvkoWR0aCt.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Action",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "Shibuya, Tokyo, is bustling with the Halloween season. A wedding is being held at Shibuya Hikarie, where Detective Miwako Sato of the Metropolitan Police Department is dressed in a wedding dress. While Conan and the other invited guests are watching, an assailant suddenly bursts in, and Detective Wataru Takagi, who was trying to protect Sato, is injured. Takagi survived and the situation was settled, but in Sato's eyes, the image of the grim reaper that she had seen when Detective Matsuda, the man she had been in love with, had been killed in a series of bombings three years ago, overlapped with Takagi's."
     }
   ]
 }

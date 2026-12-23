@@ -107,20 +107,6 @@
       "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class."
     },
     {
-      "id": "tt32639706",
-      "type": "series",
-      "name": "Blue Box",
-      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!"
-    },
-    {
       "id": "tt43691412",
       "type": "series",
       "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -184,6 +170,21 @@
       "description": "Once the Demon King, now a shut-in NEET—Ryusei Narukami's second life is anything but peaceful! When Meteor Hanaori, the Hero who once defeated him, suddenly returns as a normal high school girl, his world is thrown into chaos. Determined to change, Ryusei reenters society as a teacher and ends up teaching at her school! Their explosive reunion reignites the past—and sparks an unexpected love!"
     },
     {
+      "id": "tt39181351",
+      "type": "series",
+      "name": "PSYREN",
+      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Animation"
+      ],
+      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins."
+    },
+    {
       "id": "tt43691418",
       "type": "series",
       "name": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
@@ -241,26 +242,40 @@
       "description": "Luck, an S-rank mage in the hero's party, makes a last stand against the Demon King to save his companions. When he finally returns victorious, ten years have passed, and the world praises him as a legendary hero who died in battle. Unable to reclaim his former life, Luck conceals his identity and begins again as \"Lock,\" an F-rank adventurer forging a future in a world that moved on without him."
     },
     {
+      "id": "tt0159175",
+      "type": "series",
+      "name": "Lupin the 3rd",
+      "poster": "https://image.tmdb.org/t/p/w500/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
+      "releaseInfo": "1971",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Follow the exciting adventures of Arsene Lupin III, the grandson of the world's greatest thief, Arsene Lupin. Together with Daisuke Jigen, Goemon Ishikawa and his love interest Fujiko Mine, he carries out the greatest robberies of all time, all the while evading the control of Inspector Koichi Zenigata."
+    },
+    {
+      "id": "tt32639706",
+      "type": "series",
+      "name": "Blue Box",
+      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!"
+    },
+    {
       "id": "tt1925095",
       "type": "series",
       "name": "My Generation",
       "releaseInfo": "2010",
       "description": "My Generation, hosted by Leeza Gibbons, is a lively lifestyle show covering issues from health and money to relationships and enjoying life. It also profiles inspiring individuals who make a difference by giving back. One full episode called, “Quiet Heroes”, nominated for an Emmy Award, includes stories about a running club started to help homeless men get back on their feet and African American Giving Circles."
-    },
-    {
-      "id": "tt39181351",
-      "type": "series",
-      "name": "PSYREN",
-      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Animation"
-      ],
-      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins."
     },
     {
       "id": "tt32869308",
@@ -276,6 +291,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics granting overwhelming power, triggering a global power struggle to claim them for dominion. Among the havoc, a raider, Jooheon Suh, is betrayed and left for dead until a second chance brings him back years before the relics. Fueled by fury and future knowledge, he sets out to raid each tomb before they arise."
+    },
+    {
+      "id": "tt15433166",
+      "type": "series",
+      "name": "Mobile Suit Gundam: The Witch from Mercury",
+      "poster": "https://image.tmdb.org/t/p/w500/gBkDlMaAVOVMRWWlRUHhkLAhNE3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8A5sNxppHn68k1FtEiEIBTu73yv.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "A. S. (Ad Stella) 122 ― An era when a multitude of corporations have entered space and built a huge economic system. Suletta Mercury, a lone girl from the remote planet Mercury, transfers to the Asticassia School of Technology, run by the Beneritt Group which dominates the mobile suit industry."
     },
     {
       "id": "tt33258199",
@@ -332,20 +362,18 @@
       "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future."
     },
     {
-      "id": "tt8456094",
+      "id": "tt19734104",
       "type": "series",
-      "name": "Scooby-Doo and Guess Who?",
-      "poster": "https://image.tmdb.org/t/p/w500/g7vQXsELihik4oHJwqhL6WuTJ3j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/adVJG1E4QEkUyZMRSqP3SRuyzJe.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.0",
+      "name": "Exploding Kittens",
+      "poster": "https://image.tmdb.org/t/p/w500/4WctqRtusYpTLHNkuVjQe4R51DZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8Tvsz6Bnsr7cEVOkGprrEPyocd.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
       "genres": [
         "Animation",
-        "Comedy",
-        "Mystery",
-        "Family"
+        "Comedy"
       ],
-      "description": "The Mystery Inc. gang solve bigger mysteries while also encountering many memorable celebrities."
+      "description": "It's the ultimate fight between good and evil when God and his nemesis, the spawn of Satan, are sent to Earth to live with humans — as talking cats."
     },
     {
       "id": "tt0206512",
@@ -409,19 +437,19 @@
       "description": "Banished to the mortal realm to exorcise ghosts, an eight-century-old deity reckons with a demon and slowly uncovers dark secrets behind the many heavenly gods."
     },
     {
-      "id": "tt15447890",
+      "id": "tt35995444",
       "type": "series",
-      "name": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
-      "poster": "https://image.tmdb.org/t/p/w500/dtULGP3qRi932NzYGsp7u6q6zAS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bd5lc5Q8IWn4shGeKwCTHFNvqKZ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1",
+      "name": "Dekin no Mogura: The Earthbound Mole",
+      "poster": "https://image.tmdb.org/t/p/w500/vEEptvS90EWdYdcduLF0g6752hK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4FaEZoLnxTsSV4829sy17SMiBvB.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Mystery",
+        "Drama"
       ],
-      "description": "In his past life, he was known as Demon Lord Varvatos, an all-powerful magic user and ruler. But he was lonely after the loss of his friends and loved ones during his rise to power, so in his dying moments, Varvatos cast a reincarnation spell so that he'd get a second chance at just being a normal guy. At first it looks like that's going to work – he's reborn thousands of years later as villager Ard. Unfortunately for him, his memories are still intact and he's not aware just how much has been lost over the time he spent not existing, and it looks like that's going to cost him his normal life."
+      "description": "A shady self-proclaimed hermit named Momoyuki Mogura, AKA: Mogura, is banned from the afterlife due to an incident. Now he collects spirit possessed will-o'-wisps in his lantern, hoping to make a comeback."
     },
     {
       "id": "tt26743760",
@@ -486,21 +514,20 @@
       "description": "In the story, Kagami Taiga has just enrolled into Seirin High School when he meets Kuroko Tetsuya of the school's basketball team. Kuroko happens to be the shadowy sixth member of the legendary Generation of Miracles basketball team. Together, Kagami and Kuroko aim to take their team to the inter-high school championship - against Kuroko's former teammates."
     },
     {
-      "id": "tt0086767",
+      "id": "tt30488398",
       "type": "series",
-      "name": "The New Scooby-Doo Mysteries",
-      "poster": "https://image.tmdb.org/t/p/w500/6npEBuY3BUjHsBJx9RMp4qNejGo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3r0cvdgoegoPh9N5qTA0HMqTgTI.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "8.4",
+      "name": "Tales of Wedding Rings",
+      "poster": "https://image.tmdb.org/t/p/w500/mNuV7Jti0jYQh34OP2WdmhflTDQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zZWUmov9JRISne15yyl939F9TkY.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Family",
-        "Comedy",
-        "Kids",
-        "Mystery"
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
       ],
-      "description": "Picking up where 'The New Scooby and Scappy Doo Show' left off. The main difference being that the team is now occasionally joined by Daphne Blake and friends to solve mysteries together."
+      "description": "Sato is a high school boy in love with his best friend Hime, an unearthly beauty from another realm. So when she moves back to her home world to get married, Sato doesn’t think twice—he follows her and crashes the wedding. Then, after a kiss from Hime, he suddenly becomes the new groom! But here, Hime is a Ring Princess and her husband is destined to be the Ring King: a hero of immense power."
     },
     {
       "id": "tt0213341",
@@ -548,21 +575,18 @@
       "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
     },
     {
-      "id": "tt4718304",
+      "id": "tt27571597",
       "type": "series",
-      "name": "The Powerpuff Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/qY1BRZ0ign3wRLX1Q526viC9UYl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z460fWshQixsRXAvWwOhOT6HNEj.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "5.0",
+      "name": "My Tiny Senpai",
+      "poster": "https://image.tmdb.org/t/p/w500/7zSPXGCvXjkVCR7797UbRDPfV2B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b6EoiUpO8tx0Bzhkd8dxXEupDvj.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
       "genres": [
-        "Comedy",
         "Animation",
-        "Action & Adventure",
-        "Kids",
-        "Family"
+        "Comedy"
       ],
-      "description": "Three colorful, sugarcoated kids trying to juggle school and save the world before bedtime."
+      "description": "When Shinozaki started his new job, he didn’t expect his superior to be so…cute!? He struggled to learn the ropes until Katase, his tiny and kind senpai, took him under her wing. But as they grow closer, he hopes her attention might mean something more."
     },
     {
       "id": "tt39123061",
@@ -616,18 +640,19 @@
       "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing."
     },
     {
-      "id": "tt10687184",
+      "id": "tt35436553",
       "type": "series",
-      "name": "StarBeam",
-      "poster": "https://image.tmdb.org/t/p/w500/ijJruqW5r7YtxUfWHbcV49y8NJ8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xQAEXoSlnY7t8BAsLxPqrDhfmmd.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.7",
+      "name": "Rock Is a Lady's Modesty",
+      "poster": "https://image.tmdb.org/t/p/w500/q7C7JLiqGTQEx0U7FjpngrPgxeK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i9E2lwBBJGuVEIwl1LZckC4isKz.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
-        "Kids"
+        "Comedy",
+        "Drama"
       ],
-      "description": "Zoey is excited to tackle second grade, but when danger beckons, she sneaks away and with her signature call out and transforms into StarBeam, the speediest, most powerful and most enthusiastic superhero to ever sip from a juicebox."
+      "description": "Forced to give up playing guitar when her mother remarried a rich real estate tycoon, Lilisa Suzunomiya's passion for music reawakens when she meets Otoha Kurogane, her seemingly perfect classmate who is secretly a heavy metal drummer!"
     },
     {
       "id": "tt39395275",
@@ -690,21 +715,6 @@
       "description": "In an alternate past, an unlikely duo team up to look for a missing catalog that could bring electricity to the smoke-filled streets of Kyoto."
     },
     {
-      "id": "tt2716982",
-      "type": "series",
-      "name": "Nura: Rise of the Yokai Clan",
-      "poster": "https://image.tmdb.org/t/p/w500/aeQOCeForAiquZMFEbCA602xrs2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dIc8YQrs3fRbB7b9pGzgTqDMnpJ.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Rikuo Nura, is 3 parts human and a quarter Demon, lives in a house of spirits with his grandfather, The current clan head of the Nura youkai. Rikuo is set to be the next clan head, despite the fact he dislikes his demon side. He soon come to terms with his demon blood and decides to take his position as young master of the Nura house. However there are those who will certainly not allow it to be easy."
-    },
-    {
       "id": "tt43691353",
       "type": "series",
       "name": "Overgeared",
@@ -734,21 +744,6 @@
         "Drama"
       ],
       "description": "If you are chosen by the bizarre black sphere known as the Gantz, you are already dead—yet you might be able to reclaim your mortality. First, the Gantz demands that you undertake brutal missions of madness, killing aliens hidden among the population. It is your only chance and you have no choice. You must play this disturbing game. And if you die again—and you likely will—it’s permanent."
-    },
-    {
-      "id": "tt0159175",
-      "type": "series",
-      "name": "Lupin the 3rd",
-      "poster": "https://image.tmdb.org/t/p/w500/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
-      "releaseInfo": "1971",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Follow the exciting adventures of Arsene Lupin III, the grandson of the world's greatest thief, Arsene Lupin. Together with Daisuke Jigen, Goemon Ishikawa and his love interest Fujiko Mine, he carries out the greatest robberies of all time, all the while evading the control of Inspector Koichi Zenigata."
     },
     {
       "id": "tt4083422",
@@ -1408,20 +1403,18 @@
       "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again."
     },
     {
-      "id": "tt8610392",
+      "id": "tt22297712",
       "type": "series",
-      "name": "Nate Is Late",
-      "poster": "https://image.tmdb.org/t/p/w500/aSaKt3B72LzT2WvKOzC3bGKCGzD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8TMAk1cBqO1WC6gvavfDHLFChNG.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3",
+      "name": "My Love Story with Yamada-kun at Lv999",
+      "poster": "https://image.tmdb.org/t/p/w500/6RTMDyXZpzACsSg5AcRSUHMO8m2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4U5cJTbXBzW1WxDUZErqU3VNNWl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
       "genres": [
-        "Kids",
         "Animation",
-        "Sci-Fi & Fantasy",
         "Comedy"
       ],
-      "description": "Every morning, Nate and Malika leave home 30 minutes early to go to school, and yet every morning they arrive late! That’s because every morning, something AMAZING happens on the way. But even though their stories are always true, Principal Prudence never believes them…"
+      "description": "Recently dumped, Akane is just about to quit the game she used to play with her boyfriend, when she meets Yamada in the same RPG. Yamada in real life turns out to be somewhat of a legend. The only problem is - he is ONLY interested in the game. As Akane's feelings grow, will Yamada's focus stay on the game?"
     },
     {
       "id": "tmdb:373587",
@@ -1443,6 +1436,21 @@
         "Drama"
       ],
       "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths."
+    },
+    {
+      "id": "tt0343314",
+      "type": "series",
+      "name": "Teen Titans",
+      "poster": "https://image.tmdb.org/t/p/w500/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ilKbbbCYjerHXQr6NRuKPu9DBsJ.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Fighting for truth, justice and the last slice of pizza, these five superheroes are living proof you're never too young to save the planet. Protecting Earth and beyond, the Teen Titans use martial arts and gadgetry to battle villains."
     },
     {
       "id": "tt4215734",
@@ -1475,20 +1483,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Legendary half-vampire, half-human vampire hunter Blade is tracking Deacon Frost, a very powerful and influential vampire who killed his mother and who heads Existence, a secretive vampire organization that operates in Southeast Asia."
-    },
-    {
-      "id": "tt39229633",
-      "type": "series",
-      "name": "LIAR GAME",
-      "poster": "https://image.tmdb.org/t/p/w500/w8yyntTxZlDlZ2TR8kb4C92pmcO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Ag6VnSAb1g02YWHYxYFKRUiBtnc.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "When Nao Kanzaki receives a strange letter and a suitcase containing 100 million yen, she learns that she has been selected to participate in the LIAR GAME. In this high-stakes psychological battle, lies, deception, and betrayal reign supreme. Naïve and honest, Nao turns to Shinichi Akiyama, a brilliant former con artist, to survive the twisted game. In a game built on lies, can honesty prevail?"
     }
   ]
 }

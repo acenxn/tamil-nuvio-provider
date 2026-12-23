@@ -7,7 +7,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
         "Fantasy",
@@ -24,7 +24,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
         "Science Fiction",
@@ -387,101 +387,97 @@
       "description": "After defeating Frieza, Goku returns to Earth and goes on a camping trip with Gohan and Krillin. Everything is normal until Cooler - Frieza's brother - sends three henchmen after Goku. A long fight ensues between our heroes and Cooler, in which he transforms into the fourth stage of his evolution and has the edge in the fight... until Goku transforms into a Super Saiyan."
     },
     {
-      "id": "tt3322904",
+      "id": "tt1677561",
       "type": "movie",
-      "name": "LEGO Marvel Super Heroes: Maximum Overload",
-      "poster": "https://image.tmdb.org/t/p/w500/ry0N6rxZCuhCPUJRSzF8l3gcwqY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g6517HyIuqqB8go3A3DzktjVyLF.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.2",
+      "name": "Colorful",
+      "poster": "https://image.tmdb.org/t/p/w500/aSM1ki4WSEgvPYMZ9K28aylImFF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/prs7S1Gp6UL2ByRaZdbmEGNwLOP.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.2",
       "genres": [
         "Animation",
-        "Action",
-        "Comedy"
+        "Drama",
+        "Family"
       ],
-      "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
+      "description": "Upon reaching the train station to death, a dejected soul is informed that he is lucky and will have another chance at life. He is placed in the body of a 14-year-old boy named Kobayashi Makoto, who has just committed suicide. Watched over by a neutral spirit named Purapura, the soul must figure out what his greatest sin and mistake in his former life was, before his time limit in Makoto's body runs out. He also has a number of other lesser duties he must complete, such as understanding what led Makoto to commit suicide in the first place and learning how to enjoy his second chance at life."
     },
     {
-      "id": "tt1147515",
+      "id": "tt0423849",
       "type": "movie",
-      "name": "Doraemon: The Record of Nobita, Spaceblazer",
-      "poster": "https://image.tmdb.org/t/p/w500/k3JzxjbBojrcs9LxFmSnOgCEzkT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9m00IVxGymmltmbYlWOyBAFCE9B.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
-        "Science Fiction",
-        "Fantasy"
-      ],
-      "description": "Lopple and Chammy, two runaway aliens, recruit Doraemon and Nobita to help save their planet from destruction."
-    },
-    {
-      "id": "tt1147520",
-      "type": "movie",
-      "name": "Doraemon: Nobita and the Animal Planet",
-      "poster": "https://image.tmdb.org/t/p/w500/mB1nulptGzyJJFKOfkDXenCUHP5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/brKa6PMfnSyvdcDRPgLILYjNXRQ.jpg",
-      "releaseInfo": "1990",
+      "name": "Balto III: Wings of Change",
+      "poster": "https://image.tmdb.org/t/p/w500/3tKVHAMFTajrSLfU6gUgdubiXBG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6DAy5AFS9AgFS2MebugBIpFCFUP.jpg",
+      "releaseInfo": "2004",
       "imdbRating": "6.7",
       "genres": [
-        "Fantasy",
-        "Animation",
+        "Family",
         "Adventure",
-        "Family",
-        "Science Fiction",
-        "Comedy"
+        "Animation"
       ],
-      "description": "Nobita and his friends get transported to an animal planet after a mysterious pink fog appears inside his house. They work together with the natives to find the origin of the fog."
+      "description": "Balto and the other sled dogs are feeling dejected because the mail that used to be delivered by dogsled is now being delivered by airplanes. But when a mail plane crashes in the mountains, the dogs come to the rescue."
     },
     {
-      "id": "tt1762399",
+      "id": "tt5755238",
       "type": "movie",
-      "name": "Walking with Dinosaurs",
-      "poster": "https://image.tmdb.org/t/p/w500/lkElT9HpOUIjIL20Hwy3LZqgXWc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdqdU9nexxg8obiEWQoIQQqsr4Q.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.2",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure"
-      ],
-      "description": "In a time when dinosaurs rule the Earth, the smallest dinosaur of the herd, a playful Pachyrhinosaurus named Patchi, embarks on the biggest adventure of his life. As he tries to find his place in a spectacular world filled with fun-loving friends and a few dangerous foes, Patchi will discover the courage he needs to become the leader of the herd and a hero for the ages."
-    },
-    {
-      "id": "tt1623674",
-      "type": "movie",
-      "name": "Crayon Shinchan the Movie: Super-Dimension! The Storm Called My Bride",
-      "poster": "https://image.tmdb.org/t/p/w500/aEKIdv73dp09l3iJXhdeywb8KAu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/snDGwQ3fbfNiGwUfT7dVPQ4MTSV.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.6",
+      "name": "Leo",
+      "poster": "https://image.tmdb.org/t/p/w500/gSOVog7ydsaF1YpgAqBqnKYFGY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/auXrHU6O17n9Tz11SHReoorjrU6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
         "Comedy",
         "Family"
       ],
-      "description": "Shin-chan is approached by his time-traveling future bride-to-be Tamiko, who asks him to help save his adult self from the ruler of Neo Tokio."
+      "description": "Jaded 74-year-old reptile Leo has been stuck in the same Florida classroom for decades with his terrarium-mate turtle. When he learns he only has one year left to live, he plans to escape to experience life on the outside but instead gets caught up in the problems of his anxious students — including an impossibly mean substitute teacher."
     },
     {
-      "id": "tt8637498",
+      "id": "tmdb:371145",
       "type": "movie",
-      "name": "The Monkey King",
-      "poster": "https://image.tmdb.org/t/p/w500/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.5",
+      "name": "Little Krishna - The Wondrous Feats",
+      "poster": "https://image.tmdb.org/t/p/w500/gdb5eISAWjR6PI8zH0mpfI0OUtF.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "10.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "description": "Krishna is most-loved person of the land of Vrindavan, a land known for its peace and tranquility. Vrindavan is constantly being threatened by the evil King Kamsa, who sees Krishna as his nemesis because of a prophecy which indicates that a savior would end the reign of Kamsa. Oblivious to this prophecy, Krishna continues to pull pranks on everyone without realizing the troubles he averts every time. After the taste of failure, an angry Kamsa refuses to give up trying until he has seen the end of Krishna. Bewildered, he sends out demons after Krishna. Will Krishna remain aloof to these threats or will he overcome the demons and save his life?"
+    },
+    {
+      "id": "tt1731767",
+      "type": "movie",
+      "name": "Scooby-Doo! Camp Scare",
+      "poster": "https://image.tmdb.org/t/p/w500/zurVOCpOLwLTBknYlgcXHWE0xvu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.7",
       "genres": [
         "Animation",
+        "Comedy",
+        "Family",
+        "Mystery"
+      ],
+      "description": "Scooby and the gang experience outdoor fun as they go back to Fred's old summer camp. As summer goes on, it becomes increasingly clear that the spooky camp stories told by the fireplace, are more real than they've though and soon, it's up to the gang to try and solve the mystery of camp scare."
+    },
+    {
+      "id": "tt2586070",
+      "type": "movie",
+      "name": "Scooby-Doo! Mask of the Blue Falcon",
+      "poster": "https://image.tmdb.org/t/p/w500/qcSjTyzy1IOt2W7nR4X3uWUx2xj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypDqQFcJUq2AZ6roVB6O5Nxac75.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy",
         "Fantasy",
         "Adventure",
         "Family",
-        "Comedy"
+        "Mystery"
       ],
-      "description": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way."
+      "description": "The Mega Mondo Pop Cartoon-a-Con in sunny California marks the spot for mystery in this all-new original Scooby-Doo adventure! The Mystery Inc. pals -- Fred, Daphne, Velma, Shaggy and Scooby -- head to the annual convention, but they're not there to crack their next case. They want to meet their favorite comic book characters and see a megabucks movie premiere, an explosive big-screen remake of the classic cartoon The Adventures of Blue Falcon, featuring Shaggy and Scooby's favorite superheroes: caped avenger Blue Falcon and his trusty but bumbling robo-pup, Dynomutt."
     },
     {
       "id": "tt0142243",
@@ -864,99 +860,81 @@
       "description": "The Woodlies leave the forest to scavenge food for winter from a nearby campsite. But first, they must battle their enemies so that they can bring home some food."
     },
     {
-      "id": "tt2288005",
+      "id": "tt37671699",
       "type": "movie",
-      "name": "A Turtle's Tale 2: Sammy's Escape from Paradise",
-      "poster": "https://image.tmdb.org/t/p/w500/br7BxWeKDKCPExIIN6ePoCLe07z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ayqMtZJ80AnIJr5gPMWomvKCFVL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "5.8",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "description": "When Sammy and Ray find themselves trapped in The Tank, an underwater aquarium, they must hatch a plan to escape and reunite with their grandkids, Ricky and Ella, and protect them from the dangers of the ocean."
-    },
-    {
-      "id": "tt8589698",
-      "type": "movie",
-      "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
-      "poster": "https://image.tmdb.org/t/p/w500/gyh0eECE2IqrW8GWl3KoHBfc45j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Cpg8hUn60PK9CW9d5SWf605Ah8.jpg",
-      "releaseInfo": "2023",
+      "name": "A Paw Patrol Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/dZpH8UEQD2743cMOPjXqNCg7bWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/32mjpsITLwEQcvqKuMBGyajN18h.jpg",
+      "releaseInfo": "2025",
       "imdbRating": "7.2",
       "genres": [
         "Animation",
-        "Comedy",
-        "Action",
-        "Science Fiction"
+        "Family",
+        "Adventure"
       ],
-      "description": "After years of being sheltered from the human world, the Turtle brothers set out to win the hearts of New Yorkers and be accepted as normal teenagers through heroic acts. Their new friend April O'Neil helps them take on a mysterious crime syndicate, but they soon get in over their heads when an army of mutants is unleashed upon them."
+      "description": "Rubble is looking forward to Santa bringing him a new laser drill, but finds that Santa has come down with a cold and can’t deliver any presents. When Mayor Humdinger decides he’s going to the North Pole to take all the gifts for himself, it’s up to the PAW Patrol to stop him."
     },
     {
-      "id": "tt0347791",
+      "id": "tt1691917",
       "type": "movie",
-      "name": "Pokémon Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/eySv5rdYLW1k6LxepxCNl8ND26R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6nfEmbfWMuMBenYMOY6Vdho3Ycg.jpg",
-      "releaseInfo": "2002",
+      "name": "Planes",
+      "poster": "https://image.tmdb.org/t/p/w500/i2xgU0y0p77WTrB0oIkbpdaWq8R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1BaUaXBRKzwNESZ6hZkZjelatmt.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "5.9",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "Dusty is a cropdusting plane who dreams of competing in a famous aerial race. The problem? He is hopelessly afraid of heights. With the support of his mentor Skipper and a host of new friends, Dusty sets off to make his dreams come true."
+    },
+    {
+      "id": "tt12885852",
+      "type": "movie",
+      "name": "Batman: Soul of the Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/uDhnTtSxU5a8DtZdbbin3aZmkmU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jvRewPpawHAfBW38EzHoFdTVEez.jpg",
+      "releaseInfo": "2021",
       "imdbRating": "6.7",
       "genres": [
         "Animation",
-        "Adventure",
         "Action",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "description": "Ash, Pikachu and the gang try and stop a pair of thieves hiding out in the canals and alleyways of Altomare, the age-old water capital. Joining the adventure are two new legendary Pokémon, a pair of siblings named Latias and Latios, who serve as peacekeepers and protectors of the Soul Dew — a priceless treasure with a mysterious power."
-    },
-    {
-      "id": "tt0108526",
-      "type": "movie",
-      "name": "We're Back! A Dinosaur's Story",
-      "poster": "https://image.tmdb.org/t/p/w500/iyFmhYlioe3PDZjSKWtcIhu5R02.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6pbIOpnWFAO42JgZhuNUdMEUxi8.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Family"
-      ],
-      "description": "Captain New Eyes travels back in time and feeds dinosaurs his Brain Grain cereal, which makes them intelligent and non-violent. They agree to go to the \"Middle Future\" in order to grant the wishes of children in New York City. They are to meet Dr. Bleeb of the Museum of Natural History, but get sidetracked with their new children friends and run into the Captain's evil brother, Professor Screweyes."
-    },
-    {
-      "id": "tt0453556",
-      "type": "movie",
-      "name": "TMNT",
-      "poster": "https://image.tmdb.org/t/p/w500/poi1xctCgyzTRkNwiVYp6auQNhj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lzDf3xaKAB2AtXWxcHHdh0CmqjL.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "6.2",
-      "genres": [
         "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
+        "Crime"
       ],
-      "description": "After the defeat of their old arch nemesis, The Shredder, the Turtles have grown apart as a family. Struggling to keep them together, their rat sensei, Splinter, becomes worried when strange things begin to brew in New York City."
+      "description": "Bruce Wayne faces a deadly menace from his past, with the help of three former classmates: world-renowned martial artists Richard Dragon, Ben Turner and Lady Shiva."
     },
     {
-      "id": "tt4769824",
+      "id": "tt2285752",
       "type": "movie",
-      "name": "In This Corner of the World",
-      "poster": "https://image.tmdb.org/t/p/w500/9Z4H4M2F8OQTB04YC1Opds8MFBb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bh5jnK2SeUw7iTbg9QHIi24S01Q.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.9",
+      "name": "Tears of Steel",
+      "poster": "https://image.tmdb.org/t/p/w500/8qy3jRmaHR7f8VZh3iXCqCWfFsH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fOy6SL5Zs2PFcNXwqEPIDPrLB1q.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "5.7",
       "genres": [
-        "Animation",
-        "Drama",
-        "War",
-        "History"
+        "Science Fiction",
+        "Animation"
       ],
-      "description": "Japan, 1943, during World War II. Young Suzu leaves her village near Hiroshima to marry and live with her in-laws in Kure, a military harbor. Her creativity to overcome deprivation quickly makes her indispensable at home. Inhabited by an ancestral wisdom, Suzu impregnates the simple gestures of everyday life with poetry and beauty. The many hardships, the loss of loved ones, the frequent air raids of the enemy, nothing alters her enthusiasm…"
+      "description": "The film’s premise is about a group of warriors and scientists, who gathered at the “Oude Kerk” in Amsterdam to stage a crucial event from the past, in a desperate attempt to rescue the world from destructive robots."
+    },
+    {
+      "id": "tt9089294",
+      "type": "movie",
+      "name": "The Seven Deadly Sins: Prisoners of the Sky",
+      "poster": "https://image.tmdb.org/t/p/w500/63NOOAkaZAK8h93Sg7Ucq6XLJGP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e6CnfsN7wnhZEMqh5EnCfTDXQ7g.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "description": "Traveling in search of the rare ingredient, “sky fish”  Meliodas and Hawk arrive at a palace that floats above the clouds. The people there are busy preparing a ceremony, meant to protect their home from a ferocious beast that awakens once every 3,000 years. But before the ritual is complete, the Six Knights of Black—a Demon Clan army—removes the seal on the beast, threatening the lives of everyone in the Sky Palace."
     },
     {
       "id": "tt12745164",
@@ -1318,98 +1296,102 @@
       "description": "In a future where an adult Gwen Tennyson is president and the world is being taken over by the alien horde known as the Xerge, a disillusioned Ben 10,000 is called out of retirement to recruit his 10-year-old version from the past. Based on the 2016 reboot."
     },
     {
-      "id": "tt0101414",
+      "id": "tt4644382",
       "type": "movie",
-      "name": "Beauty and the Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fW4ZCoEZRBqLAJGFQ2g5AdAfPQR.jpg",
-      "releaseInfo": "1991",
-      "imdbRating": "7.7",
+      "name": "Monkey King: Hero Is Back",
+      "poster": "https://image.tmdb.org/t/p/w500/xHme10Y5jVdH8KeSGgStndjatF5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xESy6kg2k4JsGzHU0ILkOL9qYec.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
       "genres": [
-        "Romance",
-        "Family",
+        "Fantasy",
         "Animation",
-        "Fantasy"
+        "Comedy"
       ],
-      "description": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within."
+      "description": "The all-powerful Monkey King once roamed freely between Heaven and Earth, but after angering the Gods, he was imprisoned within an ice cage deep within the mountains. 500 years later, monsters attack a small village and a child flees to the mountains. Unknowingly, the child releases the Monkey King from his curse. With the help and encouragement from this special child, Monkey King saves the village from the evil monsters."
     },
     {
-      "id": "tt3025994",
+      "id": "tt0210234",
       "type": "movie",
-      "name": "Scooby-Doo! Stage Fright",
-      "poster": "https://image.tmdb.org/t/p/w500/yI12z4mrNDl75no6zxQS2pBswG4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1GhYVdeeFzr4ZnVAolAblunYeSD.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.5",
+      "name": "Pokémon the Movie 2000",
+      "poster": "https://image.tmdb.org/t/p/w500/6u65C8aG4krAVyHsTjAMF7ucTDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bS93S5uEVZng4qmDhmDMXTSEuay.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.7",
       "genres": [
-        "Family",
+        "Adventure",
+        "Fantasy",
+        "Animation",
+        "Science Fiction",
+        "Family"
+      ],
+      "description": "When Lawrence III's scheme to capture the Legendary Pokémon Lugia upsets the balance of nature, it is up to Ash Ketchum and his friends to save the world."
+    },
+    {
+      "id": "tt0897387",
+      "type": "movie",
+      "name": "Shrek the Halls",
+      "poster": "https://image.tmdb.org/t/p/w500/nBfeTZ5ftAbkZXCnGMaCsiA3vOa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lUaKCo9ypmXbuVeZqKQ9gm8zk4.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.4",
+      "genres": [
         "Adventure",
         "Animation",
         "Comedy",
-        "Mystery"
+        "Fantasy",
+        "Family"
       ],
-      "description": "Join Scooby-Doo, Shaggy and the Mystery Inc. crew as they head to Chicago for Talent Star, a hit talent show in which Fred and Daphne are finalists with some high hopes. Unlucky for them, the competition is frightful as the show is being broadcast from an opera house with a history of horrors and a particularly vengeful phantom that has cursed the show's production."
+      "description": "The Christmas tree isn't the only thing green in this new holiday classic. Shrek is back and trying to get into the spirit of the season. After promising Fiona and the kids a Christmas they'll remember, he is forced to take a crash course in the holiday. But just when he thinks he has everything for their quiet family Christmas just right, there is a knock at the door."
     },
     {
-      "id": "tt10766468",
+      "id": "tt1594972",
       "type": "movie",
-      "name": "Gintama: The Very Final",
-      "poster": "https://image.tmdb.org/t/p/w500/kxBHS1PGebEN0lrFdk0o9FZY6Rn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ahjMJCgB8DAPapWZMgaXkbB7IOh.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
+      "name": "Norm of the North",
+      "poster": "https://image.tmdb.org/t/p/w500/ouaoVSV7aOSWTNnQ9iDA1jw0pgg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bqBtjT11WMPaX6RY6jkGBFz2HfS.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "4.7",
       "genres": [
-        "Animation",
-        "Action",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "description": "The countdown to destruction has begun! Gintoki and the others set out to fulfill the wishes of their teacher Shoyo and thwart Utsuro's plans. Shinpachi, Kagura, the Shinsengumi, members of the Kabuki District, and even former enemies will join their fight. As Utsuro's power grows, Takasugi fights for his very life. Will Gintoki be able to put an end to all this?!"
-    },
-    {
-      "id": "tt0156887",
-      "type": "movie",
-      "name": "Perfect Blue",
-      "poster": "https://image.tmdb.org/t/p/w500/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animation",
-        "Thriller"
-      ],
-      "description": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
-    },
-    {
-      "id": "tt1411704",
-      "type": "movie",
-      "name": "Hop",
-      "poster": "https://image.tmdb.org/t/p/w500/2FrDmwXWjRE1zpNP288YncRt5RF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h217Zex0muVgQDfXoeQ7cQXwHzS.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "5.8",
-      "genres": [
+        "Adventure",
         "Animation",
         "Comedy",
         "Family"
       ],
-      "description": "E.B., the Easter Bunny's teenage son, heads to Hollywood, determined to become a drummer in a rock 'n' roll band. In L.A., he's taken in by Fred after the out-of-work slacker hits E.B. with his car."
+      "description": "Polar bear Norm and his three Arctic lemming buddies are forced out into the world once their icy home begins melting and breaking apart. Landing in New York, Norm begins life anew as a performing corporate mascot, only to discover that his new employers are directly responsible for the destruction of his polar home."
     },
     {
-      "id": "tt21958986",
+      "id": "tt12615474",
       "type": "movie",
-      "name": "Tom and Jerry: Snowman's Land",
-      "poster": "https://image.tmdb.org/t/p/w500/memqWrs4zmLgMBfzTfebrOXbytG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hgKkCRQT9HhHJ9NKPQKnF1N5eGL.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
+      "name": "Two by Two: Overboard!",
+      "poster": "https://image.tmdb.org/t/p/w500/ckcn7tYzqVUABxMZhqHUbaSeLKf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oi9k7RySgadRwl8bAdXt7ehnt2f.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
       "genres": [
         "Animation",
-        "Family",
+        "Adventure",
         "Comedy",
-        "Adventure"
+        "Family"
       ],
-      "description": "It’s time to chase that holiday spirit with Tom and Jerry! With magic in the air, Jerry and his nephew, Tuffy, make a snow mouse that miraculously comes to life! To keep their new friend, Larry the snow mouse from melting, Tuffy and Jerry must race him to the fabled Snowman’s Village. In hot pursuit, Tom and devious Dr. Doublevay have their own plans for Larry’s magic."
+      "description": "Two misfit castaways struggle to reunite an unorthodox family, out-run a volcano, and negotiate a peace deal on a creaking Ark."
+    },
+    {
+      "id": "tt0345950",
+      "type": "movie",
+      "name": "The SpongeBob SquarePants Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6ZnHQKcqQ8nmfP6woZu2v5EtXoW.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.1",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "There's trouble brewing in Bikini Bottom. Someone has stolen King Neptune's crown, and it looks like Mr. Krab, SpongeBob's boss, is the culprit. Though he's just been passed over for the promotion of his dreams, SpongeBob stands by his boss, and along with his best pal Patrick, sets out on a treacherous mission to Shell City to reclaim the crown and save Mr. Krab's life."
     },
     {
       "id": "tt29552248",
@@ -1570,6 +1552,20 @@
         "Drama"
       ],
       "description": "A gifted runner trains a determined but unskilled classmate, unaware he's creating a rival who will challenge him on the track for years to come."
+    },
+    {
+      "id": "tt7197430",
+      "type": "movie",
+      "name": "Your Light: Kase-san and Morning Glories",
+      "poster": "https://image.tmdb.org/t/p/w500/aD7u39vaAi8fha1aCTL7mRKSp3F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8DgoivK1zMV6mwB767wdToN48sM.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Romance"
+      ],
+      "description": "Yamada is a shy second-year high school girl who is a member of the greenery committee. Kase from the class next to hers is a beautiful girl who is the ace of the school's track team. As a result of the morning glories planted by Yamada, the distance between the two people who have never exchanged words shrinks little by little."
     }
   ]
 }

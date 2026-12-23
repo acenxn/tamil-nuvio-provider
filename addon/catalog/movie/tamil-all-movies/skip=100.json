@@ -71,21 +71,19 @@
       "description": "It's the end of the world. A flood is coming. Luckily for Dave and his son Finny, a couple of clumsy Nestrians, an Ark has been built to save all animals. But as it turns out, Nestrians aren't allowed. Sneaking on board with the involuntary help of Hazel and her daughter Leah, two Grymps, they think they're safe. Until the curious kids fall off the Ark. Now Finny and Leah struggle to survive the flood and hungry predators and attempt to reach the top of a mountain, while Dave and Hazel must put aside their differences, turn the Ark around and save their kids. It's definitely not going to be smooth sailing."
     },
     {
-      "id": "tt0448694",
+      "id": "tt0844471",
       "type": "movie",
-      "name": "Puss in Boots",
-      "poster": "https://image.tmdb.org/t/p/w500/7a5Jzjr9TmffGy76y1SZhn3sCiz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.6",
+      "name": "Cloudy with a Chance of Meatballs",
+      "poster": "https://image.tmdb.org/t/p/w500/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.7",
       "genres": [
-        "Action",
-        "Adventure",
         "Animation",
         "Comedy",
         "Family"
       ],
-      "description": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots."
+      "description": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?"
     },
     {
       "id": "tt41075537",
@@ -172,16 +170,21 @@
       "description": "Determined teen Din is longing to reconnect with his childhood best friend when he meets a wish-granting dragon who shows him the magic of possibilities."
     },
     {
-      "id": "tt5200970",
+      "id": "tt3746824",
       "type": "movie",
-      "name": "Loopdidoo and the Treasure of Captain Nem Bones",
-      "poster": "https://image.tmdb.org/t/p/w500/tURTBMNYNXMyu1vZr7Si11EPusW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKue9bDeqYFEswzOoCkfZhs84JG.jpg",
-      "releaseInfo": "2013",
+      "name": "Sheep & Wolves",
+      "poster": "https://image.tmdb.org/t/p/w500/4R28oIV65bElWcXlavPV0kRbmSZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yTL3cV6sLI0sdhaSS8796OkWCH7.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.1",
       "genres": [
-        "Animation"
+        "Animation",
+        "Fantasy",
+        "Romance",
+        "Comedy",
+        "Family"
       ],
-      "description": "Loopdidoo, the goofy dog, has found the perfect spot to bury his bone. As he starts digging, Loopdidoo uncovers… A treasure chest! Right there! Isn’t he a lucky dog? Not quite…  Not only does the treasure chest only contain incomprehensible clues, but the evil pirates, Captain Coco and his sidekicks, have just moored their ship, The Black Egg, off the island, determined to get their hands on the treasure too! Will Loopdidoo and his friends be able to outwit the pirates, rescue Loopdidoo’s cousin and find the treasure?"
+      "description": "In a magical faraway land, in a picturesque little village nestled among green meadows and rolling hills, lives a flock of carefree sheep. But their pastoral and stress-free life is interrupted when a pack of wolves sets up camp in the nearby ravine."
     },
     {
       "id": "tt37563829",
@@ -267,18 +270,21 @@
       "description": "When the old-old-old-fashioned vampire Vlad arrives at the hotel for an impromptu family get-together, Hotel Transylvania is in for a collision of supernatural old-school and modern day cool."
     },
     {
-      "id": "tt6287174",
+      "id": "tt0448694",
       "type": "movie",
-      "name": "Pixi Saves Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/zKyA3kPh3MZcvjakTnoj8uFACQ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5pp6KfokSRI1ayE9oMi3gDzkidD.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
+      "name": "Puss in Boots",
+      "poster": "https://image.tmdb.org/t/p/w500/7a5Jzjr9TmffGy76y1SZhn3sCiz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.6",
       "genres": [
+        "Action",
         "Adventure",
-        "Animation"
+        "Animation",
+        "Comedy",
+        "Family"
       ],
-      "description": "During Christmas time, there are many people responsible for bringing toys to children around the world to make them happy. Some of them are Santa Claus, the Three Wise Men, the Baby Jesus, the witch Befana, and Father Snow. All of these characters call themselves \"genies,\" and they all work together to fill children's lives with happiness during those magical days. However, one day everything changes: one of them does not return to headquarters. And, as if that weren't enough, several of these genies also begin to disappear. Confusion and concern grow among this group of magical individuals."
+      "description": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots."
     },
     {
       "id": "tt38192494",
@@ -343,17 +349,16 @@
       "description": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship’s captain, Ericka, who’s secretly a descendant of Abraham Van Helsing, the notorious monster slayer."
     },
     {
-      "id": "tt0498351",
+      "id": "tt5200970",
       "type": "movie",
-      "name": "The Hero of Color City",
-      "poster": "https://image.tmdb.org/t/p/w500/7faybt9iItfJLIFNsANfgxurvYN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A47ZWwxGXj4E4B393YhG2OWvi9d.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "5.2",
+      "name": "Loopdidoo and the Treasure of Captain Nem Bones",
+      "poster": "https://image.tmdb.org/t/p/w500/tURTBMNYNXMyu1vZr7Si11EPusW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKue9bDeqYFEswzOoCkfZhs84JG.jpg",
+      "releaseInfo": "2013",
       "genres": [
         "Animation"
       ],
-      "description": "An imaginative tale chronicling the adventures of a diverse band of crayons as they strive to protect not only their magical multihued homeland but the imagination of children everywhere from a terrifying monster."
+      "description": "Loopdidoo, the goofy dog, has found the perfect spot to bury his bone. As he starts digging, Loopdidoo uncovers… A treasure chest! Right there! Isn’t he a lucky dog? Not quite…  Not only does the treasure chest only contain incomprehensible clues, but the evil pirates, Captain Coco and his sidekicks, have just moored their ship, The Black Egg, off the island, determined to get their hands on the treasure too! Will Loopdidoo and his friends be able to outwit the pirates, rescue Loopdidoo’s cousin and find the treasure?"
     },
     {
       "id": "tt39108319",
@@ -433,19 +438,18 @@
       "description": "While the Saiyan Paragus persuades Vegeta to rule a new planet, King Kai alerts Goku of the South Galaxy's destruction by an unknown Super Saiyan."
     },
     {
-      "id": "tt4692656",
+      "id": "tt6287174",
       "type": "movie",
-      "name": "Tom and Jerry: Spy Quest",
-      "poster": "https://image.tmdb.org/t/p/w500/5tCVbv0OlEdhBSnK0f7xO39uLwn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vOjJf8avUb0yZbnpUBYq3y13wYj.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.1",
+      "name": "Pixi Saves Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/zKyA3kPh3MZcvjakTnoj8uFACQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5pp6KfokSRI1ayE9oMi3gDzkidD.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
+        "Adventure",
+        "Animation"
       ],
-      "description": "Two groups of classic cartoon characters come together in this fun-filled crossover with the popular action-adventure series Jonny Quest. Fans of all ages won't want to miss this heart-stopping romp as Tom and Jerry join Jonny Quest and his pal Hadji and embark on a dangerous spy mission in order to save the world."
+      "description": "During Christmas time, there are many people responsible for bringing toys to children around the world to make them happy. Some of them are Santa Claus, the Three Wise Men, the Baby Jesus, the witch Befana, and Father Snow. All of these characters call themselves \"genies,\" and they all work together to fill children's lives with happiness during those magical days. However, one day everything changes: one of them does not return to headquarters. And, as if that weren't enough, several of these genies also begin to disappear. Confusion and concern grow among this group of magical individuals."
     },
     {
       "id": "tt42262473",
@@ -526,21 +530,17 @@
       "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before."
     },
     {
-      "id": "tt2560092",
+      "id": "tt0498351",
       "type": "movie",
-      "name": "The Magician's Elephant",
-      "poster": "https://image.tmdb.org/t/p/w500/cAoAgzOCxSytYBqqCQulhXNR3LB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNOyIDGW8YY6AYbz6nMvrVSHSXs.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "name": "The Hero of Color City",
+      "poster": "https://image.tmdb.org/t/p/w500/7faybt9iItfJLIFNsANfgxurvYN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A47ZWwxGXj4E4B393YhG2OWvi9d.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "5.2",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Family",
-        "Fantasy",
-        "Comedy"
+        "Animation"
       ],
-      "description": "Peter is searching for his long-lost sister when he crosses paths with a fortune teller in the market square. His only question is: is his sister still alive? The answer, that he must find a mysterious elephant and the magician who will conjure it, sets Peter off on a journey to complete three seemingly impossible tasks that will change the face of his town forever."
+      "description": "An imaginative tale chronicling the adventures of a diverse band of crayons as they strive to protect not only their magical multihued homeland but the imagination of children everywhere from a terrifying monster."
     },
     {
       "id": "tt39073377",
@@ -620,19 +620,19 @@
       "description": "Nobita and friends finds a secret underwater castle packed with mysteries and riches. With Doraemon's high-tech gadgets, they dive into an ocean adventure mixing humor, teamwork, and imagination in a breathtaking aquatic world."
     },
     {
-      "id": "tt11792512",
+      "id": "tt4692656",
       "type": "movie",
-      "name": "Maya the Bee: The Golden Orb",
-      "poster": "https://image.tmdb.org/t/p/w500/tMS2qcbhbkFpcwLnbUE9o9IK4HH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v4xnYIVz91OtUZKDdBvJjFhFXTU.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
+      "name": "Tom and Jerry: Spy Quest",
+      "poster": "https://image.tmdb.org/t/p/w500/5tCVbv0OlEdhBSnK0f7xO39uLwn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vOjJf8avUb0yZbnpUBYq3y13wYj.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.1",
       "genres": [
-        "Adventure",
         "Animation",
+        "Comedy",
         "Family"
       ],
-      "description": "When Maya, a headstrong little bee, and her best friend Willy, rescue an ant princess, they find themselves in the middle of an epic bug battle that will take them to strange new worlds and test their friendship to its limits."
+      "description": "Two groups of classic cartoon characters come together in this fun-filled crossover with the popular action-adventure series Jonny Quest. Fans of all ages won't want to miss this heart-stopping romp as Tom and Jerry join Jonny Quest and his pal Hadji and embark on a dangerous spy mission in order to save the world."
     },
     {
       "id": "tt35712605",
@@ -708,20 +708,21 @@
       "description": "Mr. Money is holding another World Martial Arts Tournament and Mr. Satan invites everyone in the world to join in. Little does he know that Bojack, an ancient villain who has escaped his prison, is competing. Since Goku is currently dead, it is up to Gohan, Vegeta, and Trunks to defeat Bojack and his henchman."
     },
     {
-      "id": "tt6685596",
+      "id": "tt2560092",
       "type": "movie",
-      "name": "Maya the Bee: The Honey Games",
-      "poster": "https://image.tmdb.org/t/p/w500/yx4jdeTbDvZfmHPpd0D3L78VYDB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tRGTWuCQ4x51jvvra4R6BeMpp7s.jpg",
-      "releaseInfo": "2018",
+      "name": "The Magician's Elephant",
+      "poster": "https://image.tmdb.org/t/p/w500/cAoAgzOCxSytYBqqCQulhXNR3LB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gNOyIDGW8YY6AYbz6nMvrVSHSXs.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "6.8",
       "genres": [
-        "Comedy",
-        "Family",
         "Animation",
-        "Adventure"
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Comedy"
       ],
-      "description": "Following an unproductive harvest season, it’s up to Maya and her brave friends to save their hive by competing in a series of games."
+      "description": "Peter is searching for his long-lost sister when he crosses paths with a fortune teller in the market square. His only question is: is his sister still alive? The answer, that he must find a mysterious elephant and the magician who will conjure it, sets Peter off on a journey to complete three seemingly impossible tasks that will change the face of his town forever."
     },
     {
       "id": "tt43727339",
@@ -800,21 +801,19 @@
       "description": "After defeating Frieza, Goku returns to Earth and goes on a camping trip with Gohan and Krillin. Everything is normal until Cooler - Frieza's brother - sends three henchmen after Goku. A long fight ensues between our heroes and Cooler, in which he transforms into the fourth stage of his evolution and has the edge in the fight... until Goku transforms into a Super Saiyan."
     },
     {
-      "id": "tt9848626",
+      "id": "tt11792512",
       "type": "movie",
-      "name": "Hotel Transylvania: Transformania",
-      "poster": "https://image.tmdb.org/t/p/w500/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
+      "name": "Maya the Bee: The Golden Orb",
+      "poster": "https://image.tmdb.org/t/p/w500/tMS2qcbhbkFpcwLnbUE9o9IK4HH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v4xnYIVz91OtUZKDdBvJjFhFXTU.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
         "Adventure",
-        "Fantasy"
+        "Animation",
+        "Family"
       ],
-      "description": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy."
+      "description": "When Maya, a headstrong little bee, and her best friend Willy, rescue an ant princess, they find themselves in the middle of an epic bug battle that will take them to strange new worlds and test their friendship to its limits."
     },
     {
       "id": "tt43625955",
@@ -894,19 +893,35 @@
       "description": "After accepting an invitation from a mysterious trainer, Ash, Misty and Brock meet Mewtwo, an artificially created Pokémon who wants to do battle."
     },
     {
-      "id": "tt3322904",
+      "id": "tt1677561",
       "type": "movie",
-      "name": "LEGO Marvel Super Heroes: Maximum Overload",
-      "poster": "https://image.tmdb.org/t/p/w500/ry0N6rxZCuhCPUJRSzF8l3gcwqY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g6517HyIuqqB8go3A3DzktjVyLF.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.2",
+      "name": "Colorful",
+      "poster": "https://image.tmdb.org/t/p/w500/aSM1ki4WSEgvPYMZ9K28aylImFF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/prs7S1Gp6UL2ByRaZdbmEGNwLOP.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.2",
       "genres": [
         "Animation",
-        "Action",
-        "Comedy"
+        "Drama",
+        "Family"
       ],
-      "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
+      "description": "Upon reaching the train station to death, a dejected soul is informed that he is lucky and will have another chance at life. He is placed in the body of a 14-year-old boy named Kobayashi Makoto, who has just committed suicide. Watched over by a neutral spirit named Purapura, the soul must figure out what his greatest sin and mistake in his former life was, before his time limit in Makoto's body runs out. He also has a number of other lesser duties he must complete, such as understanding what led Makoto to commit suicide in the first place and learning how to enjoy his second chance at life."
+    },
+    {
+      "id": "tt6685596",
+      "type": "movie",
+      "name": "Maya the Bee: The Honey Games",
+      "poster": "https://image.tmdb.org/t/p/w500/yx4jdeTbDvZfmHPpd0D3L78VYDB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRGTWuCQ4x51jvvra4R6BeMpp7s.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.8",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Animation",
+        "Adventure"
+      ],
+      "description": "Following an unproductive harvest season, it’s up to Maya and her brave friends to save their hive by competing in a series of games."
     },
     {
       "id": "tt38489752",
@@ -971,21 +986,36 @@
       "description": "Ash and his friends must stop a greedy media mogul from using the shape-shifting Zoroark to capture the time-travelling Celebi."
     },
     {
-      "id": "tt1147515",
+      "id": "tt0423849",
       "type": "movie",
-      "name": "Doraemon: The Record of Nobita, Spaceblazer",
-      "poster": "https://image.tmdb.org/t/p/w500/k3JzxjbBojrcs9LxFmSnOgCEzkT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9m00IVxGymmltmbYlWOyBAFCE9B.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "6.8",
+      "name": "Balto III: Wings of Change",
+      "poster": "https://image.tmdb.org/t/p/w500/3tKVHAMFTajrSLfU6gUgdubiXBG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6DAy5AFS9AgFS2MebugBIpFCFUP.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.7",
       "genres": [
-        "Animation",
         "Family",
         "Adventure",
-        "Science Fiction",
+        "Animation"
+      ],
+      "description": "Balto and the other sled dogs are feeling dejected because the mail that used to be delivered by dogsled is now being delivered by airplanes. But when a mail plane crashes in the mountains, the dogs come to the rescue."
+    },
+    {
+      "id": "tt9848626",
+      "type": "movie",
+      "name": "Hotel Transylvania: Transformania",
+      "poster": "https://image.tmdb.org/t/p/w500/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Adventure",
         "Fantasy"
       ],
-      "description": "Lopple and Chammy, two runaway aliens, recruit Doraemon and Nobita to help save their planet from destruction."
+      "description": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy."
     },
     {
       "id": "tt27681354",
@@ -1038,38 +1068,19 @@
       "description": "When the sadness of her father's disappearance gets to Molly Hale, she unknowingly uses the Unown to create her own dream world along with Entei, who she believes to be her father. When Entei kidnaps Ash's mother, Ash — alongside Misty and Brock — invade the mansion looking for his mom and trying to stop the mysteries of Molly's Dream World and Entei!"
     },
     {
-      "id": "tt1147520",
+      "id": "tt5755238",
       "type": "movie",
-      "name": "Doraemon: Nobita and the Animal Planet",
-      "poster": "https://image.tmdb.org/t/p/w500/mB1nulptGzyJJFKOfkDXenCUHP5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/brKa6PMfnSyvdcDRPgLILYjNXRQ.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "6.7",
-      "genres": [
-        "Fantasy",
-        "Animation",
-        "Adventure",
-        "Family",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "description": "Nobita and his friends get transported to an animal planet after a mysterious pink fog appears inside his house. They work together with the natives to find the origin of the fog."
-    },
-    {
-      "id": "tt0837562",
-      "type": "movie",
-      "name": "Hotel Transylvania",
-      "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5rARlA8beRAVXPYzSaF2NoS8Ry5.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
+      "name": "Leo",
+      "poster": "https://image.tmdb.org/t/p/w500/gSOVog7ydsaF1YpgAqBqnKYFGY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/auXrHU6O17n9Tz11SHReoorjrU6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
         "Comedy",
-        "Family",
-        "Fantasy"
+        "Family"
       ],
-      "description": "Welcome to Hotel Transylvania, Dracula's lavish five-stake resort, where monsters and their families can live it up and no humans are allowed. One special weekend, Dracula has invited all his best friends to celebrate his beloved daughter Mavis's 118th birthday. For Dracula catering to all of these legendary monsters is no problem but the party really starts when one ordinary guy stumbles into the hotel and changes everything!"
+      "description": "Jaded 74-year-old reptile Leo has been stuck in the same Florida classroom for decades with his terrarium-mate turtle. When he learns he only has one year left to live, he plans to escape to experience life on the outside but instead gets caught up in the problems of his anxious students — including an impossibly mean substitute teacher."
     },
     {
       "id": "tt12042730",
@@ -1134,25 +1145,24 @@
       "description": "Ash meets the Mythical Pokémon Volcanion when it crashes down from the sky, creating a cloud of dust—and a mysterious force binds the two of them together! Volcanion despises humans and tries to get away, but it’s forced to drag Ash along as it continues its rescue mission. They arrive in a city of cogs and gears, where a corrupt official has stolen the ultimate invention: the Artificial Pokémon Magearna, created 500 years ago. He plans to use its mysterious power to take control of this mechanical kingdom! Can Ash and Volcanion work together to rescue Magearna? One of the greatest battles in Pokémon history is about to unfold!"
     },
     {
-      "id": "tt1762399",
+      "id": "tmdb:371145",
       "type": "movie",
-      "name": "Walking with Dinosaurs",
-      "poster": "https://image.tmdb.org/t/p/w500/lkElT9HpOUIjIL20Hwy3LZqgXWc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdqdU9nexxg8obiEWQoIQQqsr4Q.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.2",
+      "name": "Little Krishna - The Wondrous Feats",
+      "poster": "https://image.tmdb.org/t/p/w500/gdb5eISAWjR6PI8zH0mpfI0OUtF.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "10.0",
       "genres": [
-        "Animation",
-        "Family",
-        "Adventure"
+        "Action",
+        "Adventure",
+        "Animation"
       ],
-      "description": "In a time when dinosaurs rule the Earth, the smallest dinosaur of the herd, a playful Pachyrhinosaurus named Patchi, embarks on the biggest adventure of his life. As he tries to find his place in a spectacular world filled with fun-loving friends and a few dangerous foes, Patchi will discover the courage he needs to become the leader of the herd and a hero for the ages."
+      "description": "Krishna is most-loved person of the land of Vrindavan, a land known for its peace and tranquility. Vrindavan is constantly being threatened by the evil King Kamsa, who sees Krishna as his nemesis because of a prophecy which indicates that a savior would end the reign of Kamsa. Oblivious to this prophecy, Krishna continues to pull pranks on everyone without realizing the troubles he averts every time. After the taste of failure, an angry Kamsa refuses to give up trying until he has seen the end of Krishna. Bewildered, he sends out demons after Krishna. Will Krishna remain aloof to these threats or will he overcome the demons and save his life?"
     },
     {
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
-      "poster": "https://image.tmdb.org/t/p/w500/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.7",
@@ -1224,34 +1234,36 @@
       "description": "A young athlete whose running days might be behind her, a compulsive liar, a shy researcher, a bitter old woman, and a little girl with a big secret—the only thing they have in common is the annual Wind Festival in Fula City.  The festival celebrates the Legendary Pokémon Lugia, who brings the wind that powers this seaside city. When a series of threats endangers not just the festival, but all the people and Pokémon of Fula City, it’ll take more than just Satoshi and Pikachu to save the day! Can everyone put aside their differences and work together—or will it all end in destruction?"
     },
     {
-      "id": "tt1623674",
+      "id": "tt1731767",
       "type": "movie",
-      "name": "Crayon Shinchan the Movie: Super-Dimension! The Storm Called My Bride",
-      "poster": "https://image.tmdb.org/t/p/w500/aEKIdv73dp09l3iJXhdeywb8KAu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/snDGwQ3fbfNiGwUfT7dVPQ4MTSV.jpg",
+      "name": "Scooby-Doo! Camp Scare",
+      "poster": "https://image.tmdb.org/t/p/w500/zurVOCpOLwLTBknYlgcXHWE0xvu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
       "releaseInfo": "2010",
-      "imdbRating": "7.6",
+      "imdbRating": "7.7",
       "genres": [
         "Animation",
         "Comedy",
-        "Family"
+        "Family",
+        "Mystery"
       ],
-      "description": "Shin-chan is approached by his time-traveling future bride-to-be Tamiko, who asks him to help save his adult self from the ruler of Neo Tokio."
+      "description": "Scooby and the gang experience outdoor fun as they go back to Fred's old summer camp. As summer goes on, it becomes increasingly clear that the spooky camp stories told by the fireplace, are more real than they've though and soon, it's up to the gang to try and solve the mystery of camp scare."
     },
     {
-      "id": "tt0142241",
+      "id": "tt0837562",
       "type": "movie",
-      "name": "Dragon Ball Z: Super Android 13!",
-      "poster": "https://image.tmdb.org/t/p/w500/uVJqC187rKxQ1sJsWlKjNfAzeTk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1u3yIvWFZaNDSSXmWYCYaNpCBBu.jpg",
-      "releaseInfo": "1992",
+      "name": "Hotel Transylvania",
+      "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5rARlA8beRAVXPYzSaF2NoS8Ry5.jpg",
+      "releaseInfo": "2012",
       "imdbRating": "7.0",
       "genres": [
-        "Action",
         "Animation",
-        "Science Fiction"
+        "Comedy",
+        "Family",
+        "Fantasy"
       ],
-      "description": "Dr. Gero's Androids #13, #14, and #15 are awakened by the laboratory computers and immediately head to the mall where Goku is shopping. After Goku, Trunks, and Vegeta defeat #14 and #15, #13 absorbs their inner computers and becomes a super being greater than the original three separately were. Now it is up to Goku to stop him."
+      "description": "Welcome to Hotel Transylvania, Dracula's lavish five-stake resort, where monsters and their families can live it up and no humans are allowed. One special weekend, Dracula has invited all his best friends to celebrate his beloved daughter Mavis's 118th birthday. For Dracula catering to all of these legendary monsters is no problem but the party really starts when one ordinary guy stumbles into the hotel and changes everything!"
     },
     {
       "id": "tt52803314",
@@ -1336,38 +1348,22 @@
       "description": "On their way through the Battle Frontier, Ash and friends meet up with a Pokémon Ranger who's mission is to deliever the egg of Manaphy to a temple on the ocean's floor. However, a greedy pirate wants the power of Manaphy to himself."
     },
     {
-      "id": "tt8637498",
+      "id": "tt2586070",
       "type": "movie",
-      "name": "The Monkey King",
-      "poster": "https://image.tmdb.org/t/p/w500/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.5",
+      "name": "Scooby-Doo! Mask of the Blue Falcon",
+      "poster": "https://image.tmdb.org/t/p/w500/qcSjTyzy1IOt2W7nR4X3uWUx2xj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypDqQFcJUq2AZ6roVB6O5Nxac75.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.6",
       "genres": [
         "Animation",
+        "Comedy",
         "Fantasy",
         "Adventure",
         "Family",
-        "Comedy"
+        "Mystery"
       ],
-      "description": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way."
-    },
-    {
-      "id": "tt17081112",
-      "type": "movie",
-      "name": "Boonie Bears: Back to Earth",
-      "poster": "https://image.tmdb.org/t/p/w500/9tOF6yTtzFP2p7q4GB1lSEMrfIq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rzdKg189HXwWDlJugQuGND9Gg3o.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Family",
-        "Science Fiction",
-        "Adventure",
-        "Comedy"
-      ],
-      "description": "When an unknown object from space lands on Earth, Bramble gains new abilities and an extraterrestrial sidekick."
+      "description": "The Mega Mondo Pop Cartoon-a-Con in sunny California marks the spot for mystery in this all-new original Scooby-Doo adventure! The Mystery Inc. pals -- Fred, Daphne, Velma, Shaggy and Scooby -- head to the annual convention, but they're not there to crack their next case. They want to meet their favorite comic book characters and see a megabucks movie premiere, an explosive big-screen remake of the classic cartoon The Adventures of Blue Falcon, featuring Shaggy and Scooby's favorite superheroes: caped avenger Blue Falcon and his trusty but bumbling robo-pup, Dynomutt."
     },
     {
       "id": "tt36153493",
@@ -1443,6 +1439,21 @@
       "description": "The Z Warriors discover an unopenable music box and are told to open it with the Dragon Balls. The contents turn out to be a warrior named Tapion who had sealed himself inside along with a monster called Hildegarn. Goku must now perfect a new technique to defeat the evil monster."
     },
     {
+      "id": "tt0142241",
+      "type": "movie",
+      "name": "Dragon Ball Z: Super Android 13!",
+      "poster": "https://image.tmdb.org/t/p/w500/uVJqC187rKxQ1sJsWlKjNfAzeTk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1u3yIvWFZaNDSSXmWYCYaNpCBBu.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Animation",
+        "Science Fiction"
+      ],
+      "description": "Dr. Gero's Androids #13, #14, and #15 are awakened by the laboratory computers and immediately head to the mall where Goku is shopping. After Goku, Trunks, and Vegeta defeat #14 and #15, #13 absorbs their inner computers and becomes a super being greater than the original three separately were. Now it is up to Goku to stop him."
+    },
+    {
       "id": "tt21109552",
       "type": "movie",
       "name": "Gangnam Zombie",
@@ -1484,23 +1495,6 @@
         "Comedy"
       ],
       "description": "Shin-chan's parents have turned into animals, and environmental extremists are to blame! Shin-chan's going to have to put things right."
-    },
-    {
-      "id": "tmdb:10228",
-      "type": "movie",
-      "name": "Pokémon: The First Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/6YPzBcMH0aPNTvdXNCDLY0zdE1g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eA0qc5ihjSKG05tdJO4QPgYPAwY.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
-        "Fantasy",
-        "Action"
-      ],
-      "description": "Determined to prove its superiority, a bio-engineered Pokémon called Mewtwo lures Ash, Pikachu and others into a Pokémon match like none before."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:44:11.982Z",
+  "updatedAt": "2026-12-23T04:45:34.776Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-22T22:44:13.357Z",
+      "lastSuccess": "2026-12-23T04:45:36.231Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-22T22:44:13.213Z",
+      "lastSuccess": "2026-12-23T04:45:35.769Z",
       "error": null
     },
     "animesalt": {
@@ -27,7 +27,7 @@
         "series": 46
       },
       "lastSuccess": "2026-12-20T15:33:34.746Z",
-      "error": "HTTP 403 for https://animesalt.cx/series/"
+      "error": "HTTP 403 for https://animesalt.cx/movies/"
     },
     "animeworld": {
       "name": "AnimeWorld",
@@ -37,7 +37,7 @@
         "series": 38
       },
       "lastSuccess": "2026-12-20T15:33:34.824Z",
-      "error": "HTTP 403 for https://watchanimeworld.one/series/"
+      "error": "HTTP 403 for https://watchanimeworld.one/movies/"
     },
     "ls2allanimes": {
       "name": "Ls2allAnimes",
@@ -46,7 +46,7 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-22T22:44:26.305Z",
+      "lastSuccess": "2026-12-23T04:45:50.425Z",
       "error": null
     },
     "piratexplay": {
@@ -54,9 +54,9 @@
       "reachable": true,
       "counts": {
         "movie": 117,
-        "series": 58
+        "series": 59
       },
-      "lastSuccess": "2026-12-22T22:44:27.151Z",
+      "lastSuccess": "2026-12-23T04:45:50.772Z",
       "error": null
     },
     "tamilyogi": {
@@ -66,7 +66,7 @@
         "movie": 55,
         "series": 1
       },
-      "lastSuccess": "2026-12-22T22:44:27.264Z",
+      "lastSuccess": "2026-12-23T04:45:50.765Z",
       "error": null
     },
     "tamilgun": {
@@ -75,7 +75,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-22T22:44:27.197Z",
+      "lastSuccess": "2026-12-23T04:45:47.005Z",
       "error": null
     },
     "movierulz": {
@@ -84,7 +84,7 @@
       "counts": {
         "movie": 32
       },
-      "lastSuccess": "2026-12-22T22:44:19.837Z",
+      "lastSuccess": "2026-12-23T04:45:41.941Z",
       "error": null
     }
   }
