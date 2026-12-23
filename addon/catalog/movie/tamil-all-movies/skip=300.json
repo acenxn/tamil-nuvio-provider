@@ -1,34 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt1757678",
+      "id": "tt1461418",
       "type": "movie",
-      "name": "Avatar: Fire and Ash",
-      "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
-    },
-    {
-      "id": "tt37671699",
-      "type": "movie",
-      "name": "A Paw Patrol Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/dZpH8UEQD2743cMOPjXqNCg7bWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/32mjpsITLwEQcvqKuMBGyajN18h.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
+      "name": "The Gruffalo",
+      "poster": "https://image.tmdb.org/t/p/w500/bB1kAXPFwF63WW6SgHsqluEBVPR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tNtZdMP0OmxXvzA9lpZc9l5V2NC.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
         "Family",
-        "Adventure"
+        "TV Movie"
       ],
-      "description": "Rubble is looking forward to Santa bringing him a new laser drill, but finds that Santa has come down with a cold and can’t deliver any presents. When Mayor Humdinger decides he’s going to the North Pole to take all the gifts for himself, it’s up to the PAW Patrol to stop him."
+      "description": "The magical tale of a mouse who sets foot on a woodland adventure in search of a nut. Encountering predators who all wish to eat him - Fox, Owl and Snake - the brave mouse creates a terrifying, imaginary monster to frighten them away. But what will the mouse do when he meets this frightful monster for real?"
     },
     {
       "id": "tt1667889",
@@ -86,20 +71,20 @@
       "description": "Small-time crook Suri kidnaps little Divya, unaware that she has supernatural powers. She mistakes Suri for a magician who can reunite her with her parents. The unlikely duo embarks on a chaotic, heartwarming adventure."
     },
     {
-      "id": "tt1691917",
+      "id": "tt6932874",
       "type": "movie",
-      "name": "Planes",
-      "poster": "https://image.tmdb.org/t/p/w500/i2xgU0y0p77WTrB0oIkbpdaWq8R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1BaUaXBRKzwNESZ6hZkZjelatmt.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "5.9",
+      "name": "The Boss Baby: Family Business",
+      "poster": "https://image.tmdb.org/t/p/w500/aQ7huOn3F0iJCJrFezS8p9WEsri.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yBov7O4eXDcBLDpZrOHZzFr8rIl.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Family",
+        "Comedy",
         "Adventure",
-        "Comedy"
+        "Family"
       ],
-      "description": "Dusty is a cropdusting plane who dreams of competing in a famous aerial race. The problem? He is hopelessly afraid of heights. With the support of his mentor Skipper and a host of new friends, Dusty sets off to make his dreams come true."
+      "description": "The Templeton brothers — Tim and his Boss Baby little bro Ted — have become adults and drifted away from each other. But a new boss baby with a cutting-edge approach and a can-do attitude is about to bring them together again … and inspire a new family business."
     },
     {
       "id": "tt1080016",
@@ -124,22 +109,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34792531.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows Avarachan, his children and the various family and social relationships that shape their lives."
-    },
-    {
-      "id": "tt12885852",
-      "type": "movie",
-      "name": "Batman: Soul of the Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/uDhnTtSxU5a8DtZdbbin3aZmkmU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jvRewPpawHAfBW38EzHoFdTVEez.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Crime"
-      ],
-      "description": "Bruce Wayne faces a deadly menace from his past, with the help of three former classmates: world-renowned martial artists Richard Dragon, Ben Turner and Lady Shiva."
     },
     {
       "id": "tt0438097",
@@ -180,18 +149,20 @@
       "description": "In a naxal-dominated village on the Andhra-Odisha border, a theatre owner uses communist sentiment to keep his old cinema running. He joins the naxals and kidnaps a leader, setting off a chain of events."
     },
     {
-      "id": "tt2285752",
+      "id": "tt10250750",
       "type": "movie",
-      "name": "Tears of Steel",
-      "poster": "https://image.tmdb.org/t/p/w500/8qy3jRmaHR7f8VZh3iXCqCWfFsH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fOy6SL5Zs2PFcNXwqEPIDPrLB1q.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "5.7",
+      "name": "Boonie Bears: Blast into the Past",
+      "poster": "https://image.tmdb.org/t/p/w500/44RHvg7HdXK9zLzqdNjSPjls9lT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ixZnr3ow8JDdJoYb21KgxLRGdYx.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0",
       "genres": [
-        "Science Fiction",
-        "Animation"
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy"
       ],
-      "description": "The film’s premise is about a group of warriors and scientists, who gathered at the “Oude Kerk” in Amsterdam to stage a crucial event from the past, in a desperate attempt to rescue the world from destructive robots."
+      "description": "Boonie bears and bareheaded Qiang blast into primitive times and experience a period of exciting and breathtaking time in a primitive tribe."
     },
     {
       "id": "tt0268380",
@@ -232,20 +203,21 @@
       "description": "A young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos."
     },
     {
-      "id": "tt9089294",
+      "id": "tt12441478",
       "type": "movie",
-      "name": "The Seven Deadly Sins: Prisoners of the Sky",
-      "poster": "https://image.tmdb.org/t/p/w500/63NOOAkaZAK8h93Sg7Ucq6XLJGP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e6CnfsN7wnhZEMqh5EnCfTDXQ7g.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
+      "name": "Earwig and the Witch",
+      "poster": "https://image.tmdb.org/t/p/w500/9oK820JieICOcfUhI6mkpFrcA9m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qMxpGzmmnY1jLd4p7EhhoW43wWF.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.9",
       "genres": [
-        "Action",
-        "Adventure",
+        "Animation",
         "Fantasy",
-        "Animation"
+        "Family",
+        "Music",
+        "Comedy"
       ],
-      "description": "Traveling in search of the rare ingredient, “sky fish”  Meliodas and Hawk arrive at a palace that floats above the clouds. The people there are busy preparing a ceremony, meant to protect their home from a ferocious beast that awakens once every 3,000 years. But before the ritual is complete, the Six Knights of Black—a Demon Clan army—removes the seal on the beast, threatening the lives of everyone in the Sky Palace."
+      "description": "A headstrong orphan discovers a world of spells and potions while living with a selfish witch."
     },
     {
       "id": "tt15352516",
@@ -363,20 +335,9 @@
       "description": "Jigris is an upcoming 2025 film that revolves around four friends embarking on an unexpected road trip in a rusty Maruti 800."
     },
     {
-      "id": "tt3470600",
+      "id": "tmdb:335797",
       "type": "movie",
-      "name": "Sing",
-      "poster": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Music"
-      ],
-      "description": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition."
+      "name": "sing"
     },
     {
       "id": "tt38990864",
@@ -969,19 +930,19 @@
       "description": "Two different generations, one overwhelming connection. [Bethlehem Kudumba Unit] explores the delicate, passionate, and turbulent reality of a couple navigating an age-gap romance, proving that while chemistry is timeless, love always comes with a price."
     },
     {
-      "id": "tt4644382",
+      "id": "tt26915336",
       "type": "movie",
-      "name": "Monkey King: Hero Is Back",
-      "poster": "https://image.tmdb.org/t/p/w500/xHme10Y5jVdH8KeSGgStndjatF5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xESy6kg2k4JsGzHU0ILkOL9qYec.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.9",
+      "name": "Mars Express",
+      "poster": "https://image.tmdb.org/t/p/w500/g8rUn0khoYB3G4gPPGTF1Xv9Olu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yIOw17XdfsoCaydtrkzlZBCcHk6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
       "genres": [
-        "Fantasy",
         "Animation",
-        "Comedy"
+        "Science Fiction",
+        "Thriller"
       ],
-      "description": "The all-powerful Monkey King once roamed freely between Heaven and Earth, but after angering the Gods, he was imprisoned within an ice cage deep within the mountains. 500 years later, monsters attack a small village and a child flees to the mountains. Unknowingly, the child releases the Monkey King from his curse. With the help and encouragement from this special child, Monkey King saves the village from the evil monsters."
+      "description": "In 2200, private detective Aline Ruby and her android partner Carlos Rivera are hired by a wealthy businessman to track down a notorious hacker. On Mars, they descend deep into the underbelly of the planet's capital city where they uncover a darker story of brain farms, political corruption, and a missing girl who holds a secret about the robots that threatens to change the face of the universe."
     },
     {
       "id": "tt21692408",
@@ -999,23 +960,6 @@
         "Family"
       ],
       "description": "Po is gearing up to become the spiritual leader of his Valley of Peace, but also needs someone to take his place as Dragon Warrior. As such, he will train a new kung fu practitioner for the spot and will encounter a villain called the Chameleon who conjures villains from the past."
-    },
-    {
-      "id": "tt0210234",
-      "type": "movie",
-      "name": "Pokémon the Movie 2000",
-      "poster": "https://image.tmdb.org/t/p/w500/6u65C8aG4krAVyHsTjAMF7ucTDH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bS93S5uEVZng4qmDhmDMXTSEuay.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "6.7",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Animation",
-        "Science Fiction",
-        "Family"
-      ],
-      "description": "When Lawrence III's scheme to capture the Legendary Pokémon Lugia upsets the balance of nature, it is up to Ash Ketchum and his friends to save the world."
     },
     {
       "id": "tt2267968",
@@ -1043,21 +987,20 @@
       "description": "A young entrepreneur who launches a dating startup falls in love with a woman, and their relationship quickly spirals into chaos involving romance, humor, emotion and suspense."
     },
     {
-      "id": "tt0897387",
+      "id": "tt29258548",
       "type": "movie",
-      "name": "Shrek the Halls",
-      "poster": "https://image.tmdb.org/t/p/w500/nBfeTZ5ftAbkZXCnGMaCsiA3vOa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lUaKCo9ypmXbuVeZqKQ9gm8zk4.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "6.4",
+      "name": "Gracie & Pedro: Pets to the Rescue",
+      "poster": "https://image.tmdb.org/t/p/w500/1agSI7NGvagr720za8XAubtqUoB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AjTodtZJlQxycfRPktnUTpknblv.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy",
-        "Fantasy",
         "Family"
       ],
-      "description": "The Christmas tree isn't the only thing green in this new holiday classic. Shrek is back and trying to get into the spirit of the season. After promising Fiona and the kids a Christmas they'll remember, he is forced to take a crash course in the holiday. But just when he thinks he has everything for their quiet family Christmas just right, there is a knock at the door."
+      "description": "Family frenemies, Gracie and Pedro, must put their differences aside, embarking on a thrilling quest packed with perilous escapades in order to reunite with their owners."
     },
     {
       "id": "tmdb:28452191",
@@ -1067,20 +1010,21 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tt1594972",
+      "id": "tt0763304",
       "type": "movie",
-      "name": "Norm of the North",
-      "poster": "https://image.tmdb.org/t/p/w500/ouaoVSV7aOSWTNnQ9iDA1jw0pgg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bqBtjT11WMPaX6RY6jkGBFz2HfS.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "4.7",
+      "name": "Doogal",
+      "poster": "https://image.tmdb.org/t/p/w500/4Z7h8xDBxQADSPFGj7vmMN76ynX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jpA9AzH4A1pVvaAfLr7HsUNRYzX.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "4.9",
       "genres": [
-        "Adventure",
-        "Animation",
         "Comedy",
-        "Family"
+        "Family",
+        "Animation",
+        "Adventure",
+        "Fantasy"
       ],
-      "description": "Polar bear Norm and his three Arctic lemming buddies are forced out into the world once their icy home begins melting and breaking apart. Landing in New York, Norm begins life anew as a performing corporate mascot, only to discover that his new employers are directly responsible for the destruction of his polar home."
+      "description": "An adorable candy-loving mutt goes on a mission to save the world."
     },
     {
       "id": "tt1302011",
@@ -1099,20 +1043,20 @@
       "description": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart."
     },
     {
-      "id": "tt12615474",
+      "id": "tt29552248",
       "type": "movie",
-      "name": "Two by Two: Overboard!",
-      "poster": "https://image.tmdb.org/t/p/w500/ckcn7tYzqVUABxMZhqHUbaSeLKf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oi9k7RySgadRwl8bAdXt7ehnt2f.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.6",
+      "name": "Swapped",
+      "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
       "genres": [
-        "Animation",
         "Adventure",
-        "Comedy",
-        "Family"
+        "Animation",
+        "Family",
+        "Fantasy"
       ],
-      "description": "Two misfit castaways struggle to reunite an unorthodox family, out-run a volcano, and negotiate a peace deal on a creaking Ark."
+      "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home."
     },
     {
       "id": "tt0441773",
@@ -1139,21 +1083,20 @@
       "description": "A solitary girl encounters a towering twelve-handed mystical idol in a torch lit shadowy cave, creating an atmosphere of spirituality and dark intrigue."
     },
     {
-      "id": "tt0345950",
+      "id": "tt0259534",
       "type": "movie",
-      "name": "The SpongeBob SquarePants Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6ZnHQKcqQ8nmfP6woZu2v5EtXoW.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.1",
+      "name": "Ramayana: The Legend of Prince Rama",
+      "poster": "https://image.tmdb.org/t/p/w500/yqcdzIgsYdaIY2CNtDyWshuLdq0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zVlDCh5ets2dBcpM1ic6zButigo.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
       "genres": [
-        "Adventure",
         "Animation",
-        "Comedy",
-        "Family",
+        "Action",
+        "Adventure",
         "Fantasy"
       ],
-      "description": "There's trouble brewing in Bikini Bottom. Someone has stolen King Neptune's crown, and it looks like Mr. Krab, SpongeBob's boss, is the culprit. Though he's just been passed over for the promotion of his dreams, SpongeBob stands by his boss, and along with his best pal Patrick, sets out on a treacherous mission to Shell City to reclaim the crown and save Mr. Krab's life."
+      "description": "In Ayodhya, the royal palace of Kosala Kingdom in Ancient India, four princes were born to three queens, each of whom grew to great stature. Banished for 14 years due to court intrigue, Prince Rama retreated to the forest with his beautiful wife Sita. When Rama vanquishes the demons of the forest, he invites the wrath of the demon king Ravana, who kidnaps Sita. Based on the Indian epic the Ramayana."
     },
     {
       "id": "tt6718170",
@@ -1181,20 +1124,9 @@
       "description": "Follows a boy and girl in a Muslim neighbourhood in southern Tamil Nadu whose romance divides their community."
     },
     {
-      "id": "tt29552248",
+      "id": "tmdb:1578514",
       "type": "movie",
-      "name": "Swapped",
-      "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.8",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home."
+      "name": "tokyo ghoul pinto"
     },
     {
       "id": "tt36967234",
@@ -1205,20 +1137,18 @@
       "description": "Set in Mysuru, a crime drama unfolds across a decade (2001-2011), following a chain of events that builds tension over time. The city's setting plays a key role in reflecting different phases across the years."
     },
     {
-      "id": "tt0259534",
+      "id": "tt0220454",
       "type": "movie",
-      "name": "Ramayana: The Legend of Prince Rama",
-      "poster": "https://image.tmdb.org/t/p/w500/yqcdzIgsYdaIY2CNtDyWshuLdq0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zVlDCh5ets2dBcpM1ic6zButigo.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "8.3",
+      "name": "Fatal Fury 2: The New Battle",
+      "poster": "https://image.tmdb.org/t/p/w500/y4EuF7jGgAWJirjqzEAJTk3T3Uq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cyyLgR9ZqbdQtD4PcqohdHucPhx.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "6.9",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure",
-        "Fantasy"
+        "Animation"
       ],
-      "description": "In Ayodhya, the royal palace of Kosala Kingdom in Ancient India, four princes were born to three queens, each of whom grew to great stature. Banished for 14 years due to court intrigue, Prince Rama retreated to the forest with his beautiful wife Sita. When Rama vanquishes the demons of the forest, he invites the wrath of the demon king Ravana, who kidnaps Sita. Based on the Indian epic the Ramayana."
+      "description": "Terry is fighting abroad when a boy named Tony, who wants to be Terry's student, follows him despite his mother and Terry's wishes. When Terry Bogard is defeated by a foe more powerful than he's ever seen before, Terry falls into depression and turns to the bottle. While his friends go after this new foe, Tony must restore Terry's faith... and once he realizes that only he can defeat this ruthless fiend."
     },
     {
       "id": "tt1185834",
@@ -1245,9 +1175,20 @@
       "description": "In a village ruled by rumor, a confident newlywed becomes an overnight sensation for all the wrong reasons. Misunderstandings multiply and egos clash in this laugh-filled satire of rural life."
     },
     {
-      "id": "tmdb:1578514",
+      "id": "tt16609250",
       "type": "movie",
-      "name": "tokyo ghoul pinto"
+      "name": "ODDTAXI in the Woods",
+      "poster": "https://image.tmdb.org/t/p/w500/xj4WAiyu1WlUPt9O86DOFE1dLfT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/isM7fjukRUKR4OXLcVMbdPjMHtY.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Reconstruction of the television anime that will also depict what happens after its finale with a new story written by Kazuya Konomoto."
     },
     {
       "id": "tt9471678",
@@ -1266,18 +1207,21 @@
       "description": "A star athlete reluctantly returns home to take over his father's duties as Ultraman, shielding Tokyo from giant monsters as he becomes a legendary hero."
     },
     {
-      "id": "tt0220454",
+      "id": "tt12816348",
       "type": "movie",
-      "name": "Fatal Fury 2: The New Battle",
-      "poster": "https://image.tmdb.org/t/p/w500/y4EuF7jGgAWJirjqzEAJTk3T3Uq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cyyLgR9ZqbdQtD4PcqohdHucPhx.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "6.9",
+      "name": "Miraculous World: New York, United HeroeZ",
+      "poster": "https://image.tmdb.org/t/p/w500/9YbyvcrHmY2SVbdfXpb8mC4Fy0g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2BZ7PC9aISswNXV2tugmjGiriaB.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
       "genres": [
+        "Animation",
+        "Family",
         "Action",
-        "Animation"
+        "Adventure",
+        "TV Movie"
       ],
-      "description": "Terry is fighting abroad when a boy named Tony, who wants to be Terry's student, follows him despite his mother and Terry's wishes. When Terry Bogard is defeated by a foe more powerful than he's ever seen before, Terry falls into depression and turns to the bottle. While his friends go after this new foe, Tony must restore Terry's faith... and once he realizes that only he can defeat this ruthless fiend."
+      "description": "Marinette's class is headed to New York, the city of superheroes, for French-American Friendship Week. But the arrival of Hawk Moth will complicate everything."
     },
     {
       "id": "tt25981462",
@@ -1305,37 +1249,76 @@
       "description": "A mysterious visit pulls a young woman into a world of secrets and dark forces. As disturbing events blur reality and nightmare, she becomes trapped in chilling events rooted in a past that refuses to stay buried."
     },
     {
-      "id": "tt16609250",
+      "id": "tt12816634",
       "type": "movie",
-      "name": "ODDTAXI in the Woods",
-      "poster": "https://image.tmdb.org/t/p/w500/xj4WAiyu1WlUPt9O86DOFE1dLfT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/isM7fjukRUKR4OXLcVMbdPjMHtY.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Mystery",
-        "Crime"
-      ],
-      "description": "Reconstruction of the television anime that will also depict what happens after its finale with a new story written by Kazuya Konomoto."
-    },
-    {
-      "id": "tt12816348",
-      "type": "movie",
-      "name": "Miraculous World: New York, United HeroeZ",
-      "poster": "https://image.tmdb.org/t/p/w500/9YbyvcrHmY2SVbdfXpb8mC4Fy0g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2BZ7PC9aISswNXV2tugmjGiriaB.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.1",
+      "name": "Miraculous World: Shanghai - The Legend of Ladydragon",
+      "poster": "https://image.tmdb.org/t/p/w500/ouUf9zIq8PzGROyWunyEhubfFMS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rlNnwObbMu5G2FaOUlacnUIdIIA.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
         "Family",
         "Action",
         "Adventure",
-        "TV Movie"
+        "Fantasy"
       ],
-      "description": "Marinette's class is headed to New York, the city of superheroes, for French-American Friendship Week. But the arrival of Hawk Moth will complicate everything."
+      "description": "On school break, Marinette heads to Shanghai to meet Adrien. But after arriving, Marinette loses all her stuff, including the Miraculous that allows her to turn into Ladybug!"
+    },
+    {
+      "id": "tt4644382",
+      "type": "movie",
+      "name": "Monkey King: Hero Is Back",
+      "poster": "https://image.tmdb.org/t/p/w500/xHme10Y5jVdH8KeSGgStndjatF5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xESy6kg2k4JsGzHU0ILkOL9qYec.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Comedy"
+      ],
+      "description": "The all-powerful Monkey King once roamed freely between Heaven and Earth, but after angering the Gods, he was imprisoned within an ice cage deep within the mountains. 500 years later, monsters attack a small village and a child flees to the mountains. Unknowingly, the child releases the Monkey King from his curse. With the help and encouragement from this special child, Monkey King saves the village from the evil monsters."
+    },
+    {
+      "id": "tt15478768",
+      "type": "movie",
+      "name": "Sharkdog’s Fintastic Halloween",
+      "poster": "https://image.tmdb.org/t/p/w500/llKx3r1iKqkojnAhQpED0GZwqKL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n9ikn33MeCpYyHN7apLj7QgQv0V.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.2",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "description": "The Sharkpack gets ready for Halloween with the spooky legend of the \"Fearsome Fog\" — and Sharkdog must save trick-or-treating from a slimy sea monster!"
+    },
+    {
+      "id": "tt0472033",
+      "type": "movie",
+      "name": "9",
+      "poster": "https://image.tmdb.org/t/p/w500/3uqXGOH4BQ2CLJWkDJZ0PzbUzOn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bxgbXWG7dBgNpaFw4BLwzNS7qLk.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "description": "When 9 first comes to life, he finds himself in a post-apocalyptic world. All humans are gone, and it is only by chance that he discovers a small community of others like him taking refuge from fearsome machines that roam the earth intent on their extinction. Despite being the neophyte of the group, 9 convinces the others that hiding will do them no good."
+    },
+    {
+      "id": "tt37510017",
+      "type": "movie",
+      "name": "Thudakkam",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37510017.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "When danger strikes, a young woman fights to survive through courage and determination. This grounded thriller examines resilience, hope, and life-altering choices."
     }
   ]
 }

@@ -1,34 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt6101862",
-      "type": "movie",
-      "name": "LEGO Jurassic World: The Indominus Escape",
-      "poster": "https://image.tmdb.org/t/p/w500/eEUvzBGu2xeO6jwmbMFZa6gZLu7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w1W8Ukf6Kx8q2oVSwwG10kOvqCi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "5.6",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy"
-      ],
-      "description": "The scientists of Jurassic World create a captivating and terrifying new creature that loves hot dogs. But what happens when the hot dogs run out?"
-    },
-    {
-      "id": "tt0208453",
-      "type": "movie",
-      "name": "The Snowy Day",
-      "poster": "https://image.tmdb.org/t/p/w500/7UXMN24AAmCnifqcdxKKH49jaew.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "10.0",
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "description": "A small boy's enchantment with a city's snowfall has him making snow angels and snowballs, sliding down snow mountains - and looking forward to going outside again."
-    },
-    {
       "id": "tt1282228",
       "type": "movie",
       "name": "Strawberry Shortcake: Rockaberry Roll",
@@ -188,81 +160,102 @@
       "description": "Pepé Le Pew invades a Parisian perfumery, where he sniffs the various scents. The shopkeeper runs in horror and recruits a female cat to run the skunk out of the shop. She tosses the cat inside, and a bottle of dye falls over, accidentally painting a white stripe down the cat's back. Pepé gives chase..."
     },
     {
-      "id": "tt8200722",
+      "id": "tt21933210",
       "type": "movie",
-      "name": "Egg",
-      "poster": "https://image.tmdb.org/t/p/w500/vU9B58Kbk1VTFaMOqON8AvgJhDF.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.4",
+      "name": "Barbie: Mermaid Power",
+      "poster": "https://image.tmdb.org/t/p/w500/8qb8cLDBAWdahrtixN2mQdI6e52.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/orsOF8IJByvs5CvYBFclXATTE9B.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
       "genres": [
         "Animation",
-        "Documentary",
-        "Drama"
+        "Family"
       ],
-      "description": "A woman is locked in her home with an egg, which she is both attracted to and scared of. She eats the egg, she repents. She kills it. She lets the egg die of hunger. EGG is a poetic short film based on a small yet significant moment of the director’s own life. It portrays a moment of shame, defeat and yet of victory."
+      "description": "Barbie 'Brooklyn' Roberts, Barbie 'Malibu' Roberts, and sisters Skipper, Stacie, and Chelsea go on an underwater adventure as they transform into mermaids to help save the world of Pacifica."
     },
     {
-      "id": "tt1979376",
+      "id": "tt0046183",
       "type": "movie",
-      "name": "Toy Story 4",
-      "poster": "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+      "name": "Peter Pan",
+      "poster": "https://image.tmdb.org/t/p/w500/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vwcfvPzYO3Gz975yRXp6DYSSbzo.jpg",
+      "releaseInfo": "1953",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Leaving the safety of their nursery behind, Wendy, Michael and John follow Peter Pan to a magical world where childhood lasts forever. But while in Neverland, the kids must face Captain Hook and foil his attempts to get rid of Peter for good."
+    },
+    {
+      "id": "tt2788526",
+      "type": "movie",
+      "name": "Transformers Prime: Beast Hunters - Predacons Rising",
+      "poster": "https://image.tmdb.org/t/p/w500/ArjRF3ov2uZXsc3jCMBF388B4Kg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0zmLLLDBEw7lS5xKuHRnjra5qn.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Animation",
+        "Science Fiction",
+        "TV Movie"
+      ],
+      "description": "Autobots, Decepticons, Predaking and Predacons form an unlikely alliance to battle a resurrected Unicron."
+    },
+    {
+      "id": "tt10548944",
+      "type": "movie",
+      "name": "Teen Titans Go! vs. Teen Titans",
+      "poster": "https://image.tmdb.org/t/p/w500/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iHGukqqDLWSPE6HeJF4fob6r1D7.jpg",
       "releaseInfo": "2019",
       "imdbRating": "7.5",
       "genres": [
-        "Family",
-        "Comedy",
-        "Animation",
-        "Adventure"
-      ],
-      "description": "Woody has always been confident about his place in the world, devoted to taking care of his kid—whether that's Andy or Bonnie. But after Bonnie creates a reluctant new toy called \"Forky\", a road trip adventure alongside old and new friends challenges everything Woody believes about loyalty, purpose, and what it truly means to be a toy."
-    },
-    {
-      "id": "tt22667880",
-      "type": "movie",
-      "name": "The Boy, the Mole, the Fox and the Horse",
-      "poster": "https://image.tmdb.org/t/p/w500/wAKBWRhMmBtrCCuqmFwPm2RGTph.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wO0MIGcA7w7tBI9Ey80Q4Z7qnPm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Family",
-        "Drama",
-        "Adventure"
-      ],
-      "description": "The unlikely friendship of a boy, a mole, a fox and a horse traveling together in the boy's search for home."
-    },
-    {
-      "id": "tt14422106",
-      "type": "movie",
-      "name": "Ben Gen 10",
-      "poster": "https://image.tmdb.org/t/p/w500/nxWAw5kaYjSH8EIcUz6VtHj8jyd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lbZlJzvYCHpwbCcSV3aROthVXsr.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animation",
-        "TV Movie",
         "Action",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy",
         "Science Fiction"
       ],
-      "description": "When Ben meets a young Generator Rex on the run from a hostile Providence, he must work through a series of misunderstandings, and defeat the dark wizard Hex in order to save the world."
+      "description": "The comedic modern-day quintet takes on their 2003 counterparts when villains from each of their worlds join forces to pit the two Titan teams against each other. They'll need to set aside their differences and work together to combat Trigon, Hexagon, Santa Claus (that's right, Santa!) and time itself in order to save the multiverse."
     },
     {
-      "id": "tt36120770",
+      "id": "tt8478602",
       "type": "movie",
-      "name": "A Tooth Fairy Tale",
-      "poster": "https://image.tmdb.org/t/p/w500/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3RGeMU6IdVFvKitGtXtUh2iuZN.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
+      "name": "Godzilla: The Planet Eater",
+      "poster": "https://image.tmdb.org/t/p/w500/fOA44BITFth0u4hMSOUgpK0kM6t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q3j4OQFFDKM6fdQt9gE56kfDBNG.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
       "genres": [
         "Animation",
-        "Fantasy",
-        "Family"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
-      "description": "Van, the brave son of a tooth fairy leader, meets the goblins girl Gemma on his first mission. Despite the myths about ancient disputes between fairies and goblins, they share common values. When the greedy Spider Queen threatens both tribes, they must work together."
+      "description": "With no means for defeating Godzilla Earth, mankind watches as King Ghidorah, clad in a golden light, descends on the planet. The heavens and earth shake once again as the war moves to a higher dimension."
+    },
+    {
+      "id": "tt1147524",
+      "type": "movie",
+      "name": "Doraemon: Nobita's Three Visionary Swordsmen",
+      "poster": "https://image.tmdb.org/t/p/w500/oCQtdezF7Ap5wm8ICiB3Pzx6wM4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j0IwNIMXOKmEQ16h4a8lOTBxQQ.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "Nobita is exhausted from having constant nightmares and pleads Doraemon to arrange a dream machine that will enable him to dream of anything he wishes for. As Nobita dreams of him and his friends in the roles of gallant musketeers, the dream world starts to break down due to a dark force, and Nobita will have to put his fantasy to the test and become a hero, both in the real world and imagined."
     }
   ]
 }
