@@ -20,6 +20,7 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const { createTelegramChannel } = require("./lib/telegram-channel");
+const hlsProxy = require("./lib/hls-proxy");
 
 const ROOT = __dirname;
 const tgChannel = createTelegramChannel();
@@ -246,7 +247,7 @@ function qualityScore(s, providerId) {
   return score;
 }
 
-function toStremioStream(raw, provider) {
+function toStremioStream(raw, provider, baseUrl) {
   if (!raw || typeof raw.url !== "string" || !raw.url.trim()) return null;
   const providerName = provider.name;
   const qToken = extractQualityToken(raw);
@@ -259,19 +260,24 @@ function toStremioStream(raw, provider) {
     `⚡ Source: ${raw.name || providerName}`,
   ].filter(Boolean).join("\n");
 
+  const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
+  const useProxy = Boolean(baseUrl && hlsProxy.shouldProxyStream(provider.id, raw.url));
+  const finalUrl = useProxy
+    ? hlsProxy.buildProxyUrl(baseUrl, "m3u8", raw.url, reqHeaders || {})
+    : raw.url;
+
   const stream = {
     name,
     description: desc,
-    url: raw.url,
+    url: finalUrl,
   };
 
-  const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
-  const hints = {};
-  if (reqHeaders) {
-    hints.notWebReady = true;
-    hints.proxyHeaders = { request: reqHeaders };
+  if (!useProxy && reqHeaders) {
+    stream.behaviorHints = {
+      notWebReady: true,
+      proxyHeaders: { request: reqHeaders },
+    };
   }
-  if (Object.keys(hints).length) stream.behaviorHints = hints;
 
   if (Array.isArray(raw.subtitles) && raw.subtitles.length) {
     stream.subtitles = raw.subtitles
@@ -363,7 +369,7 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
       if (res.status !== "fulfilled") continue;
       const { provider, list } = res.value;
       for (const item of list) {
-        const mapped = toStremioStream(item, provider);
+        const mapped = toStremioStream(item, provider, opts.baseUrl);
         if (!mapped || seen.has(mapped.url)) continue;
         seen.add(mapped.url);
         collected.push(mapped);
@@ -491,6 +497,14 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405); return res.end(); }
+
+  // Signed HLS proxy endpoints for IP-locked hosts & PNG-wrapped TS segments (MovieRulz, TamilYogi VidHide)
+  if (pathname === "/hls/playlist.m3u8") {
+    return hlsProxy.handlePlaylistRequest(req, res, parsedUrl, requestBaseUrl(req));
+  }
+  if (pathname === "/hls/seg.ts") {
+    return hlsProxy.handleSegmentRequest(req, res, parsedUrl);
+  }
 
   // Optional secret prefix: /<TG_SECRET>/manifest.json unlocks private Telegram channel streams
   let includeTelegram = tgChannel.enabled && !tgChannel.secret;
