@@ -24,7 +24,7 @@ const { createTelegramChannel } = require("./lib/telegram-channel");
 const ROOT = __dirname;
 const tgChannel = createTelegramChannel();
 const PORT = Number(process.env.PORT) || 7000;
-const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 15000;
+const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 8000;
 const STREAM_CACHE_TTL_MS = Number(process.env.STREAM_CACHE_TTL_MS) || 15 * 60 * 1000;
 const TMDB_CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 const MAX_CACHE_ENTRIES = 500;
@@ -125,6 +125,33 @@ function withTimeout(promise, ms) {
   });
 }
 
+const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "piratexplay", "ls2allanimes", "thengamoodi"]);
+const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "einthusan"]);
+const PROVIDER_SPEED = {
+  tamilgun: 5,
+  movierulz: 4,
+  piratexplay: 4,
+  animesalt: 4,
+  tamilyogi: 3,
+  thengamoodi: 3,
+  animeworld: 2,
+  ls2allanimes: 2,
+  einthusan: 1,
+};
+
+function isAnimationFromTmdb(obj) {
+  if (!obj) return null;
+  const genreIds = Array.isArray(obj.genre_ids)
+    ? obj.genre_ids
+    : Array.isArray(obj.genres)
+      ? obj.genres.map((g) => g && g.id)
+      : null;
+  const lang = obj.original_language || "";
+  if (lang === "ja") return true;
+  if (genreIds) return genreIds.includes(16);
+  return null;
+}
+
 async function resolveTmdbMeta(rawId, mediaType) {
   let tmdbId = null;
   if (/^tmdb:\d+$/i.test(rawId)) tmdbId = rawId.split(":")[1];
@@ -141,7 +168,7 @@ async function resolveTmdbMeta(rawId, mediaType) {
           fetch(`${host}/find/${encodeURIComponent(rawId)}?api_key=${TMDB_KEY}&external_source=imdb_id`, {
             headers: { "User-Agent": UA },
           }),
-          6000
+          5000
         );
         if (!res.ok) continue;
         const data = await res.json();
@@ -154,6 +181,8 @@ async function resolveTmdbMeta(rawId, mediaType) {
             id: String(hit.id),
             titles: [hit.title || hit.name, hit.original_title || hit.original_name].filter(Boolean),
             year: parseInt(((hit.release_date || hit.first_air_date || "").slice(0, 4)), 10) || null,
+            lang: hit.original_language || "",
+            isAnimation: isAnimationFromTmdb(hit),
           };
           tmdbCache.set(cacheKey, meta);
           return meta;
@@ -167,9 +196,9 @@ async function resolveTmdbMeta(rawId, mediaType) {
 
   if (!tmdbId) return null;
 
-  // For direct tmdb:<id> lookups, fetch title/year only when Telegram matching needs it
-  if (!tgChannel.enabled) {
-    const meta = { id: tmdbId, titles: [], year: null };
+  // Fetch TMDB metadata for movies (to separate live-action movies from anime) or when Telegram matching is active.
+  if (mediaType !== "movie" && !tgChannel.enabled) {
+    const meta = { id: tmdbId, titles: [], year: null, lang: "", isAnimation: null };
     tmdbCache.set(cacheKey, meta);
     return meta;
   }
@@ -179,7 +208,7 @@ async function resolveTmdbMeta(rawId, mediaType) {
     try {
       const res = await withTimeout(
         fetch(`${host}/${ep}/${tmdbId}?api_key=${TMDB_KEY}`, { headers: { "User-Agent": UA } }),
-        6000
+        5000
       );
       if (!res.ok) continue;
       const d = await res.json();
@@ -187,15 +216,17 @@ async function resolveTmdbMeta(rawId, mediaType) {
         id: tmdbId,
         titles: [d.title || d.name, d.original_title || d.original_name].filter(Boolean),
         year: parseInt(((d.release_date || d.first_air_date || "").slice(0, 4)), 10) || null,
+        lang: d.original_language || "",
+        isAnimation: isAnimationFromTmdb(d),
       };
       tmdbCache.set(cacheKey, meta);
       return meta;
     } catch (_) {}
   }
-  return { id: tmdbId, titles: [], year: null };
+  return { id: tmdbId, titles: [], year: null, lang: "", isAnimation: null };
 }
 
-const QUALITY_RANK = { "2160p": 7, "4k": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1, hd: 3, auto: 0 };
+const QUALITY_RANK = { "2160p": 7, "4k": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1, hd: 3.8, auto: 2.5 };
 
 function extractQualityToken(s) {
   const src = `${s.quality || ""} ${s.name || ""}`;
@@ -203,13 +234,21 @@ function extractQualityToken(s) {
   return m ? m[1].toUpperCase().replace("P", "p") : "Auto";
 }
 
-function qualityScore(s) {
+function qualityScore(s, providerId) {
   const tok = extractQualityToken(s).toLowerCase();
-  return QUALITY_RANK[tok] ?? 0;
+  let score = QUALITY_RANK[tok] ?? 0;
+  // Einthusan's upstream CDN (~2.7 Mbps MP4) buffers much slower than HLS hosts (TamilGun/MovieRulz/TamilYogi),
+  // so rank fast 720p/1080p/HD HLS streams ahead of Einthusan while keeping Tamil audio first among Einthusan copies.
+  if (providerId === "einthusan") {
+    score -= 1.5;
+    if (/\btamil\b/i.test(`${s.name || ""} ${s.quality || ""} ${s.description || ""}`)) score += 0.1;
+  }
+  return score;
 }
 
-function toStremioStream(raw, providerName) {
+function toStremioStream(raw, provider) {
   if (!raw || typeof raw.url !== "string" || !raw.url.trim()) return null;
+  const providerName = provider.name;
   const qToken = extractQualityToken(raw);
   const name = `🎬 ${providerName}\n${qToken}`;
 
@@ -232,7 +271,6 @@ function toStremioStream(raw, providerName) {
     hints.notWebReady = true;
     hints.proxyHeaders = { request: reqHeaders };
   }
-  if (raw.size) hints.videoSize = undefined;
   if (Object.keys(hints).length) stream.behaviorHints = hints;
 
   if (Array.isArray(raw.subtitles) && raw.subtitles.length) {
@@ -245,7 +283,26 @@ function toStremioStream(raw, providerName) {
       }));
   }
 
-  return { stream, score: qualityScore(raw), url: raw.url };
+  return {
+    stream,
+    score: qualityScore(raw, provider.id),
+    speed: PROVIDER_SPEED[provider.id] || 2,
+    url: raw.url,
+  };
+}
+
+function selectProviders(mediaType, tmdbMeta) {
+  let active = providers.filter((p) => p.supportedTypes.includes(mediaType));
+  if (mediaType === "movie" && tmdbMeta) {
+    if (tmdbMeta.isAnimation === false) {
+      // Live-action movie: skip anime-only sites so they don't stall the request or return false matches.
+      active = active.filter((p) => !ANIME_PROVIDERS.has(p.id));
+    } else if (tmdbMeta.isAnimation === true && tmdbMeta.lang === "ja") {
+      // Japanese anime movie: skip Indian-only live-action providers.
+      active = active.filter((p) => !INDIAN_MOVIE_PROVIDERS.has(p.id));
+    }
+  }
+  return active;
 }
 
 async function fetchAllStreams(stremioType, stremioId, opts = {}) {
@@ -290,7 +347,7 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   }
 
   const work = (async () => {
-    const active = providers.filter((p) => p.supportedTypes.includes(mediaType));
+    const active = selectProviders(mediaType, tmdbMeta);
     const settled = await Promise.allSettled(
       active.map((p) =>
         withTimeout(
@@ -306,14 +363,14 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
       if (res.status !== "fulfilled") continue;
       const { provider, list } = res.value;
       for (const item of list) {
-        const mapped = toStremioStream(item, provider.name);
+        const mapped = toStremioStream(item, provider);
         if (!mapped || seen.has(mapped.url)) continue;
         seen.add(mapped.url);
         collected.push(mapped);
       }
     }
 
-    collected.sort((a, b) => b.score - a.score);
+    collected.sort((a, b) => (b.score - a.score) || (b.speed - a.speed));
     const streams = collected.map((x) => x.stream);
     if (streams.length) streamCache.set(cacheKey, streams);
     return streams;

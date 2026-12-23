@@ -11,7 +11,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: PROVIDER_TIMEOUT_MS
-        value: "15000"
+        value: "8000"
       - key: STREAM_CACHE_TTL_MS
         value: "900000"
       # Optional: Private Telegram channel streaming (set in Render Dashboard -> Environment)

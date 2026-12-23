@@ -19,7 +19,7 @@
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 // api.themoviedb.org is blocked by some ISPs (e.g. Jio in India); api.tmdb.org is the official alternate host.
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
-const BASE_URL = "https://www.5movierulz.boutique";
+const BASE_URL = "https://www.5movierulz.equipment";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 const HEADERS = {
   "User-Agent": UA,
@@ -31,7 +31,7 @@ const HEADERS = {
 
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8000);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 6000);
     fetch(url, options).then(
       (r) => { clearTimeout(timer); resolve(r); },
       (e) => { clearTimeout(timer); reject(e); }
@@ -112,15 +112,21 @@ const LANG_CATEGORIES = {
   en: { featured: "hollywood-featured", yearly: "hollywood-movies-" },
 };
 
+const LISTING_CACHE_TTL_MS = 15 * 60 * 1000;
+const listingCache = {};
+
 function categoryUrlsFor(info) {
   const urls = [];
   const add = (u) => { if (urls.indexOf(u) < 0) urls.push(u); };
   const lang = LANG_CATEGORIES[info.lang];
   if (lang) {
     add(`${BASE_URL}/category/${lang.featured}`);
-    if (info.year) add(`${BASE_URL}/category/${lang.yearly}${info.year}`);
     add(`${BASE_URL}/category/${lang.featured}/page/2`);
-    if (info.year) add(`${BASE_URL}/category/${lang.yearly}${info.year}/page/2`);
+    add(`${BASE_URL}/category/${lang.featured}/page/3`);
+    if (info.year) {
+      add(`${BASE_URL}/category/${lang.yearly}${info.year}`);
+      add(`${BASE_URL}/category/${lang.yearly}${info.year}/page/2`);
+    }
     // Dubbed releases sometimes appear on Tamil featured even when original_language is Telugu/Hindi/Malayalam.
     if (info.lang !== "ta") add(`${BASE_URL}/category/tamil-featured`);
   } else {
@@ -144,7 +150,8 @@ function parseListing(html) {
     const hrefM = attrs.match(/\bhref="([^"]+)"/i);
     if (!hrefM) continue;
     const url = hrefM[1];
-    if (!/^https?:\/\/(?:www\.)?5movierulz\.boutique\/[^"]+\.html$/i.test(url) || seen[url]) continue;
+    // Domain rotates periodically (5movierulz.boutique -> 5movierulz.equipment -> ...), so match any 5movierulz.* host.
+    if (!/^https?:\/\/(?:www\.)?5movierulz\.[a-z0-9.-]+\/[^"]+\.html$/i.test(url) || seen[url]) continue;
     seen[url] = true;
     const titleM = attrs.match(/\btitle="([^"]*)"/i);
     const title = decodeEntities(titleM ? titleM[1] : "").replace(/\s+/g, " ").trim();
@@ -154,14 +161,26 @@ function parseListing(html) {
   return out;
 }
 
+async function fetchListingCached(url) {
+  const now = Date.now();
+  const hit = listingCache[url];
+  if (hit && now < hit.exp) return hit.items;
+  try {
+    const html = (await getText(url, { Referer: BASE_URL + "/" })).text;
+    const items = parseListing(html);
+    if (items.length) listingCache[url] = { items, exp: now + LISTING_CACHE_TTL_MS };
+    return items;
+  } catch (e) {
+    return [];
+  }
+}
+
 async function findPost(info) {
   const urls = categoryUrlsFor(info);
+  const pages = await Promise.all(urls.map(fetchListingCached));
   let best = null, bestScore = 0;
 
-  for (let i = 0; i < urls.length; i++) {
-    let html;
-    try { html = (await getText(urls[i], { Referer: BASE_URL + "/" })).text; } catch (e) { continue; }
-    const items = parseListing(html);
+  for (const items of pages) {
     for (const r of items) {
       const cleanedSite = siteTitle(r.title);
       for (const t of info.titles) {
@@ -174,7 +193,6 @@ async function findPost(info) {
         if (score > bestScore) { bestScore = score; best = r; }
       }
     }
-    if (bestScore >= 1) break;
   }
   return best && bestScore >= 0.7 ? best : null;
 }

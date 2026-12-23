@@ -41,7 +41,7 @@ const cheerio = require("cheerio-without-node-native");
 const CryptoJS = require("crypto-js");
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8e3);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 5e3);
     fetch(url, options).then((r) => {
       clearTimeout(timer);
       resolve(r);
@@ -275,12 +275,10 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
           if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
         }
       }
-      for (const { q, t } of queries) {
-        let results = [];
-        try {
-          results = yield searchSite(q);
-        } catch (e) {
-        }
+      const searchResults = yield Promise.all(
+        queries.map(({ q, t }) => searchSite(q).then((results) => ({ t, results })).catch(() => ({ t, results: [] })))
+      );
+      for (const { t, results } of searchResults) {
         for (const r of results) {
           let score = titleSimilarity(t, siteTitle(r.title));
           if (info.year && r.year) {
@@ -293,7 +291,6 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
             best = r;
           }
         }
-        if (bestScore >= 1) break;
       }
       if (!best || bestScore < 0.7) return [];
       const players = yield getPlayers(best.url);

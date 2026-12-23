@@ -20,7 +20,7 @@ const CryptoJS = require("crypto-js");
 // provider until Nuvio kills it at 60 s (the stream list would just keep loading).
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8000);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 5000);
     fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
   });
 }
@@ -263,9 +263,10 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
         if (q && q.length >= 3 && !queries.some((x) => x.q.toLowerCase() === q.toLowerCase())) queries.push({ q, t });
       }
     }
-    for (const { q, t } of queries) {
-      let results = [];
-      try { results = await searchSite(q); } catch (e) {}
+    const searchResults = await Promise.all(
+      queries.map(({ q, t }) => searchSite(q).then((results) => ({ t, results })).catch(() => ({ t, results: [] })))
+    );
+    for (const { t, results } of searchResults) {
       for (const r of results) {
         let score = titleSimilarity(t, siteTitle(r.title));
         if (info.year && r.year) {
@@ -275,7 +276,6 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
         }
         if (score > bestScore) { bestScore = score; best = r; }
       }
-      if (bestScore >= 1) break;
     }
     if (!best || bestScore < 0.7) return [];
 

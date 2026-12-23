@@ -382,7 +382,7 @@ async function scrapeTamilYogi() {
 // ── 8. MovieRulz (movies) ────────────────────────────────────────────────────
 
 async function scrapeMovieRulz() {
-  const baseUrl = "https://www.5movierulz.boutique";
+  const baseUrl = "https://www.5movierulz.equipment";
   const urls = [
     `${baseUrl}/category/tamil-featured`,
     `${baseUrl}/category/tamil-featured/page/2`,
@@ -406,7 +406,7 @@ async function scrapeMovieRulz() {
       const hrefM = attrs.match(/\bhref="([^"]+)"/i);
       if (!hrefM) continue;
       const href = hrefM[1];
-      if (!/^https?:\/\/(?:www\.)?5movierulz\.boutique\/[^"]+\.html$/i.test(href) || seen.has(href)) continue;
+      if (!/^https?:\/\/(?:www\.)?5movierulz\.[a-z0-9.-]+\/[^"]+\.html$/i.test(href) || seen.has(href)) continue;
       seen.add(href);
       const titleM = attrs.match(/\btitle="([^"]*)"/i);
       const title = decodeEntities(titleM ? titleM[1] : "").replace(/\s+/g, " ").trim();

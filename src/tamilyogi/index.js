@@ -35,7 +35,7 @@ const HEADERS = {
 // provider until Nuvio kills it at 60 s (the stream list would just keep loading).
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8000);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 5000);
     fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
   });
 }
@@ -184,7 +184,28 @@ async function extractPacked(embedUrl, host) {
   return masters.length ? { masters, referer: origin + "/", host } : null;
 }
 
-async function resolveEmbed(src) {
+// Next.js player shared with TamilGun (player3.spirituallifewell.com/embed/<id>).
+async function extractNextEmbed(embedUrl, pageUrl) {
+  const { text, url } = await getText(embedUrl, { Referer: pageUrl || BASE_URL + "/" });
+  const m = text.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!m) return null;
+  const data = JSON.parse(m[1]);
+  const servers = (data && data.props && data.props.pageProps && data.props.pageProps.moviesRedis) || {};
+  const list = [];
+  for (const k of Object.keys(servers)) {
+    const s = servers[k];
+    if (s && s.type === "direct" && typeof s.urlStream === "string" && /^https?:/.test(s.urlStream)) {
+      list.push({ url: s.urlStream, main: !!s.isMainServer });
+    }
+  }
+  list.sort((a, b) => (b.main ? 1 : 0) - (a.main ? 1 : 0));
+  const masters = [];
+  for (const item of list) if (masters.indexOf(item.url) < 0) masters.push(item.url);
+  return masters.length ? { masters, referer: originOf(url) + "/", host: "Main Server" } : null;
+}
+
+async function resolveEmbed(src, pageUrl) {
+  if (/spirituallifewell\.com\/embed\//i.test(src)) return extractNextEmbed(src, pageUrl);
   if (/vidara\./i.test(src)) return extractVidara(src);
   if (/vidmoly\./i.test(src)) return extractVidmoly(src);
   if (/uqload\./i.test(src)) return extractPacked(src, "Uqload");
@@ -306,7 +327,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       type: "hls",
     });
     const groups = await Promise.all(embeds.map((src) =>
-      resolveEmbed(src).then(async (r) => {
+      resolveEmbed(src, post.url).then(async (r) => {
         if (!r) return [];
         for (const master of r.masters || [r.master]) {
           try {

@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ad
 
 | Provider | Source | Types | Format | Languages |
 |---|---|---|---|---|
-| **MovieRulz** | 5movierulz.boutique | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
+| **MovieRulz** | 5movierulz.equipment | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
 | **TamilGun** | tamilgun.now | movie | HLS | Tamil |
 | **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS | Tamil |
 | **Einthusan** | einthusan.tv | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |

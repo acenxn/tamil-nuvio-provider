@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "scrapers": [
     {
       "id": "animesalt",
@@ -100,7 +100,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -125,8 +125,8 @@
     {
       "id": "tamilyogi",
       "name": "TamilYogi",
-      "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Vidara, Vidmoly, VidHide, Uqload)",
-      "version": "1.0.23",
+      "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Main Server, Vidara, Vidmoly, VidHide, Uqload)",
+      "version": "1.0.24",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -153,8 +153,8 @@
     {
       "id": "movierulz",
       "name": "MovieRulz",
-      "description": "MovieRulz (5movierulz.boutique) - Tamil, Telugu, Malayalam, Hindi & Hollywood movies; HLS via StreamVin (multi-audio), Streamlare and Filelions",
-      "version": "1.0.23",
+      "description": "MovieRulz (5movierulz.equipment) - Tamil, Telugu, Malayalam, Hindi & Hollywood movies; HLS via StreamVin (multi-audio), Streamlare and Filelions",
+      "version": "1.0.24",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -164,7 +164,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=5movierulz.boutique&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=5movierulz.equipment&sz=128",
       "contentLanguage": [
         "ta",
         "te",
