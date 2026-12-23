@@ -22,7 +22,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.4",
+      "imdbRating": "8.5",
       "genres": [
         "Animation",
         "Comedy",
@@ -1009,7 +1009,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rGpovV6h1XSyksXyHRn0zzQNW8V.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
         "Comedy",
@@ -1129,13 +1129,12 @@
       "description": "Corporate worker Mikami Satoru is stabbed by a random killer, and is reborn to an alternate world. But he turns out to be reborn a slime! Thrown into this new world with the name Rimuru, he begins his quest to create a world that’s welcoming to all races."
     },
     {
-      "id": "tt36470958",
+      "id": "tmdb:283371",
       "type": "series",
       "name": "The Trap",
       "poster": "https://image.tmdb.org/t/p/w500/dkLTaC44QqnCAgzCf180TxMmmG5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/69XNjGvcopgPz9Hte0ny1Swk2vW.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.1",
       "genres": [
         "Drama",
         "Mystery"
@@ -1143,17 +1142,16 @@
       "description": "Follow famous author Lisa Konrad, who has not left her house for a decade after witnessing the murder of her sister. One night she sees who she believes was the murdered on television, and decides to use herself as bait to catch them."
     },
     {
-      "id": "tt35051210",
+      "id": "tmdb:335536",
       "type": "series",
       "name": "TYSON",
-      "poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/c74AWPtTUGhTV7u7bcTdyMHQoqi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
       "genres": [
         "Documentary"
       ],
-      "description": "This gripping four-part documentary series explores the explosive life of Mike Tyson — one of the most feared and fascinating figures in sports history."
+      "description": "Explore the explosive life of Mike Tyson — one of the most feared and fascinating figures in sports history."
     },
     {
       "id": "tt37737331",
@@ -1171,26 +1169,24 @@
       "description": "A corporate heir with an artificial heart meets a woman who's literally electric. They strike a deal that makes his heart beat — in more ways than one."
     },
     {
-      "id": "tt44072314",
+      "id": "tmdb:294636",
       "type": "series",
       "name": "The Ordinary Jackpot",
       "poster": "https://image.tmdb.org/t/p/w500/3jLoiPorNssIfLlEuw8Om7ujca6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oxJIuxIWiBEcIBRDdu48vTwQcJZ.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
       "genres": [
         "Drama"
       ],
       "description": "An ordinary office worker wins the lottery – the amount isn't enough for him to quit his job, but it's enough to give him a new outlook on life."
     },
     {
-      "id": "tt4839610",
+      "id": "tmdb:63401",
       "type": "series",
       "name": "We Bare Bears",
       "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
       "releaseInfo": "2015",
-      "imdbRating": "7.7",
       "genres": [
         "Animation",
         "Comedy",

@@ -73,8 +73,8 @@
       "id": "tt42480032",
       "type": "movie",
       "name": "Love Bite",
-      "poster": "https://image.tmdb.org/t/p/w500/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bMJFTBP9lCpZFInqM5SWwBdWnAa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
       "releaseInfo": "2026",
       "genres": [
         "Horror",
@@ -250,7 +250,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "genres": [
         "Crime",
         "Action",
@@ -589,7 +589,7 @@
       "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial."
     },
     {
-      "id": "tt37267166",
+      "id": "tmdb:1480665",
       "type": "movie",
       "name": "The Hunchback, Soul of Paris",
       "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
@@ -647,7 +647,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.5",
+      "imdbRating": "4.0",
       "genres": [
         "Fantasy",
         "Drama",
@@ -671,7 +671,7 @@
       "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results."
     },
     {
-      "id": "tt39316936",
+      "id": "tmdb:1611767",
       "type": "movie",
       "name": "Clashing Through the Snow",
       "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
@@ -689,7 +689,7 @@
       "type": "movie",
       "name": "Mayookha",
       "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lT2AOvATspIyNrjGJjNYXDJ8r68.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "genres": [
@@ -698,7 +698,7 @@
       "description": "Mayookha, a young professional living alone in a bustling city, finds herself caught in a nightmare when a series of brutal murders targeting single women sends shockwaves through the city. As strange occurrences begin unfolding inside her apartment, she grows increasingly convinced that she is the killer's next target."
     },
     {
-      "id": "tt38123579",
+      "id": "tmdb:1540824",
       "type": "movie",
       "name": "Sathyavan Savithiri",
       "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
@@ -830,7 +830,7 @@
       "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
     },
     {
-      "id": "tt41740111",
+      "id": "tmdb:1748499",
       "type": "movie",
       "name": "Kiku Chiranjeevi",
       "poster": "https://image.tmdb.org/t/p/w500/uAlTYjwLAX9VCP8mSbKDiKzkqcS.jpg",
@@ -843,7 +843,7 @@
       "description": "A young man named Chiru, born with dextrocardia-a rare condition where his heart is on the right side of his chest faces struggles and challenges as he works to overcome his condition and achieve his goals."
     },
     {
-      "id": "tt0332452",
+      "id": "tmdb:652",
       "type": "movie",
       "name": "Troy",
       "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
@@ -855,22 +855,6 @@
         "Adventure"
       ],
       "description": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash. Paris, the Trojan prince, convinces Helen, Queen of Sparta, to leave her husband Menelaus, and sail with him back to Troy. After Menelaus finds out that his wife was taken by the Trojans, he asks his brother Agamemnon to help him get her back. Agamemnon sees this as an opportunity for power. They set off with 1,000 ships holding 50,000 Greeks to Troy."
-    },
-    {
-      "id": "tt36778423",
-      "type": "movie",
-      "name": "Fight Against Evil 3",
-      "poster": "https://image.tmdb.org/t/p/w500/ivsJigetkc9ziOc6j0FenDilrRA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nkeVH2PCEzs4PjCa8hliAeDjayS.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Crime",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Li Hongqi is forced to travel for his wedding but must team up with a local cop to rescue a girl from human traffickers, fighting criminals while racing against his wedding date."
     },
     {
       "id": "tt33381528",
@@ -887,7 +871,7 @@
       "description": "Premada Oorali is a heartfelt love story set in picturesque villages in the 2020s. The film intertwines romance and family drama, exploring the relationships between a father and son, as well as a boy and girl, as they navigate through intriguing, yet relatable, relationship challenges."
     },
     {
-      "id": "tt29256561",
+      "id": "tmdb:1185344",
       "type": "movie",
       "name": "The Beast",
       "poster": "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",

@@ -1,6 +1,18 @@
 {
   "metas": [
     {
+      "id": "tt7852926",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://image.tmdb.org/t/p/w500/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mKqBgSkWbU1TH3kYTSFJz1SGJOj.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
       "id": "tt1764551",
       "type": "movie",
       "name": "Psycho Killer",
@@ -91,7 +103,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "genres": [
         "Crime",
         "Action",
@@ -304,7 +316,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.5",
+      "imdbRating": "4.0",
       "genres": [
         "Fantasy",
         "Drama",
@@ -332,7 +344,7 @@
       "type": "movie",
       "name": "Mayookha",
       "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lT2AOvATspIyNrjGJjNYXDJ8r68.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "genres": [
@@ -440,19 +452,6 @@
         "Drama"
       ],
       "description": "Premada Oorali is a heartfelt love story set in picturesque villages in the 2020s. The film intertwines romance and family drama, exploring the relationships between a father and son, as well as a boy and girl, as they navigate through intriguing, yet relatable, relationship challenges."
-    },
-    {
-      "id": "tt41740111",
-      "type": "movie",
-      "name": "Kiku Chiranjeevi",
-      "poster": "https://image.tmdb.org/t/p/w500/uAlTYjwLAX9VCP8mSbKDiKzkqcS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gKq0JtdFQy1vp3A6nb0Tx264wYH.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "description": "A young man named Chiru, born with dextrocardia-a rare condition where his heart is on the right side of his chest faces struggles and challenges as he works to overcome his condition and achieve his goals."
     }
   ]
 }
