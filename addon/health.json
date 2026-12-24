@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:33:53.237Z",
+  "updatedAt": "2026-12-24T04:51:23.467Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-23T22:33:54.262Z",
+      "lastSuccess": "2026-12-24T04:51:24.484Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-23T22:33:54.192Z",
+      "lastSuccess": "2026-12-24T04:51:24.529Z",
       "error": null
     },
     "animesalt": {
@@ -27,7 +27,7 @@
         "series": 46
       },
       "lastSuccess": "2026-12-20T15:33:34.746Z",
-      "error": "HTTP 403 for https://animesalt.cx/series/"
+      "error": "HTTP 403 for https://animesalt.cx/movies/"
     },
     "animeworld": {
       "name": "AnimeWorld",
@@ -46,36 +46,36 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-23T22:34:07.277Z",
+      "lastSuccess": "2026-12-24T04:51:38.433Z",
       "error": null
     },
     "piratexplay": {
       "name": "PirateXPlay",
       "reachable": true,
       "counts": {
-        "movie": 116,
-        "series": 60
+        "movie": 117,
+        "series": 58
       },
-      "lastSuccess": "2026-12-23T22:34:05.491Z",
+      "lastSuccess": "2026-12-24T04:51:39.428Z",
       "error": null
     },
     "tamilyogi": {
       "name": "TamilYogi",
       "reachable": true,
       "counts": {
-        "movie": 53,
+        "movie": 55,
         "series": 1
       },
-      "lastSuccess": "2026-12-23T22:34:06.278Z",
+      "lastSuccess": "2026-12-24T04:51:39.644Z",
       "error": null
     },
     "tamilgun": {
       "name": "TamilGun",
       "reachable": true,
       "counts": {
-        "movie": 62
+        "movie": 63
       },
-      "lastSuccess": "2026-12-23T22:34:06.175Z",
+      "lastSuccess": "2026-12-24T04:51:36.639Z",
       "error": null
     },
     "movierulz": {
@@ -84,7 +84,7 @@
       "counts": {
         "movie": 32
       },
-      "lastSuccess": "2026-12-23T22:34:05.005Z",
+      "lastSuccess": "2026-12-24T04:51:28.141Z",
       "error": null
     }
   }
