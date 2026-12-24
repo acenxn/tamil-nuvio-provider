@@ -18,28 +18,6 @@
   "catalogs": [
     {
       "type": "movie",
-      "id": "tamil-all-movies",
-      "name": "Tamil Nuvio - Latest Movies",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "tamil-all-series",
-      "name": "Tamil Nuvio - Latest Series",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
       "id": "animesalt-movies",
       "name": "AnimeSalt - Movies",
       "extra": [
@@ -152,17 +130,6 @@
       "type": "movie",
       "id": "tamilyogi-movies",
       "name": "TamilYogi - Movies",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "tamilyogi-series",
-      "name": "TamilYogi - Series",
       "extra": [
         {
           "name": "skip",

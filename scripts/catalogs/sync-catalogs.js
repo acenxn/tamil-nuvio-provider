@@ -115,20 +115,7 @@ function interleaveMetas(lists) {
 
 function buildManifest() {
   const rootManifest = readJsonIfExists(path.join(ROOT, "manifest.json"), { version: "1.0.0" });
-  const catalogs = [
-    {
-      type: "movie",
-      id: "tamil-all-movies",
-      name: "Tamil Nuvio - Latest Movies",
-      extra: [{ name: "skip", isRequired: false }],
-    },
-    {
-      type: "series",
-      id: "tamil-all-series",
-      name: "Tamil Nuvio - Latest Series",
-      extra: [{ name: "skip", isRequired: false }],
-    },
-  ];
+  const catalogs = [];
 
   for (const p of PROVIDER_CATALOGS) {
     if (p.types.includes("movie")) {
@@ -232,26 +219,6 @@ async function main() {
       console.warn(`[WARN] ${p.id.padEnd(11)} failed (${elapsed}s): ${err.message} (kept ${JSON.stringify(counts)} cached)`);
     }
   }));
-
-  // Build combined "All Providers" catalogs from every provider's latest saved catalogs
-  const allMovieLists = [];
-  const allSeriesLists = [];
-  for (const p of PROVIDER_CATALOGS) {
-    if (p.types.includes("movie")) {
-      const list = readExistingCatalog("movie", `${p.id}-movies`);
-      if (list.length) allMovieLists.push(list);
-    }
-    if (p.types.includes("series")) {
-      const list = readExistingCatalog("series", `${p.id}-series`);
-      if (list.length) allSeriesLists.push(list);
-    }
-  }
-
-  const combinedMovies = interleaveMetas(allMovieLists);
-  const combinedSeries = interleaveMetas(allSeriesLists);
-  const combinedMovieCount = writePaginatedCatalog("movie", "tamil-all-movies", combinedMovies);
-  const combinedSeriesCount = writePaginatedCatalog("series", "tamil-all-series", combinedSeries);
-  console.log(`[ALL] tamil-all-movies: ${combinedMovieCount} | tamil-all-series: ${combinedSeriesCount}`);
 
   // Write addon/manifest.json and addon/health.json
   const manifest = buildManifest();

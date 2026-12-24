@@ -466,7 +466,7 @@ const PROVIDER_CATALOGS = [
   { id: "ls2allanimes", name: "Ls2allAnimes", types: ["movie", "series"], scrape: scrapeLs2allAnimes },
   { id: "thengamoodi",  name: "ThengaMoodi",  types: ["series"],          scrape: scrapeThengaMoodi },
   { id: "tamilgun",     name: "TamilGun",     types: ["movie"],           scrape: scrapeTamilGun },
-  { id: "tamilyogi",    name: "TamilYogi",    types: ["movie", "series"], scrape: scrapeTamilYogi },
+  { id: "tamilyogi",    name: "TamilYogi",    types: ["movie"],           scrape: scrapeTamilYogi },
   { id: "movierulz",    name: "MovieRulz",    types: ["movie"],           scrape: scrapeMovieRulz },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
