@@ -19,11 +19,9 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
-const { createTelegramChannel } = require("./lib/telegram-channel");
 const hlsProxy = require("./lib/hls-proxy");
 
 const ROOT = __dirname;
-const tgChannel = createTelegramChannel();
 const PORT = Number(process.env.PORT) || 7000;
 const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 8000;
 const STREAM_CACHE_TTL_MS = Number(process.env.STREAM_CACHE_TTL_MS) || 15 * 60 * 1000;
@@ -197,8 +195,8 @@ async function resolveTmdbMeta(rawId, mediaType) {
 
   if (!tmdbId) return null;
 
-  // Fetch TMDB metadata for movies (to separate live-action movies from anime) or when Telegram matching is active.
-  if (mediaType !== "movie" && !tgChannel.enabled) {
+  // Fetch TMDB metadata for movies (to separate live-action movies from anime).
+  if (mediaType !== "movie") {
     const meta = { id: tmdbId, titles: [], year: null, lang: "", isAnimation: null };
     tmdbCache.set(cacheKey, meta);
     return meta;
@@ -332,24 +330,13 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   const tmdbMeta = await resolveTmdbMeta(baseId, mediaType);
   if (!tmdbMeta || !tmdbMeta.id) return { streams: [], cached: false };
 
-  const tgStreams = opts.includeTelegram && tgChannel.enabled
-    ? tgChannel.findStreams({
-        titles: tmdbMeta.titles,
-        year: tmdbMeta.year,
-        mediaType,
-        season,
-        episode,
-        baseUrl: opts.baseUrl,
-      })
-    : [];
-
   const cacheKey = `${mediaType}:${baseId}:${season || 0}:${episode || 0}`;
   const cached = streamCache.get(cacheKey);
-  if (cached) return { streams: [...tgStreams, ...cached], cached: true };
+  if (cached) return { streams: cached, cached: true };
 
   if (inFlight.has(cacheKey)) {
     const streams = await inFlight.get(cacheKey);
-    return { streams: [...tgStreams, ...streams], cached: false };
+    return { streams, cached: false };
   }
 
   const work = (async () => {
@@ -385,7 +372,7 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   inFlight.set(cacheKey, work);
   try {
     const streams = await work;
-    return { streams: [...tgStreams, ...streams], cached: false };
+    return { streams, cached: false };
   } finally {
     inFlight.delete(cacheKey);
   }
@@ -430,7 +417,6 @@ function requestBaseUrl(req) {
 
 function landingHtml(req) {
   const manifestUrl = `${requestBaseUrl(req)}/manifest.json`;
-  const tg = tgChannel.status();
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -449,17 +435,18 @@ function landingHtml(req) {
   <pre>${manifestUrl}</pre>
   <h3>Active Providers (${providers.length})</h3>
   <div>${providers.map((p) => `<span class="pill">${p.name}</span>`).join("")}</div>
-  <p style="margin-top:24px;color:#94a3b8;font-size:13px;">Cached streams: ${streamCache.size} · Catalogs: ${ADDON_MANIFEST.catalogs.length}${tg.enabled ? ` · Telegram: ${tg.indexedFiles} file(s)` : ""} · <a href="/health" style="color:#8be9fd">/health</a></p>
+  <p style="margin-top:24px;color:#94a3b8;font-size:13px;">Cached streams: ${streamCache.size} · Catalogs: ${ADDON_MANIFEST.catalogs.length} · <a href="/health" style="color:#8be9fd">/health</a></p>
 </body>
 </html>`;
 }
 
 const server = http.createServer(async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "GET, HEAD, POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Methods", "GET, HEAD, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, Range");
 
   if (req.method === "OPTIONS") { res.writeHead(204); return res.end(); }
+  if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405); return res.end(); }
 
   let parsedUrl;
   try {
@@ -474,43 +461,12 @@ const server = http.createServer(async (req, res) => {
     return sendJson(res, 400, { error: "Bad request" });
   }
 
-  // Private Telegram channel stream endpoint (HMAC-signed)
-  const tgStreamMatch = pathname.match(/^\/tg\/stream\/([^/]+)\/(\d+)\/[^/]+$/);
-  if (tgStreamMatch && (req.method === "GET" || req.method === "HEAD")) {
-    return tgChannel.handleStreamRequest(
-      req,
-      res,
-      tgStreamMatch[1],
-      tgStreamMatch[2],
-      parsedUrl.searchParams.get("sig")
-    );
-  }
-
-  // Trigger manual Telegram channel re-index (protected by TG_SECRET when set)
-  if (pathname === "/tg/reindex" && (req.method === "GET" || req.method === "POST")) {
-    if (!tgChannel.enabled) return sendJson(res, 404, { error: "Telegram not configured" });
-    if (tgChannel.secret && parsedUrl.searchParams.get("key") !== tgChannel.secret) {
-      return sendJson(res, 403, { error: "Forbidden" });
-    }
-    const result = await tgChannel.reindex();
-    return sendJson(res, 200, result);
-  }
-
-  if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405); return res.end(); }
-
-  // Signed HLS proxy endpoints for IP-locked hosts & PNG-wrapped TS segments (MovieRulz, TamilYogi VidHide)
+  // Signed HLS proxy endpoints for IP-locked hosts & PNG-wrapped TS segments (MovieRulz, TamilYogi VidHide, AnimeWorld)
   if (pathname === "/hls/playlist.m3u8") {
     return hlsProxy.handlePlaylistRequest(req, res, parsedUrl, requestBaseUrl(req));
   }
   if (pathname === "/hls/seg.ts") {
     return hlsProxy.handleSegmentRequest(req, res, parsedUrl);
-  }
-
-  // Optional secret prefix: /<TG_SECRET>/manifest.json unlocks private Telegram channel streams
-  let includeTelegram = tgChannel.enabled && !tgChannel.secret;
-  if (tgChannel.secret && pathname.startsWith(`/${tgChannel.secret}/`)) {
-    includeTelegram = tgChannel.enabled;
-    pathname = pathname.slice(tgChannel.secret.length + 1);
   }
 
   if (pathname === "/" || pathname === "/configure") {
@@ -526,16 +482,12 @@ const server = http.createServer(async (req, res) => {
       providers: providers.map((p) => p.id),
       catalogs: ADDON_MANIFEST.catalogs.length,
       cache: { streams: streamCache.size, tmdb: tmdbCache.size },
-      telegram: tgChannel.status(),
       uptimeSec: Math.floor(process.uptime()),
     });
   }
 
   if (pathname === "/manifest.json") {
-    const manifest = includeTelegram
-      ? { ...ADDON_MANIFEST, id: "org.acenxn.tamilnuvio.private", name: "Tamil Nuvio Addon (+ Telegram)" }
-      : ADDON_MANIFEST;
-    return sendJson(res, 200, manifest, includeTelegram ? "private, max-age=300" : "public, max-age=3600");
+    return sendJson(res, 200, ADDON_MANIFEST, "public, max-age=3600");
   }
 
   const catMatch = pathname.match(/^\/catalog\/(movie|series)\/([^/]+?)(?:\/([^/]+))?\.json$/);
@@ -550,11 +502,10 @@ const server = http.createServer(async (req, res) => {
     const t0 = Date.now();
     try {
       const { streams, cached } = await fetchAllStreams(streamMatch[1], streamMatch[2], {
-        includeTelegram,
         baseUrl: requestBaseUrl(req),
       });
-      console.log(`[stream] ${streamMatch[1]}/${streamMatch[2]} -> ${streams.length} stream(s) in ${Date.now() - t0}ms${cached ? " (cache)" : ""}${includeTelegram ? " (+tg)" : ""}`);
-      return sendJson(res, 200, { streams }, includeTelegram ? "private, max-age=60" : "public, max-age=300");
+      console.log(`[stream] ${streamMatch[1]}/${streamMatch[2]} -> ${streams.length} stream(s) in ${Date.now() - t0}ms${cached ? " (cache)" : ""}`);
+      return sendJson(res, 200, { streams }, "public, max-age=300");
     } catch (err) {
       console.error(`[stream] ${streamMatch[1]}/${streamMatch[2]} error:`, err.message);
       return sendJson(res, 200, { streams: [] });
@@ -567,7 +518,4 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, "0.0.0.0", () => {
   console.log(`Tamil Nuvio Addon v${ADDON_MANIFEST.version} listening on http://0.0.0.0:${PORT}`);
   console.log(`Loaded ${providers.length} provider(s): ${providers.map((p) => p.id).join(", ")}`);
-  if (tgChannel.enabled) {
-    tgChannel.init().catch((err) => console.error("[tg] Startup failed:", err.message));
-  }
 });

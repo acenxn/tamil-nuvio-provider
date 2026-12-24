@@ -14,14 +14,3 @@ services:
         value: "8000"
       - key: STREAM_CACHE_TTL_MS
         value: "900000"
-      # Optional: Private Telegram channel streaming (set in Render Dashboard -> Environment)
-      # - key: TG_API_ID
-      #   sync: false
-      # - key: TG_API_HASH
-      #   sync: false
-      # - key: TG_BOT_TOKEN
-      #   sync: false
-      # - key: TG_CHANNEL_ID
-      #   sync: false
-      # - key: TG_SECRET
-      #   sync: false
