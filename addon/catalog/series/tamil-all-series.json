@@ -128,7 +128,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.4",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
         "Comedy",
@@ -191,7 +191,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/deFPIrhtwbVp1juu0b5Vi94DVLN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
         "Comedy",
@@ -293,19 +293,18 @@
       "description": "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics granting overwhelming power, triggering a global power struggle to claim them for dominion. Among the havoc, a raider, Jooheon Suh, is betrayed and left for dead until a second chance brings him back years before the relics. Fueled by fury and future knowledge, he sets out to raid each tomb before they arise."
     },
     {
-      "id": "tt2795864",
+      "id": "tt43589481",
       "type": "series",
-      "name": "The New Adventures of Peter Pan",
-      "poster": "https://image.tmdb.org/t/p/w500/o1ZhgwAHX2OqdG3XyF7GryKKTUp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/olOGyGEOpv3d1011RLoD8cmFaEp.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "5.5",
+      "name": "Thunder 3",
+      "poster": "https://image.tmdb.org/t/p/w500/sAWjEgblLSXWHMKJCKC0UYjK5AN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
-        "Kids",
-        "Family"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Featuring first-in-class animation, comedy and adventure, The New Adventures of Peter Pan transports Peter Pan, Wendy, John, Michael and the Lost Boys and Girls to wondrous places that often turn out to be far more dangerous than anyone would have ever expected! In order to keep Neverland safe from Captain Hook, Peter and his friends fly head on into adventure to protect their right to never grow up."
+      "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing."
     },
     {
       "id": "tt33258199",
@@ -362,19 +361,18 @@
       "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future."
     },
     {
-      "id": "tt26743760",
+      "id": "tt9561862",
       "type": "series",
-      "name": "The Apothecary Diaries",
-      "poster": "https://image.tmdb.org/t/p/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.7",
+      "name": "Love, Death & Robots",
+      "poster": "https://image.tmdb.org/t/p/w500/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
-        "Mystery",
-        "Drama"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!"
+      "description": "Terrifying creatures, wicked surprises and dark comedy converge in this NSFW anthology of animated stories presented by Tim Miller and David Fincher."
     },
     {
       "id": "tt0206512",
@@ -438,19 +436,34 @@
       "description": "Banished to the mortal realm to exorcise ghosts, an eight-century-old deity reckons with a demon and slowly uncovers dark secrets behind the many heavenly gods."
     },
     {
-      "id": "tt3398540",
+      "id": "tt13706018",
       "type": "series",
-      "name": "Haikyu!!",
-      "poster": "https://image.tmdb.org/t/p/w500/8WEr48swcqe89Zsy5sdrGCASlIg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.6",
+      "name": "SPY x FAMILY",
+      "poster": "https://image.tmdb.org/t/p/w500/7NAvPYPAu7MeHwP8E9sn81PqsRh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lysUnU6V0VfcthDbviuVlIqgHOR.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
       "genres": [
         "Animation",
-        "Comedy",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "A spy, an assassin and a telepath come together to pose as a family, each for their own reasons, while hiding their true identities from each other."
+    },
+    {
+      "id": "tt26743760",
+      "type": "series",
+      "name": "The Apothecary Diaries",
+      "poster": "https://image.tmdb.org/t/p/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animation",
+        "Mystery",
         "Drama"
       ],
-      "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
+      "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!"
     },
     {
       "id": "tt0417299",
@@ -500,19 +513,21 @@
       "description": "In the story, Kagami Taiga has just enrolled into Seirin High School when he meets Kuroko Tetsuya of the school's basketball team. Kuroko happens to be the shadowy sixth member of the legendary Generation of Miracles basketball team. Together, Kagami and Kuroko aim to take their team to the inter-high school championship - against Kuroko's former teammates."
     },
     {
-      "id": "tt0988818",
+      "id": "tt0361201",
       "type": "series",
-      "name": "Gintama",
-      "poster": "https://image.tmdb.org/t/p/w500/f7vK8pzZIqhyA8sYmBpWmp9Ae7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg",
-      "releaseInfo": "2006",
+      "name": "Megas XLR",
+      "poster": "https://image.tmdb.org/t/p/w500/d4Mc687WE8wFAk5nlmJJh4qNuIO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vhDErhLUBnyLdDNtgaeOYAfIoM2.jpg",
+      "releaseInfo": "2004",
       "imdbRating": "8.1",
       "genres": [
         "Animation",
         "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
       ],
-      "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
+      "description": "Megas XLR is a series about an overweight couch potato named Coop who stumbles across a giant robot in a junkyard. He soon discovers that the robot was sent from the future when a woman named Kiva returns to the past to claim what is rightfully hers, though Coop made so many modification to the machine so he's the only one who can fully operate it. Things also heat up when Coop learns that an alien race called the Glorft are also after his MEGAS robot, so he teams up with Kiva and his best friend Jamie to fight them off, though mostly so he can keep his new toy."
     },
     {
       "id": "tt0213341",
@@ -560,19 +575,14 @@
       "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
     },
     {
-      "id": "tt33165027",
+      "id": "tmdb:44149",
       "type": "series",
-      "name": "Witch Watch",
-      "poster": "https://image.tmdb.org/t/p/w500/48KKO5QHkowaCVsEpKLdvrzir3a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lo4pthyEH69DzbfKNwAyaIqy2y.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
+      "name": "Shaktimaan Animated",
       "genres": [
         "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy"
+        "Action & Adventure"
       ],
-      "description": "A diligent teen winds up living with his spunky childhood friend, a trainee witch, to protect her from a dire prophecy. But can they survive high school?"
+      "description": "Shaktimaan Animated is an Indian animated action-adventure series, which is based on the famous indian superhero series Shaktimaan. It is created by Reliance Animation and was aired on Sonic on December 20, 2011."
     },
     {
       "id": "tt39123061",
@@ -612,33 +622,18 @@
       "description": "This feisty young wizard will stop at nothing to master the spell that saved her life: Explosion! Megumin, the “Greatest Genius of the Crimson Magic Clan,” has chosen to devote her studies to the powerful offensive magic used by her mysterious savior. Then one day, her little sister finds a black kitten in the woods. But this cat isn’t just a new furry friend—she’s the key to awakening a Dark God!"
     },
     {
-      "id": "tt43589481",
+      "id": "tt31131295",
       "type": "series",
-      "name": "Thunder 3",
-      "poster": "https://image.tmdb.org/t/p/w500/sAWjEgblLSXWHMKJCKC0UYjK5AN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "name": "Alya Sometimes Hides Her Feelings in Russian",
+      "poster": "https://image.tmdb.org/t/p/w500/hfnzByZIRj6rx8xaxzS2zDilei1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3197ZU1CWDjdFsmqvWPZGXAYaoi.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
       "genres": [
         "Animation",
-        "Sci-Fi & Fantasy"
+        "Comedy"
       ],
-      "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing."
-    },
-    {
-      "id": "tt0159175",
-      "type": "series",
-      "name": "Lupin the 3rd",
-      "poster": "https://image.tmdb.org/t/p/w500/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
-      "releaseInfo": "1971",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Follow the exciting adventures of Arsene Lupin III, the grandson of the world's greatest thief, Arsene Lupin. Together with Daisuke Jigen, Goemon Ishikawa and his love interest Fujiko Mine, he carries out the greatest robberies of all time, all the while evading the control of Inspector Koichi Zenigata."
+      "description": "Alya is a transfer student enjoying popularity at her new high school, often sporting a cold shoulder while earning high marks in class. She ignores her nerdy classmate, Kuze Masachika, except for when she blurts out a flirtatious line to him in Russian. Little does she know, Kuze understands Russian, though he pretends not to. Let’s see where this wacky love story takes them!"
     },
     {
       "id": "tt39395275",
@@ -699,6 +694,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "In an alternate past, an unlikely duo team up to look for a missing catalog that could bring electricity to the smoke-filled streets of Kyoto."
+    },
+    {
+      "id": "tt0159175",
+      "type": "series",
+      "name": "Lupin the 3rd",
+      "poster": "https://image.tmdb.org/t/p/w500/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
+      "releaseInfo": "1971",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Follow the exciting adventures of Arsene Lupin III, the grandson of the world's greatest thief, Arsene Lupin. Together with Daisuke Jigen, Goemon Ishikawa and his love interest Fujiko Mine, he carries out the greatest robberies of all time, all the while evading the control of Inspector Koichi Zenigata."
     },
     {
       "id": "tt43691353",
@@ -839,20 +849,6 @@
       "description": "Naoto Watari lives solely for his little sister, Suzushiro, until his chaotic childhood friend, Satsuki, storms back into his life. Without uttering a single word, her very presence ignites buried memories and unravels his rigid routine. As tensions rise and secrets surface, Naoto’s devotion to Suzushiro clashes with unresolved pain, threatening to collapse his fragile world."
     },
     {
-      "id": "tt39304754",
-      "type": "series",
-      "name": "Love Unseen Beneath the Clear Night Sky",
-      "poster": "https://image.tmdb.org/t/p/w500/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g9MeGvfwHXldvVOttIybvaNfLEM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "Kakeru Sorano, a quiet university freshman who avoids others, meets Koharu Fuyutsuki, a blind girl who faces the world with quiet brightness. When she says, “I want to see fireworks someday,” something in Kakeru shifts. As they grow closer through small moments and shared loneliness, he searches for a way to make her wish come true."
-    },
-    {
       "id": "tt31975847",
       "type": "series",
       "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
@@ -881,6 +877,20 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Hajime Nagumo and his high school class are suddenly summoned to a fantastical land as heroes. But while most of his classmates have powerful stats and abilities, Hajime does not. Underappreciated and unprepared, he tumbles into the depths of a monster-infested dungeon where voracity and sacrifice are his only options. To thrive in this savage world, he’ll have no choice but to welcome the abyss."
+    },
+    {
+      "id": "tt39304754",
+      "type": "series",
+      "name": "Love Unseen Beneath the Clear Night Sky",
+      "poster": "https://image.tmdb.org/t/p/w500/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g9MeGvfwHXldvVOttIybvaNfLEM.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Kakeru Sorano, a quiet university freshman who avoids others, meets Koharu Fuyutsuki, a blind girl who faces the world with quiet brightness. When she says, “I want to see fireworks someday,” something in Kakeru shifts. As they grow closer through small moments and shared loneliness, he searches for a way to make her wish come true."
     },
     {
       "id": "tt0165052",
@@ -930,21 +940,6 @@
       "description": "After Hiraku dies of a serious illness, God brings him back to life, gives his health and youth back, and sends him to a fantasy world of his choice. In order to enjoy his second shot, God bestows upon him the almighty farming tool! Watch as Hiraku digs, chops, and ploughs in another world in this laidback farming fantasy!"
     },
     {
-      "id": "tt41054228",
-      "type": "series",
-      "name": "Devils' Crest",
-      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Animation"
-      ],
-      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go."
-    },
-    {
       "id": "tt4549142",
       "type": "series",
       "name": "Elena of Avalor",
@@ -991,19 +986,19 @@
       "description": "One day, a gamer played video games until he fell asleep...and when he woke up, he found himself in the game world—as a skeleton! Equipped with the powerful weapons and armor of his avatar but stuck with its frightening skeletal appearance, Arc has to find a place for himself in this new, fantastical land. All his hopes for a quiet life are dashed when he crosses paths with a beautiful elven warrior, setting him on a journey full of conflict and adventure."
     },
     {
-      "id": "tt25531288",
+      "id": "tt41054228",
       "type": "series",
-      "name": "The Iceblade Sorcerer Shall Rule the World",
-      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
+      "name": "Devils' Crest",
+      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
       "genres": [
-        "Animation",
         "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Animation"
       ],
-      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?"
+      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go."
     },
     {
       "id": "tt0434693",
@@ -1050,6 +1045,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "In the mid-21st century, Tokyo's mafia can turn into ether-enhanced Demon Lords, and Braves hunt them down. Yashiro, the Grim Reaper, reluctantly takes a new apprentice named Aki Jogamine, a high school girl training to become a Brave. He soon finds himself dragged into one troublesome case after another. The supernatural story of a scumbag master and his self-proclaimed apprentice begins!"
+    },
+    {
+      "id": "tt25531288",
+      "type": "series",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?"
     },
     {
       "id": "tt1865718",
@@ -1161,21 +1171,6 @@
       "description": "Industrialist Tony Stark leads a private team of superheroes as Iron Man against the forces of evil."
     },
     {
-      "id": "tt7263328",
-      "type": "series",
-      "name": "Classroom of the Elite",
-      "poster": "https://image.tmdb.org/t/p/w500/ejzwSIch2VEoQL5pyUWfEJ8vh8R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system."
-    },
-    {
       "id": "tt0278238",
       "type": "series",
       "name": "Samurai Jack",
@@ -1219,6 +1214,21 @@
         "Drama"
       ],
       "description": "The passionate story of an elementary school student whose thoughts and dreams revolve almost entirely around the love of soccer. 11-year-old Tsubasa Oozora started playing football at a very young age, and while it was mostly just a recreational sport for his friends, for him, it developed into something of an obsession.  In order to pursue his dream to the best of his elementary school abilities, Tsubasa moves with his mother to Nankatsu city, which is well-known for its excellent elementary school soccer teams. But although he was easily the best in his old town, Nankatsu has a lot more competition, and he will need all of his skill and talent in order to stand out from this new crowd."
+    },
+    {
+      "id": "tt7263328",
+      "type": "series",
+      "name": "Classroom of the Elite",
+      "poster": "https://image.tmdb.org/t/p/w500/ejzwSIch2VEoQL5pyUWfEJ8vh8R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system."
     },
     {
       "id": "tt0220880",
@@ -1265,21 +1275,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Bertia is reincarnated into her favorite otome game—not as the heroine, but as the villainess engaged to the perfect Crown Prince Cecil! Fully aware that her role is to sabotage his future romance, she’s determined to bloom as a wicked flower and wither away according to the story. But no matter how hard she tries to scheme, her “evil” plans only make her more endearing!"
-    },
-    {
-      "id": "tt2359704",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
     },
     {
       "id": "tt3061046",
@@ -1329,19 +1324,19 @@
       "description": "Ten years after saving Earth with his robot friend Yukio, Tetsuo returns to a planet of endless ice and snow."
     },
     {
-      "id": "tt15975122",
+      "id": "tt2359704",
       "type": "series",
-      "name": "Call of the Night",
-      "poster": "https://image.tmdb.org/t/p/w500/rDhwDG2ii8c3nCcfUNp6mogGQ93.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ohgC4YPhYO4mjTW64JRK0abx6lQ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.5",
       "genres": [
         "Animation",
-        "Comedy",
+        "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "description": "Ko's new companion, Nazuna, could offer him dark gifts and a vampire's immortality. But there are conditions that Ko must meet before he can sink his teeth into vampirism, and he'll discover just how far he's willing to go to satisfy his desires."
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
     },
     {
       "id": "tt24215446",
@@ -1389,20 +1384,20 @@
       "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again."
     },
     {
-      "id": "tt1685401",
+      "id": "tt26692417",
       "type": "series",
-      "name": "High School of the Dead",
-      "poster": "https://image.tmdb.org/t/p/w500/oPiNGGZyBzst3hKGFU1mteT0zhe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ivWNDYPxDMjc82ajeSPuyq70hu9.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.1",
+      "name": "Pokémon Horizons",
+      "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
       "genres": [
         "Animation",
         "Action & Adventure",
-        "Drama",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Kids"
       ],
-      "description": "A small group of students at Fujimi High are fighting for their lives after surviving a zombie outbreak. It is up to Takashi to unite the survivors and escape the horrors that surround them. In this new world of the living dead...will they escape?"
+      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!"
     },
     {
       "id": "tmdb:373587",
@@ -1426,19 +1421,19 @@
       "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths."
     },
     {
-      "id": "tt28101962",
+      "id": "tt12882174",
       "type": "series",
-      "name": "The Great Cleric",
-      "poster": "https://image.tmdb.org/t/p/w500/zkzYTYdhaNqRaGyKsBunt3y5vs0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mGpuHNcR7hTqHSDlMEhaiVrKzOP.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
+      "name": "Ultra B",
+      "poster": "https://image.tmdb.org/t/p/w500/d99Tmt3YuJHWv95akuNQfkBhPKG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5E1dlMh20EVHFnrBTEh9ACQnmF6.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "10.0",
       "genres": [
-        "Animation",
+        "Kids",
         "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Animation"
       ],
-      "description": "After his untimely death, this salaryman gets another shot at life! When Luciel is reborn into a magical new land, he becomes a healer in hopes of leading a peaceful life. However, he quickly learns that being a healer is much more challenging than he expected. With strict and strenuous training in store, this new life is turning out to be anything but peaceful."
+      "description": "One night, Michio chases a UFO to see where it lands. He is taken inside it and encounters a mysterious baby, Ultra B. Soon reveals that he has superpowers when he moves in with Michio's family."
     },
     {
       "id": "tt4215734",

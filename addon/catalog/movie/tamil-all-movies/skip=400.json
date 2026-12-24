@@ -1,6 +1,52 @@
 {
   "metas": [
     {
+      "id": "tt0220454",
+      "type": "movie",
+      "name": "Fatal Fury 2: The New Battle",
+      "poster": "https://image.tmdb.org/t/p/w500/y4EuF7jGgAWJirjqzEAJTk3T3Uq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cyyLgR9ZqbdQtD4PcqohdHucPhx.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Animation"
+      ],
+      "description": "Terry is fighting abroad when a boy named Tony, who wants to be Terry's student, follows him despite his mother and Terry's wishes. When Terry Bogard is defeated by a foe more powerful than he's ever seen before, Terry falls into depression and turns to the bottle. While his friends go after this new foe, Tony must restore Terry's faith... and once he realizes that only he can defeat this ruthless fiend."
+    },
+    {
+      "id": "tt9471678",
+      "type": "movie",
+      "name": "Ultraman: Rising",
+      "poster": "https://image.tmdb.org/t/p/w500/j886YEkIUsiImY53px5VHKD4lRa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wdUnHg8bOmTkHzkvxSY9sCeqJ6q.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Family",
+        "Action"
+      ],
+      "description": "A star athlete reluctantly returns home to take over his father's duties as Ultraman, shielding Tokyo from giant monsters as he becomes a legendary hero."
+    },
+    {
+      "id": "tt16609250",
+      "type": "movie",
+      "name": "ODDTAXI in the Woods",
+      "poster": "https://image.tmdb.org/t/p/w500/xj4WAiyu1WlUPt9O86DOFE1dLfT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/isM7fjukRUKR4OXLcVMbdPjMHtY.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Reconstruction of the television anime that will also depict what happens after its finale with a new story written by Kazuya Konomoto."
+    },
+    {
       "id": "tt25981462",
       "type": "movie",
       "name": "Boonie Bears: Guardian Code",
@@ -16,6 +62,14 @@
         "Adventure"
       ],
       "description": "Briar and Bramble, who lost their mother Barbara when they were cubs, are thrown into danger when escorting a scientist, which may lead them to a family reunion."
+    },
+    {
+      "id": "tt37510017",
+      "type": "movie",
+      "name": "Thudakkam",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37510017.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "When danger strikes, a young woman fights to survive through courage and determination. This grounded thriller examines resilience, hope, and life-altering choices."
     },
     {
       "id": "tt12816348",
@@ -48,14 +102,6 @@
         "Comedy"
       ],
       "description": "The all-powerful Monkey King once roamed freely between Heaven and Earth, but after angering the Gods, he was imprisoned within an ice cage deep within the mountains. 500 years later, monsters attack a small village and a child flees to the mountains. Unknowingly, the child releases the Monkey King from his curse. With the help and encouragement from this special child, Monkey King saves the village from the evil monsters."
-    },
-    {
-      "id": "tt37510017",
-      "type": "movie",
-      "name": "Thudakkam",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37510017.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "When danger strikes, a young woman fights to survive through courage and determination. This grounded thriller examines resilience, hope, and life-altering choices."
     },
     {
       "id": "tt12816634",
@@ -92,6 +138,14 @@
       "description": "When 9 first comes to life, he finds himself in a post-apocalyptic world. All humans are gone, and it is only by chance that he discovers a small community of others like him taking refuge from fearsome machines that roam the earth intent on their extinction. Despite being the neophyte of the group, 9 convinces the others that hiding will do them no good."
     },
     {
+      "id": "tt39667834",
+      "type": "movie",
+      "name": "Lust Stories 3",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39667834.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Multiple narratives delve into contemporary relationships, portraying desire in its many forms while examining how vulnerability and unspoken tensions influence the ways people connect."
+    },
+    {
       "id": "tt15478768",
       "type": "movie",
       "name": "Sharkdog’s Fintastic Halloween",
@@ -121,14 +175,6 @@
         "Animation"
       ],
       "description": "When Bikini Bottom is scooped from the ocean, scientific squirrel Sandy Cheeks and her pal SpongeBob SquarePants saddle up for Texas to save their town."
-    },
-    {
-      "id": "tt39667834",
-      "type": "movie",
-      "name": "Lust Stories 3",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39667834.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Multiple narratives delve into contemporary relationships, portraying desire in its many forms while examining how vulnerability and unspoken tensions influence the ways people connect."
     },
     {
       "id": "tt33384612",
@@ -161,6 +207,14 @@
       "description": "Three back-to-back anime films by three different directors make up this sci-fi trilogy three years in the making."
     },
     {
+      "id": "tt39368916",
+      "type": "movie",
+      "name": "Vengeance",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39368916.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A young woman with a mysterious past is driven by unrelenting purpose, transforming into someone who will cross any boundary to fulfill her mission. Each obstacle sharpens her resolve, pulling her deeper into a ruthless path."
+    },
+    {
       "id": "tt32600395",
       "type": "movie",
       "name": "100 METERS",
@@ -191,12 +245,12 @@
       "description": "2500 years ago, in India, Siddhartha was born as a prince of the Shakya clan, but he gives up his position as a prince to see the world. He meets a strange boy named Assaji, who can predict the future, a monk with only one eye and Depa. Siddhartha continues traveling. Siddhartha is overwhelmed by the sufferings he witnesses around him. Meanwhile, Prince Ruri of Kosara begins his attack on the Shakya clan.  Second Buddha movie from Tezuka Productions."
     },
     {
-      "id": "tt39368916",
+      "id": "tt37963237",
       "type": "movie",
-      "name": "Vengeance",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39368916.jpg?fallback=true",
+      "name": "Varavu",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37963237.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A young woman with a mysterious past is driven by unrelenting purpose, transforming into someone who will cross any boundary to fulfill her mission. Each obstacle sharpens her resolve, pulling her deeper into a ruthless path."
+      "description": "A family falls victim to the powerful elite in a small town. Time passes, wounds fester. One man's return forces a confrontation that will expose decades of lies and corruption."
     },
     {
       "id": "tt7197430",
@@ -213,29 +267,12 @@
       "description": "Yamada is a shy second-year high school girl who is a member of the greenery committee. Kase from the class next to hers is a beautiful girl who is the ace of the school's track team. As a result of the morning glories planted by Yamada, the distance between the two people who have never exchanged words shrinks little by little."
     },
     {
-      "id": "tt0117705",
+      "id": "tt43665767",
       "type": "movie",
-      "name": "Space Jam",
-      "poster": "https://image.tmdb.org/t/p/w500/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.8",
-      "genres": [
-        "Family",
-        "Science Fiction",
-        "Fantasy",
-        "Comedy",
-        "Animation"
-      ],
-      "description": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens."
-    },
-    {
-      "id": "tt37963237",
-      "type": "movie",
-      "name": "Varavu",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37963237.jpg?fallback=true",
+      "name": "Maharaja Hostel",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43665767.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A family falls victim to the powerful elite in a small town. Time passes, wounds fester. One man's return forces a confrontation that will expose decades of lies and corruption."
+      "description": "A city hostel like a haunted house, its warden MGR, and friends who move in drive this story. The teaser shows a horror-comedy blend that aims to thrill and amuse audiences."
     },
     {
       "id": "tt6101862",
@@ -253,12 +290,12 @@
       "description": "The scientists of Jurassic World create a captivating and terrifying new creature that loves hot dogs. But what happens when the hot dogs run out?"
     },
     {
-      "id": "tt43665767",
+      "id": "tt35836025",
       "type": "movie",
-      "name": "Maharaja Hostel",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43665767.jpg?fallback=true",
+      "name": "Vishwanath and Sons",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35836025.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "A city hostel like a haunted house, its warden MGR, and friends who move in drive this story. The teaser shows a horror-comedy blend that aims to thrill and amuse audiences."
+      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living."
     },
     {
       "id": "tt0208453",
@@ -274,14 +311,6 @@
       "description": "A small boy's enchantment with a city's snowfall has him making snow angels and snowballs, sliding down snow mountains - and looking forward to going outside again."
     },
     {
-      "id": "tt35836025",
-      "type": "movie",
-      "name": "Vishwanath and Sons",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35836025.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living."
-    },
-    {
       "id": "tt1282228",
       "type": "movie",
       "name": "Strawberry Shortcake: Rockaberry Roll",
@@ -294,6 +323,14 @@
         "Family"
       ],
       "description": "There's music in the air - and lots of fun, too - for Strawberry Shortcake and all her friends! Strawberry and her pals form their own band, Strawberry Jam, and enter the Strawberryland Talent Show. But when they start playing, no one listens to each other, and they don't make the cut. When the band gets a second chance to audition, the girls discover that with a little teamwork, they can make beautiful music together. And when Peppermint Fizz wants to join the group, her trumpet only hits sour notes. But Strawberry shows Peppermint that if you keep on practicing, those sour notes can turn berry sweet!"
+    },
+    {
+      "id": "tt37501035",
+      "type": "movie",
+      "name": "DC",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37501035.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stakes in their fight."
     },
     {
       "id": "tt0439567",
@@ -312,12 +349,12 @@
       "description": "When the Professor and Rock Bottom plot to create the world's biggest blizzard in order to ruin Christmas, Felix the Cat and Poindexter must travel to the North Pole to help Santa Claus and save Christmas."
     },
     {
-      "id": "tt37501035",
+      "id": "tt38286171",
       "type": "movie",
-      "name": "DC",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37501035.jpg?fallback=true",
+      "name": "Unmadham",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38286171.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stakes in their fight."
+      "description": "Follows a police constable who reopens a long-forgotten case and experiences an unsettling world where he must determine if the events he's chasing are truly supernatural or something else."
     },
     {
       "id": "tt14230226",
@@ -334,12 +371,12 @@
       "description": "Cute, furry, funny, these pets have it all. Join Bella the cat, Bagel the dog, and Alvin the loud-mouthed parrot and get ready for a pet-astic extravaganza. It's time for Pets 3"
     },
     {
-      "id": "tt38286171",
+      "id": "tt32474264",
       "type": "movie",
-      "name": "Unmadham",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38286171.jpg?fallback=true",
+      "name": "Korean Kanakaraju",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32474264.jpg?fallback=true",
       "releaseInfo": "2026",
-      "description": "Follows a police constable who reopens a long-forgotten case and experiences an unsettling world where he must determine if the events he's chasing are truly supernatural or something else."
+      "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju."
     },
     {
       "id": "tt5834410",
@@ -355,14 +392,6 @@
         "Fantasy"
       ],
       "description": "After the death of his grandmother, Tom Lee discovers he is part of a long lineage of magical protectors known as the Guardians. With guidance from a mythical tiger named Hu and the other Zodiac animal warriors, Tom trains to take on an evil force that threatens humanity."
-    },
-    {
-      "id": "tt32474264",
-      "type": "movie",
-      "name": "Korean Kanakaraju",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32474264.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju."
     },
     {
       "id": "tt5371572",
@@ -389,6 +418,14 @@
       "description": "Follows Muthuvel, a resolute collector who overcomes all obstacles to educate a tribal girl and provide school access for the entire forest community."
     },
     {
+      "id": "tt33354945",
+      "type": "movie",
+      "name": "Gandhari",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33354945.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows a mother's relentless pursuit to find and rescue her kidnapped daughter, exploring themes of revenge and redemption amidst her harrowing journey."
+    },
+    {
       "id": "tt23572848",
       "type": "movie",
       "name": "The SpongeBob Movie: Search for SquarePants",
@@ -406,12 +443,12 @@
       "description": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman—a mysterious swashbuckling ghost pirate—on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before."
     },
     {
-      "id": "tt33354945",
+      "id": "tt4794022",
       "type": "movie",
-      "name": "Gandhari",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33354945.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows a mother's relentless pursuit to find and rescue her kidnapped daughter, exploring themes of revenge and redemption amidst her harrowing journey."
+      "name": "Udanchhoo",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4794022.jpg?fallback=true",
+      "releaseInfo": "2018",
+      "description": "A con-comedy set in the metropolitan city of Mumbai, basing its narrative on how many of today's spiritual leaders use their influence to fool and misguide their followers and use them as a means for their black money operations."
     },
     {
       "id": "tt3322904",
@@ -429,12 +466,12 @@
       "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
     },
     {
-      "id": "tt4794022",
+      "id": "tt41874413",
       "type": "movie",
-      "name": "Udanchhoo",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4794022.jpg?fallback=true",
-      "releaseInfo": "2018",
-      "description": "A con-comedy set in the metropolitan city of Mumbai, basing its narrative on how many of today's spiritual leaders use their influence to fool and misguide their followers and use them as a means for their black money operations."
+      "name": "Vadhala",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41874413.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A seemingly perfect couple's life takes an unsettling turn when an unexpected presence enters their world. What begins as admiration slowly spirals into emotional chaos, blurring the lines between love, attachment, and obsession."
     },
     {
       "id": "tt0837113",
@@ -458,56 +495,12 @@
       "description": "The villains of the Kids Next Door, lead by Father, join forces to resurrect the Ultimate Evil, Grandfather, a tyrant who once ruled the world many years ago when most of the villains were themselves kids. However, Father disgraced him that he can't even try to destroy the KND and the Villains were quickly betrayed when they are turned into Senior Citizombies, creatures that are immortal and can transform any living creature into one of them and slaves who are forced to make Tapioca to refuel Grandfather so he can find and destroy the Book of K.N.D."
     },
     {
-      "id": "tt41874413",
-      "type": "movie",
-      "name": "Vadhala",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41874413.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A seemingly perfect couple's life takes an unsettling turn when an unexpected presence enters their world. What begins as admiration slowly spirals into emotional chaos, blurring the lines between love, attachment, and obsession."
-    },
-    {
-      "id": "tt1180304",
-      "type": "movie",
-      "name": "Doraemon: Nobita and the Green Giant Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/jY2c8s4s8YyGxuxX8ymmzGUdnwZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/23iuAYNwT6yBxrBUX2l47CjrT1d.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.9",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Comedy",
-        "Science Fiction",
-        "Fantasy"
-      ],
-      "description": "A sapling Nobita discovers is turned into a plant-boy with help from Doraemon, and becomes Earth's only hope at passing judgment from the dryadic aliens of the Green Planet."
-    },
-    {
       "id": "tt43685971",
       "type": "movie",
       "name": "Pallaburusu",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43685971.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "An aged father in rural Telangana takes his son to court after the son refuses to buy him a toothbrush recommended by a doctor. The dispute escalates, dividing the family and their properties."
-    },
-    {
-      "id": "tt14362112",
-      "type": "movie",
-      "name": "Trolls Band Together",
-      "poster": "https://image.tmdb.org/t/p/w500/bkpPTZUdq31UGDovmszsg2CchiI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mDW6z7I6de6JbUgPOkAEZwKbg7G.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animation",
-        "Family",
-        "Music",
-        "Fantasy",
-        "Comedy",
-        "Adventure"
-      ],
-      "description": "When Branch's brother, Floyd, is kidnapped for his musical talents by a pair of nefarious pop-star villains, Branch and Poppy embark on a harrowing and emotional journey to reunite the other brothers and rescue Floyd from a fate even worse than pop-culture obscurity."
     },
     {
       "id": "tt33083436",
@@ -518,12 +511,42 @@
       "description": "In a time of political upheaval and mounting conflict, presents a gripping narrative of authority, defiance, and endurance, where every decision deeply affects destinies."
     },
     {
+      "id": "tt1049413",
+      "type": "movie",
+      "name": "Up",
+      "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life."
+    },
+    {
       "id": "tt34545743",
       "type": "movie",
       "name": "Godari Gattupaina",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34545743.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges."
+    },
+    {
+      "id": "tt0433696",
+      "type": "movie",
+      "name": "Tom and Jerry Blast Off to Mars!",
+      "poster": "https://image.tmdb.org/t/p/w500/oxVDcmStxKn4ChxdzfuCOLZiE9W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKTyt2DTGVcx36nsD09h8mU8bqb.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "description": "While carrying on their usual hi-jinks, they inadvertantly stow-away on a spaceship bound for Mars. They meet up with the local Martian residents and cause them to invade the Earth, aided by the \"Invincitron\", a vacuum-wielding giant robot. Tom, Jerry and their Martian ally, Peep, save the day."
     },
     {
       "id": "tt43123022",
@@ -534,18 +557,21 @@
       "description": "Crushed by unexpected hurdles that threaten to derail his lifelong dreams, a humble middle-class man must navigate mounting hardship and strained bonds to discover that true success lies in perseverance, self-worth, and family."
     },
     {
-      "id": "tt1314715",
+      "id": "tt4717798",
       "type": "movie",
-      "name": "Barbie in 'A Christmas Carol'",
-      "poster": "https://image.tmdb.org/t/p/w500/fX9g1AE1JIqjX3LPPKVjcmHs6fd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vYjZEw6g76pDXSoXTwtypr42Iyz.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.2",
+      "name": "Scooby-Doo! and KISS: Rock and Roll Mystery",
+      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
       "genres": [
+        "Family",
         "Animation",
-        "Family"
+        "Comedy",
+        "Mystery",
+        "Fantasy"
       ],
-      "description": "On Christmas Eve, Kelly is reluctant to go to a Christmas Eve ball, so Barbie tells her the story of Eden Starling, a glamorous singing diva in the Victorian England and the owner of a theatre house. However, Eden is self-centered and loves only herself. She is frequently accompanied by her snooty cat, Chuzzlewit. She does not believe in Christmas and orders all her employees to work on Christmas."
+      "description": "Get ready to Rock! Scooby-Doo and the Mystery Inc. Gang team up with the one and only KISS in this all-new, out-of-this-world adventure! We join the Gang at KISS World – the all-things-KISS theme park, as they investigate a series of strange hauntings. With help from KISS, they discover that the Crimson Witch has returned to summon The Destroyer from the alternate dimension of Kissteria! The evil duos ghastly plan, to destroy the earth! Can the Gang's cunning and KISS's power of rock save the day?!"
     },
     {
       "id": "tt39300072",
@@ -556,21 +582,21 @@
       "description": "Set in vibrant Perambur, a conservative Telugu boy and a spirited Anglo-Indian woman fall in love, sparking a chaotic cross-cultural romance that pits deep-rooted family traditions against the unpredictable test of true connection."
     },
     {
-      "id": "tt0436339",
+      "id": "tt6809936",
       "type": "movie",
-      "name": "G-Force",
-      "poster": "https://image.tmdb.org/t/p/w500/9Tly3ZXTTsQKM26fis8v9LR4GxG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xgic8uEqzzhc0YimHGsWSQWMduE.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "5.5",
+      "name": "Crayon Shinchan the Movie: Invasion!! Alien Shiriri",
+      "poster": "https://image.tmdb.org/t/p/w500/iX8q4LGvpm9ThphANksEIk0YiOa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rPfjyws2DDm5lPPj5OQ5HjPDC8Q.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.0",
       "genres": [
         "Family",
-        "Fantasy",
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Animation",
+        "Comedy",
+        "Science Fiction",
+        "Adventure"
       ],
-      "description": "A team of trained secret agent animals, guinea pigs Darwin, Hurley, Juarez, Blaster, mole Speckles, and fly Mooch takes on a mission for the US government to stop evil Leonard Saber, who plans to destroy the world with household appliances. But the government shuts them down and they are sentenced to a pet shop. Can they escape to defeat the villain and save the world?"
+      "description": "When the mysterious Shiriri turns his parents into children, Shin-chan must trek across Japan to help return them to adult form."
     },
     {
       "id": "tt31417054",
@@ -579,6 +605,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31417054.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Two close friends become entangled in a high-stakes conflict driven by power, ego, and vengeance, exploring how circumstances shape human nature."
+    },
+    {
+      "id": "tt1487931",
+      "type": "movie",
+      "name": "Khumba",
+      "poster": "https://image.tmdb.org/t/p/w500/bG32hRPM9LguHXj2tbyeILJisOK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bBvVy858Xt03Lm4AWJCekslC92A.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "description": "A half-striped zebra is blamed for the drought and leaves his herd in search of his missing stripes. He is joined on his quest by an overprotective wildebeest and a flamboyant ostrich; they defeat the tyrannical leopard and save his herd."
     },
     {
       "id": "tt39398861",
@@ -987,30 +1028,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37971394.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Follows a family trained to protect the powerless who become the most dangerous obstacle of all."
-    },
-    {
-      "id": "tt39228907",
-      "type": "movie",
-      "name": "Anali",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39228907.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "One night. Three deadly hunters. A mother who will do anything to protect her child. Set against the tense backdrop of an impending global war, [Insert Movie Title] follows Jansi as she uses sheer survival instinct to outwit Lal Chetta, Khan Bhai, and Ranga Reddy in a breathless, high-octane fight to see the morning light."
-    },
-    {
-      "id": "tt25402450",
-      "type": "movie",
-      "name": "Mareechika",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt25402450.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows Venkata Laxmi, a village girl who claims Sanju has been murdered, and introduces Mareechika, a US-returned woman, into his life, leading to shifting relationships and a murder investigation."
-    },
-    {
-      "id": "tt38721131",
-      "type": "movie",
-      "name": "Athiradi",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38721131.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Driven by pure rebellion and a legendary love for campus life, an energetic student named Samkutty successfully revives his college’s long-banned annual festival. But the triumph is short-lived; the massive celebration reignites a fierce, deep-seated rivalry with a rival faction, turning a week of music and joy into a chaotic, out-of-control battleground for dominance."
     }
   ]
 }

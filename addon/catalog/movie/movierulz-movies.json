@@ -1,9 +1,51 @@
 {
   "metas": [
     {
+      "id": "tt32915949",
+      "type": "movie",
+      "name": "Udumbanchola Vision",
+      "poster": "https://image.tmdb.org/t/p/w500/il0Dcehjz3cjBRwqlGW34RcgFto.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5gWIT2xAtosvaHgfskoIUNfKNiq.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "description": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges."
+    },
+    {
+      "id": "tmdb:1853496",
+      "type": "movie",
+      "name": "Chitukurinji",
+      "poster": "https://image.tmdb.org/t/p/w500/3vdXL3s7vep6gFMgb8OpZVQDTXT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5U9L2Ld0cGGQvQllyBIjMPF8hFR.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Fantasy"
+      ],
+      "description": "Set against the rich cultural landscapes of South India, Chitukurinji follows a male research scholar from Cochin and a female doctor from Nellore, whose lives intertwine through extraordinary events that shape their destinies.As their journeys unfold, they discover profound connections, timeless love, and remarkable stories that bridge generations. Guided by nature and the power of destiny, their paths lead to an extraordinary revelation where love transcends time, hearts unite across generations, and nature illuminates the beautiful truth that connects them all."
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Action"
+      ],
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl."
+    },
+    {
       "id": "tt27730178",
       "type": "movie",
-      "name": "बकरी।",
+      "name": "G.O.A.T",
       "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
       "releaseInfo": "2026",
@@ -60,7 +102,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Adventure",
@@ -408,50 +450,6 @@
         "Drama"
       ],
       "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive."
-    },
-    {
-      "id": "tt43723233",
-      "type": "movie",
-      "name": "Drones",
-      "poster": "https://image.tmdb.org/t/p/w500/k14luImbnzAhFZzqFKgvVrnOF4D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Mystery",
-        "Horror",
-        "Fantasy"
-      ],
-      "description": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a doll house of trapped souls, and a cop cursed by love collide in a surreal world."
-    },
-    {
-      "id": "tt39309264",
-      "type": "movie",
-      "name": "Crazy Kalyanam",
-      "poster": "https://image.tmdb.org/t/p/w500/2PkDjtB12KHFE4tj7P1oVMHrCbO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "The story focuses on a village girl, played by Anupama Parameswaran, who faces struggles regarding her inability to get married, which drives the comedic and family-oriented plot."
-    },
-    {
-      "id": "tt35682855",
-      "type": "movie",
-      "name": "Anbil Avan",
-      "poster": "https://image.tmdb.org/t/p/w500/2cN2WjL4xQvbJIhxSjGmhXL41rX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3We0uVjyoiyL3BcydkN3ePz4Fpj.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "genres": [
-        "Romance",
-        "Thriller"
-      ],
-      "description": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival."
     }
   ]
 }

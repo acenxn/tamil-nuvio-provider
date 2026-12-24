@@ -1,6 +1,47 @@
 {
   "metas": [
     {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Action"
+      ],
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl."
+    },
+    {
+      "id": "tmdb:1853496",
+      "type": "movie",
+      "name": "Chitukurinji",
+      "poster": "https://image.tmdb.org/t/p/w500/3vdXL3s7vep6gFMgb8OpZVQDTXT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5U9L2Ld0cGGQvQllyBIjMPF8hFR.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Fantasy"
+      ],
+      "description": "Set against the rich cultural landscapes of South India, Chitukurinji follows a male research scholar from Cochin and a female doctor from Nellore, whose lives intertwine through extraordinary events that shape their destinies.As their journeys unfold, they discover profound connections, timeless love, and remarkable stories that bridge generations. Guided by nature and the power of destiny, their paths lead to an extraordinary revelation where love transcends time, hearts unite across generations, and nature illuminates the beautiful truth that connects them all."
+    },
+    {
+      "id": "tt7852926",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://image.tmdb.org/t/p/w500/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mKqBgSkWbU1TH3kYTSFJz1SGJOj.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
       "id": "tt51227859",
       "type": "movie",
       "name": "Untold: One Giant Upset",
@@ -148,7 +189,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Adventure",
@@ -871,34 +912,6 @@
         "Drama"
       ],
       "description": "Li Hongqi is forced to travel for his wedding but must team up with a local cop to rescue a girl from human traffickers, fighting criminals while racing against his wedding date."
-    },
-    {
-      "id": "tt33381528",
-      "type": "movie",
-      "name": "Premada Oorali",
-      "poster": "https://image.tmdb.org/t/p/w500/nAMwb1aaQ9F6e2ZfiDtNFfhtfa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r22LSVD46wOY3rkavnM4gWc3sz2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Family",
-        "Drama"
-      ],
-      "description": "Premada Oorali is a heartfelt love story set in picturesque villages in the 2020s. The film intertwines romance and family drama, exploring the relationships between a father and son, as well as a boy and girl, as they navigate through intriguing, yet relatable, relationship challenges."
-    },
-    {
-      "id": "tt29256561",
-      "type": "movie",
-      "name": "The Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast."
     }
   ]
 }

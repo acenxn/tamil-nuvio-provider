@@ -1,43 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt32758159",
-      "type": "movie",
-      "name": "Once More",
-      "poster": "https://image.tmdb.org/t/p/w500/ljk9oaU1AtLYZWULmNLtJdtAKzX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nO6FYYAH71vOk6MKNiYzY3akBdM.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures."
-    },
-    {
-      "id": "tt43738410",
-      "type": "movie",
-      "name": "Donga Naa Koduku",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43738410.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions."
-    },
-    {
-      "id": "tt3303446",
-      "type": "movie",
-      "name": "Detective Conan: Private Eye in the Distant Sea",
-      "poster": "https://image.tmdb.org/t/p/w500/4QtpfeGuxWbfLMgBiP3u3MVws9M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xACr1uSjnqRzw8COb7UUmPca1ZZ.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animation",
-        "Action",
-        "Drama"
-      ],
-      "description": "It’s a high-stakes mystery on the high seas! Enjoying a free prize cruise on a military ship, Conan and his friends find their relaxation interrupted by the threat of possible explosives on board! It’s a race against time to find the culprit and save the ship — and potentially the whole country!"
-    },
-    {
       "id": "tt0347791",
       "type": "movie",
       "name": "Pokémon Heroes",
@@ -71,34 +34,37 @@
       "description": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery."
     },
     {
-      "id": "tt1985966",
+      "id": "tt0385880",
       "type": "movie",
-      "name": "Cloudy with a Chance of Meatballs 2",
-      "poster": "https://image.tmdb.org/t/p/w500/ss5NcK2NWFg2YcKKYXLrk8q1myS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vWriOBVlgW0XWdgbOiijhyLW7B8.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.5",
+      "name": "Monster House",
+      "poster": "https://image.tmdb.org/t/p/w500/zCRPr4bkO3ae0U1134vJ39xZnAG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aDnCTWpWMHcQxOeGWsITmoLuEGy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.7",
       "genres": [
         "Animation",
+        "Comedy",
         "Family",
-        "Comedy"
+        "Fantasy",
+        "Horror"
       ],
-      "description": "After the disastrous food storm in the first film, Flint and his friends are forced to leave the town. Flint accepts the invitation from his idol Chester V to join The Live Corp Company, which has been tasked to clean the island, and where the best inventors in the world create technologies for the betterment of mankind. When Flint discovers that his machine still operates and now creates mutant food beasts like living pickles, hungry tacodiles, shrimpanzees and apple pie-thons, he and his friends must return to save the world."
+      "description": "Monsters under the bed are scary enough, but what happens when an entire house is out to get you? Three teens aim to find out when they go up against a decrepit neighboring home and unlock its frightening secrets."
     },
     {
-      "id": "tt41075537",
+      "id": "tt5360952",
       "type": "movie",
-      "name": "Bachelor Party D'eux",
-      "poster": "https://image.tmdb.org/t/p/w500/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "name": "The Hurricane Heist",
+      "poster": "https://image.tmdb.org/t/p/w500/rAmcj5IZcx59dhev3UnVDEGlImK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3ZQRLuXNTbewOHDfxF51fy74gh4.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "5.7",
       "genres": [
         "Action",
-        "Comedy",
-        "Crime"
+        "Adventure",
+        "Crime",
+        "Thriller"
       ],
-      "description": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path."
+      "description": "Thieves attempt a massive heist against the U.S. Treasury as a Category 5 hurricane approaches one of its Mint facilities."
     },
     {
       "id": "tt33029123",
@@ -115,19 +81,18 @@
       "description": "Two individuals initially exchange a simple \"Hi,\" but through a series of chance encounters, shared experiences, and deep conversations, they gradually develop a strong connection and eventually fall in love."
     },
     {
-      "id": "tt43089752",
+      "id": "tt44878818",
       "type": "movie",
-      "name": "Summer Holidays",
-      "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sQAoKRO5v5HppUopvGq8Z52TFC4.jpg",
+      "name": "Bouma",
+      "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "6.2",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
+        "Mystery",
+        "Thriller"
       ],
-      "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond."
+      "description": "A struggling singer returns to an isolated, secret-shrouded estate tied to her own forgotten past. Simultaneously, a police investigation into a series of missing women intersects with the estate, blurring past memories and active crime."
     },
     {
       "id": "tt39131708",
@@ -169,19 +134,32 @@
       "description": "It's the end of the world. A flood is coming. Luckily for Dave and his son Finny, a couple of clumsy Nestrians, an Ark has been built to save all animals. But as it turns out, Nestrians aren't allowed. Sneaking on board with the involuntary help of Hazel and her daughter Leah, two Grymps, they think they're safe. Until the curious kids fall off the Ark. Now Finny and Leah struggle to survive the flood and hungry predators and attempt to reach the top of a mountain, while Dave and Hazel must put aside their differences, turn the Ark around and save their kids. It's definitely not going to be smooth sailing."
     },
     {
-      "id": "tt0844471",
+      "id": "tt1985966",
       "type": "movie",
-      "name": "Cloudy with a Chance of Meatballs",
-      "poster": "https://image.tmdb.org/t/p/w500/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.7",
+      "name": "Cloudy with a Chance of Meatballs 2",
+      "poster": "https://image.tmdb.org/t/p/w500/ss5NcK2NWFg2YcKKYXLrk8q1myS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vWriOBVlgW0XWdgbOiijhyLW7B8.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.5",
       "genres": [
         "Animation",
-        "Comedy",
-        "Family"
+        "Family",
+        "Comedy"
       ],
-      "description": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?"
+      "description": "After the disastrous food storm in the first film, Flint and his friends are forced to leave the town. Flint accepts the invitation from his idol Chester V to join The Live Corp Company, which has been tasked to clean the island, and where the best inventors in the world create technologies for the betterment of mankind. When Flint discovers that his machine still operates and now creates mutant food beasts like living pickles, hungry tacodiles, shrimpanzees and apple pie-thons, he and his friends must return to save the world."
+    },
+    {
+      "id": "tt17425022",
+      "type": "movie",
+      "name": "Moon Crash",
+      "poster": "https://image.tmdb.org/t/p/w500/3KFDOqVlH4754ZVCGOZpfhfPisR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zjKQnDej9t9na74Mc4g7uDJZer4.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "3.5",
+      "genres": [
+        "Science Fiction"
+      ],
+      "description": "A global steelworks company partners with an aerospace firm to mine the Moon. But when a drilling accident causes a giant piece of the Moon to crack off and hurtle towards Earth, the surviving space team and the head of the firm must figure out how to destroy the meteoroid before it wipes out the entire planet."
     },
     {
       "id": "tt37563829",
@@ -198,18 +176,16 @@
       "description": "Peaceful medical representative and shipping harbor worker Linga's life changes because of betrayal and conflict in a coastal community."
     },
     {
-      "id": "tt38589436",
+      "id": "tt49856518",
       "type": "movie",
-      "name": "Black Gold",
-      "poster": "https://image.tmdb.org/t/p/w500/vbgDuy8pddcNGhUUhYFy30N8EL3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fammMIgzXw8OtG4Sv8SfFkyarqx.jpg",
+      "name": "Singgaramm",
+      "poster": "https://image.tmdb.org/t/p/w500/kToV4pTGJKn14mYEdzCkVZ9GYGK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/puBiVZrDkQdMhl5DWRqn2hEOLhw.jpg",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
+        "Drama"
       ],
-      "description": "The value of human hair is skyrocketing day by day.  dark color, length, and strength of Indian women's hair are highly prized in the global market. Millions of dollars circulate in this industry, which is controlled by commercial mafias. It is a well-known fact that wherever there is money, bloodshed, rivalry, and envy inevitably follow"
+      "description": "An ordinary man finds himself cornered by a world that demands his surrender. Refusing to bow down, he summons the courage to stand his ground and sets out on a path that will rewrite his destiny."
     },
     {
       "id": "tt33056753",
@@ -269,35 +245,46 @@
       "description": "Determined teen Din is longing to reconnect with his childhood best friend when he meets a wish-granting dragon who shows him the magic of possibilities."
     },
     {
-      "id": "tt3746824",
+      "id": "tt0844471",
       "type": "movie",
-      "name": "Sheep & Wolves",
-      "poster": "https://image.tmdb.org/t/p/w500/4R28oIV65bElWcXlavPV0kRbmSZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yTL3cV6sLI0sdhaSS8796OkWCH7.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.1",
+      "name": "Cloudy with a Chance of Meatballs",
+      "poster": "https://image.tmdb.org/t/p/w500/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.7",
       "genres": [
         "Animation",
-        "Fantasy",
-        "Romance",
         "Comedy",
         "Family"
       ],
-      "description": "In a magical faraway land, in a picturesque little village nestled among green meadows and rolling hills, lives a flock of carefree sheep. But their pastoral and stress-free life is interrupted when a pack of wolves sets up camp in the nearby ravine."
+      "description": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?"
     },
     {
-      "id": "tt39390582",
+      "id": "tt1092574",
       "type": "movie",
-      "name": "Hanuman Ansh",
-      "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "name": "Dead Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/jgyaNKcFhGW0WjY7pjH71QceFIY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qZXBgka6jbZC3zoS89slUcyRj6e.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "4.8",
       "genres": [
-        "Family",
-        "Drama"
+        "Animation"
       ],
-      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba."
+      "description": "It's the future of New York. Kate, Rose, Rachel, and Claire lead the normal school life and a new transfer student comes... The transfer student, Louis wants to be friends with Kate. However, something happens to \"Red Garden\". What is the truth behind this and the real purpose."
+    },
+    {
+      "id": "tt32758159",
+      "type": "movie",
+      "name": "Once More",
+      "poster": "https://image.tmdb.org/t/p/w500/ljk9oaU1AtLYZWULmNLtJdtAKzX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nO6FYYAH71vOk6MKNiYzY3akBdM.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures."
     },
     {
       "id": "tt0990372",
@@ -348,21 +335,36 @@
       "description": "When the old-old-old-fashioned vampire Vlad arrives at the hotel for an impromptu family get-together, Hotel Transylvania is in for a collision of supernatural old-school and modern day cool."
     },
     {
-      "id": "tt0448694",
+      "id": "tt3746824",
       "type": "movie",
-      "name": "Puss in Boots",
-      "poster": "https://image.tmdb.org/t/p/w500/7a5Jzjr9TmffGy76y1SZhn3sCiz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.6",
+      "name": "Sheep & Wolves",
+      "poster": "https://image.tmdb.org/t/p/w500/4R28oIV65bElWcXlavPV0kRbmSZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yTL3cV6sLI0sdhaSS8796OkWCH7.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.1",
       "genres": [
-        "Action",
-        "Adventure",
         "Animation",
+        "Fantasy",
+        "Romance",
         "Comedy",
         "Family"
       ],
-      "description": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots."
+      "description": "In a magical faraway land, in a picturesque little village nestled among green meadows and rolling hills, lives a flock of carefree sheep. But their pastoral and stress-free life is interrupted when a pack of wolves sets up camp in the nearby ravine."
+    },
+    {
+      "id": "tt41075537",
+      "type": "movie",
+      "name": "Bachelor Party D'eux",
+      "poster": "https://image.tmdb.org/t/p/w500/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path."
     },
     {
       "id": "tt39108319",
@@ -380,18 +382,19 @@
       "description": "An alcoholic with a violent past—living peacefully with his daughter beside a waterfall—decides to take Ayyappa Deeksha (a 41-day spiritual vow and period of intense austerity) at her request."
     },
     {
-      "id": "tt37645628",
+      "id": "tt43089752",
       "type": "movie",
-      "name": "Garividi Lakshmi",
-      "poster": "https://image.tmdb.org/t/p/w500/qhZ01fVnKZ39zSboOgHWZ648wxa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lqE6OluU5yliQRH6bnEsXZT94O7.jpg",
+      "name": "Summer Holidays",
+      "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sQAoKRO5v5HppUopvGq8Z52TFC4.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
+      "imdbRating": "8.0",
       "genres": [
+        "Comedy",
         "Drama",
         "Family"
       ],
-      "description": "A gifted folk singer from North Andhra rises to fame through her captivating voice and Burra Katha performances, only to mysteriously disappear at the height of her popularity. Years later, a man sets out to unravel the mystery. What happened to Garividi Lakshmi?"
+      "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond."
     },
     {
       "id": "tt1073223",
@@ -442,16 +445,21 @@
       "description": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship’s captain, Ericka, who’s secretly a descendant of Abraham Van Helsing, the notorious monster slayer."
     },
     {
-      "id": "tt5200970",
+      "id": "tt0448694",
       "type": "movie",
-      "name": "Loopdidoo and the Treasure of Captain Nem Bones",
-      "poster": "https://image.tmdb.org/t/p/w500/tURTBMNYNXMyu1vZr7Si11EPusW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKue9bDeqYFEswzOoCkfZhs84JG.jpg",
-      "releaseInfo": "2013",
+      "name": "Puss in Boots",
+      "poster": "https://image.tmdb.org/t/p/w500/7a5Jzjr9TmffGy76y1SZhn3sCiz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.6",
       "genres": [
-        "Animation"
+        "Action",
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family"
       ],
-      "description": "Loopdidoo, the goofy dog, has found the perfect spot to bury his bone. As he starts digging, Loopdidoo uncovers… A treasure chest! Right there! Isn’t he a lucky dog? Not quite…  Not only does the treasure chest only contain incomprehensible clues, but the evil pirates, Captain Coco and his sidekicks, have just moored their ship, The Black Egg, off the island, determined to get their hands on the treasure too! Will Loopdidoo and his friends be able to outwit the pirates, rescue Loopdidoo’s cousin and find the treasure?"
+      "description": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots."
     },
     {
       "id": "tt42262473",
@@ -469,18 +477,18 @@
       "description": "Two strangers are brought together at an unusual wedding where, in one night, too many surprises unfold and several lies are told, spiraling into chaos that changes everything."
     },
     {
-      "id": "tt38192494",
+      "id": "tt38589436",
       "type": "movie",
-      "name": "Scene",
-      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "name": "Black Gold",
+      "poster": "https://image.tmdb.org/t/p/w500/vbgDuy8pddcNGhUUhYFy30N8EL3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fammMIgzXw8OtG4Sv8SfFkyarqx.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
       "genres": [
-        "Comedy",
+        "Action",
+        "Drama",
         "Thriller"
       ],
-      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride."
+      "description": "The value of human hair is skyrocketing day by day.  dark color, length, and strength of Indian women's hair are highly prized in the global market. Millions of dollars circulate in this industry, which is controlled by commercial mafias. It is a well-known fact that wherever there is money, bloodshed, rivalry, and envy inevitably follow"
     },
     {
       "id": "tt1068773",
@@ -530,18 +538,16 @@
       "description": "While the Saiyan Paragus persuades Vegeta to rule a new planet, King Kai alerts Goku of the South Galaxy's destruction by an unknown Super Saiyan."
     },
     {
-      "id": "tt6287174",
+      "id": "tt5200970",
       "type": "movie",
-      "name": "Pixi Saves Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/zKyA3kPh3MZcvjakTnoj8uFACQ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5pp6KfokSRI1ayE9oMi3gDzkidD.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
+      "name": "Loopdidoo and the Treasure of Captain Nem Bones",
+      "poster": "https://image.tmdb.org/t/p/w500/tURTBMNYNXMyu1vZr7Si11EPusW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKue9bDeqYFEswzOoCkfZhs84JG.jpg",
+      "releaseInfo": "2013",
       "genres": [
-        "Adventure",
         "Animation"
       ],
-      "description": "During Christmas time, there are many people responsible for bringing toys to children around the world to make them happy. Some of them are Santa Claus, the Three Wise Men, the Baby Jesus, the witch Befana, and Father Snow. All of these characters call themselves \"genies,\" and they all work together to fill children's lives with happiness during those magical days. However, one day everything changes: one of them does not return to headquarters. And, as if that weren't enough, several of these genies also begin to disappear. Confusion and concern grow among this group of magical individuals."
+      "description": "Loopdidoo, the goofy dog, has found the perfect spot to bury his bone. As he starts digging, Loopdidoo uncovers… A treasure chest! Right there! Isn’t he a lucky dog? Not quite…  Not only does the treasure chest only contain incomprehensible clues, but the evil pirates, Captain Coco and his sidekicks, have just moored their ship, The Black Egg, off the island, determined to get their hands on the treasure too! Will Loopdidoo and his friends be able to outwit the pirates, rescue Loopdidoo’s cousin and find the treasure?"
     },
     {
       "id": "tt39073377",
@@ -558,19 +564,18 @@
       "description": "A repeatedly unlucky man finally finds the woman of his dreams, only for an unexpected twist to challenge his understanding of love and commitment."
     },
     {
-      "id": "tt30768979",
+      "id": "tt39390582",
       "type": "movie",
-      "name": "Aadarsha Kutumbam House No 47",
-      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+      "name": "Hanuman Ansh",
+      "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.3",
+      "imdbRating": "7.8",
       "genres": [
         "Family",
-        "Comedy",
-        "Action"
+        "Drama"
       ],
-      "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united."
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba."
     },
     {
       "id": "tt1067920",
@@ -611,7 +616,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Adventure",
         "Animation",
@@ -622,17 +627,18 @@
       "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before."
     },
     {
-      "id": "tt0498351",
+      "id": "tt6287174",
       "type": "movie",
-      "name": "The Hero of Color City",
-      "poster": "https://image.tmdb.org/t/p/w500/7faybt9iItfJLIFNsANfgxurvYN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A47ZWwxGXj4E4B393YhG2OWvi9d.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "5.2",
+      "name": "Pixi Saves Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/zKyA3kPh3MZcvjakTnoj8uFACQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5pp6KfokSRI1ayE9oMi3gDzkidD.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
       "genres": [
+        "Adventure",
         "Animation"
       ],
-      "description": "An imaginative tale chronicling the adventures of a diverse band of crayons as they strive to protect not only their magical multihued homeland but the imagination of children everywhere from a terrifying monster."
+      "description": "During Christmas time, there are many people responsible for bringing toys to children around the world to make them happy. Some of them are Santa Claus, the Three Wise Men, the Baby Jesus, the witch Befana, and Father Snow. All of these characters call themselves \"genies,\" and they all work together to fill children's lives with happiness during those magical days. However, one day everything changes: one of them does not return to headquarters. And, as if that weren't enough, several of these genies also begin to disappear. Confusion and concern grow among this group of magical individuals."
     },
     {
       "id": "tt35712605",
@@ -648,18 +654,18 @@
       "description": "G.D. Naidu overcomes challenges and defies a repressive colonial regime to become one of India's greatest innovators."
     },
     {
-      "id": "tmdb:1694068",
+      "id": "tt37645628",
       "type": "movie",
-      "name": "Octopus",
-      "poster": "https://image.tmdb.org/t/p/w500/nxvNkJ9oHSw1LqajbyU5FmC1CII.jpg",
+      "name": "Garividi Lakshmi",
+      "poster": "https://image.tmdb.org/t/p/w500/qhZ01fVnKZ39zSboOgHWZ648wxa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lqE6OluU5yliQRH6bnEsXZT94O7.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "5.0",
       "genres": [
-        "Mystery",
-        "Thriller",
         "Drama",
-        "Horror"
+        "Family"
       ],
-      "description": "Mac lives by routine. Every object has its place, every action its sequence, and within the controlled stillness of his home, order offers comfort. Then comes disruption."
+      "description": "A gifted folk singer from North Andhra rises to fame through her captivating voice and Burra Katha performances, only to mysteriously disappear at the height of her popularity. Years later, a man sets out to unravel the mystery. What happened to Garividi Lakshmi?"
     },
     {
       "id": "tt0965649",
@@ -708,19 +714,17 @@
       "description": "Nobita and friends finds a secret underwater castle packed with mysteries and riches. With Doraemon's high-tech gadgets, they dive into an ocean adventure mixing humor, teamwork, and imagination in a breathtaking aquatic world."
     },
     {
-      "id": "tt4692656",
+      "id": "tt0498351",
       "type": "movie",
-      "name": "Tom and Jerry: Spy Quest",
-      "poster": "https://image.tmdb.org/t/p/w500/5tCVbv0OlEdhBSnK0f7xO39uLwn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vOjJf8avUb0yZbnpUBYq3y13wYj.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.1",
+      "name": "The Hero of Color City",
+      "poster": "https://image.tmdb.org/t/p/w500/7faybt9iItfJLIFNsANfgxurvYN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A47ZWwxGXj4E4B393YhG2OWvi9d.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "5.2",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
+        "Animation"
       ],
-      "description": "Two groups of classic cartoon characters come together in this fun-filled crossover with the popular action-adventure series Jonny Quest. Fans of all ages won't want to miss this heart-stopping romp as Tom and Jerry join Jonny Quest and his pal Hadji and embark on a dangerous spy mission in order to save the world."
+      "description": "An imaginative tale chronicling the adventures of a diverse band of crayons as they strive to protect not only their magical multihued homeland but the imagination of children everywhere from a terrifying monster."
     },
     {
       "id": "tt43727339",
@@ -738,19 +742,18 @@
       "description": "Photographer follows Veera, a troubled and obsessive photographer determined to prove his worth in a world that has long dismissed him. Driven by ambition and haunted by a painful past, he ventures deep into Mathikettan Solai, a mysterious reserve forest, to capture a rare and elusive natural phenomenon that could change his life forever."
     },
     {
-      "id": "tt43681681",
+      "id": "tt38192494",
       "type": "movie",
-      "name": "Enemy of the Smuggler",
-      "poster": "https://image.tmdb.org/t/p/w500/pDZxgWM1t2fTOB5IUyPJGlDFthl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8rWoBasSETn4gehWP9GjHgWQjRa.jpg",
+      "name": "Scene",
+      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
+      "imdbRating": "7.8",
       "genres": [
-        "Crime",
-        "Action",
+        "Comedy",
         "Thriller"
       ],
-      "description": "Amar and his friend Dheena make a living doing odd jobs around Chennai port. Burdened by debt, Amar faces losing the house his late father built, where he lives with his mother. He and Dheena approach Lingam, a local smuggling boss, hoping to earn enough money to recover the property. Using stolen customs login details and forged clearance documents, the friends help Lingam move containers through the port. Then Lingam is entrusted with clearing a container carrying 3,000 kilograms of heroin through Mundra port in Gujarat, where a newly appointed customs officer, Murali Krishna, has tightened checks on smuggling."
+      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride."
     },
     {
       "id": "tt0131479",
@@ -799,35 +802,19 @@
       "description": "Mr. Money is holding another World Martial Arts Tournament and Mr. Satan invites everyone in the world to join in. Little does he know that Bojack, an ancient villain who has escaped his prison, is competing. Since Goku is currently dead, it is up to Gohan, Vegeta, and Trunks to defeat Bojack and his henchman."
     },
     {
-      "id": "tt2560092",
+      "id": "tt4692656",
       "type": "movie",
-      "name": "The Magician's Elephant",
-      "poster": "https://image.tmdb.org/t/p/w500/cAoAgzOCxSytYBqqCQulhXNR3LB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNOyIDGW8YY6AYbz6nMvrVSHSXs.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "name": "Tom and Jerry: Spy Quest",
+      "poster": "https://image.tmdb.org/t/p/w500/5tCVbv0OlEdhBSnK0f7xO39uLwn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vOjJf8avUb0yZbnpUBYq3y13wYj.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.1",
       "genres": [
         "Animation",
-        "Adventure",
-        "Family",
-        "Fantasy",
-        "Comedy"
+        "Comedy",
+        "Family"
       ],
-      "description": "Peter is searching for his long-lost sister when he crosses paths with a fortune teller in the market square. His only question is: is his sister still alive? The answer, that he must find a mysterious elephant and the magician who will conjure it, sets Peter off on a journey to complete three seemingly impossible tasks that will change the face of his town forever."
-    },
-    {
-      "id": "tt43625955",
-      "type": "movie",
-      "name": "L&O - Law and Order",
-      "poster": "https://image.tmdb.org/t/p/w500/kOxmjIcNGx5Yq7Nms4oLWNDWrr1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bd8A5P7NtBRme88OW86hGNY0TdY.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "1.0",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "description": "After losing his son to a drug empire, DySP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown"
+      "description": "Two groups of classic cartoon characters come together in this fun-filled crossover with the popular action-adventure series Jonny Quest. Fans of all ages won't want to miss this heart-stopping romp as Tom and Jerry join Jonny Quest and his pal Hadji and embark on a dangerous spy mission in order to save the world."
     },
     {
       "id": "tt30460421",
@@ -845,19 +832,27 @@
       "description": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen."
     },
     {
-      "id": "tt32909364",
+      "id": "tt30768979",
       "type": "movie",
-      "name": "Mookuthi Amman 2",
-      "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+      "name": "Aadarsha Kutumbam House No 47",
+      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.0",
+      "imdbRating": "5.3",
       "genres": [
-        "Fantasy",
-        "Drama",
-        "Comedy"
+        "Family",
+        "Comedy",
+        "Action"
       ],
-      "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil."
+      "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united."
+    },
+    {
+      "id": "tt43681681",
+      "type": "movie",
+      "name": "Enemy of the Smuggler",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43681681.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows Amar and Dheena, two youngsters from Chennai slums who work for a Customs agent and join smuggling kingpin Lingam to clear a drug consignment, finding themselves caught in a web of crime and betrayal."
     },
     {
       "id": "tt5468022",
@@ -895,35 +890,37 @@
       "description": "After accepting an invitation from a mysterious trainer, Ash, Misty and Brock meet Mewtwo, an artificially created Pokémon who wants to do battle."
     },
     {
-      "id": "tt8452202",
+      "id": "tt0317219",
       "type": "movie",
-      "name": "PAW Patrol: Ready, Race, Rescue!",
-      "poster": "https://image.tmdb.org/t/p/w500/o0fA2vc5v25YqKZs0rsMb2o0GVi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9Kv8JLhvz6iQeqcxIut0BMEvIPz.jpg",
-      "releaseInfo": "2019",
+      "name": "Cars",
+      "poster": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+      "releaseInfo": "2006",
       "imdbRating": "7.1",
       "genres": [
         "Animation",
-        "Family",
-        "Fantasy",
-        "Adventure"
-      ],
-      "description": "It’s the Adventure Bay 500! The pups have built an awesome race track and are ready to be the pit crew for their race hero, The Whoosh! But when the legendary racer is unable to drive in the championship race, he calls on his biggest fan-pup Marshall to take the wheel and race in his place! Marshall has to overcome his lack of confidence and his dastardly competition, The Cheetah, to fulfill his dream of becoming the fastest race-pup ever!"
-    },
-    {
-      "id": "tt11792512",
-      "type": "movie",
-      "name": "Maya the Bee: The Golden Orb",
-      "poster": "https://image.tmdb.org/t/p/w500/tMS2qcbhbkFpcwLnbUE9o9IK4HH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v4xnYIVz91OtUZKDdBvJjFhFXTU.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
-      "genres": [
         "Adventure",
-        "Animation",
+        "Comedy",
         "Family"
       ],
-      "description": "When Maya, a headstrong little bee, and her best friend Willy, rescue an ant princess, they find themselves in the middle of an epic bug battle that will take them to strange new worlds and test their friendship to its limits."
+      "description": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs. On route across the country to the big Piston Cup Championship in California to compete against two seasoned pros, McQueen gets to know the town's offbeat characters."
+    },
+    {
+      "id": "tt2560092",
+      "type": "movie",
+      "name": "The Magician's Elephant",
+      "poster": "https://image.tmdb.org/t/p/w500/cAoAgzOCxSytYBqqCQulhXNR3LB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gNOyIDGW8YY6AYbz6nMvrVSHSXs.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Comedy"
+      ],
+      "description": "Peter is searching for his long-lost sister when he crosses paths with a fortune teller in the market square. His only question is: is his sister still alive? The answer, that he must find a mysterious elephant and the magician who will conjure it, sets Peter off on a journey to complete three seemingly impossible tasks that will change the face of his town forever."
     },
     {
       "id": "tt38489752",
@@ -940,19 +937,18 @@
       "description": "Set in Pollachi, the story follows a powerful landlord, Sivalingam Mandradiyar, who becomes obsessed with a rising actor, Kukanth Kumar, believing he is the next M.G.R. He pours his wealth into shaping the actor's career and political future. But as ambition and fame grow, so does the risk of downfall. Will it lead to power or ruin?"
     },
     {
-      "id": "tt42655940",
+      "id": "tmdb:1694068",
       "type": "movie",
-      "name": "Happy Journey",
-      "poster": "https://image.tmdb.org/t/p/w500/hN2I3bWNDorwrBaYzr4ocNFVDJP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z5LNU5zbxDDTlhEzhubUXPXgio.jpg",
+      "name": "Octopus",
+      "poster": "https://image.tmdb.org/t/p/w500/nxvNkJ9oHSw1LqajbyU5FmC1CII.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
       "genres": [
-        "Family",
-        "Comedy",
-        "Adventure"
+        "Mystery",
+        "Thriller",
+        "Drama",
+        "Horror"
       ],
-      "description": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery."
+      "description": "Mac lives by routine. Every object has its place, every action its sequence, and within the controlled stillness of his home, order offers comfort. Then comes disruption."
     },
     {
       "id": "tt5468018",
@@ -989,36 +985,35 @@
       "description": "Ash and his friends must stop a greedy media mogul from using the shape-shifting Zoroark to capture the time-travelling Celebi."
     },
     {
-      "id": "tt1623288",
+      "id": "tt31462663",
       "type": "movie",
-      "name": "ParaNorman",
-      "poster": "https://image.tmdb.org/t/p/w500/9DZPtuYTKYxt6vzHvZ5FLThG4fl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.1",
+      "name": "Midnight Mission",
+      "poster": "https://image.tmdb.org/t/p/w500/35HgeVbp2odg2squXCw6f5lP8GM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4HODVq56nuHqEgORTToyuXr35pP.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "5.5",
       "genres": [
-        "Family",
         "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "description": "In the town of Blithe Hollow, Norman Babcock can speak to the dead, but no one other than his eccentric new friend believes his ability is real. One day, Norman's eccentric uncle tells him of a ritual he must perform to protect the town from a curse cast by a witch centuries ago."
-    },
-    {
-      "id": "tt6685596",
-      "type": "movie",
-      "name": "Maya the Bee: The Honey Games",
-      "poster": "https://image.tmdb.org/t/p/w500/yx4jdeTbDvZfmHPpd0D3L78VYDB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tRGTWuCQ4x51jvvra4R6BeMpp7s.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.8",
-      "genres": [
         "Comedy",
         "Family",
-        "Animation",
-        "Adventure"
+        "Science Fiction"
       ],
-      "description": "Following an unproductive harvest season, it’s up to Maya and her brave friends to save their hive by competing in a series of games."
+      "description": "The Minions will try anything to help Agnes overcome her fear of the dark, even if it involves going into outer space."
+    },
+    {
+      "id": "tt11792512",
+      "type": "movie",
+      "name": "Maya the Bee: The Golden Orb",
+      "poster": "https://image.tmdb.org/t/p/w500/tMS2qcbhbkFpcwLnbUE9o9IK4HH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v4xnYIVz91OtUZKDdBvJjFhFXTU.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family"
+      ],
+      "description": "When Maya, a headstrong little bee, and her best friend Willy, rescue an ant princess, they find themselves in the middle of an epic bug battle that will take them to strange new worlds and test their friendship to its limits."
     },
     {
       "id": "tt27681354",
@@ -1034,19 +1029,6 @@
         "Thriller"
       ],
       "description": "A covert team of elite operatives are living in the shadows. When a ruthless despot steals a billion-dollar fortune, they're sent to take it back—an impossible heist that erupts into a deadly game of strategy, deception and survival."
-    },
-    {
-      "id": "tt39378361",
-      "type": "movie",
-      "name": "Mayookha",
-      "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "Mayookha, a young professional living alone in a bustling city, finds herself caught in a nightmare when a series of brutal murders targeting single women sends shockwaves through the city. As strange occurrences begin unfolding inside her apartment, she grows increasingly convinced that she is the killer's next target."
     },
     {
       "id": "tt5468016",
@@ -1084,38 +1066,50 @@
       "description": "When the sadness of her father's disappearance gets to Molly Hale, she unknowingly uses the Unown to create her own dream world along with Entei, who she believes to be her father. When Entei kidnaps Ash's mother, Ash — alongside Misty and Brock — invade the mansion looking for his mom and trying to stop the mysteries of Molly's Dream World and Entei!"
     },
     {
-      "id": "tt1686865",
+      "id": "tt0438097",
       "type": "movie",
-      "name": "Buddha: The Great Departure",
-      "poster": "https://image.tmdb.org/t/p/w500/2hPrb9XuZSwmY6MVtWjUvczPQtG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bHtZJiGIHozTz9EgBswDFMJ70ly.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.4",
+      "name": "Ice Age: The Meltdown",
+      "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.7",
       "genres": [
-        "Adventure",
         "Animation",
-        "Drama",
-        "History",
-        "Horror"
+        "Family",
+        "Comedy",
+        "Adventure"
       ],
-      "description": "Prince Siddhartha is heir to the Shakya kingdom, which is constantly at war with the more powerful Kosala kingdom. His father tries to raise as him as a warrior leader and to shield him from the miseries of the world. Meeting the young outcast girl Migaila, Siddhartha experiences love for the first time but also witnesses the suffering that afflicts humankind. Meanwhile, in Kosala, Chapra rises through the military, despite his lowly origins, to become a hero and general of the army. A final showdown between the two kingdoms forces Siddhartha to re-evaluate the path he is following."
+      "description": "Diego, Manny and Sid return in this sequel to the hit animated movie Ice Age. This time around, the deep freeze is over, and the ice-covered earth is starting to melt, which will destroy the trio's cherished valley. The impending disaster prompts them to reunite and warn all the other beasts about the desperate situation."
     },
     {
-      "id": "tt9848626",
+      "id": "tt6685596",
       "type": "movie",
-      "name": "Hotel Transylvania: Transformania",
-      "poster": "https://image.tmdb.org/t/p/w500/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
+      "name": "Maya the Bee: The Honey Games",
+      "poster": "https://image.tmdb.org/t/p/w500/yx4jdeTbDvZfmHPpd0D3L78VYDB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRGTWuCQ4x51jvvra4R6BeMpp7s.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.8",
       "genres": [
-        "Animation",
         "Comedy",
         "Family",
-        "Adventure",
-        "Fantasy"
+        "Animation",
+        "Adventure"
       ],
-      "description": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy."
+      "description": "Following an unproductive harvest season, it’s up to Maya and her brave friends to save their hive by competing in a series of games."
+    },
+    {
+      "id": "tt43625955",
+      "type": "movie",
+      "name": "L&O - Law and Order",
+      "poster": "https://image.tmdb.org/t/p/w500/kOxmjIcNGx5Yq7Nms4oLWNDWrr1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bd8A5P7NtBRme88OW86hGNY0TdY.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "1.0",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "After losing his son to a drug empire, DySP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown"
     },
     {
       "id": "tt12042730",
@@ -1133,18 +1127,19 @@
       "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
     },
     {
-      "id": "tt27541778",
+      "id": "tt32909364",
       "type": "movie",
-      "name": "Anomie",
-      "poster": "https://image.tmdb.org/t/p/w500/j0ZLUMdBimCAkblfcaBlrGzzYoq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l76qBudwAJ3TfK4W2Fu6iWbDlhO.jpg",
+      "name": "Mookuthi Amman 2",
+      "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.3",
+      "imdbRating": "4.0",
       "genres": [
-        "Crime",
-        "Thriller"
+        "Fantasy",
+        "Drama",
+        "Comedy"
       ],
-      "description": "Zaara, a relentless sister seeking answers in her brother's unresolved case, confronts a police officer after days of failed investigation. As faith in the system erodes, she pursues the truth on parallel paths, leading to a haunting revelation."
+      "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil."
     },
     {
       "id": "tt5502946",
@@ -1179,36 +1174,35 @@
       "description": "Ash meets the Mythical Pokémon Volcanion when it crashes down from the sky, creating a cloud of dust—and a mysterious force binds the two of them together! Volcanion despises humans and tries to get away, but it’s forced to drag Ash along as it continues its rescue mission. They arrive in a city of cogs and gears, where a corrupt official has stolen the ultimate invention: the Artificial Pokémon Magearna, created 500 years ago. He plans to use its mysterious power to take control of this mechanical kingdom! Can Ash and Volcanion work together to rescue Magearna? One of the greatest battles in Pokémon history is about to unfold!"
     },
     {
-      "id": "tt0252227",
+      "id": "tt11892080",
       "type": "movie",
-      "name": "Alvin and the Chipmunks Meet the Wolfman",
-      "poster": "https://image.tmdb.org/t/p/w500/xvAGKjbAl2F71hterQ6BpPzQMEc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jcnBMFPHBv7virxCsei21xmhi4m.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.9",
+      "name": "The Deal",
+      "poster": "https://image.tmdb.org/t/p/w500/i6HXZKOpWe0OdAmbpjTa7aE3Xsf.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.0",
       "genres": [
-        "Family",
-        "Fantasy",
-        "Comedy",
         "Animation",
-        "Music"
+        "Documentary",
+        "Family"
       ],
-      "description": "As Alvin struggles with nightmares involving werewolves, the school play of Jekyll & Hyde is in jeopardy when the lead, Alvin, is suspended. In an attempt to boost his confidence, the principal suggests Theodore, who's suddenly going through some canine changes."
+      "description": "Stop-motion animation on the arranging of marriages in 1950/60s set in the Eastern-Polish borderland. The script is based on a part of Mikołaj Smyk's diary, the director's grandfather. The biographical objects used in the animation, such as an authentic headscarf, Polish and Russian books, the copy of Mikołaj Smyk's diary and photographs help situate the story in its original environment."
     },
     {
-      "id": "tt35866986",
+      "id": "tt9848626",
       "type": "movie",
-      "name": "How to Rob a Bank",
-      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "name": "Hotel Transylvania: Transformania",
+      "poster": "https://image.tmdb.org/t/p/w500/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Animation",
+        "Comedy",
+        "Family",
+        "Adventure",
+        "Fantasy"
       ],
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet."
+      "description": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy."
     },
     {
       "id": "tt32572716",
@@ -1223,6 +1217,21 @@
         "Crime"
       ],
       "description": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder."
+    },
+    {
+      "id": "tt42655940",
+      "type": "movie",
+      "name": "Happy Journey",
+      "poster": "https://image.tmdb.org/t/p/w500/hN2I3bWNDorwrBaYzr4ocNFVDJP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z5LNU5zbxDDTlhEzhubUXPXgio.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "description": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery."
     },
     {
       "id": "tt2197823",
@@ -1255,34 +1264,20 @@
       "description": "A young athlete whose running days might be behind her, a compulsive liar, a shy researcher, a bitter old woman, and a little girl with a big secret—the only thing they have in common is the annual Wind Festival in Fula City.  The festival celebrates the Legendary Pokémon Lugia, who brings the wind that powers this seaside city. When a series of threats endangers not just the festival, but all the people and Pokémon of Fula City, it’ll take more than just Satoshi and Pikachu to save the day! Can everyone put aside their differences and work together—or will it all end in destruction?"
     },
     {
-      "id": "tt0142233",
+      "id": "tt1623288",
       "type": "movie",
-      "name": "Dragon Ball Z: The Tree of Might",
-      "poster": "https://image.tmdb.org/t/p/w500/fDX4Dp8IKvjBAaEb5MOJrGkxWX0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9mZGGJJP04RBmrzh9XVSfqRXl0d.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "6.5",
+      "name": "ParaNorman",
+      "poster": "https://image.tmdb.org/t/p/w500/9DZPtuYTKYxt6vzHvZ5FLThG4fl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
       "genres": [
-        "Action",
+        "Family",
         "Animation",
-        "Science Fiction",
-        "TV Movie"
+        "Adventure",
+        "Comedy"
       ],
-      "description": "Goku and friends must stop a band of space pirates from consuming fruit from the Tree of Might before it's destructive powers drain Earth's energy."
-    },
-    {
-      "id": "tt52803314",
-      "type": "movie",
-      "name": "Modern Missamma",
-      "poster": "https://image.tmdb.org/t/p/w500/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1ADKeeDP3dJxEgSoNI9z55j45Nx.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Gowtham, a site engineer who is ready to settle down, meets Viha, a young woman who wants nothing to do with marriage. As he digs into the reason behind her stand, their clash of views turns into a playful romantic tug-of-war."
+      "description": "In the town of Blithe Hollow, Norman Babcock can speak to the dead, but no one other than his eccentric new friend believes his ability is real. One day, Norman's eccentric uncle tells him of a ritual he must perform to protect the town from a curse cast by a witch centuries ago."
     },
     {
       "id": "tt39578551",
@@ -1299,19 +1294,17 @@
       "description": "They're back! BTS gathers in LA to record their album \"Arirang\" in this documentary offering unprecedented access to the band as they enter a new era."
     },
     {
-      "id": "tt39239818",
+      "id": "tt39378361",
       "type": "movie",
-      "name": "Haiku",
-      "poster": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/40bzHa8LA48yUbXeh6TACnUcOu3.jpg",
+      "name": "Mayookha",
+      "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.0",
       "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
+        "Thriller"
       ],
-      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive."
+      "description": "Mayookha, a young professional living alone in a bustling city, finds herself caught in a nightmare when a series of brutal murders targeting single women sends shockwaves through the city. As strange occurrences begin unfolding inside her apartment, she grows increasingly convinced that she is the killer's next target."
     },
     {
       "id": "tt3686130",
@@ -1354,36 +1347,18 @@
       "description": "On their way through the Battle Frontier, Ash and friends meet up with a Pokémon Ranger who's mission is to deliever the egg of Manaphy to a temple on the ocean's floor. However, a greedy pirate wants the power of Manaphy to himself."
     },
     {
-      "id": "tt29355505",
+      "id": "tt8752498",
       "type": "movie",
-      "name": "Toy Story 5",
-      "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "name": "Wonder Woman: Bloodlines",
+      "poster": "https://image.tmdb.org/t/p/w500/w1SBqj0fn1j72ST5i1jauWo3swT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/645T4C9rip5mvK2UrwTmLPIuKYd.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
       "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
+        "Science Fiction",
+        "Animation"
       ],
-      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
-    },
-    {
-      "id": "tt0837562",
-      "type": "movie",
-      "name": "Hotel Transylvania",
-      "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5rARlA8beRAVXPYzSaF2NoS8Ry5.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "Welcome to Hotel Transylvania, Dracula's lavish five-stake resort, where monsters and their families can live it up and no humans are allowed. One special weekend, Dracula has invited all his best friends to celebrate his beloved daughter Mavis's 118th birthday. For Dracula catering to all of these legendary monsters is no problem but the party really starts when one ordinary guy stumbles into the hotel and changes everything!"
+      "description": "Witness the legendary origin of renowned Justice League member Wonder Woman as she fights for good with her sword and magic lasso. Equally strong in body, heart and will, she makes it her mission to help a troubled young girl enlisted by a deadly organization known as Villainy, Inc., whose criminal members have their sights set on invading Themyscira, Wonder Woman’s paradise home. The battle will be epic, because if there's one thing an Amazon knows, it’s war!"
     },
     {
       "id": "tt36153493",
@@ -1400,20 +1375,18 @@
       "description": "An ex-black ops team reunite to pull off a desperate heist in order to save the life of their leader’s eight-year-old daughter."
     },
     {
-      "id": "tt43723233",
+      "id": "tt27541778",
       "type": "movie",
-      "name": "Drones",
-      "poster": "https://image.tmdb.org/t/p/w500/k14luImbnzAhFZzqFKgvVrnOF4D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg",
+      "name": "Anomie",
+      "poster": "https://image.tmdb.org/t/p/w500/j0ZLUMdBimCAkblfcaBlrGzzYoq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l76qBudwAJ3TfK4W2Fu6iWbDlhO.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "5.3",
       "genres": [
-        "Romance",
-        "Comedy",
-        "Mystery",
-        "Horror",
-        "Fantasy"
+        "Crime",
+        "Thriller"
       ],
-      "description": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a doll house of trapped souls, and a cop cursed by love collide in a surreal world."
+      "description": "Zaara, a relentless sister seeking answers in her brother's unresolved case, confronts a police officer after days of failed investigation. As faith in the system erodes, she pursues the truth on parallel paths, leading to a haunting revelation."
     },
     {
       "id": "tt1033485",
@@ -1461,6 +1434,37 @@
       "description": "After defeating Frieza, Goku returns to Earth and goes on a camping trip with Gohan and Krillin. Everything is normal until Cooler - Frieza's brother - sends three henchmen after Goku. A long fight ensues between our heroes and Cooler, in which he transforms into the fourth stage of his evolution and has the edge in the fight... until Goku transforms into a Super Saiyan."
     },
     {
+      "id": "tt0837562",
+      "type": "movie",
+      "name": "Hotel Transylvania",
+      "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5rARlA8beRAVXPYzSaF2NoS8Ry5.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "Welcome to Hotel Transylvania, Dracula's lavish five-stake resort, where monsters and their families can live it up and no humans are allowed. One special weekend, Dracula has invited all his best friends to celebrate his beloved daughter Mavis's 118th birthday. For Dracula catering to all of these legendary monsters is no problem but the party really starts when one ordinary guy stumbles into the hotel and changes everything!"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet."
+    },
+    {
       "id": "tt21109552",
       "type": "movie",
       "name": "Gangnam Zombie",
@@ -1476,32 +1480,12 @@
       "description": "Citizens from upscale Gangnam in Seoul start experiencing unusual and terrifying symptoms, devolving into inhuman creatures, leaving only a few survivors with the possibility to make it out alive."
     },
     {
-      "id": "tt39309264",
+      "id": "tt39239818",
       "type": "movie",
-      "name": "Crazy Kalyanam",
-      "poster": "https://image.tmdb.org/t/p/w500/2PkDjtB12KHFE4tj7P1oVMHrCbO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
+      "name": "Haiku",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39239818.jpg?fallback=true",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "The story focuses on a village girl, played by Anupama Parameswaran, who faces struggles regarding her inability to get married, which drives the comedic and family-oriented plot."
-    },
-    {
-      "id": "tt1388333",
-      "type": "movie",
-      "name": "Crayon Shinchan the Movie: Roar! Kasukabe Animal Kingdom",
-      "poster": "https://image.tmdb.org/t/p/w500/5X0D5fuiuZ4igQBs4KYAl9fMWdZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qU40JRrV7r4QrOJkpBFo7sJjrTe.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Shin-chan's parents have turned into animals, and environmental extremists are to blame! Shin-chan's going to have to put things right."
+      "description": "One young man, a swirl of handwritten poems, and a partner worth every word. This quirky, feel-good romance turns everyday affection into an unforgettable, verse-filled love story."
     }
   ]
 }

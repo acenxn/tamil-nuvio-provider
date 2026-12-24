@@ -1,6 +1,30 @@
 {
   "metas": [
     {
+      "id": "tt39228907",
+      "type": "movie",
+      "name": "Anali",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39228907.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "One night. Three deadly hunters. A mother who will do anything to protect her child. Set against the tense backdrop of an impending global war, [Insert Movie Title] follows Jansi as she uses sheer survival instinct to outwit Lal Chetta, Khan Bhai, and Ranga Reddy in a breathless, high-octane fight to see the morning light."
+    },
+    {
+      "id": "tt25402450",
+      "type": "movie",
+      "name": "Mareechika",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt25402450.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows Venkata Laxmi, a village girl who claims Sanju has been murdered, and introduces Mareechika, a US-returned woman, into his life, leading to shifting relationships and a murder investigation."
+    },
+    {
+      "id": "tt38721131",
+      "type": "movie",
+      "name": "Athiradi",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38721131.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Driven by pure rebellion and a legendary love for campus life, an energetic student named Samkutty successfully revives his college’s long-banned annual festival. But the triumph is short-lived; the massive celebration reignites a fierce, deep-seated rivalry with a rival faction, turning a week of music and joy into a chaotic, out-of-control battleground for dominance."
+    },
+    {
       "id": "tt28351240",
       "type": "movie",
       "name": "The Rise of Ashoka",

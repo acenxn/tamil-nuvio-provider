@@ -40,7 +40,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
         "Fantasy",
@@ -51,33 +51,37 @@
       "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever."
     },
     {
-      "id": "tt1985949",
+      "id": "tt6095472",
       "type": "movie",
-      "name": "The Angry Birds Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o4mhrLxv6I70kvYA42qANGUF7ya.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.3",
+      "name": "The Angry Birds Movie 2",
+      "poster": "https://image.tmdb.org/t/p/w500/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tTVjF5q63fli9ecSg5L9ljHibKJ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
         "Adventure",
         "Comedy",
-        "Family"
+        "Family",
+        "Action"
       ],
-      "description": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to."
+      "description": "Red, Chuck, Bomb and the rest of their feathered friends are surprised when a green pig suggests that they put aside their differences and unite to fight a common threat. Aggressive birds from an island covered in ice are planning to use an elaborate weapon to destroy the fowl and swine."
     },
     {
-      "id": "tt51227859",
+      "id": "tt44090225",
       "type": "movie",
-      "name": "Untold: One Giant Upset",
-      "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
+      "name": "Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.0",
+      "imdbRating": "7.0",
       "genres": [
-        "Documentary"
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Action"
       ],
-      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII."
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl."
     },
     {
       "id": "tt21357150",
@@ -95,18 +99,17 @@
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
     },
     {
-      "id": "tt27730178",
+      "id": "tt32915949",
       "type": "movie",
-      "name": "बकरी।",
-      "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
+      "name": "Udumbanchola Vision",
+      "poster": "https://image.tmdb.org/t/p/w500/il0Dcehjz3cjBRwqlGW34RcgFto.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5gWIT2xAtosvaHgfskoIUNfKNiq.jpg",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
+      "description": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges."
     },
     {
       "id": "tt38123579",
@@ -163,32 +166,33 @@
       "description": "The Mighty Little Defenders receive an urgent call for help from the Land of Light and set out without hesitation on a perilous rescue mission, facing hidden conspiracies and powerful foes. Can the goats and wolves break through the darkness and restore the light? What fate awaits the Land of Light… The final battle between light and darkness is about to begin."
     },
     {
-      "id": "tt2557478",
+      "id": "tt1985949",
       "type": "movie",
-      "name": "Pacific Rim: Uprising",
-      "poster": "https://image.tmdb.org/t/p/w500/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oMaj75G2WFw66xI1TREg1hrToSg.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.1",
+      "name": "The Angry Birds Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o4mhrLxv6I70kvYA42qANGUF7ya.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.3",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Science Fiction"
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family"
       ],
-      "description": "It has been ten years since The Battle of the Breach and the oceans are still, but restless. Vindicated by the victory at the Breach, the Jaeger program has evolved into the most powerful global defense force in human history. The PPDC now calls upon the best and brightest to rise up and become the next generation of heroes when the Kaiju threat returns."
+      "description": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to."
     },
     {
-      "id": "tt35434009",
+      "id": "tmdb:1853496",
       "type": "movie",
-      "name": "Delivery Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/simwM18UKG0DSZXvzdKYM6ihUch.jpg",
+      "name": "Chitukurinji",
+      "poster": "https://image.tmdb.org/t/p/w500/3vdXL3s7vep6gFMgb8OpZVQDTXT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5U9L2Ld0cGGQvQllyBIjMPF8hFR.jpg",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Drama"
+        "Romance",
+        "Fantasy"
       ],
-      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever."
+      "description": "Set against the rich cultural landscapes of South India, Chitukurinji follows a male research scholar from Cochin and a female doctor from Nellore, whose lives intertwine through extraordinary events that shape their destinies.As their journeys unfold, they discover profound connections, timeless love, and remarkable stories that bridge generations. Guided by nature and the power of destiny, their paths lead to an extraordinary revelation where love transcends time, hearts unite across generations, and nature illuminates the beautiful truth that connects them all."
     },
     {
       "id": "tt43748976",
@@ -204,18 +208,6 @@
         "Crime"
       ],
       "description": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people."
-    },
-    {
-      "id": "tt7852926",
-      "type": "movie",
-      "name": "Titanic",
-      "poster": "https://image.tmdb.org/t/p/w500/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mKqBgSkWbU1TH3kYTSFJz1SGJOj.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ]
     },
     {
       "id": "tt47656914",
@@ -275,33 +267,31 @@
       "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
     },
     {
-      "id": "tt1663662",
+      "id": "tt2557478",
       "type": "movie",
-      "name": "Pacific Rim",
-      "poster": "https://image.tmdb.org/t/p/w500/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.0",
+      "name": "Pacific Rim: Uprising",
+      "poster": "https://image.tmdb.org/t/p/w500/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oMaj75G2WFw66xI1TREg1hrToSg.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.1",
       "genres": [
         "Action",
-        "Science Fiction",
-        "Adventure"
+        "Fantasy",
+        "Science Fiction"
       ],
-      "description": "Using massive piloted robots to combat the alien threat, Earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as Earth's final hope against the mounting apocalypse."
+      "description": "It has been ten years since The Battle of the Breach and the oceans are still, but restless. Vindicated by the victory at the Breach, the Jaeger program has evolved into the most powerful global defense force in human history. The PPDC now calls upon the best and brightest to rise up and become the next generation of heroes when the Kaiju threat returns."
     },
     {
-      "id": "tt43986787",
+      "id": "tt7852926",
       "type": "movie",
-      "name": "Orijinal",
-      "poster": "https://image.tmdb.org/t/p/w500/6awkjiQxV4y8R19cDuHvBg85iyK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vTninyGucuZViOAQGbLs3fPaBcc.jpg",
+      "name": "Titanic",
+      "poster": "https://image.tmdb.org/t/p/w500/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mKqBgSkWbU1TH3kYTSFJz1SGJOj.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.7",
       "genres": [
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "Orijinal is a time-travel story that blends humour, fantasy, thriller, and emotion. At its heart is the unusual bond between two versions of the same person from different timelines."
+        "Comedy",
+        "Romance"
+      ]
     },
     {
       "id": "tt49855692",
@@ -317,21 +307,6 @@
         "Thriller"
       ],
       "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town."
-    },
-    {
-      "id": "tt1764551",
-      "type": "movie",
-      "name": "Psycho Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
-      ],
-      "description": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined."
     },
     {
       "id": "tt41296534",
@@ -390,34 +365,32 @@
       "description": "After concluding the opening ceremony of the Demon Kingdom Federation Tempest, Rimuru and his companions are invited by the Celestial Emperor Hermesia of the great elven nation – the Magi Dynasty Salion – to visit her private resort island. As the group enjoys their brief vacation, a mysterious woman named Yura appears. A new incident unfolds against the backdrop of the boundless azure sea."
     },
     {
-      "id": "tt0923811",
+      "id": "tt1663662",
       "type": "movie",
-      "name": "Evangelion: 1.0 You Are (Not) Alone",
-      "poster": "https://image.tmdb.org/t/p/w500/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ktzhr2m6y98PtwOdfOtTA0X232m.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.6",
+      "name": "Pacific Rim",
+      "poster": "https://image.tmdb.org/t/p/w500/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
       "genres": [
-        "Animation",
-        "Science Fiction",
         "Action",
-        "Drama"
+        "Science Fiction",
+        "Adventure"
       ],
-      "description": "After the Second Impact, Tokyo-3 is being attacked by giant monsters called Angels that seek to eradicate humankind. The child Shinji’s objective is to fight the Angels by piloting one of the mysterious Evangelion mecha units. A remake of the first six episodes of GAINAX’s famous 1996 anime series. The film was retitled “Evangelion: 1.01” for its DVD release and “Evangelion: 1.11” for a release with additional scenes."
+      "description": "Using massive piloted robots to combat the alien threat, Earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as Earth's final hope against the mounting apocalypse."
     },
     {
-      "id": "tt32338669",
+      "id": "tt51227859",
       "type": "movie",
-      "name": "Mutiny",
-      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+      "name": "Untold: One Giant Upset",
+      "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "6.0",
       "genres": [
-        "Action",
-        "Thriller"
+        "Documentary"
       ],
-      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
+      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII."
     },
     {
       "id": "tt22754948",
@@ -435,16 +408,18 @@
       "description": "Caught between family duty and romantic love, a young man faces an impossible choice."
     },
     {
-      "id": "tt39978615",
+      "id": "tt27730178",
       "type": "movie",
-      "name": "Flag",
-      "poster": "https://image.tmdb.org/t/p/w500/dqkqJJcH8sWbc8J4AcCd6aLxBYa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gkuIElBzaQ4bkqBX2jYtSmRX0Rc.jpg",
+      "name": "G.O.A.T",
+      "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
       "releaseInfo": "2026",
       "genres": [
+        "Action",
+        "Comedy",
         "Drama"
       ],
-      "description": "Flag transforms the tricolor into a living symbol of India's journey. Through the eyes of a boy, it becomes the story of every citizen a stirring reminder of courage, unity, and the pride that binds us together as a nation."
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
     },
     {
       "id": "tt38354266",
@@ -486,20 +461,33 @@
       "description": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?"
     },
     {
-      "id": "tt2458948",
+      "id": "tt0923811",
       "type": "movie",
-      "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-      "poster": "https://image.tmdb.org/t/p/w500/md5wZRRj8biHrGtyitgBZo7674t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
+      "name": "Evangelion: 1.0 You Are (Not) Alone",
+      "poster": "https://image.tmdb.org/t/p/w500/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ktzhr2m6y98PtwOdfOtTA0X232m.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.6",
       "genres": [
         "Animation",
-        "Action",
         "Science Fiction",
+        "Action",
         "Drama"
       ],
-      "description": "In the aftermath of the Fourth Impact, stranded without their Evangelions, Shinji, Asuka and Rei find refuge in one of the rare pockets of humanity that still exist on the ruined planet Earth. There, each lives a life far different from their days as an Evangelion pilot. However, the danger to the world is far from over. A new impact is looming on the horizon—one that will prove to be the true end of Evangelion."
+      "description": "After the Second Impact, Tokyo-3 is being attacked by giant monsters called Angels that seek to eradicate humankind. The child Shinji’s objective is to fight the Angels by piloting one of the mysterious Evangelion mecha units. A remake of the first six episodes of GAINAX’s famous 1996 anime series. The film was retitled “Evangelion: 1.01” for its DVD release and “Evangelion: 1.11” for a release with additional scenes."
+    },
+    {
+      "id": "tt35434009",
+      "type": "movie",
+      "name": "Delivery Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/simwM18UKG0DSZXvzdKYM6ihUch.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever."
     },
     {
       "id": "tt44090278",
@@ -514,21 +502,6 @@
         "Comedy"
       ],
       "description": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two."
-    },
-    {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana: Rise of a Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
     },
     {
       "id": "tt50107649",
@@ -586,33 +559,34 @@
       "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending."
     },
     {
-      "id": "tt0860907",
+      "id": "tt2458948",
       "type": "movie",
-      "name": "Evangelion: 3.0 You Can (Not) Redo",
-      "poster": "https://image.tmdb.org/t/p/w500/d0s1xvykzl0kz7fP5S2ROYqphdz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q0PBB2RCrOAZrZjqJKhL3ibTV8b.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
+      "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+      "poster": "https://image.tmdb.org/t/p/w500/md5wZRRj8biHrGtyitgBZo7674t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
-        "Science Fiction",
         "Action",
+        "Science Fiction",
         "Drama"
       ],
-      "description": "Fourteen years after Third Impact, Shinji Ikari awakens to a world he does not remember. He hasn't aged, much of Earth is laid in ruins, NERV has been dismantled, and people who he once protected have turned against him. Befriending the enigmatic Kaworu Nagisa, Shinji continues the fight against the angels and realizes the fighting is far from over, even when it could be against his former allies."
+      "description": "In the aftermath of the Fourth Impact, stranded without their Evangelions, Shinji, Asuka and Rei find refuge in one of the rare pockets of humanity that still exist on the ruined planet Earth. There, each lives a life far different from their days as an Evangelion pilot. However, the danger to the world is far from over. A new impact is looming on the horizon—one that will prove to be the true end of Evangelion."
     },
     {
-      "id": "tt42480032",
+      "id": "tt43986787",
       "type": "movie",
-      "name": "Love Bite",
-      "poster": "https://image.tmdb.org/t/p/w500/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
+      "name": "Orijinal",
+      "poster": "https://image.tmdb.org/t/p/w500/6awkjiQxV4y8R19cDuHvBg85iyK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vTninyGucuZViOAQGbLs3fPaBcc.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "5.7",
       "genres": [
-        "Horror",
-        "Comedy"
+        "Science Fiction",
+        "Thriller"
       ],
-      "description": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival."
+      "description": "Orijinal is a time-travel story that blends humour, fantasy, thriller, and emotion. At its heart is the unusual bond between two versions of the same person from different timelines."
     },
     {
       "id": "tt38984184",
@@ -629,18 +603,19 @@
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain."
     },
     {
-      "id": "tt37501891",
+      "id": "tt1764551",
       "type": "movie",
-      "name": "ENE Repeat",
-      "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+      "name": "Psycho Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "6.6",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Crime",
+        "Horror",
+        "Mystery"
       ],
-      "description": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams."
+      "description": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined."
     },
     {
       "id": "tt39528902",
@@ -700,20 +675,34 @@
       "description": "Buzz Lightyear must battle Emperor Zurg with the help of three hopefuls who insist on being his partners."
     },
     {
-      "id": "tt0860906",
+      "id": "tt0860907",
       "type": "movie",
-      "name": "Evangelion: 2.0 You Can (Not) Advance",
-      "poster": "https://image.tmdb.org/t/p/w500/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pzsVGcufDdBLmvagKyLFKaeA4O5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.8",
+      "name": "Evangelion: 3.0 You Can (Not) Redo",
+      "poster": "https://image.tmdb.org/t/p/w500/d0s1xvykzl0kz7fP5S2ROYqphdz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q0PBB2RCrOAZrZjqJKhL3ibTV8b.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
       "genres": [
         "Animation",
         "Science Fiction",
         "Action",
         "Drama"
       ],
-      "description": "Under constant attack by monstrous creatures called Angels that seek to eradicate humankind, U.N. Special Agency NERV introduces two new EVA pilots to help defend the city of Tokyo-3: the mysterious Makinami Mari Illustrous and the intense Asuka Langley Shikinami. Meanwhile, Gendo Ikari and SEELE proceed with a secret project that involves both Rei and Shinji."
+      "description": "Fourteen years after Third Impact, Shinji Ikari awakens to a world he does not remember. He hasn't aged, much of Earth is laid in ruins, NERV has been dismantled, and people who he once protected have turned against him. Befriending the enigmatic Kaworu Nagisa, Shinji continues the fight against the angels and realizes the fighting is far from over, even when it could be against his former allies."
+    },
+    {
+      "id": "tt32338669",
+      "type": "movie",
+      "name": "Mutiny",
+      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
     },
     {
       "id": "tt38915678",
@@ -729,6 +718,18 @@
         "Crime"
       ],
       "description": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them."
+    },
+    {
+      "id": "tt39978615",
+      "type": "movie",
+      "name": "Flag",
+      "poster": "https://image.tmdb.org/t/p/w500/dqkqJJcH8sWbc8J4AcCd6aLxBYa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkuIElBzaQ4bkqBX2jYtSmRX0Rc.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Flag transforms the tricolor into a living symbol of India's journey. Through the eyes of a boy, it becomes the story of every citizen a stirring reminder of courage, unity, and the pride that binds us together as a nation."
     },
     {
       "id": "tt26931203",
@@ -777,6 +778,22 @@
       "description": "With the first anniversary of her wedding to Tarzan beckoning, Jane ponders how to make it the perfect English celebration."
     },
     {
+      "id": "tt0860906",
+      "type": "movie",
+      "name": "Evangelion: 2.0 You Can (Not) Advance",
+      "poster": "https://image.tmdb.org/t/p/w500/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pzsVGcufDdBLmvagKyLFKaeA4O5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "description": "Under constant attack by monstrous creatures called Angels that seek to eradicate humankind, U.N. Special Agency NERV introduces two new EVA pilots to help defend the city of Tokyo-3: the mysterious Makinami Mari Illustrous and the intense Asuka Langley Shikinami. Meanwhile, Gendo Ikari and SEELE proceed with a secret project that involves both Rei and Shinji."
+    },
+    {
       "id": "tt31969655",
       "type": "movie",
       "name": "The Paradise",
@@ -791,19 +808,19 @@
       "description": "In 1980s Secunderabad, a marginalized tribe battles discrimination and fights for citizenship under an unexpected leader's guidance, challenging systemic oppression."
     },
     {
-      "id": "tt39460608",
+      "id": "tt27988879",
       "type": "movie",
-      "name": "Aaram",
-      "poster": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
+      "name": "Ramayana: Rise of a Legend",
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
+      "imdbRating": "7.4",
       "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
-      "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide."
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
     },
     {
       "id": "tt19770970",
@@ -853,6 +870,19 @@
       "description": "In 1940, the world is besieged by World War II. Wendy, all grown up, has two children; including Jane, who does not believe Wendy's stories about Peter Pan."
     },
     {
+      "id": "tt42480032",
+      "type": "movie",
+      "name": "Love Bite",
+      "poster": "https://image.tmdb.org/t/p/w500/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "description": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival."
+    },
+    {
       "id": "tt38126135",
       "type": "movie",
       "name": "Paris Cafe",
@@ -866,19 +896,18 @@
       "description": "Olivizhiyaal, from the u.s., dreams of introducing her soulmate kavinSamson, a phd scholar, to the two people she admires most — her parents inIndia. She wants to share a happy news to them. But her smile fades when she learns that her parents, dr. Gautam raja, aSurgeon, and thara, an architect, a fiery social activist, have separated. A buried secret. A shattered trust. A photograph in a paris café that brings thePast crashing back. What did dr. Gautam do? Why did thara, a woman of unshakable ideals, walk away? As oli and kavin dive into the mystery, they uncover a hidden sin, a cry forJustice, and a chance for redemption. A family broken by truth... A daughter determined to heal it. In the end, will forgiveness light the way?"
     },
     {
-      "id": "tt34515768",
+      "id": "tt37501891",
       "type": "movie",
-      "name": "O.M: Operation Mole",
-      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "name": "ENE Repeat",
+      "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.0",
       "genres": [
-        "Crime",
-        "Action",
-        "Thriller"
+        "Comedy",
+        "Drama"
       ],
-      "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within."
+      "description": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams."
     },
     {
       "id": "tt12093860",
@@ -930,22 +959,6 @@
       "description": "It has been thirteen years since the Androids began their killing rampage and Son Gohan is the only person fighting back. He takes Bulma's son Trunks as a student and even gives his own life to save Trunks's. Now Trunks must figure out a way to change this apocalyptic future"
     },
     {
-      "id": "tt0338348",
-      "type": "movie",
-      "name": "The Polar Express",
-      "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.7",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
-    },
-    {
       "id": "tt38097205",
       "type": "movie",
       "name": "Meesaya Murukku 2",
@@ -959,21 +972,6 @@
         "Drama"
       ],
       "description": "After heartbreak and turmoil, Jeeva uncovers his father's quiet sacrifices, inspiring him to chase his musical dreams and make his family proud."
-    },
-    {
-      "id": "tt41687980",
-      "type": "movie",
-      "name": "Appa Kutty",
-      "poster": "https://image.tmdb.org/t/p/w500/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "description": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action."
     },
     {
       "id": "tt7880466",
@@ -1024,20 +1022,20 @@
       "description": "Bardock, Son Goku's father, is a low-ranking Saiyan soldier who was given the power to see into the future by the last remaining alien on a planet he just destroyed. He witnesses the destruction of his race and must now do his best to stop Frieza's impending massacre."
     },
     {
-      "id": "tt0816671",
+      "id": "tt0338348",
       "type": "movie",
-      "name": "Teen Titans: Trouble in Tokyo",
-      "poster": "https://image.tmdb.org/t/p/w500/4wMlDE1HzkVyYeDKuY1oDOWQlN2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fey7NzJ61KAAVPfUgcpaahW5gZ5.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.9",
+      "name": "The Polar Express",
+      "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.7",
       "genres": [
+        "Adventure",
         "Animation",
-        "Action",
-        "Science Fiction",
-        "TV Movie"
+        "Family",
+        "Fantasy"
       ],
-      "description": "After a battle with a high-tech villain named, Saiko-Tek, the Teen Titans travel to the city of Tokyo where they find themselves embroiled in a conflict with an ancient enemy."
+      "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
     },
     {
       "id": "tt39239754",
@@ -1053,6 +1051,29 @@
         "Drama"
       ],
       "description": "A daring treasure hunter throws caution to the wind, outwitting deadly traps and treacherous allies with sheer nerve and cunning."
+    },
+    {
+      "id": "tt39460608",
+      "type": "movie",
+      "name": "Aaram",
+      "poster": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide."
+    },
+    {
+      "id": "tt34515768",
+      "type": "movie",
+      "name": "O.M: Operation Mole",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34515768.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "An emotional drama set in a gritty world ruled by lawbreakers and law-enforcers in close proximity where Greed, Power and Poverty unleash cruelty, criminality, violence and bloodshed."
     },
     {
       "id": "tt5692622",
@@ -1102,36 +1123,20 @@
       "description": "Cooler has resurrected himself as a robot and is enslaving the people of New Namek. Goku and the gang must help."
     },
     {
-      "id": "tt9288748",
+      "id": "tt0816671",
       "type": "movie",
-      "name": "My Father's Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/6hgEe1w0An5fKi3ZqIUBwOyIN2y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gJESrIalQkXe7bh9ckyQvgCSlhq.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
+      "name": "Teen Titans: Trouble in Tokyo",
+      "poster": "https://image.tmdb.org/t/p/w500/4wMlDE1HzkVyYeDKuY1oDOWQlN2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fey7NzJ61KAAVPfUgcpaahW5gZ5.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
-        "Adventure",
-        "Family",
-        "Fantasy",
-        "Comedy"
-      ],
-      "description": "Struggling to cope after a move to the city with his mother, Elmer runs away in search of Wild Island and a young dragon who waits to be rescued. Elmer’s adventures introduce him to ferocious beasts, a mysterious island and the friendship of a lifetime."
-    },
-    {
-      "id": "tt16611138",
-      "type": "movie",
-      "name": "War of the Worlds: Annihilation",
-      "poster": "https://image.tmdb.org/t/p/w500/jkkyb7uayYSKfjYGjLtRL8o0nmK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dqWiut9F30jkiKHHkYTf2RIy1g7.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "4.8",
-      "genres": [
-        "Science Fiction",
         "Action",
+        "Science Fiction",
         "TV Movie"
       ],
-      "description": "A mother and son find themselves faced with a brutal alien invasion where survival will depend on discovering the unthinkable truth about the enemy."
+      "description": "After a battle with a high-tech villain named, Saiko-Tek, the Teen Titans travel to the city of Tokyo where they find themselves embroiled in a conflict with an ancient enemy."
     },
     {
       "id": "tt27530512",
@@ -1147,19 +1152,6 @@
         "Drama"
       ],
       "description": "In post-independence Goa, still under Portuguese rule, a man raised in violence rises through the underworld's opium trade, backed by his fiercely loyal sister. As his ruthless empire expands, shifting alliances breed paranoia and betrayal, forcing him to face the devastating personal cost of the power he seized."
-    },
-    {
-      "id": "tt38677070",
-      "type": "movie",
-      "name": "Niram",
-      "poster": "https://image.tmdb.org/t/p/w500/fFZwdY8GDMhJGfuszV5rJv5bW9B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cwd5HBPJlf7WCasrAUbLyTMs2yJ.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "description": "When a medical student mysteriously disappears, Dr. Krish becomes the prime suspect. His search for the truth draws him into a dangerous web of secrets, hidden operations and betrayal, where nothing is as it seems."
     },
     {
       "id": "tt40855841",
@@ -1215,36 +1207,21 @@
       "description": "The Red Ribbon Army, an evil organization that was once destroyed by Goku in the past, has been reformed by a group of people who have created new and mightier Androids, Gamma 1 and Gamma 2, and seek vengeance against Goku and his family."
     },
     {
-      "id": "tt8774798",
+      "id": "tt9288748",
       "type": "movie",
-      "name": "100% Wolf",
-      "poster": "https://image.tmdb.org/t/p/w500/2VrvxK4yxNCU6KVgo5TADJeBEQu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7TxeZVg2evMG42p0uSbMJpWNQ8A.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1",
+      "name": "My Father's Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/6hgEe1w0An5fKi3ZqIUBwOyIN2y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gJESrIalQkXe7bh9ckyQvgCSlhq.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
+        "Adventure",
         "Family",
         "Fantasy",
-        "Adventure"
+        "Comedy"
       ],
-      "description": "Freddy Lupin, heir to a proud family line of werewolves, is in for a shock when on his 14th birthday his first 'warfing' goes awry, turning him into a ferocious poodle.  The pack elders give Freddy until the next moonrise to prove he has the heart of a wolf, or risk being cast out forever.  With the help of an unlikely ally in a streetwise stray named Batty, Freddy must prove he's 100% Wolf."
-    },
-    {
-      "id": "tt5360952",
-      "type": "movie",
-      "name": "The Hurricane Heist",
-      "poster": "https://image.tmdb.org/t/p/w500/rAmcj5IZcx59dhev3UnVDEGlImK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3ZQRLuXNTbewOHDfxF51fy74gh4.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.7",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Thieves attempt a massive heist against the U.S. Treasury as a Category 5 hurricane approaches one of its Mint facilities."
+      "description": "Struggling to cope after a move to the city with his mother, Elmer runs away in search of Wild Island and a young dragon who waits to be rescued. Elmer’s adventures introduce him to ferocious beasts, a mysterious island and the friendship of a lifetime."
     },
     {
       "id": "tt30050236",
@@ -1262,18 +1239,19 @@
       "description": "Siddharth, an atheist and skeptic, is drawn into a mysterious journey surrounding the ancient Varahi temple at Mahendragiri. As he uncovers secrets connected to the sacred site, he is forced to confront forces beyond his understanding, challenging his beliefs and changing his perception of faith, destiny, and the supernatural."
     },
     {
-      "id": "tt44878818",
+      "id": "tt41687980",
       "type": "movie",
-      "name": "Bouma",
-      "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
+      "name": "Appa Kutty",
+      "poster": "https://image.tmdb.org/t/p/w500/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "10.0",
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Crime",
+        "Thriller",
+        "Drama"
       ],
-      "description": "A struggling singer returns to an isolated, secret-shrouded estate tied to her own forgotten past. Simultaneously, a police investigation into a series of missing women intersects with the estate, blurring past memories and active crime."
+      "description": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action."
     },
     {
       "id": "tt3737650",
@@ -1323,32 +1301,20 @@
       "description": "Suspicious of the events ensnaring their former colleagues, Nite Owl and Silk Spectre are spurred out of retirement to investigate. As they grapple with personal ethics, inner demons and a society turned against them, they race the clock to uncover a deepening plot that might trigger global nuclear war."
     },
     {
-      "id": "tt1488589",
+      "id": "tt8774798",
       "type": "movie",
-      "name": "Guillermo del Toro's Pinocchio",
-      "poster": "https://image.tmdb.org/t/p/w500/vx1u0uwxdlhV2MUzj4VlcMB0N6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
+      "name": "100% Wolf",
+      "poster": "https://image.tmdb.org/t/p/w500/2VrvxK4yxNCU6KVgo5TADJeBEQu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7TxeZVg2evMG42p0uSbMJpWNQ8A.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.1",
       "genres": [
         "Animation",
+        "Family",
         "Fantasy",
         "Adventure"
       ],
-      "description": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations."
-    },
-    {
-      "id": "tt17425022",
-      "type": "movie",
-      "name": "Moon Crash",
-      "poster": "https://image.tmdb.org/t/p/w500/3KFDOqVlH4754ZVCGOZpfhfPisR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zjKQnDej9t9na74Mc4g7uDJZer4.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "3.5",
-      "genres": [
-        "Science Fiction"
-      ],
-      "description": "A global steelworks company partners with an aerospace firm to mine the Moon. But when a drilling accident causes a giant piece of the Moon to crack off and hurtle towards Earth, the surviving space team and the head of the firm must figure out how to destroy the meteoroid before it wipes out the entire planet."
+      "description": "Freddy Lupin, heir to a proud family line of werewolves, is in for a shock when on his 14th birthday his first 'warfing' goes awry, turning him into a ferocious poodle.  The pack elders give Freddy until the next moonrise to prove he has the heart of a wolf, or risk being cast out forever.  With the help of an unlikely ally in a streetwise stray named Batty, Freddy must prove he's 100% Wolf."
     },
     {
       "id": "tt35323618",
@@ -1362,18 +1328,6 @@
         "Thriller"
       ],
       "description": "A community confronts the devastating impact of pesticide contamination as industrial negligence threatens public health. The fight for accountability exposes systemic failures in regulatory oversight and corporate responsibility."
-    },
-    {
-      "id": "tt49856518",
-      "type": "movie",
-      "name": "Singgaramm",
-      "poster": "https://image.tmdb.org/t/p/w500/kToV4pTGJKn14mYEdzCkVZ9GYGK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/puBiVZrDkQdMhl5DWRqn2hEOLhw.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "An ordinary man finds himself cornered by a world that demands his surrender. Refusing to bow down, he summons the courage to stand his ground and sets out on a path that will rewrite his destiny."
     },
     {
       "id": "tt3455204",
@@ -1422,34 +1376,34 @@
       "description": "In 1985, the murder of a government-sponsored superhero draws his outlawed colleagues out of retirement and into a mystery that threatens to upend their personal lives and the world itself."
     },
     {
-      "id": "tt0385880",
+      "id": "tt1488589",
       "type": "movie",
-      "name": "Monster House",
-      "poster": "https://image.tmdb.org/t/p/w500/zCRPr4bkO3ae0U1134vJ39xZnAG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aDnCTWpWMHcQxOeGWsITmoLuEGy.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.7",
+      "name": "Guillermo del Toro's Pinocchio",
+      "poster": "https://image.tmdb.org/t/p/w500/vx1u0uwxdlhV2MUzj4VlcMB0N6m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
       "genres": [
         "Animation",
-        "Comedy",
-        "Family",
         "Fantasy",
-        "Horror"
+        "Adventure"
       ],
-      "description": "Monsters under the bed are scary enough, but what happens when an entire house is out to get you? Three teens aim to find out when they go up against a decrepit neighboring home and unlock its frightening secrets."
+      "description": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations."
     },
     {
-      "id": "tt1092574",
+      "id": "tt16611138",
       "type": "movie",
-      "name": "Dead Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/jgyaNKcFhGW0WjY7pjH71QceFIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qZXBgka6jbZC3zoS89slUcyRj6e.jpg",
-      "releaseInfo": "2007",
+      "name": "War of the Worlds: Annihilation",
+      "poster": "https://image.tmdb.org/t/p/w500/jkkyb7uayYSKfjYGjLtRL8o0nmK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dqWiut9F30jkiKHHkYTf2RIy1g7.jpg",
+      "releaseInfo": "2021",
       "imdbRating": "4.8",
       "genres": [
-        "Animation"
+        "Science Fiction",
+        "Action",
+        "TV Movie"
       ],
-      "description": "It's the future of New York. Kate, Rose, Rachel, and Claire lead the normal school life and a new transfer student comes... The transfer student, Louis wants to be friends with Kate. However, something happens to \"Red Garden\". What is the truth behind this and the real purpose."
+      "description": "A mother and son find themselves faced with a brutal alien invasion where survival will depend on discovering the unthinkable truth about the enemy."
     },
     {
       "id": "tt28541577",
@@ -1464,6 +1418,42 @@
         "Thriller"
       ],
       "description": "When the mysterious Black Dagger threatens national security, Inspector Vijay embarks on his most dangerous mission yet. As the battle unfolds, the extraordinary origin of legendary spy Sardar is finally revealed, uncovering the sacrifices that forged a legend and the secrets that could shape the future."
+    },
+    {
+      "id": "tt38677070",
+      "type": "movie",
+      "name": "Niram",
+      "poster": "https://image.tmdb.org/t/p/w500/fFZwdY8GDMhJGfuszV5rJv5bW9B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cwd5HBPJlf7WCasrAUbLyTMs2yJ.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "description": "When a medical student mysteriously disappears, Dr. Krish becomes the prime suspect. His search for the truth draws him into a dangerous web of secrets, hidden operations and betrayal, where nothing is as it seems."
+    },
+    {
+      "id": "tt43738410",
+      "type": "movie",
+      "name": "Donga Naa Koduku",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43738410.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions."
+    },
+    {
+      "id": "tt3303446",
+      "type": "movie",
+      "name": "Detective Conan: Private Eye in the Distant Sea",
+      "poster": "https://image.tmdb.org/t/p/w500/4QtpfeGuxWbfLMgBiP3u3MVws9M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xACr1uSjnqRzw8COb7UUmPca1ZZ.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama"
+      ],
+      "description": "It’s a high-stakes mystery on the high seas! Enjoying a free prize cruise on a military ship, Conan and his friends find their relaxation interrupted by the threat of possible explosives on board! It’s a race against time to find the culprit and save the ship — and potentially the whole country!"
     }
   ]
 }
