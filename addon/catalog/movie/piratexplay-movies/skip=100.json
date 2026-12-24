@@ -188,99 +188,98 @@
       "description": "The villains of the Kids Next Door, lead by Father, join forces to resurrect the Ultimate Evil, Grandfather, a tyrant who once ruled the world many years ago when most of the villains were themselves kids. However, Father disgraced him that he can't even try to destroy the KND and the Villains were quickly betrayed when they are turned into Senior Citizombies, creatures that are immortal and can transform any living creature into one of them and slaves who are forced to make Tapioca to refuel Grandfather so he can find and destroy the Book of K.N.D."
     },
     {
-      "id": "tt1302011",
+      "id": "tt0032910",
       "type": "movie",
-      "name": "Kung Fu Panda 2",
-      "poster": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
-      "releaseInfo": "2011",
+      "name": "Pinocchio",
+      "poster": "https://image.tmdb.org/t/p/w500/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ikpwuaK0yzNhXO24OeB7cKulhZE.jpg",
+      "releaseInfo": "1940",
       "imdbRating": "7.1",
       "genres": [
         "Animation",
         "Family",
-        "Comedy",
-        "Action"
+        "Fantasy"
       ],
-      "description": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart."
+      "description": "When the gentle woodcarver Geppetto builds a marionette to be his substitute son, a benevolent fairy brings the toy to life. The puppet, named Pinocchio, is not yet a human boy. He must earn the right to be real by proving that he is brave, truthful, and unselfish."
     },
     {
-      "id": "tt1049413",
+      "id": "tt27559902",
       "type": "movie",
-      "name": "Up",
-      "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.0",
+      "name": "Iron Within",
+      "poster": "https://image.tmdb.org/t/p/w500/dvaTmPsHPA9MnXQXs02pTttoAsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zDSJKLDkqki7hiVCh8w5j7ceiag.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.7",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Adventure"
+        "Action",
+        "Science Fiction",
+        "Horror",
+        "Animation"
       ],
-      "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life."
+      "description": "As Drukhari raiders plague an Imperial planet, the embattled Astra Militarum send out a desperate cry for help. Salvation arrives in the form of a force of Space Marines, but the population of the planet soon learn to be careful what they wish for..."
     },
     {
-      "id": "tt0433696",
+      "id": "tt28347814",
       "type": "movie",
-      "name": "Tom and Jerry Blast Off to Mars!",
-      "poster": "https://image.tmdb.org/t/p/w500/oxVDcmStxKn4ChxdzfuCOLZiE9W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKTyt2DTGVcx36nsD09h8mU8bqb.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.6",
+      "name": "Totto-chan: The Little Girl at the Window",
+      "poster": "https://image.tmdb.org/t/p/w500/irzCGOpy1iohurWfPKk2tTkfPG2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yh0FK319pKiy12aSD2dEO2xekfX.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
+        "Drama",
         "Family"
       ],
-      "description": "While carrying on their usual hi-jinks, they inadvertantly stow-away on a spaceship bound for Mars. They meet up with the local Martian residents and cause them to invade the Earth, aided by the \"Invincitron\", a vacuum-wielding giant robot. Tom, Jerry and their Martian ally, Peep, save the day."
+      "description": "After being expelled from a traditional school, a hyperactive 7-year-old girl is admitted to an institution that allows children to be more independent, where she learns lessons about solidarity, empathy, and responsibility."
     },
     {
-      "id": "tt4717798",
+      "id": "tt8637498",
       "type": "movie",
-      "name": "Scooby-Doo! and KISS: Rock and Roll Mystery",
-      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
+      "name": "The Monkey King",
+      "poster": "https://image.tmdb.org/t/p/w500/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.5",
       "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
         "Family",
+        "Comedy"
+      ],
+      "description": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way."
+    },
+    {
+      "id": "tt1402488",
+      "type": "movie",
+      "name": "Happy Feet Two",
+      "poster": "https://image.tmdb.org/t/p/w500/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/icAAqHhVXuSQlKNvUfL257AFTwN.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.2",
+      "genres": [
         "Animation",
         "Comedy",
+        "Family"
+      ],
+      "description": "Mumble the penguin has a problem: his son Erik, who is reluctant to dance, encounters the Mighty Sven — a penguin who can fly! Things get worse for Mumble when the world is shaken by powerful forces, causing him to bring together the penguin nations and their allies to set things right."
+    },
+    {
+      "id": "tt15052770",
+      "type": "movie",
+      "name": "Summer Ghost",
+      "poster": "https://image.tmdb.org/t/p/w500/mMXaAvvSw24hYNchhCtCM5z6fhB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xXliNn9WUSqv5MkjrwD3cp1xXNr.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Drama",
         "Mystery",
         "Fantasy"
       ],
-      "description": "Get ready to Rock! Scooby-Doo and the Mystery Inc. Gang team up with the one and only KISS in this all-new, out-of-this-world adventure! We join the Gang at KISS World – the all-things-KISS theme park, as they investigate a series of strange hauntings. With help from KISS, they discover that the Crimson Witch has returned to summon The Destroyer from the alternate dimension of Kissteria! The evil duos ghastly plan, to destroy the earth! Can the Gang's cunning and KISS's power of rock save the day?!"
-    },
-    {
-      "id": "tt6809936",
-      "type": "movie",
-      "name": "Crayon Shinchan the Movie: Invasion!! Alien Shiriri",
-      "poster": "https://image.tmdb.org/t/p/w500/iX8q4LGvpm9ThphANksEIk0YiOa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rPfjyws2DDm5lPPj5OQ5HjPDC8Q.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.0",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "description": "When the mysterious Shiriri turns his parents into children, Shin-chan must trek across Japan to help return them to adult form."
-    },
-    {
-      "id": "tt1487931",
-      "type": "movie",
-      "name": "Khumba",
-      "poster": "https://image.tmdb.org/t/p/w500/bG32hRPM9LguHXj2tbyeILJisOK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bBvVy858Xt03Lm4AWJCekslC92A.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.0",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "description": "A half-striped zebra is blamed for the drought and leaves his herd in search of his missing stripes. He is joined on his quest by an overprotective wildebeest and a flamboyant ostrich; they defeat the tyrannical leopard and save his herd."
+      "description": "An urban legend says that lighting fireworks at an abandoned airfield will beckon the \"summer ghost,\" a spirit that can answer any question. Three teenagers, Tomoya, Aoi, and Ryo, each have their own reason to show up one day. When a ghost named Ayane appears, she reveals she is only visible to those \"who are about to touch their death.\" Compelled by the ghost and her message, Tomoya begins regularly visiting the airfield to uncover the true purpose of her visits."
     }
   ]
 }

@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt43580360",
+      "type": "movie",
+      "name": "Chitukurinji",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43580360.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A journey shaped by nature and chance brings a Cochin research scholar face to face with a Nellore doctor, unearthing timeless family ties and a deep truth about love."
+    },
+    {
+      "id": "tt27730178",
+      "type": "movie",
+      "name": "G.O.A.T",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27730178.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44090225.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Madhu, an ordinary school bus driver in Kochi, is about to start a new life with Annie and her daughter Hanna. A past incident resurfaces, turning their lives upside down."
+    },
+    {
+      "id": "tt15437998",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15437998.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Three strangers, each chasing a different love story, cross paths aboard a train to Bengaluru and share their tangled romantic pasts. As love, longing and misunderstandings collide, a wedding celebration becomes the stage for hilarious chaos."
+    },
+    {
       "id": "tt38123579",
       "type": "movie",
       "name": "Sathyavan Savithiri",
@@ -767,38 +799,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39667834.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Multiple narratives delve into contemporary relationships, portraying desire in its many forms while examining how vulnerability and unspoken tensions influence the ways people connect."
-    },
-    {
-      "id": "tt43727339",
-      "type": "movie",
-      "name": "Photographer",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43727339.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Veera, a troubled, obsessive photographer seeking validation, travels deep into Mathikettan Solai, a mysterious forest reserve, to photograph a rare, elusive phenomenon that could transform his life."
-    },
-    {
-      "id": "tt39108319",
-      "type": "movie",
-      "name": "Irumudi",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39108319.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows an alcohol-addicted father with a violent past who lives peacefully with his daughter beside a waterfall and decides to take Ayyappa Deeksha at her request."
-    },
-    {
-      "id": "tt39368916",
-      "type": "movie",
-      "name": "Vengeance",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39368916.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A young woman with a mysterious past is driven by unrelenting purpose, transforming into someone who will cross any boundary to fulfill her mission. Each obstacle sharpens her resolve, pulling her deeper into a ruthless path."
-    },
-    {
-      "id": "tt37963237",
-      "type": "movie",
-      "name": "Varavu",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37963237.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A family falls victim to the powerful elite in a small town. Time passes, wounds fester. One man's return forces a confrontation that will expose decades of lies and corruption."
     }
   ]
 }
