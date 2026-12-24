@@ -1,53 +1,59 @@
-# Tamil Nuvio Provider
+# 🎬 Tamil Nuvio Provider
 
-Tamil, Indian, and multi-audio anime scrapers for [Nuvio](https://github.com/tapframe/NuvioStreaming).
+Fast Tamil, Indian, and multi-audio anime scrapers & catalogs for [Nuvio](https://github.com/tapframe/NuvioStreaming) and Stremio.
 
-## Install
+---
 
-### Hosted Addon (Streams + Catalogs — Recommended)
+## 🚀 Install
+
+### ⚡ Hosted Addon (Streams + 13 Catalogs — Recommended)
 **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
 ```text
 https://tamil-nuvio-addon.onrender.com/manifest.json
 ```
 
-### Local Scrapers (On-Device Streams)
+### 📱 Local Scrapers (On-Device Streams)
 **Nuvio → Settings → Local Scrapers** → add:
 ```text
 https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
 ```
 
-### Static Catalogs Only (Home / Discover Rows)
+### 📚 Static Catalogs Only (Home / Discover Rows)
 **Nuvio → Settings → Addons → Add Addon** → paste:
 ```text
 https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
 ```
 
-*Catalogs auto-refresh every 6 hours via GitHub Actions.*
+> 🔄 *Catalogs auto-refresh every 6 hours via GitHub Actions.*
 
-## Providers
+---
 
-### Movies
+## 🧩 Providers
 
-| Provider | Source | Types | Format | Languages |
-|---|---|---|---|---|
-| **MovieRulz** | 5movierulz.equipment | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
-| **TamilGun** | tamilgun.now | movie | HLS | Tamil |
-| **TamilYogi** | 1tamilyogi.ro | movie, tv | HLS | Tamil |
-| **Einthusan** | einthusan.tv | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
-
-### Anime & Cartoons
+### 🎥 Movies
 
 | Provider | Source | Types | Format | Languages |
 |---|---|---|---|---|
-| **AnimeSalt** | animesalt.cx | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
-| **AnimeWorld** | watchanimeworld.one | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
-| **PirateXPlay** | piratexplay.cc | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
-| **Ls2allAnimes** | ls2allanimes.fun | movie, tv | MKV (up to 4K) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
-| **ThengaMoodi** | thengamoodi.blogspot.com | tv | MP4 (360p) | Tamil |
+| 🎞️ **MovieRulz** | `5movierulz.equipment` | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
+| 🔥 **TamilGun** | `tamilgun.now` | movie | HLS | Tamil |
+| 🎬 **TamilYogi** | `1tamilyogi.ro` | movie, tv | HLS | Tamil |
+| 🍿 **Einthusan** | `einthusan.tv` | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
 
-> **Notes:** Some hosts (`tamilgun.now`, Ravok `as-cdn28.top`) may be blocked on Indian ISPs — AnimeSalt, AnimeWorld, and PirateXPlay include a built-in CDN fix. Signed links from Vidara, Einthusan, and ThengaMoodi expire after a few hours.
+### 🍥 Anime & Cartoons
 
-## Development
+| Provider | Source | Types | Format | Languages |
+|---|---|---|---|---|
+| ⚡ **AnimeSalt** | `animesalt.cx` | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
+| 🌏 **AnimeWorld** | `watchanimeworld.one` | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
+| 🏴‍☠️ **PirateXPlay** | `piratexplay.cc` | movie, tv | HLS | Hindi, Tamil, Telugu, English, Japanese |
+| 💎 **Ls2allAnimes** | `ls2allanimes.fun` | movie, tv | MKV (up to 4K) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
+| 🧸 **ThengaMoodi** | `thengamoodi.blogspot.com` | tv | MP4 (360p) | Tamil |
+
+> 💡 **Notes:** The hosted addon includes a built-in signed HLS proxy for IP-locked hosts (`MovieRulz`, `AnimeWorld`, `TamilYogi`) and prioritizes fast HLS CDNs ahead of slower mirrors. AnimeSalt, AnimeWorld, and PirateXPlay also include a built-in Ravok CDN fix.
+
+---
+
+## 🛠️ Development & Self-Hosting
 
 ```bash
 npm install
@@ -59,10 +65,12 @@ npm start                                   # serve locally over LAN for testing
 npm run start:addon                         # run cached Stremio/Nuvio HTTP addon (port 7000)
 ```
 
-- Sources live in `src/<id>/`, built bundles in `providers/`, and catalogs in `addon/`.
-- **Self-host on Render (Free Tier):** Connect this repo on [render.com](https://render.com) as a **Blueprint** (`render.yaml`) or **Web Service** (`node stremio-server.js`). Live instance: `https://tamil-nuvio-addon.onrender.com/manifest.json`.
-- Full guide: [DOCUMENTATION.md](DOCUMENTATION.md) · Changes: [CHANGELOG.md](CHANGELOG.md)
+- 📂 Sources live in `src/<id>/`, built bundles in `providers/`, and catalogs in `addon/`.
+- ☁️ **Self-host on Render (Free Tier):** Connect this repo on [render.com](https://render.com) as a **Blueprint** (`render.yaml`) or **Web Service** (`node stremio-server.js`).
+- 📖 Full guide: [DOCUMENTATION.md](DOCUMENTATION.md) · 📝 Changes: [CHANGELOG.md](CHANGELOG.md)
 
-## License & Disclaimer
+---
+
+## ⚖️ License & Disclaimer
 
 [GPL-3.0](LICENSE) · For educational use only. No content is hosted here.
