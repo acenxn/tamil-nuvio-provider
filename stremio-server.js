@@ -110,27 +110,39 @@ function buildScopedManifest(scope) {
       id: "org.acenxn.tamilnuvio.addon",
       version: rootManifest.version || "1.0.0",
       name: "Tamil Nuvio Addon",
-      description: `Fast cached Tamil, Indian & multi-audio anime streams + catalogs (${providers.map((p) => p.name).join(", ")}).`,
+      description: `Fast cached Tamil, Indian & multi-audio anime streams (${providers.map((p) => p.name).join(", ")}).`,
       logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
-      resources: ["catalog", "stream"],
+      resources: ["stream"],
+      types: ["movie", "series"],
+      idPrefixes: ["tt", "tmdb:"],
+      catalogs: [],
+    };
+  }
+
+  if (scope.kind === "catalogs") {
+    return {
+      id: scope.manifestId,
+      version: rootManifest.version || "1.0.0",
+      name: scope.name,
+      description: scope.description,
+      logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+      resources: ["catalog"],
       types: ["movie", "series"],
       idPrefixes: ["tt", "tmdb:"],
       catalogs: allCatalogs,
     };
   }
 
-  const allowedSet = new Set(scope.providerIds);
-  const catalogs = allCatalogs.filter((c) => allowedSet.has(String(c.id || "").replace(/-(movies|series)$/i, "")));
   return {
     id: scope.manifestId,
     version: rootManifest.version || "1.0.0",
     name: scope.name,
     description: scope.description,
     logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
-    resources: catalogs.length ? ["catalog", "stream"] : ["stream"],
+    resources: ["stream"],
     types: scope.types,
     idPrefixes: ["tt", "tmdb:"],
-    catalogs,
+    catalogs: [],
   };
 }
 
@@ -496,6 +508,20 @@ function readCatalogFile(type, id, extra) {
 // ── Scope resolver (/group/<id>/... or /p/<providerId>/...) ──────────────────
 
 function resolveScope(pathname) {
+  const catalogsMatch = pathname.match(/^\/catalogs(\/.*)$/i);
+  if (catalogsMatch) {
+    return {
+      scope: {
+        kind: "catalogs",
+        key: "catalogs",
+        manifestId: "org.acenxn.tamilnuvio.catalogs",
+        name: "Tamil Nuvio · Catalogs",
+        description: "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs.",
+      },
+      innerPath: catalogsMatch[1],
+    };
+  }
+
   const directMatch = pathname.match(/^\/(movies|anime)(\/.*)$/i);
   if (directMatch) {
     const key = directMatch[1].toLowerCase();
@@ -530,7 +556,7 @@ function resolveScope(pathname) {
         key: pid,
         manifestId: `org.acenxn.tamilnuvio.p.${pid}`,
         name: `Tamil Nuvio · ${p.name}`,
-        description: (manifestEntry && manifestEntry.description) || `${p.name} streams & catalog.`,
+        description: (manifestEntry && manifestEntry.description) || `${p.name} streams.`,
         logo: manifestEntry && manifestEntry.logo,
         providerIds: [p.id],
         types: types.length ? types : ["movie"],
@@ -562,6 +588,7 @@ function requestBaseUrl(req) {
 
 function landingHtml(req) {
   const base = requestBaseUrl(req);
+  const catCount = (staticAddonManifest.catalogs || []).length;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -579,19 +606,22 @@ function landingHtml(req) {
 </head>
 <body>
   <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
-  <h3>🎥 Movies</h3>
+  <h3>📚 Custom Catalogs (${catCount} Rows)</h3>
+  <pre>${base}/catalogs/manifest.json</pre>
+
+  <h3>🎥 Movies (Streams)</h3>
   <pre>${base}/movies/manifest.json</pre>
 
-  <h3>🍥 Anime &amp; Cartoons</h3>
+  <h3>🍥 Anime &amp; Cartoons (Streams)</h3>
   <pre>${base}/anime/manifest.json</pre>
 
-  <h3>📦 All-in-One (Single URL)</h3>
+  <h3>📦 All Streams (Single URL)</h3>
   <pre>${base}/manifest.json</pre>
 
   <h3>🧩 Active Providers (${providers.length})</h3>
   <div>${providers.map((p) => `<a class="pill" href="${base}/p/${p.id}/manifest.json">${p.name}</a>`).join("")}</div>
 
-  <p class="hint" style="margin-top:24px;">Cached provider entries: ${providerStreamCache.size} · Catalogs: ${ADDON_MANIFEST.catalogs.length} · <a href="/health" style="color:#8be9fd">/health</a></p>
+  <p class="hint" style="margin-top:24px;">Cached provider entries: ${providerStreamCache.size} · Catalogs: ${catCount} · <a href="/health" style="color:#8be9fd">/health</a></p>
 </body>
 </html>`;
 }
@@ -640,7 +670,7 @@ const server = http.createServer(async (req, res) => {
       providers: providers.map((p) => p.id),
       groups: Object.keys(ADDON_GROUPS),
       indexes,
-      catalogs: ADDON_MANIFEST.catalogs.length,
+      catalogs: (staticAddonManifest.catalogs || []).length,
       cache: { providerStreams: providerStreamCache.size, tmdb: tmdbCache.size },
       uptimeSec: Math.floor(process.uptime()),
     });
@@ -664,6 +694,9 @@ const server = http.createServer(async (req, res) => {
 
   const streamMatch = innerPath.match(/^\/stream\/(movie|series)\/(.+)\.json$/);
   if (streamMatch) {
+    if (scope && scope.kind === "catalogs") {
+      return sendJson(res, 200, { streams: [] }, "public, max-age=300");
+    }
     const t0 = Date.now();
     const label = scope ? `${scope.kind}:${scope.key}` : "all";
     try {

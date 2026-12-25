@@ -246,6 +246,9 @@ function tmdbToMeta(d, stremioType, fallback = {}) {
   if (d.overview || fallback.description) {
     meta.description = (d.overview || fallback.description || "").trim();
   }
+  if (d.original_language) {
+    metaOriginalLang.set(id, String(d.original_language).toLowerCase());
+  }
   return meta;
 }
 
@@ -268,6 +271,12 @@ async function mapPool(items, concurrency, fn) {
   const workers = Array.from({ length: Math.min(concurrency, items.length) }, () => worker());
   await Promise.all(workers);
   return results;
+}
+
+const metaOriginalLang = new Map();
+
+function getMetaOriginalLanguage(id) {
+  return metaOriginalLang.get(id) || "";
 }
 
 /**
@@ -298,9 +307,11 @@ module.exports = {
   parseScrapedTitle,
   fetchText,
   fetchJson,
+  tmdbGet,
   getTmdbById,
   searchTmdb,
   tmdbToMeta,
+  getMetaOriginalLanguage,
   mapPool,
   dedupeMetas,
 };

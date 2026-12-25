@@ -1,176 +1,122 @@
 {
-  "updatedAt": "2026-12-25T17:04:02.668Z",
-  "providers": {
-    "einthusan": {
-      "name": "Einthusan",
-      "reachable": true,
-      "counts": {
-        "movie": 195
-      },
-      "lastSuccess": "2026-12-25T13:02:09.875Z",
-      "error": null
+  "updatedAt": "2026-12-25T17:31:54.304Z",
+  "catalogs": {
+    "latest-tamil-releases": {
+      "type": "movie",
+      "name": "Latest Tamil Releases",
+      "count": 150,
+      "usedFallback": false
     },
-    "thengamoodi": {
-      "name": "ThengaMoodi",
-      "reachable": true,
-      "counts": {
-        "series": 10
-      },
-      "lastSuccess": "2026-12-25T13:02:09.314Z",
-      "error": null
+    "popular-tamil-movies": {
+      "type": "movie",
+      "name": "Popular Tamil Movies",
+      "count": 108,
+      "usedFallback": false
     },
-    "animesalt": {
-      "name": "AnimeSalt",
-      "reachable": false,
-      "counts": {
-        "movie": 40,
-        "series": 46
-      },
-      "lastSuccess": "2026-12-20T15:33:34.746Z",
-      "error": "HTTP 403 for https://animesalt.cx/series/"
+    "popular-tamil-series": {
+      "type": "series",
+      "name": "Popular Tamil Series",
+      "count": 60,
+      "usedFallback": false
     },
-    "animeworld": {
-      "name": "AnimeWorld",
-      "reachable": false,
-      "counts": {
-        "movie": 37,
-        "series": 38
-      },
-      "lastSuccess": "2026-12-20T15:33:34.824Z",
-      "error": "HTTP 403 for https://watchanimeworld.one/movies/"
+    "tamil-dubbed": {
+      "type": "movie",
+      "name": "Tamil Dubbed",
+      "count": 150,
+      "usedFallback": false
     },
-    "ls2allanimes": {
-      "name": "Ls2allAnimes",
-      "reachable": true,
-      "counts": {
-        "movie": 100,
-        "series": 100
-      },
-      "lastSuccess": "2026-12-25T13:02:24.974Z",
-      "error": null
+    "popular-anime": {
+      "type": "series",
+      "name": "Popular Anime",
+      "count": 97,
+      "usedFallback": false
     },
-    "piratexplay": {
-      "name": "PirateXPlay",
-      "reachable": true,
-      "counts": {
-        "movie": 117,
-        "series": 61
-      },
-      "lastSuccess": "2026-12-25T13:02:25.119Z",
-      "error": null
+    "popular-cartoons": {
+      "type": "series",
+      "name": "Popular Cartoons",
+      "count": 96,
+      "usedFallback": false
     },
-    "tamilyogi": {
-      "name": "TamilYogi",
-      "reachable": true,
-      "counts": {
-        "movie": 55
-      },
-      "lastSuccess": "2026-12-25T13:02:25.546Z",
+    "tamil-anime": {
+      "type": "series",
+      "name": "Tamil Anime",
+      "count": 150,
+      "usedFallback": false
+    },
+    "tamil-cartoons": {
+      "type": "series",
+      "name": "Tamil Cartoons",
+      "count": 77,
+      "usedFallback": false
+    }
+  },
+  "sources": {
+    "moviesda": {
+      "ok": true,
       "error": null
     },
     "tamilgun": {
-      "name": "TamilGun",
-      "reachable": true,
-      "counts": {
-        "movie": 64
-      },
-      "lastSuccess": "2026-12-25T13:02:22.762Z",
+      "ok": true,
       "error": null
     },
-    "movierulz": {
-      "name": "MovieRulz",
-      "reachable": true,
-      "counts": {
-        "movie": 32
-      },
-      "lastSuccess": "2026-12-25T13:02:14.258Z",
+    "tamilyogi": {
+      "ok": true,
       "error": null
     },
     "tamilcrow": {
-      "name": "TamilCrow",
-      "reachable": true,
-      "counts": {
-        "movie": 34
-      },
-      "lastSuccess": "2026-12-25T13:02:16.975Z",
+      "ok": true,
       "error": null
     },
     "india4movies": {
-      "name": "India4Movies",
-      "reachable": true,
-      "counts": {
-        "movie": 44
-      },
-      "lastSuccess": "2026-12-25T13:02:17.329Z",
+      "ok": true,
       "error": null
     },
-    "moviesda": {
-      "name": "Moviesda",
-      "reachable": true,
-      "counts": {
-        "movie": 35
-      },
-      "lastSuccess": "2026-12-25T13:02:14.851Z",
+    "einthusan": {
+      "ok": true,
+      "error": null
+    },
+    "tamilgun-dub": {
+      "ok": true,
+      "error": null
+    },
+    "tamilyogi-dub": {
+      "ok": true,
       "error": null
     },
     "4khdhub": {
-      "name": "4KHDHub",
-      "reachable": true,
-      "counts": {
-        "movie": 37,
-        "series": 17
-      },
-      "lastSuccess": "2026-12-25T17:04:02.519Z",
+      "ok": true,
       "error": null
     },
     "hdhub4u": {
-      "name": "HDHub4u",
-      "reachable": true,
-      "counts": {
-        "movie": 9,
-        "series": 24
-      },
-      "lastSuccess": "2026-12-25T17:04:04.532Z",
+      "ok": true,
       "error": null
     },
-    "moviesdrive": {
-      "name": "MoviesDrive",
-      "reachable": true,
-      "counts": {
-        "movie": 46,
-        "series": 11
-      },
-      "lastSuccess": "2026-12-25T16:56:43.321Z",
+    "movierulz": {
+      "ok": true,
       "error": null
     },
-    "vegamovies": {
-      "name": "VegaMovies",
-      "reachable": true,
-      "counts": {
-        "movie": 15,
-        "series": 21
-      },
-      "lastSuccess": "2026-12-25T16:56:46.831Z",
+    "animesalt": {
+      "ok": true,
       "error": null
     },
-    "desiflix": {
-      "name": "DesiFlix",
-      "reachable": true,
-      "counts": {
-        "movie": 49,
-        "series": 50
-      },
-      "lastSuccess": "2026-12-25T16:57:35.854Z",
+    "animeworld": {
+      "ok": true,
       "error": null
     },
     "animesky": {
-      "name": "AnimeSky",
-      "reachable": true,
-      "counts": {
-        "movie": 41,
-        "series": 48
-      },
-      "lastSuccess": "2026-12-25T16:56:54.953Z",
+      "ok": true,
+      "error": null
+    },
+    "piratexplay": {
+      "ok": true,
+      "error": null
+    },
+    "ls2allanimes": {
+      "ok": true,
+      "error": null
+    },
+    "thengamoodi": {
+      "ok": true,
       "error": null
     }
   }

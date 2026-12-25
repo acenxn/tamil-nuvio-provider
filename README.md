@@ -6,18 +6,32 @@ Fast Tamil, Indian, 4K Multi-Audio, and anime scrapers & catalogs for [Nuvio](ht
 
 ## 🚀 Install
 
-### 🎥 Movies (13 Providers)
+### 📚 Custom Catalogs (8 Curated Rows — Separate Manifest)
 **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
+```text
+https://tamil-nuvio-addon.onrender.com/catalogs/manifest.json
+```
+*(Static GitHub fallback — works anytime: `https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json`)*
+
+| Movie Catalogs | Series / Anime / Cartoon Catalogs |
+|---|---|
+| 🆕 **Latest Tamil Releases** | 📺 **Popular Tamil Series** |
+| 🔥 **Popular Tamil Movies** | ⭐ **Popular Anime** |
+| 🎙️ **Tamil Dubbed** | 🎨 **Popular Cartoons** |
+| | 🍥 **Tamil Anime** |
+| | 🧸 **Tamil Cartoons** |
+
+### 🎥 Movies (13 Providers — Streams Only)
 ```text
 https://tamil-nuvio-addon.onrender.com/movies/manifest.json
 ```
 
-### 🍥 Anime & Cartoons (6 Providers)
+### 🍥 Anime & Cartoons (6 Providers — Streams Only)
 ```text
 https://tamil-nuvio-addon.onrender.com/anime/manifest.json
 ```
 
-### 📦 All-in-One (Single URL)
+### 📦 All Streams (Single URL)
 ```text
 https://tamil-nuvio-addon.onrender.com/manifest.json
 ```
@@ -28,13 +42,7 @@ https://tamil-nuvio-addon.onrender.com/manifest.json
 https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
 ```
 
-### 📚 Static Catalogs Only (Home / Discover Rows)
-**Nuvio → Settings → Addons → Add Addon** → paste:
-```text
-https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json
-```
-
-> 🔄 *Catalogs & pre-built sitemap indexes auto-refresh every 6 hours via GitHub Actions.*
+> 🔄 *Custom catalogs & pre-built sitemap indexes auto-refresh every 6 hours via GitHub Actions.*
 
 ---
 

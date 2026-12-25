@@ -1,9 +1,9 @@
 /**
- * Syncs Stremio/Nuvio-compatible static catalog JSON files for all 9 providers.
+ * Syncs Stremio/Nuvio-compatible static catalog JSON files for the 8 curated
+ * Tamil Nuvio catalogs and refreshes pre-built sitemap indexes.
  *
  * Usage:
- *   node scripts/catalogs/sync-catalogs.js                  # sync all providers
- *   node scripts/catalogs/sync-catalogs.js --provider tamilgun
+ *   node scripts/catalogs/sync-catalogs.js
  *
  * Output layout (installable directly in Nuvio via Addons -> Add Addon):
  *   addon/manifest.json
@@ -11,13 +11,14 @@
  *   addon/catalog/movie/<catalogId>.json
  *   addon/catalog/movie/<catalogId>/skip=100.json  (when > 100 items)
  *   addon/catalog/series/<catalogId>.json
+ *   addon/indexes/<providerId>.json
  */
 
 "use strict";
 
 const fs = require("fs");
 const path = require("path");
-const { PROVIDER_CATALOGS } = require("./providers");
+const { CURATED_CATALOG_DEFS, buildAllCuratedCatalogs } = require("./curated");
 const { dedupeMetas } = require("./tmdb");
 
 const ROOT = path.join(__dirname, "..", "..");
@@ -46,7 +47,7 @@ function writeJsonIfChanged(filePath, obj) {
 
 /**
  * Load all existing metas for a catalog (base page + skip=* pages) so we can
- * preserve last-known-good data when a source is temporarily unreachable.
+ * preserve last-known-good data if a build unexpectedly returns empty.
  */
 function readExistingCatalog(type, catalogId) {
   const basePath = path.join(CATALOG_DIR, type, `${catalogId}.json`);
@@ -99,48 +100,51 @@ function writePaginatedCatalog(type, catalogId, metas) {
 }
 
 /**
- * Interleave multiple catalog arrays round-robin so combined "All Providers" rows
- * surface fresh titles from every provider rather than all of one source first.
+ * Remove any old per-provider or obsolete catalog files/directories under addon/catalog/.
  */
-function interleaveMetas(lists) {
-  const out = [];
-  const maxLen = lists.reduce((m, l) => Math.max(m, l.length), 0);
-  for (let i = 0; i < maxLen; i++) {
-    for (const l of lists) {
-      if (i < l.length) out.push(l[i]);
+function pruneStaleCatalogFiles() {
+  const keepByType = { movie: new Set(), series: new Set() };
+  for (const def of CURATED_CATALOG_DEFS) {
+    if (keepByType[def.type]) keepByType[def.type].add(def.id);
+  }
+
+  for (const type of ["movie", "series"]) {
+    const dir = path.join(CATALOG_DIR, type);
+    if (!fs.existsSync(dir)) continue;
+    const keep = keepByType[type];
+    for (const entry of fs.readdirSync(dir)) {
+      const fullPath = path.join(dir, entry);
+      const stat = fs.statSync(fullPath);
+      if (stat.isDirectory()) {
+        if (!keep.has(entry)) {
+          fs.rmSync(fullPath, { recursive: true, force: true });
+          console.log(`[CLEAN] Removed stale catalog dir: ${type}/${entry}/`);
+        }
+      } else if (entry.endsWith(".json")) {
+        const id = entry.slice(0, -5);
+        if (!keep.has(id)) {
+          fs.unlinkSync(fullPath);
+          console.log(`[CLEAN] Removed stale catalog file: ${type}/${entry}`);
+        }
+      }
     }
   }
-  return dedupeMetas(out);
 }
 
 function buildManifest() {
   const rootManifest = readJsonIfExists(path.join(ROOT, "manifest.json"), { version: "1.0.0" });
-  const catalogs = [];
-
-  for (const p of PROVIDER_CATALOGS) {
-    if (p.types.includes("movie")) {
-      catalogs.push({
-        type: "movie",
-        id: `${p.id}-movies`,
-        name: `${p.name} - Movies`,
-        extra: [{ name: "skip", isRequired: false }],
-      });
-    }
-    if (p.types.includes("series")) {
-      catalogs.push({
-        type: "series",
-        id: `${p.id}-series`,
-        name: `${p.name} - Series`,
-        extra: [{ name: "skip", isRequired: false }],
-      });
-    }
-  }
+  const catalogs = CURATED_CATALOG_DEFS.map((c) => ({
+    type: c.type,
+    id: c.id,
+    name: c.name,
+    extra: [{ name: "skip", isRequired: false }],
+  }));
 
   return {
-    id: "org.acenxn.tamilnuvio.catalog",
+    id: "org.acenxn.tamilnuvio.catalogs",
     version: rootManifest.version || "1.0.0",
-    name: "Tamil Nuvio Catalogs",
-    description: "Movies & Series catalogs for all Tamil Nuvio providers (AnimeSalt, AnimeWorld, PirateXPlay, Ls2allAnimes, ThengaMoodi, TamilGun, TamilYogi, MovieRulz, Einthusan).",
+    name: "Tamil Nuvio · Catalogs",
+    description: "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs (Latest Tamil Releases, Popular Tamil Movies/Series, Tamil Dubbed, Popular & Tamil Anime/Cartoons).",
     logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
     resources: ["catalog"],
     types: ["movie", "series"],
@@ -150,90 +154,44 @@ function buildManifest() {
 }
 
 async function main() {
-  const args = process.argv.slice(2);
-  const provIdx = args.indexOf("--provider");
-  const onlyProvider = provIdx >= 0 ? args[provIdx + 1] : null;
+  const t0 = Date.now();
+  const { catalogs, sources } = await buildAllCuratedCatalogs();
 
-  const prevHealth = readJsonIfExists(path.join(ADDON_DIR, "health.json"), { providers: {} });
-  const health = {
-    updatedAt: new Date().toISOString(),
-    providers: { ...(prevHealth.providers || {}) },
-  };
-
-  const targets = onlyProvider
-    ? PROVIDER_CATALOGS.filter((p) => p.id === onlyProvider)
-    : PROVIDER_CATALOGS;
-
-  if (onlyProvider && !targets.length) {
-    console.error(`Unknown provider: ${onlyProvider}`);
-    console.error(`Available: ${PROVIDER_CATALOGS.map((p) => p.id).join(", ")}`);
-    process.exit(1);
+  const healthCatalogs = {};
+  for (const def of CURATED_CATALOG_DEFS) {
+    const fresh = Array.isArray(catalogs[def.id]) ? catalogs[def.id] : [];
+    const items = fresh.length > 0 ? fresh : readExistingCatalog(def.type, def.id);
+    const count = writePaginatedCatalog(def.type, def.id, items);
+    healthCatalogs[def.id] = {
+      type: def.type,
+      name: def.name,
+      count,
+      usedFallback: fresh.length === 0,
+    };
+    console.log(`[OK] ${def.type.padEnd(6)} ${def.id.padEnd(23)} ${String(count).padStart(3)} items — ${def.name}`);
   }
 
-  // Run providers concurrently (each provider already limits its own TMDB concurrency)
-  await Promise.all(targets.map(async (p) => {
-    const t0 = Date.now();
-    try {
-      const result = await p.scrape();
-      const counts = {};
-      let total = 0;
-
-      for (const type of p.types) {
-        const catalogId = `${p.id}-${type === "movie" ? "movies" : "series"}`;
-        const fresh = Array.isArray(result[type]) ? result[type] : [];
-        if (fresh.length > 0) {
-          counts[type] = writePaginatedCatalog(type, catalogId, fresh);
-        } else {
-          // Keep existing data if scrape returned empty
-          const existing = readExistingCatalog(type, catalogId);
-          counts[type] = writePaginatedCatalog(type, catalogId, existing);
-        }
-        total += counts[type];
-      }
-
-      const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
-      const reachable = total > 0;
-      health.providers[p.id] = {
-        name: p.name,
-        reachable,
-        counts,
-        lastSuccess: reachable ? new Date().toISOString() : (health.providers[p.id]?.lastSuccess || null),
-        error: reachable ? null : "no items returned",
-      };
-      console.log(`[OK] ${p.id.padEnd(13)} ${JSON.stringify(counts)} (${elapsed}s)`);
-    } catch (err) {
-      const counts = {};
-      for (const type of p.types) {
-        const catalogId = `${p.id}-${type === "movie" ? "movies" : "series"}`;
-        const existing = readExistingCatalog(type, catalogId);
-        counts[type] = writePaginatedCatalog(type, catalogId, existing);
-      }
-      const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
-      health.providers[p.id] = {
-        name: p.name,
-        reachable: false,
-        counts,
-        lastSuccess: health.providers[p.id]?.lastSuccess || null,
-        error: err && err.message ? err.message : String(err),
-      };
-      console.warn(`[WARN] ${p.id.padEnd(11)} failed (${elapsed}s): ${err.message} (kept ${JSON.stringify(counts)} cached)`);
-    }
-  }));
+  // Delete all old per-provider catalog JSONs
+  pruneStaleCatalogFiles();
 
   // Write addon/manifest.json and addon/health.json
   const manifest = buildManifest();
+  const health = {
+    updatedAt: new Date().toISOString(),
+    catalogs: healthCatalogs,
+    sources,
+  };
   writeJsonIfChanged(path.join(ADDON_DIR, "manifest.json"), manifest);
   writeJsonIfChanged(path.join(ADDON_DIR, "health.json"), health);
-  console.log(`[DONE] Wrote addon/manifest.json (${manifest.catalogs.length} catalogs) and addon/health.json`);
+  const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
+  console.log(`[DONE] Wrote addon/manifest.json (${manifest.catalogs.length} catalogs) & addon/health.json in ${elapsed}s`);
 
   // Refresh pre-built sitemap indexes for instant <1ms provider lookups
-  if (!onlyProvider) {
-    try {
-      const { buildAllIndexes } = require("./build-indexes");
-      await buildAllIndexes();
-    } catch (err) {
-      console.warn("[INDEX] refresh warning:", err && err.message ? err.message : err);
-    }
+  try {
+    const { buildAllIndexes } = require("./build-indexes");
+    await buildAllIndexes();
+  } catch (err) {
+    console.warn("[INDEX] refresh warning:", err && err.message ? err.message : err);
   }
 }
 

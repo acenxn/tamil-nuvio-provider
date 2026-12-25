@@ -1,0 +1,1453 @@
+{
+  "metas": [
+    {
+      "id": "tt51227859",
+      "type": "movie",
+      "name": "Untold: One Giant Upset",
+      "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII."
+    },
+    {
+      "id": "tmdb:1122573",
+      "type": "movie",
+      "name": "In the Grey",
+      "poster": "https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "A covert team of elite operatives are living in the shadows. When a ruthless despot steals a billion-dollar fortune, they're sent to take it back—an impossible heist that erupts into a deadly game of strategy, deception and survival."
+    },
+    {
+      "id": "tt38958590",
+      "type": "movie",
+      "name": "Mission: Cross 2",
+      "poster": "https://image.tmdb.org/t/p/w500/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure."
+    },
+    {
+      "id": "tt28228084",
+      "type": "movie",
+      "name": "King",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments."
+    },
+    {
+      "id": "tt28666886",
+      "type": "movie",
+      "name": "Vrushakarma",
+      "poster": "https://image.tmdb.org/t/p/w500/7G1GaDcuznElF1VgC9GnHH9imiH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Adventure"
+      ],
+      "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way."
+    },
+    {
+      "id": "tt32338669",
+      "type": "movie",
+      "name": "Mutiny",
+      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
+    },
+    {
+      "id": "tmdb:1629369",
+      "type": "movie",
+      "name": "The Truth and Tragedy of Moriah Wilson",
+      "poster": "https://image.tmdb.org/t/p/w500/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xQFxoGYtwMBAq89DPa9gUcLlOdA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder."
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
+    },
+    {
+      "id": "tt21357150",
+      "type": "movie",
+      "name": "Avengers: Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+    },
+    {
+      "id": "tt39139918",
+      "type": "movie",
+      "name": "Cosmic Samson",
+      "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Science Fiction",
+        "Fantasy",
+        "Comedy",
+        "Action"
+      ],
+      "description": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny."
+    },
+    {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+    },
+    {
+      "id": "tt36153493",
+      "type": "movie",
+      "name": "Wildcat",
+      "poster": "https://image.tmdb.org/t/p/w500/h893ImjM6Fsv5DFhKJdlZFZIJno.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pAyImoslSnpMgjRwhaS5ZEdl8UI.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "An ex-black ops team reunite to pull off a desperate heist in order to save the life of their leader’s eight-year-old daughter."
+    },
+    {
+      "id": "tt17042714",
+      "type": "movie",
+      "name": "Dracula: The Original Living Vampire",
+      "poster": "https://image.tmdb.org/t/p/w500/weZUBP2WvRwso1wTMNp3JK96ULS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wfdc6HVUiIluKxFxe7deJUvnwN0.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.1",
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Thriller"
+      ],
+      "description": "Detective Amelia Van Helsing is on the desperate hunt for the killer responsible for a string of grisly murders targeting young women. Matters only worsen when all evidence leads to the seemingly untouchable Count Dracula. And when Van Helsing’s girlfriend vanishes, she is forced to question the very existence of monsters in a final showdown with the enigmatic count."
+    },
+    {
+      "id": "tt32915949",
+      "type": "movie",
+      "name": "Udumbanchola Vision",
+      "poster": "https://image.tmdb.org/t/p/w500/il0Dcehjz3cjBRwqlGW34RcgFto.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5gWIT2xAtosvaHgfskoIUNfKNiq.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "description": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges."
+    },
+    {
+      "id": "tmdb:996525",
+      "type": "movie",
+      "name": "Gangnam Zombie",
+      "poster": "https://image.tmdb.org/t/p/w500/m7H2JvD18pxQr21ImBbv2vyy6kK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tqfCPKN92JSXAz5VU33N2yTQef7.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.4",
+      "genres": [
+        "Horror",
+        "Drama",
+        "Action"
+      ],
+      "description": "Citizens from upscale Gangnam in Seoul start experiencing unusual and terrifying symptoms, devolving into inhuman creatures, leaving only a few survivors with the possibility to make it out alive."
+    },
+    {
+      "id": "tt37369064",
+      "type": "movie",
+      "name": "Lockbox",
+      "poster": "https://image.tmdb.org/t/p/w500/eRLuOfJyVJBN6htK6pGoVDUxkPa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5NO5ZasDjCaRgU1Efmtiv1nwLjq.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A woman puts her life on the line to protect her troubled and enigmatic cousin, who has been targeted and hunted by a powerful supernatural force."
+    },
+    {
+      "id": "tt32378175",
+      "type": "movie",
+      "name": "Haiwaan",
+      "poster": "https://image.tmdb.org/t/p/w500/sPlCu6R8DHEld8dtOQXFOobnmTK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zZgRsklJ46oGcHOwPnhtuiQ3NHH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.0",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter."
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Action"
+      ],
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl."
+    },
+    {
+      "id": "tmdb:919689",
+      "type": "movie",
+      "name": "War of the Worlds: Annihilation",
+      "poster": "https://image.tmdb.org/t/p/w500/jkkyb7uayYSKfjYGjLtRL8o0nmK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dqWiut9F30jkiKHHkYTf2RIy1g7.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "4.8",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "TV Movie"
+      ],
+      "description": "A mother and son find themselves faced with a brutal alien invasion where survival will depend on discovering the unthinkable truth about the enemy."
+    },
+    {
+      "id": "tmdb:1171145",
+      "type": "movie",
+      "name": "Crime 101",
+      "poster": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKF4gEiBDArhONlCcunHVgBp3bA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher."
+    },
+    {
+      "id": "tt35233952",
+      "type": "movie",
+      "name": "GROTESQQQUE",
+      "poster": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "description": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology."
+    },
+    {
+      "id": "tt38866383",
+      "type": "movie",
+      "name": "Adhure Hum Adhure Tum",
+      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches."
+    },
+    {
+      "id": "tt27730178",
+      "type": "movie",
+      "name": "G.O.A.T",
+      "poster": "https://image.tmdb.org/t/p/w500/jFpQcur0qAVPTLAWGEs2AtJKcir.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
+    },
+    {
+      "id": "tmdb:931140",
+      "type": "movie",
+      "name": "Moon Crash",
+      "poster": "https://image.tmdb.org/t/p/w500/3KFDOqVlH4754ZVCGOZpfhfPisR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zjKQnDej9t9na74Mc4g7uDJZer4.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "3.5",
+      "genres": [
+        "Science Fiction"
+      ],
+      "description": "A global steelworks company partners with an aerospace firm to mine the Moon. But when a drilling accident causes a giant piece of the Moon to crack off and hurtle towards Earth, the surviving space team and the head of the firm must figure out how to destroy the meteoroid before it wipes out the entire planet."
+    },
+    {
+      "id": "tt39389929",
+      "type": "movie",
+      "name": "The Investigation of Lucy Letby",
+      "poster": "https://image.tmdb.org/t/p/w500/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vpKmOm4EPFHZwEtDuL9CMq5pQcb.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "An engaging and thought-provoking look at Lucy Letby, the former nurse serving life in prison after being convicted of the murders of seven infants and the attempted murders of seven others."
+    },
+    {
+      "id": "tt37593192",
+      "type": "movie",
+      "name": "Bad Day",
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter."
+    },
+    {
+      "id": "tt1764551",
+      "type": "movie",
+      "name": "Psycho Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined."
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet."
+    },
+    {
+      "id": "tt33014583",
+      "type": "movie",
+      "name": "Dhurandhar",
+      "poster": "https://image.tmdb.org/t/p/w500/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/snYOXem8pUGOffnLbbGq4aB1pg4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within."
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder."
+    },
+    {
+      "id": "tt27613895",
+      "type": "movie",
+      "name": "GOAT",
+      "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "description": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world."
+    },
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana: Rise of a Legend",
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
+    },
+    {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants."
+    },
+    {
+      "id": "tt33046197",
+      "type": "movie",
+      "name": "The Wrecking Crew",
+      "poster": "https://image.tmdb.org/t/p/w500/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart."
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
+    },
+    {
+      "id": "tt41296534",
+      "type": "movie",
+      "name": "Melcow Pondicherry",
+      "poster": "https://image.tmdb.org/t/p/w500/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ybs7HMG2emanRD1n9goaVAtXiVn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds."
+    },
+    {
+      "id": "tt37501891",
+      "type": "movie",
+      "name": "ENE Repeat",
+      "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams."
+    },
+    {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
+    },
+    {
+      "id": "tt1210027",
+      "type": "movie",
+      "name": "Afterburn",
+      "poster": "https://image.tmdb.org/t/p/w500/fSXZFZVfJmC2v0TkW711QD5o76N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kHOfxq7cMTXyLbj0UmdoGhT540O.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "description": "Set against the backdrop of a postapocalyptic Earth whose Eastern Hemisphere was destroyed by a massive solar flare, leaving what life remains mutated from radiation and fallout. The story revolves around a group of treasure hunters who extract such objects as the Mona Lisa, the Rosetta Stone and the Crown Jewels while facing rival hunters, mutants and pirates."
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos."
+    },
+    {
+      "id": "tt52595848",
+      "type": "movie",
+      "name": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+      "poster": "https://image.tmdb.org/t/p/w500/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "A love story, a ₹200-crore scam and a trail of broken trust. This documentary tracks the Sukesh Chandrashekhar case and a system that let him thrive."
+    },
+    {
+      "id": "tt39460608",
+      "type": "movie",
+      "name": "Aaram",
+      "poster": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide."
+    },
+    {
+      "id": "tt36823912",
+      "type": "movie",
+      "name": "The Child",
+      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama"
+      ],
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial."
+    },
+    {
+      "id": "tt6604188",
+      "type": "movie",
+      "name": "Tron: Ares",
+      "poster": "https://image.tmdb.org/t/p/w500/chpWmskl3aKm1aTZqUHRCtviwPy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pUNfHmVqfwRdILhCkU8TdysVOXo.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "description": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings."
+    },
+    {
+      "id": "tt35309713",
+      "type": "movie",
+      "name": "Citizen Vigilante",
+      "poster": "https://image.tmdb.org/t/p/w500/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Crime",
+        "Action"
+      ],
+      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief."
+    },
+    {
+      "id": "tt38354266",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga 2",
+      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.4",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown."
+    },
+    {
+      "id": "tt43089752",
+      "type": "movie",
+      "name": "Summer Holidays",
+      "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sQAoKRO5v5HppUopvGq8Z52TFC4.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond."
+    },
+    {
+      "id": "tt37267166",
+      "type": "movie",
+      "name": "The Hunchback, Soul of Paris",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love."
+    },
+    {
+      "id": "tt31227572",
+      "type": "movie",
+      "name": "Predator: Badlands",
+      "poster": "https://image.tmdb.org/t/p/w500/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
+    },
+    {
+      "id": "tt39390582",
+      "type": "movie",
+      "name": "Hanuman Ansh",
+      "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba."
+    },
+    {
+      "id": "tmdb:1481012",
+      "type": "movie",
+      "name": "Born at Night",
+      "poster": "https://image.tmdb.org/t/p/w500/pWpSgNoYocKxVsnfkHn3cYOsoUx.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A rebirth in the middle of the night through the first encounter between Saó and Juliana, where vulnerability and seduction intertwine to pave the way for a promising tomorrow."
+    },
+    {
+      "id": "tt9619824",
+      "type": "movie",
+      "name": "Final Destination Bloodlines",
+      "poster": "https://image.tmdb.org/t/p/w500/6WxhEvFsauuACfv8HyoVX6mZKFj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIpJPDNFoeX0TVml9smPrs9KUVx.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Plagued by a violent recurring nightmare, college student Stefanie heads home to track down the one person who might be able to break the cycle and save her family from the grisly demise that inevitably awaits them all."
+    },
+    {
+      "id": "tt2458948",
+      "type": "movie",
+      "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+      "poster": "https://image.tmdb.org/t/p/w500/md5wZRRj8biHrGtyitgBZo7674t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction",
+        "Drama"
+      ],
+      "description": "In the aftermath of the Fourth Impact, stranded without their Evangelions, Shinji, Asuka and Rei find refuge in one of the rare pockets of humanity that still exist on the ruined planet Earth. There, each lives a life far different from their days as an Evangelion pilot. However, the danger to the world is far from over. A new impact is looming on the horizon—one that will prove to be the true end of Evangelion."
+    },
+    {
+      "id": "tt37645628",
+      "type": "movie",
+      "name": "Garividi Lakshmi",
+      "poster": "https://image.tmdb.org/t/p/w500/qhZ01fVnKZ39zSboOgHWZ648wxa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lqE6OluU5yliQRH6bnEsXZT94O7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "description": "A gifted folk singer from North Andhra rises to fame through her captivating voice and Burra Katha performances, only to mysteriously disappear at the height of her popularity. Years later, a man sets out to unravel the mystery. What happened to Garividi Lakshmi?"
+    },
+    {
+      "id": "tt36893729",
+      "type": "movie",
+      "name": "Ice Cream Man",
+      "poster": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results."
+    },
+    {
+      "id": "tt21442114",
+      "type": "movie",
+      "name": "Valiant One",
+      "poster": "https://image.tmdb.org/t/p/w500/sT8Z14RDCAd6szzxzWFAU4xcMwg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wPSZXVqe84X8SINvJGiKYZhkSG1.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "genres": [
+        "War",
+        "Thriller",
+        "Action"
+      ],
+      "description": "With tensions between North and South Korea, a US helicopter crashes on the North side. The survivors must work together to protect a civilian tech specialist and find their way out without the help of US military support."
+    },
+    {
+      "id": "tt0860907",
+      "type": "movie",
+      "name": "Evangelion: 3.0 You Can (Not) Redo",
+      "poster": "https://image.tmdb.org/t/p/w500/d0s1xvykzl0kz7fP5S2ROYqphdz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q0PBB2RCrOAZrZjqJKhL3ibTV8b.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "description": "Fourteen years after Third Impact, Shinji Ikari awakens to a world he does not remember. He hasn't aged, much of Earth is laid in ruins, NERV has been dismantled, and people who he once protected have turned against him. Befriending the enigmatic Kaworu Nagisa, Shinji continues the fight against the angels and realizes the fighting is far from over, even when it could be against his former allies."
+    },
+    {
+      "id": "tt41075537",
+      "type": "movie",
+      "name": "Bachelor Party D'eux",
+      "poster": "https://image.tmdb.org/t/p/w500/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path."
+    },
+    {
+      "id": "tt30768979",
+      "type": "movie",
+      "name": "Aadarsha Kutumbam House No 47",
+      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action"
+      ],
+      "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united."
+    },
+    {
+      "id": "tt39316936",
+      "type": "movie",
+      "name": "Clashing Through the Snow",
+      "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
+    },
+    {
+      "id": "tt29343289",
+      "type": "movie",
+      "name": "The Bayou",
+      "poster": "https://image.tmdb.org/t/p/w500/sf6j1SbgDf7VTjL1MRq5MAQSOyE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y12HU18e5FHNeqkSZdvMBEOY6BU.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
+      "genres": [
+        "Thriller",
+        "Horror",
+        "Action"
+      ],
+      "description": "Vacation turns disaster when Houston grad Kyle and her friends survive a plane crash in the desolate Louisiana everglades, only to discover there's something way more dangerous lurking in the shallows."
+    },
+    {
+      "id": "tt0860906",
+      "type": "movie",
+      "name": "Evangelion: 2.0 You Can (Not) Advance",
+      "poster": "https://image.tmdb.org/t/p/w500/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pzsVGcufDdBLmvagKyLFKaeA4O5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "description": "Under constant attack by monstrous creatures called Angels that seek to eradicate humankind, U.N. Special Agency NERV introduces two new EVA pilots to help defend the city of Tokyo-3: the mysterious Makinami Mari Illustrous and the intense Asuka Langley Shikinami. Meanwhile, Gendo Ikari and SEELE proceed with a secret project that involves both Rei and Shinji."
+    },
+    {
+      "id": "tt33056753",
+      "type": "movie",
+      "name": "Bhogi",
+      "poster": "https://image.tmdb.org/t/p/w500/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4osberDmqjznGiwm6jjaw9AXejw.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him."
+    },
+    {
+      "id": "tmdb:1694068",
+      "type": "movie",
+      "name": "Octopus",
+      "poster": "https://image.tmdb.org/t/p/w500/nxvNkJ9oHSw1LqajbyU5FmC1CII.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama",
+        "Horror"
+      ],
+      "description": "Mac lives by routine. Every object has its place, every action its sequence, and within the controlled stillness of his home, order offers comfort. Then comes disruption."
+    },
+    {
+      "id": "tt36474012",
+      "type": "movie",
+      "name": "Our Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/8g8kx20bZCJ2nqCwORfRLTbKYWf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oSG5OOrS5nmuwwyjscduRZnSVTF.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama"
+      ],
+      "description": "For years, two couples have shared the perfect holiday home in the Alps and enjoyed each other’s company every summer. But when their teenage daughters are involved in a shocking accident, their long-standing friendship is put to a new, unthinkable test. As each couple works to uncover the truth and save their own daughter, long buried tensions and uncomfortable truths erupt, forcing them to abandon any pretense of decency and to question all of their certainties as spouses, parents and friends. When it comes to saving your child, is there any line you wouldn’t cross, or is it true that anything goes?"
+    },
+    {
+      "id": "tt2071571",
+      "type": "movie",
+      "name": "Scarecrow",
+      "poster": "https://image.tmdb.org/t/p/w500/2FNlOE060DyeT3T5hcR133lYebv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l2DWN9SKH5oVAJREcGcCRY4JfEt.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "5.0",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Action"
+      ],
+      "description": "For generations, it was an urban legend that lived in the nightmares of children. Now, the season to rejuvenate the tale will revive a town's darkest fears. With the Scarecrow Festival on the horizon, school teacher Aaron Harris is doling out punishment for six students serving detention. Their task: help Aaron's girlfriend Amanda fix her family farm before it's sold. But the cornfields circling the farm come with a legend and Tyler takes macabre delight in recounting the tale: It never sleeps, it never dies, it can't be stopped, hear their cries."
+    },
+    {
+      "id": "tt0923811",
+      "type": "movie",
+      "name": "Evangelion: 1.0 You Are (Not) Alone",
+      "poster": "https://image.tmdb.org/t/p/w500/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ktzhr2m6y98PtwOdfOtTA0X232m.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "description": "After the Second Impact, Tokyo-3 is being attacked by giant monsters called Angels that seek to eradicate humankind. The child Shinji’s objective is to fight the Angels by piloting one of the mysterious Evangelion mecha units. A remake of the first six episodes of GAINAX’s famous 1996 anime series. The film was retitled “Evangelion: 1.01” for its DVD release and “Evangelion: 1.11” for a release with additional scenes."
+    },
+    {
+      "id": "tmdb:1654581",
+      "type": "movie",
+      "name": "Nayyi Navelli",
+      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "description": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch."
+    },
+    {
+      "id": "tt18351090",
+      "type": "movie",
+      "name": "Perfect Liars",
+      "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face."
+    },
+    {
+      "id": "tt26252546",
+      "type": "movie",
+      "name": "Skal: Fight for Survival",
+      "poster": "https://image.tmdb.org/t/p/w500/1On8iF3AsFIbpyfZg1xiGWMAFBn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s9YTxwaByYeoSqugYjJJtZjMRAG.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.5",
+      "genres": [
+        "Action",
+        "Horror",
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "My name's Arthur, a huge Internet star who's just hit 3 million subs. While in the midst of throwing an epic party to celebrate, the universe had the balls to bring on the effing apocalypse and cut my night short. What was supposed to be a perfect hangover, has turned into an epic fight for survival."
+    },
+    {
+      "id": "tt39131708",
+      "type": "movie",
+      "name": "Itllu Arjuna",
+      "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot."
+    },
+    {
+      "id": "tt6611324",
+      "type": "movie",
+      "name": "Guarding Stars",
+      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated."
+    },
+    {
+      "id": "tt31050620",
+      "type": "movie",
+      "name": "Inheritance",
+      "poster": "https://image.tmdb.org/t/p/w500/aZGpn6GTtLFkkJ0LmeHtifL1Jw8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fuRRTlFH4qazNjUSAmnmGMyNq29.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.8",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "When Maya learns her father Sam was once a spy, she suddenly finds herself at the center of an international conspiracy. As she seeks answers, Maya herself becomes a target and must quickly learn the skills of her father."
+    },
+    {
+      "id": "tt48310712",
+      "type": "movie",
+      "name": "Doomsday Avengers",
+      "poster": "https://image.tmdb.org/t/p/w500/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fvfpBQKNijmkeO6Q1eN8BeDXrG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "3.8",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history."
+    },
+    {
+      "id": "tt43738410",
+      "type": "movie",
+      "name": "DNK",
+      "poster": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions."
+    },
+    {
+      "id": "tt24818230",
+      "type": "movie",
+      "name": "Madden",
+      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
+    },
+    {
+      "id": "tt4853290",
+      "type": "movie",
+      "name": "Out Come the Wolves",
+      "poster": "https://image.tmdb.org/t/p/w500/kDijoX2DQlymtUL44lCxJ1JLsGL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wtd9gdvK36y2D3yAAchArknbIQu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "5.3",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Horror"
+      ],
+      "description": "At a cabin deep in the wilderness, a weekend of hunting turns to mayhem and a fight for survival when a pack of wolves attack a man, his female best friend and her fiance."
+    },
+    {
+      "id": "tt29218808",
+      "type": "movie",
+      "name": "Infiltrate",
+      "poster": "https://image.tmdb.org/t/p/w500/8Cw8GF9wG63kF8pRRXwOx2kXGt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cEvyR19pmQ2s3DE8mdyL0m2Lv2N.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "In a city overrun by crime, government Agent Lily Chen is forced to choose between her duty and her family when her husband is kidnapped, and she’s blackmailed into assassinating high-level criminals to save him. As she delves deeper into the criminal underworld, Lily’s relentless pursuit of justice unravels a web of corruption, leading to a final, life-altering decision that will change her world forever."
+    },
+    {
+      "id": "tt0332452",
+      "type": "movie",
+      "name": "Troy",
+      "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "description": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash. Paris, the Trojan prince, convinces Helen, Queen of Sparta, to leave her husband Menelaus, and sail with him back to Troy. After Menelaus finds out that his wife was taken by the Trojans, he asks his brother Agamemnon to help him get her back. Agamemnon sees this as an opportunity for power. They set off with 1,000 ships holding 50,000 Greeks to Troy."
+    },
+    {
+      "id": "tt9777462",
+      "type": "movie",
+      "name": "Two Sisters",
+      "poster": "https://image.tmdb.org/t/p/w500/oVkIP1QftfBpsVvoDWyhYWvLKfk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xAuX6utbvKpoOC8Q1r03q4rrJyR.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "3.5",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Horror"
+      ],
+      "description": "Following a girl's release from an asylum, she is reunited with her older sister and together they return to their abandoned family home. However, the two sisters harbour a dark and tragic family secret, which begins to unfold after their return."
+    },
+    {
+      "id": "tt51547873",
+      "type": "movie",
+      "name": "A Deadly Affair: The Pamela Smart Story",
+      "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation."
+    },
+    {
+      "id": "tt36778423",
+      "type": "movie",
+      "name": "Fight Against Evil 3",
+      "poster": "https://image.tmdb.org/t/p/w500/ivsJigetkc9ziOc6j0FenDilrRA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nkeVH2PCEzs4PjCa8hliAeDjayS.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Action",
+        "Crime",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Li Hongqi is forced to travel for his wedding but must team up with a local cop to rescue a girl from human traffickers, fighting criminals while racing against his wedding date."
+    },
+    {
+      "id": "tt5773112",
+      "type": "movie",
+      "name": "Dam Sharks!",
+      "poster": "https://image.tmdb.org/t/p/w500/zf6bIjBcDlu6ylMH1siRomDpkPN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ei8sfb714ZX0CYeeYfgiEvPunMH.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "4.5",
+      "genres": [
+        "Action",
+        "Horror",
+        "Science Fiction"
+      ],
+      "description": "Voracious sharks use human bodies to build dams."
+    },
+    {
+      "id": "tt38884617",
+      "type": "movie",
+      "name": "Give Me Some Sugah",
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected."
+    },
+    {
+      "id": "tt29256561",
+      "type": "movie",
+      "name": "The Beast",
+      "poster": "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast."
+    },
+    {
+      "id": "tt21158854",
+      "type": "movie",
+      "name": "Slasher",
+      "poster": "https://image.tmdb.org/t/p/w500/vuJbekPe5rxkq8rCmsGEfgSzyH2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VT6oM9TLOafj8kJE3DfVAjwBDy.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "description": "Julio inherits a mask like his father used to kill. A group of young people will arrive at his town and cross his path. Julio must decide whether to continue the family tradition or embrace the love he has just known."
+    },
+    {
+      "id": "tt39227595",
+      "type": "movie",
+      "name": "The Night Mother Returns Home",
+      "poster": "https://image.tmdb.org/t/p/w500/xJ3dS4Z4cp8RNktegbi4bs1s5ka.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/btZ0C3beJk6XN0oVvcQdvUiVpjV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "3.0",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Srey Neang is a service worker struggling to care for her 7-year-old daughter, Srey Roth, often returning home late at night. One evening, she collapses and dies inside their home, unnoticed by her daughter. Believing her mother is only sick, Srey Roth sleeps beside her for three days. Srey Neang’s spirit remains behind, protecting her child and haunting those whose cruelty tore them apart, refusing to leave her daughter alone."
+    },
+    {
+      "id": "tt27541778",
+      "type": "movie",
+      "name": "Anomie",
+      "poster": "https://image.tmdb.org/t/p/w500/j0ZLUMdBimCAkblfcaBlrGzzYoq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l76qBudwAJ3TfK4W2Fu6iWbDlhO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "Zaara, a relentless sister seeking answers in her brother's unresolved case, confronts a police officer after days of failed investigation. As faith in the system erodes, she pursues the truth on parallel paths, leading to a haunting revelation."
+    },
+    {
+      "id": "tt37287335",
+      "type": "movie",
+      "name": "Obsession",
+      "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price."
+    },
+    {
+      "id": "tt34522287",
+      "type": "movie",
+      "name": "King Kong is Coming Back",
+      "poster": "https://image.tmdb.org/t/p/w500/ypnufXKWHwDEU6wTpl6oE8mqJ0F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e6UhUPIg2ujRrfXpvgupwLpCMlg.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "1.0",
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "description": "After being lost in the forest as a child, Gu Yao is rescued by a kind-hearted giant gorilla and grows up isolated from human society. Fifteen years later, he encounters Ma Ke and her family during an expedition. As outside forces become aware of Gu Yao and the gorilla, tensions rise, leading to a dramatic series of events that explore the relationship between humans and nature."
+    },
+    {
+      "id": "tt8879928",
+      "type": "movie",
+      "name": "Cold Storage",
+      "poster": "https://image.tmdb.org/t/p/w500/pfqkETJ2A3zXZJuNcufZbAJNnKA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "description": "When a mutating, highly contagious fungus escapes a sealed facility, two employees – joined by a grizzled bioterror operative – must survive the wildest night shift ever to save humanity from extinction."
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
+    },
+    {
+      "id": "tmdb:1283515",
+      "type": "movie",
+      "name": "Verity",
+      "poster": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy."
+    },
+    {
+      "id": "tt4154796",
+      "type": "movie",
+      "name": "Avengers: Endgame",
+      "poster": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
+    },
+    {
+      "id": "tt14442328",
+      "type": "movie",
+      "name": "Jurassic Hunt",
+      "poster": "https://image.tmdb.org/t/p/w500/bZnOioDq1ldaxKfUoj3DenHU7mp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gzppdxEJ6fofhtLzSVSUJZEVxvq.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.0",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Thriller",
+        "Horror"
+      ],
+      "description": "Female adventurer Parker joins a crew of male trophy hunters in a remote wilderness park. Their goal: slaughter genetically recreated dinosaurs for sport using rifles, arrows, and grenades. After their guide is killed by raptors, the team tries to escape the park – but the hunters quickly become the hunted. Even worse, the park’s manager suspects Parker of being a spy and sends a hit squad after her. This battle’s about to become primitive!"
+    },
+    {
+      "id": "tt4357198",
+      "type": "movie",
+      "name": "How to Make a Killing",
+      "poster": "https://image.tmdb.org/t/p/w500/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way."
+    },
+    {
+      "id": "tt39309264",
+      "type": "movie",
+      "name": "Crazy Kalyanam",
+      "poster": "https://image.tmdb.org/t/p/w500/2PkDjtB12KHFE4tj7P1oVMHrCbO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "The story focuses on a village girl, played by Anupama Parameswaran, who faces struggles regarding her inability to get married, which drives the comedic and family-oriented plot."
+    },
+    {
+      "id": "tt38420997",
+      "type": "movie",
+      "name": "The Gospel of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Music",
+        "Family",
+        "Drama"
+      ],
+      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas."
+    },
+    {
+      "id": "tt14060232",
+      "type": "movie",
+      "name": "Infinite Storm",
+      "poster": "https://image.tmdb.org/t/p/w500/4B34NKfHCFVHriYfKhbsunHYl4x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o0JpLYCadyUCR4KwxN7hrzFE968.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.7",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "One woman's journey for self-discovery and turns into a harrowing tale of survival."
+    },
+    {
+      "id": "tt31192372",
+      "type": "movie",
+      "name": "Fall 2: Deadpoint",
+      "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+    }
+  ]
+}

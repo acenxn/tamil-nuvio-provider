@@ -787,6 +787,76 @@ async function scrapeAnimeSky() {
   return { movie, series };
 }
 
+async function scrapeTamilGunDubbed() {
+  const baseUrl = "https://tamilgun.now";
+  const catPath = "/video-category/dubbed-movies/";
+  const raw = [];
+  const seen = new Set();
+
+  for (let page = 1; page <= 4; page++) {
+    const url = page === 1 ? `${baseUrl}${catPath}` : `${baseUrl}${catPath}page/${page}/`;
+    let html;
+    try {
+      html = await fetchText(url, { headers: { Referer: `${baseUrl}/` } });
+    } catch (e) {
+      if (page === 1) throw e;
+      break;
+    }
+    const $ = cheerio.load(html);
+    let count = 0;
+    $('a[href*="/video/"]').each((_, el) => {
+      const $a = $(el);
+      const href = $a.attr("href") || "";
+      if (!href || seen.has(href)) return;
+      const imgEl = $a.find("img").first();
+      const imgAlt = decodeEntities(imgEl.attr("alt") || "").trim();
+      const imgSrc = normalizeImageUrl(imgEl.attr("data-src") || imgEl.attr("src") || "");
+      const fullText = decodeEntities($a.text()).replace(/\s+/g, " ").trim();
+      const ym = fullText.match(/\b((?:19|20)\d{2})\b/);
+      const slugMatch = href.match(/\/video\/([^/?#]+)\/?$/);
+      const slugTitle = slugMatch ? slugMatch[1].replace(/-/g, " ") : "";
+      const title = (imgAlt.length > 1 ? imgAlt : slugTitle).trim();
+      if (!title) return;
+      seen.add(href);
+      raw.push({ title, poster: imgSrc, year: ym ? Number(ym[1]) : null });
+      count++;
+    });
+    if (count === 0) break;
+  }
+
+  return enrichScrapedItems(raw, "movie");
+}
+
+async function scrapeTamilYogiDubbed() {
+  const baseUrl = "https://1tamilyogi.ro";
+  const cat = "/category/tamil-dubbed-movies/";
+  const raw = [];
+  const seenTitle = new Set();
+
+  for (let page = 1; page <= 4 && raw.length < 70; page++) {
+    const url = page === 1 ? `${baseUrl}${cat}` : `${baseUrl}${cat}page/${page}/`;
+    let html;
+    try {
+      html = await fetchText(url, { headers: { Referer: `${baseUrl}/` } });
+    } catch (e) {
+      if (page === 1) throw e;
+      break;
+    }
+    const links = extractTamilYogiLinks(html);
+    if (!links.length) break;
+    for (const l of links) {
+      if (/season\s*\d+|epi(?:sode)?\s*\d+/i.test(l.title)) continue;
+      const parsed = parseScrapedTitle(l.title);
+      const key = parsed.title.toLowerCase();
+      if (!key || seenTitle.has(key)) continue;
+      seenTitle.add(key);
+      raw.push({ title: l.title, year: parsed.year });
+    }
+  }
+
+  return enrichScrapedItems(raw, "movie");
+}
+
 const PROVIDER_CATALOGS = [
   { id: "animesalt",    name: "AnimeSalt",    types: ["movie", "series"], scrape: scrapeAnimeSalt },
   { id: "animeworld",   name: "AnimeWorld",   types: ["movie", "series"], scrape: scrapeAnimeWorld },
@@ -807,4 +877,25 @@ const PROVIDER_CATALOGS = [
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
 
-module.exports = { PROVIDER_CATALOGS };
+module.exports = {
+  PROVIDER_CATALOGS,
+  enrichScrapedItems,
+  enrichByTmdbIds,
+  scrapeAnimeSalt,
+  scrapeAnimeWorld,
+  scrapeAnimeSky,
+  scrapePirateXPlay,
+  scrapeLs2allAnimes,
+  scrapeThengaMoodi,
+  scrapeTamilGun,
+  scrapeTamilGunDubbed,
+  scrapeTamilYogi,
+  scrapeTamilYogiDubbed,
+  scrapeMovieRulz,
+  scrapeTamilCrow,
+  scrapeIndia4Movies,
+  scrapeMoviesda,
+  scrape4KHDHub,
+  scrapeHDHub4u,
+  scrapeEinthusan,
+};
