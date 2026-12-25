@@ -1,6 +1,18 @@
 {
   "metas": [
     {
+      "id": "tt48954397",
+      "type": "movie",
+      "name": "Signal at 11:30",
+      "poster": "https://image.tmdb.org/t/p/w500/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A late night commute turns into a nightmare when a sudden road encounter triggers pure chaos. Santhosh Prathap and Bhavya Trikha race across dark city streets to escape deadly pursuers in the dark shadows before dawn breaks."
+    },
+    {
       "id": "tt32915949",
       "type": "movie",
       "name": "Udumbanchola Vision",
@@ -46,7 +58,7 @@
       "id": "tt27730178",
       "type": "movie",
       "name": "G.O.A.T",
-      "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jFpQcur0qAVPTLAWGEs2AtJKcir.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
       "releaseInfo": "2026",
       "genres": [
@@ -435,21 +447,6 @@
         "Thriller"
       ],
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain."
-    },
-    {
-      "id": "tt39239818",
-      "type": "movie",
-      "name": "Haiku",
-      "poster": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/40bzHa8LA48yUbXeh6TACnUcOu3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive."
     }
   ]
 }

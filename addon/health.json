@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:28:41.283Z",
+  "updatedAt": "2026-12-25T04:36:57.188Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-24T22:28:43.211Z",
+      "lastSuccess": "2026-12-25T04:36:58.565Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-24T22:28:42.401Z",
+      "lastSuccess": "2026-12-25T04:36:58.463Z",
       "error": null
     },
     "animesalt": {
@@ -27,7 +27,7 @@
         "series": 46
       },
       "lastSuccess": "2026-12-20T15:33:34.746Z",
-      "error": "HTTP 403 for https://animesalt.cx/movies/"
+      "error": "HTTP 403 for https://animesalt.cx/series/"
     },
     "animeworld": {
       "name": "AnimeWorld",
@@ -46,17 +46,17 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-24T22:28:56.499Z",
+      "lastSuccess": "2026-12-25T04:37:12.116Z",
       "error": null
     },
     "piratexplay": {
       "name": "PirateXPlay",
       "reachable": true,
       "counts": {
-        "movie": 118,
-        "series": 60
+        "movie": 116,
+        "series": 56
       },
-      "lastSuccess": "2026-12-24T22:28:57.638Z",
+      "lastSuccess": "2026-12-25T04:37:12.757Z",
       "error": null
     },
     "tamilyogi": {
@@ -65,7 +65,7 @@
       "counts": {
         "movie": 55
       },
-      "lastSuccess": "2026-12-24T22:28:58.068Z",
+      "lastSuccess": "2026-12-25T04:37:13.041Z",
       "error": null
     },
     "tamilgun": {
@@ -74,7 +74,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-24T22:28:55.922Z",
+      "lastSuccess": "2026-12-25T04:37:11.255Z",
       "error": null
     },
     "movierulz": {
@@ -83,7 +83,7 @@
       "counts": {
         "movie": 32
       },
-      "lastSuccess": "2026-12-24T22:28:48.194Z",
+      "lastSuccess": "2026-12-25T04:37:02.472Z",
       "error": null
     }
   }

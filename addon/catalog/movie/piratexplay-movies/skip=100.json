@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt32600395",
+      "type": "movie",
+      "name": "100 METERS",
+      "poster": "https://image.tmdb.org/t/p/w500/kQyS2UrSbkd5AF0seuTSvRqWIdh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qtZYZeE9Ijx8bvWSBy5dI9Y3Wkg.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "A gifted runner trains a determined but unskilled classmate, unaware he's creating a rival who will challenge him on the track for years to come."
+    },
+    {
       "id": "tt7197430",
       "type": "movie",
       "name": "Your Light: Kase-san and Morning Glories",
@@ -28,19 +42,6 @@
         "Comedy"
       ],
       "description": "The scientists of Jurassic World create a captivating and terrifying new creature that loves hot dogs. But what happens when the hot dogs run out?"
-    },
-    {
-      "id": "tt0208453",
-      "type": "movie",
-      "name": "The Snowy Day",
-      "poster": "https://image.tmdb.org/t/p/w500/7UXMN24AAmCnifqcdxKKH49jaew.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "10.0",
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "description": "A small boy's enchantment with a city's snowfall has him making snow angels and snowballs, sliding down snow mountains - and looking forward to going outside again."
     },
     {
       "id": "tt1282228",
@@ -118,23 +119,6 @@
       "description": "The Avengers are forced to “party” with Ultron when he seeks to disassemble the team by taking control of Iron Man’s armor and enact a nefarious scheme to take over the world."
     },
     {
-      "id": "tt32820897",
-      "type": "movie",
-      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-      "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.8",
-      "genres": [
-        "Animation",
-        "Action",
-        "Fantasy",
-        "Drama",
-        "Horror"
-      ],
-      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
-    },
-    {
       "id": "tt23572848",
       "type": "movie",
       "name": "The SpongeBob Movie: Search for SquarePants",
@@ -167,119 +151,99 @@
       "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
     },
     {
-      "id": "tt0837113",
+      "id": "tt10477558",
       "type": "movie",
-      "name": "Codename: Kids Next Door: Operation Z.E.R.O.",
-      "poster": "https://image.tmdb.org/t/p/w500/fwgLVVHcDT2XtR3I9ozHN2CwC0v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5VZ3GramsLcNS8RjypzmLU4h5hH.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.0",
+      "name": "Violet Evergarden: Eternity and the Auto Memory Doll",
+      "poster": "https://image.tmdb.org/t/p/w500/3BV1M10SuSi5jOJbSDQQtjX96ov.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fgUacNwfO5paHavroHtHeMHZMDB.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
       "genres": [
-        "Animation",
-        "Science Fiction",
-        "TV Movie",
-        "Adventure",
-        "Family",
-        "Comedy",
+        "Drama",
         "Fantasy",
-        "Mystery",
-        "Action"
-      ],
-      "description": "The villains of the Kids Next Door, lead by Father, join forces to resurrect the Ultimate Evil, Grandfather, a tyrant who once ruled the world many years ago when most of the villains were themselves kids. However, Father disgraced him that he can't even try to destroy the KND and the Villains were quickly betrayed when they are turned into Senior Citizombies, creatures that are immortal and can transform any living creature into one of them and slaves who are forced to make Tapioca to refuel Grandfather so he can find and destroy the Book of K.N.D."
-    },
-    {
-      "id": "tt0032910",
-      "type": "movie",
-      "name": "Pinocchio",
-      "poster": "https://image.tmdb.org/t/p/w500/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ikpwuaK0yzNhXO24OeB7cKulhZE.jpg",
-      "releaseInfo": "1940",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "When the gentle woodcarver Geppetto builds a marionette to be his substitute son, a benevolent fairy brings the toy to life. The puppet, named Pinocchio, is not yet a human boy. He must earn the right to be real by proving that he is brave, truthful, and unselfish."
-    },
-    {
-      "id": "tt27559902",
-      "type": "movie",
-      "name": "Iron Within",
-      "poster": "https://image.tmdb.org/t/p/w500/dvaTmPsHPA9MnXQXs02pTttoAsC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zDSJKLDkqki7hiVCh8w5j7ceiag.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.7",
-      "genres": [
-        "Action",
-        "Science Fiction",
-        "Horror",
         "Animation"
       ],
-      "description": "As Drukhari raiders plague an Imperial planet, the embattled Astra Militarum send out a desperate cry for help. Salvation arrives in the form of a force of Space Marines, but the population of the planet soon learn to be careful what they wish for..."
+      "description": "Violet Evergarden, a former soldier returned from war, comes to teach at a women's academy and changes a young girl's life."
     },
     {
-      "id": "tt28347814",
+      "id": "tt10734928",
       "type": "movie",
-      "name": "Totto-chan: The Little Girl at the Window",
-      "poster": "https://image.tmdb.org/t/p/w500/irzCGOpy1iohurWfPKk2tTkfPG2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yh0FK319pKiy12aSD2dEO2xekfX.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
+      "name": "The Legend of Hei",
+      "poster": "https://image.tmdb.org/t/p/w500/nWdES36hGwADWWBGzvgT1Z3Xn86.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/niMCrXNVxEYXHSeQU0GPos0vdED.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "description": "When cat spirit Luo Xiaohei's home is deforested by humans, he must find a new one. He runs into a group of other spirit creatures who take him under their wing with dreams of reconquering the land they say is rightfully theirs. However, they run into a human known as Wuxian who separates Luo Xiaohei from the other spirits and the two go on a journey, with the cat spirit learning to control his abilities as well as forming his own thoughts on whether or not he should ally with the spirits or the humans."
+    },
+    {
+      "id": "tt23951384",
+      "type": "movie",
+      "name": "The Colors Within",
+      "poster": "https://image.tmdb.org/t/p/w500/gOWDvzglcQZOQPqGfVF6hfOhMNT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ikSh3tZGbCp3ZMwHFCBdBwEmClb.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
         "Drama",
-        "Family"
+        "Music"
       ],
-      "description": "After being expelled from a traditional school, a hyperactive 7-year-old girl is admitted to an institution that allows children to be more independent, where she learns lessons about solidarity, empathy, and responsibility."
+      "description": "Totsuko is a high school student with the ability to see the 'colors' of others. Colors of bliss, excitement, and serenity, plus a color she treasures as her favorite. Kimi, a classmate at her school, gives off the most beautiful color of all. Although she doesn't play an instrument, Totsuko forms a band with Kimi and Rui, a quiet music enthusiast they meet at a used bookstore in a far corner of town. As they practice at an old church on a remote island, music brings them together, forming friendships and stirring affections."
     },
     {
-      "id": "tt8637498",
+      "id": "tt7877382",
       "type": "movie",
-      "name": "The Monkey King",
-      "poster": "https://image.tmdb.org/t/p/w500/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.5",
+      "name": "LEGO DC Comics Super Heroes: The Flash",
+      "poster": "https://image.tmdb.org/t/p/w500/zxz7Qo3GhiHkkFl26tWJ3uIwXiJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSVXTWbdPPpiecRlGvIZrz9gc8Q.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.8",
       "genres": [
-        "Animation",
-        "Fantasy",
         "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "description": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way."
-    },
-    {
-      "id": "tt1402488",
-      "type": "movie",
-      "name": "Happy Feet Two",
-      "poster": "https://image.tmdb.org/t/p/w500/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/icAAqHhVXuSQlKNvUfL257AFTwN.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.2",
-      "genres": [
         "Animation",
         "Comedy",
-        "Family"
+        "Family",
+        "Science Fiction"
       ],
-      "description": "Mumble the penguin has a problem: his son Erik, who is reluctant to dance, encounters the Mighty Sven — a penguin who can fly! Things get worse for Mumble when the world is shaken by powerful forces, causing him to bring together the penguin nations and their allies to set things right."
+      "description": "Reverse-Flash manipulates the Speed Force to put the Flash into a time loop that forces him to relive the same day over and over again—with progressively disastrous results, including losing his powers and being fired by the Justice League. The Flash must find a way to restore time to its original path and finally apprehend his worst enemy before all is lost for the Flash…and the world!"
     },
     {
-      "id": "tt15052770",
+      "id": "tt7488208",
       "type": "movie",
-      "name": "Summer Ghost",
-      "poster": "https://image.tmdb.org/t/p/w500/mMXaAvvSw24hYNchhCtCM5z6fhB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xXliNn9WUSqv5MkjrwD3cp1xXNr.jpg",
-      "releaseInfo": "2021",
+      "name": "Over the Moon",
+      "poster": "https://image.tmdb.org/t/p/w500/lG0TF0wj1n9p9CPy5xlIUIkF56a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/htBUhLSS7FfHtydgYxUWjL3J1Q1.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "Fueled by memories of her mother, resourceful Fei Fei builds a rocket to the moon on a mission to prove the existence of a legendary moon goddess."
+    },
+    {
+      "id": "tt16270512",
+      "type": "movie",
+      "name": "The Birth of Kitaro: The Mystery of GeGeGe",
+      "poster": "https://image.tmdb.org/t/p/w500/5g1i5EJgMNI70titUJSIBKpmEVt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aCWvmJMJ16rij4wLTBOHC7j9iM2.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Drama",
+        "Comedy",
         "Mystery",
         "Fantasy"
       ],
-      "description": "An urban legend says that lighting fireworks at an abandoned airfield will beckon the \"summer ghost,\" a spirit that can answer any question. Three teenagers, Tomoya, Aoi, and Ryo, each have their own reason to show up one day. When a ghost named Ayane appears, she reveals she is only visible to those \"who are about to touch their death.\" Compelled by the ghost and her message, Tomoya begins regularly visiting the airfield to uncover the true purpose of her visits."
+      "description": "1955. Kitaro's father, Medama Oyaji, comes to Yagura Village in search of his missing wife. The village was ruled by the Ryuga clan, which controls Japan's political and business circles behind the scenes. Mizuki, who works at a blood bank, visits the village with a secret mission to mourn the death of the head of his family, and meets Kitaro's father. While an ugly fight unfolds over the succession of the head of the family, a member of the family is brutally murdered at the village shrine. It was the beginning of a terrifying chain of events."
     }
   ]
 }

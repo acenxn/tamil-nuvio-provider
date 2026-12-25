@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2321555",
-      "type": "movie",
-      "name": "The Cat in the Hat",
-      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever."
-    },
-    {
       "id": "tmdb:1490320",
       "type": "movie",
       "name": "Pleasant  Goat and Big Big Wolf: Bright New Dawn",
@@ -34,13 +17,46 @@
       "description": "The Mighty Little Defenders receive an urgent call for help from the Land of Light and set out without hesitation on a perilous rescue mission, facing hidden conspiracies and powerful foes. Can the goats and wolves break through the darkness and restore the light? What fate awaits the Land of Light… The final battle between light and darkness is about to begin."
     },
     {
+      "id": "tt35233952",
+      "type": "movie",
+      "name": "GROTESQQQUE",
+      "poster": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "description": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology."
+    },
+    {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever."
+    },
+    {
       "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
         "Science Fiction",
@@ -373,6 +389,87 @@
       "description": "Nobita and friends finds a secret underwater castle packed with mysteries and riches. With Doraemon's high-tech gadgets, they dive into an ocean adventure mixing humor, teamwork, and imagination in a breathtaking aquatic world."
     },
     {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
+    },
+    {
+      "id": "tt0940656",
+      "type": "movie",
+      "name": "Arthur 3: The War of the Two Worlds",
+      "poster": "https://image.tmdb.org/t/p/w500/wBT40NqmBz65WYmIGhDnWcgzPcA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qA8IqLOzdRFvFxXqg5bV6Fto21f.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "5.8",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Family"
+      ],
+      "description": "With Maltazard now seven feet tall and Arthur still two inches small, our hero must find a way to grow back to his normal size and stop the Evil M once and for all, with the help of Selenia and Betameche."
+    },
+    {
+      "id": "tt6809936",
+      "type": "movie",
+      "name": "Crayon Shinchan the Movie: Invasion!! Alien Shiriri",
+      "poster": "https://image.tmdb.org/t/p/w500/iX8q4LGvpm9ThphANksEIk0YiOa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rPfjyws2DDm5lPPj5OQ5HjPDC8Q.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.0",
+      "genres": [
+        "Family",
+        "Animation",
+        "Comedy",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "When the mysterious Shiriri turns his parents into children, Shin-chan must trek across Japan to help return them to adult form."
+    },
+    {
+      "id": "tt0087544",
+      "type": "movie",
+      "name": "Warriors of the Wind",
+      "poster": "https://image.tmdb.org/t/p/w500/tcrkfB8SRPQCgwI88hQScua6nxh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z2jsAbXWGdJvadhovznjGg33VND.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "7.9",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Fantasy"
+      ],
+      "description": "After a global war, the seaside kingdom known as the Valley of the Wind remains one of the last strongholds on Earth untouched by a poisonous jungle and the powerful insects that guard it. Led by the courageous Princess Nausicaä, the people of the Valley engage in an epic struggle to restore the bond between humanity and Earth."
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Horror"
+      ],
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
       "id": "tt0142238",
       "type": "movie",
       "name": "Dragon Ball Z: Bojack Unbound",
@@ -386,97 +483,6 @@
         "Science Fiction"
       ],
       "description": "Mr. Money is holding another World Martial Arts Tournament and Mr. Satan invites everyone in the world to join in. Little does he know that Bojack, an ancient villain who has escaped his prison, is competing. Since Goku is currently dead, it is up to Gohan, Vegeta, and Trunks to defeat Bojack and his henchman."
-    },
-    {
-      "id": "tmdb:1316954",
-      "type": "movie",
-      "name": "Love",
-      "poster": "https://image.tmdb.org/t/p/w500/6tlee9BAuFgm8O1MdzEC6FEorvO.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animation"
-      ],
-      "description": "A strange wire-fingered homunculus navigates through his dreams of different faces and faces, traversing a subliminal and endless variety. They are all different faces, but all have huge eyes that are questioned as to what keeps them apart, perhaps left broken by an impossible love."
-    },
-    {
-      "id": "tt10250750",
-      "type": "movie",
-      "name": "Boonie Bears: Blast into the Past",
-      "poster": "https://image.tmdb.org/t/p/w500/44RHvg7HdXK9zLzqdNjSPjls9lT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ixZnr3ow8JDdJoYb21KgxLRGdYx.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Boonie bears and bareheaded Qiang blast into primitive times and experience a period of exciting and breathtaking time in a primitive tribe."
-    },
-    {
-      "id": "tt14331144",
-      "type": "movie",
-      "name": "Jujutsu Kaisen 0",
-      "poster": "https://image.tmdb.org/t/p/w500/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rcEDPOOOUTLFxLLQJggfLffbofe.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Action",
-        "Fantasy"
-      ],
-      "description": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?"
-    },
-    {
-      "id": "tt0832449",
-      "type": "movie",
-      "name": "One Piece: Clockwork Island Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/phrVSY5cpUkybc0gU41crWi2XIP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pmMdke4HG8xq6Tu4gfE4QFM7OQp.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Animation",
-        "Adventure"
-      ],
-      "description": "Relaxing on a cozy beach, the Straw Hat Pirates are taking a rest from their quest. Right until Luffy noticed the Going Merry has been hijacked and sailed off from the beach. This leads them to search the ship and find the thief who took it from them. They ran into a duo named the Theif Brothers, who informed them that their ship was stolen by a group of pirates called the Trump Kyoudai. When they encountered the Trump Pirates, Nami ended up getting kidnapped as well as Luffy's hat. They tracked down the pirates to their base on Clockwork Island. Now Luffy, Zoro, Sanji, Usopp, and the Theif Brothers must reclaim the Going Merry, Save Nami, and get back Shank's straw hat."
-    },
-    {
-      "id": "tt0428646",
-      "type": "movie",
-      "name": "Hui Buh: The Castle Ghost",
-      "poster": "https://image.tmdb.org/t/p/w500/dQsaHfaa1og6HQ2kO4cB8D6wcCO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/klHmuT4S8wWRD1C8tsEmStNHZZO.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "5.8",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Comedy"
-      ],
-      "description": "After 500 years, castle ghost Hui Buh finally has some royal residents to haunt, but he soon loses his license to scare and must get recertified."
-    },
-    {
-      "id": "tt2948372",
-      "type": "movie",
-      "name": "Soul",
-      "poster": "https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Family",
-        "Music",
-        "Fantasy"
-      ],
-      "description": "Joe Gardner is a middle school teacher with a love for jazz music. After a successful audition at the Half Note Club, he suddenly gets into an accident that separates his soul from his body and is transported to the You Seminar, a center in which souls develop and gain passions before being transported to a newborn child. Joe must enlist help from the other souls-in-training, like 22, a soul who has spent eons in the You Seminar, in order to get back to Earth."
     },
     {
       "id": "tt1125254",
@@ -845,6 +851,106 @@
       "description": "During summer vacation Nobita picks up a small rocket containing Papi, a palm-sized alien president escaping rebels on his home planet Pirika."
     },
     {
+      "id": "tt2180443",
+      "type": "movie",
+      "name": "Crayon Shinchan the Movie: The Storm Called: The Battle of the Warring States",
+      "poster": "https://image.tmdb.org/t/p/w500/rtj7qSNnaxS5lDy7XWNViHH3PWx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2W0IDjlD3rnLSiavVgTr0mkj2wk.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Shin-chan somehow travels back in time, where he promptly involves himself in samurai wars and political intrigue, changing history left and right!"
+    },
+    {
+      "id": "tt0817910",
+      "type": "movie",
+      "name": "Hellboy Animated: Blood and Iron",
+      "poster": "https://image.tmdb.org/t/p/w500/itj3KXrYL6iSa7eBDLYIVWZuZtW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iwAQV8m7jknUflreDmQpSdmmCmf.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Horror",
+        "Action",
+        "Thriller",
+        "Science Fiction",
+        "TV Movie"
+      ],
+      "description": "When Hellboy, Liz Sherman, and Abe Sapien are assigned to investigate the ghost-infested mansion of a publicity-hound billionaire, they uncover a plot to resurrect a beautiful yet monstrous vampire from Professor Bruttenholm’s past. But before they can stop her bloodbath, Hellboy will have to battle harpies, hellhounds, a giant werewolf, and even the ferocious goddess Hecate herself."
+    },
+    {
+      "id": "tt0420076",
+      "type": "movie",
+      "name": "Pokémon: Jirachi Wish Maker",
+      "poster": "https://image.tmdb.org/t/p/w500/jbH0tIEymhyd6uk4xV4vrS6qybV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bGU8DD03FfsEPtUpu8zgu4TTHNf.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.6",
+      "genres": [
+        "Family",
+        "Action",
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "Ash, May, Brock, and Max come upon the festival of the Wishing Star of Seven Nights. During their enjoyment, the legendary Pokemon--Jirachi, descends from the heavens and befriends Max. Jirachi, with the power to grant any wish, is sought after by many people wanting to claim its power. One man seeks to use its legendary power to revive an ancient Pokemon known as Groudon, unaware of the dangers hidden within Jirachi's powers"
+    },
+    {
+      "id": "tt0120913",
+      "type": "movie",
+      "name": "Titan A.E.",
+      "poster": "https://image.tmdb.org/t/p/w500/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Adventure",
+        "Family",
+        "Action"
+      ],
+      "description": "A young man finds out that he holds the key to restoring hope and ensuring survival for the human race, while an alien species called the Drej are bent on mankind's destruction."
+    },
+    {
+      "id": "tt5113044",
+      "type": "movie",
+      "name": "Minions: The Rise of Gru",
+      "poster": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wZS4xSfPtk1NPQnx9zsT5R2WhCu.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Crime",
+        "Science Fiction",
+        "Family"
+      ],
+      "description": "A fanboy of a supervillain supergroup known as the Vicious 6, Gru hatches a plan to become evil enough to join them, with the backup of his followers, the Minions."
+    },
+    {
+      "id": "tt2313197",
+      "type": "movie",
+      "name": "Batman: The Dark Knight Returns, Part 1",
+      "poster": "https://image.tmdb.org/t/p/w500/rVr2Tdp2LcL3DheXUrVN345Myhg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1YaG52CwGY3pKh76OBlwX0ymncg.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Animation",
+        "Mystery"
+      ],
+      "description": "Batman has not been seen for ten years. A new breed of criminal ravages Gotham City, forcing 55-year-old Bruce Wayne back into the cape and cowl. But, does he still have what it takes to fight crime in a new era?"
+    },
+    {
       "id": "tt1525803",
       "type": "movie",
       "name": "The Rebirth of Buddha",
@@ -858,81 +964,6 @@
         "Animation"
       ],
       "description": "17 year-old Sayako Amanokawa aspires to become a journalist, just like Kanemoto, an elite newspaper writer she looks up to. But Kanemoto, shamed from an erroneous report about a corruption scandal, jumps in front of a train and commits suicide. Since that incident, Sayako suddenly becomes able to see spirits and almost loses her life. However, from that near-fatal incident she experiences something extraordinary. The journalist inside her stirred, she embarks to find out about the truth. But the forces that stand in her way turn out to be much formidable than she ever imagined. [from AnimeNewsNetwork]"
-    },
-    {
-      "id": "tt29389870",
-      "type": "movie",
-      "name": "Strawberry Shortcake and the Beast of Berry Bog",
-      "poster": "https://image.tmdb.org/t/p/w500/43SdiZr9z9TqY5liPkY4j7GvJUt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fnjyEIEl8dRKYMdN0lUXmhLrYT5.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animation",
-        "Family",
-        "TV Movie"
-      ],
-      "description": "Strawberry Shortcake and friends must solve the mystery of the big scary monster ruining the spooky season."
-    },
-    {
-      "id": "tt0808417",
-      "type": "movie",
-      "name": "Persepolis",
-      "poster": "https://image.tmdb.org/t/p/w500/aU8i2QAdTyRR1nYb36Gq51xXP8p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4pfb85bv0rKkmslTp2hzAqA7RT4.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "In 1970s Iran, Marjane 'Marji' Satrapi watches events through her young eyes and her idealistic family of a long dream being fulfilled of the hated Shah's defeat in the Iranian Revolution of 1979. However as Marji grows up, she witnesses first hand how the new Iran, now ruled by Islamic fundamentalists, has become a repressive tyranny on its own."
-    },
-    {
-      "id": "tt0441773",
-      "type": "movie",
-      "name": "Kung Fu Panda",
-      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach."
-    },
-    {
-      "id": "tt0120587",
-      "type": "movie",
-      "name": "Antz",
-      "poster": "https://image.tmdb.org/t/p/w500/lWPjxbUMpAHFkJpZHHNWhQaRsax.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i4NvcHeYeAdLEFiLxEVvUA3BT0.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "6.2",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "A neurotic worker ant in love with a rebellious princess rises to unlikely stardom when he switches places with a soldier. Signing up to march in a parade, he ends up under the command of a bloodthirsty general. But he's actually been enlisted to fight against a termite army."
-    },
-    {
-      "id": "tt2180441",
-      "type": "movie",
-      "name": "Crayon Shinchan the Movie: The Storm Called: The Jungle",
-      "poster": "https://image.tmdb.org/t/p/w500/pvEMHGuCm4FylSE26l5cBYG2of5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qY2xR8n9kzv68635tfWOAK0flkM.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Adventure"
-      ],
-      "description": "The Noharas go on an Action Mask-themed cruise, where all the grown-ups get kidnapped by a gang of monkeys. It's up to the kids to rescue them!"
     },
     {
       "id": "tt2959216",
@@ -1278,6 +1309,96 @@
       "description": "After falling for BC Freedom High’s clever deception, the Oarai Girl’s High tank-maidens find themselves faced with an entirely different battlefront than expected. However, Yukari suspects that any bluff that could have been carried out so easily by so many people must have some basis in fact. So, as the other school teams prepare for combat across the competition, Oarai digs down with a plan to undermine the groundwork beneath their opposition."
     },
     {
+      "id": "tt11079148",
+      "type": "movie",
+      "name": "Justice League Dark: Apokolips War",
+      "poster": "https://image.tmdb.org/t/p/w500/c01Y4suApJ1Wic2xLmaq1QYcfoZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/miChhr7EXynB2R5JLvMcz2oBgi2.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Earth is decimated after intergalactic tyrant Darkseid has devastated the Justice League in a poorly executed war by the DC Super Heroes. Now the remaining bastions of good – the Justice League, Teen Titans, Suicide Squad and assorted others – must regroup, strategize and take the war to Darkseid in order to save the planet and its surviving inhabitants."
+    },
+    {
+      "id": "tt0265632",
+      "type": "movie",
+      "name": "Recess: School's Out",
+      "poster": "https://image.tmdb.org/t/p/w500/qsUCoeTwCNIrvDrUiWlTCgyRFZy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v69OaHOYjdihRz0o0nVUylUyraa.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "description": "The school year is finally ending, and T.J. Detweiler is looking forward to summer. But boredom quickly sets in when his friends leave for camp — until T.J. uncovers an evil plot to do away with summer vacation! A crazy former principal, Dr. Benedict, is planning to use a laser beam to alter the weather and create permanent winter. Faced with the dire threat of year-round school, T.J. rounds up the RECESS gang and bands together with some unexpected allies — Miss Finster and Principal Prickly — in a nonstop adventure to save everyone's summer break."
+    },
+    {
+      "id": "tt3600760",
+      "type": "movie",
+      "name": "Alpha and Omega 3: The Great Wolf Games",
+      "poster": "https://image.tmdb.org/t/p/w500/nHNjwY0C2OAWqGDAq6roJk3Hn5O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bkrekEJi1GJc0zbcw8zIIwtUyIJ.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "5.3",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "Join the pack in this wild, warmhearted and totally pawsome adventure starring everyone's favorite alphas and omegas! It's time for \"The Great Wolf Games,\" when all the alphas in the packs set aside their differences for some friendly competition. When an unexpected accident puts many of our pack's star alpha wolves out of commission, a new team is assembled that includes forest friends not in the pack. Can Coach Humphrey lead his ragtag group of \"underdogs\" to victory? Find out in this thrilling movie that will leave you howling for more!"
+    },
+    {
+      "id": "tt0455499",
+      "type": "movie",
+      "name": "Garfield: A Tail of Two Kitties",
+      "poster": "https://image.tmdb.org/t/p/w500/O2j1bwErQ6bbBVZM5Vxg3Tsoir.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lrUeu7XMNaKJn6v8ps0DHqUE11L.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "5.6",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "description": "Jon and Garfield visit the United Kingdom, where a case of mistaken cat identity finds Garfield ruling over a castle. His reign is soon jeopardized by the nefarious Lord Dargis, who has designs on the estate."
+    },
+    {
+      "id": "tt0208453",
+      "type": "movie",
+      "name": "The Snowy Day",
+      "poster": "https://image.tmdb.org/t/p/w500/7UXMN24AAmCnifqcdxKKH49jaew.jpg",
+      "releaseInfo": "1965",
+      "imdbRating": "10.0",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "description": "A small boy's enchantment with a city's snowfall has him making snow angels and snowballs, sliding down snow mountains - and looking forward to going outside again."
+    },
+    {
+      "id": "tt0442933",
+      "type": "movie",
+      "name": "Beowulf",
+      "poster": "https://image.tmdb.org/t/p/w500/7QsWYyJAV97N9jOh21pdRIqJeJq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lIruQxRCxw5ZI3CmBL6VxwpKtUe.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "5.9",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Animation"
+      ],
+      "description": "A 6th-century Scandinavian warrior named Beowulf embarks on a mission to slay the man-like ogre, Grendel."
+    },
+    {
       "id": "tt14422108",
       "type": "movie",
       "name": "Ben 10: Alien X-Tinction",
@@ -1292,98 +1413,6 @@
         "Action"
       ],
       "description": "After the Tennysons are attacked by a villainous, dimension-hopping Omni-alien known only as Alien X, they meet a parallel universe version of Max, who opens the door to hosting multiple Bens and Gwens, forming an army to combat this threat. Based on the 2016 reboot."
-    },
-    {
-      "id": "tt32622643",
-      "type": "movie",
-      "name": "Strawberry Shortcake's Summer Vacation",
-      "poster": "https://image.tmdb.org/t/p/w500/AiUP9klg8Z7jmFuPnuMjoXpsnN4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6ehz733niYo9OkiGuFR39aEWas.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.3",
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "description": "Strawberry Shortcake takes her friends to her home town."
-    },
-    {
-      "id": "tt3554046",
-      "type": "movie",
-      "name": "Space Jam: A New Legacy",
-      "poster": "https://image.tmdb.org/t/p/w500/5bFK5d3mVTAvBCXi5NPWH0tYjKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8s4h9friP6Ci3adRGahHARVd76E.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Science Fiction",
-        "Animation"
-      ],
-      "description": "When LeBron and his young son Dom are trapped in a digital space by a rogue A.I., LeBron must get them home safe by leading Bugs, Lola Bunny and the whole gang of notoriously undisciplined Looney Tunes to victory over the A.I.'s digitized champions on the court. It's Tunes versus Goons in the highest-stakes challenge of his life."
-    },
-    {
-      "id": "tt0860907",
-      "type": "movie",
-      "name": "Evangelion: 3.0 You Can (Not) Redo",
-      "poster": "https://image.tmdb.org/t/p/w500/d0s1xvykzl0kz7fP5S2ROYqphdz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q0PBB2RCrOAZrZjqJKhL3ibTV8b.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Action",
-        "Drama"
-      ],
-      "description": "Fourteen years after Third Impact, Shinji Ikari awakens to a world he does not remember. He hasn't aged, much of Earth is laid in ruins, NERV has been dismantled, and people who he once protected have turned against him. Befriending the enigmatic Kaworu Nagisa, Shinji continues the fight against the angels and realizes the fighting is far from over, even when it could be against his former allies."
-    },
-    {
-      "id": "tt1821680",
-      "type": "movie",
-      "name": "Top Cat: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/9RQDenX73T35lNbW3dBEqTqjsXp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iTWfYuqu315DOZgcH9wwKwcGeI8.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy"
-      ],
-      "description": "There's a new police chief in the neighbourhood who is disappointed with Officer Dibble's performance. The chief and his army of robots declare war on Top Cat and his gang of feisty felines."
-    },
-    {
-      "id": "tt11992904",
-      "type": "movie",
-      "name": "Welcome to Smelliville",
-      "poster": "https://image.tmdb.org/t/p/w500/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mORnIJNRN9gifjxUL4DVCPk7In1.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family",
-        "Fantasy"
-      ],
-      "description": "The Oggly family arrive at the municipal rubbish dump of Smelliville and must look for a new home, but they never feel really welcome anywhere. They stink and are for most humans just a tad too oggly. When Firebottom, the family dragon, crash-lands on the run-down rubbish tip of the small town of Smelliville, the Ogglies at once feel at home. And it's here they want to stay."
-    },
-    {
-      "id": "tt11892080",
-      "type": "movie",
-      "name": "The Deal",
-      "poster": "https://image.tmdb.org/t/p/w500/i6HXZKOpWe0OdAmbpjTa7aE3Xsf.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Documentary",
-        "Family"
-      ],
-      "description": "Stop-motion animation on the arranging of marriages in 1950/60s set in the Eastern-Polish borderland. The script is based on a part of Mikołaj Smyk's diary, the director's grandfather. The biographical objects used in the animation, such as an authentic headscarf, Polish and Russian books, the copy of Mikołaj Smyk's diary and photographs help situate the story in its original environment."
     },
     {
       "id": "tt14317168",
@@ -1544,20 +1573,6 @@
         "Science Fiction"
       ],
       "description": "Three back-to-back anime films by three different directors make up this sci-fi trilogy three years in the making."
-    },
-    {
-      "id": "tt32600395",
-      "type": "movie",
-      "name": "100 METERS",
-      "poster": "https://image.tmdb.org/t/p/w500/kQyS2UrSbkd5AF0seuTSvRqWIdh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qtZYZeE9Ijx8bvWSBy5dI9Y3Wkg.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "A gifted runner trains a determined but unskilled classmate, unaware he's creating a rival who will challenge him on the track for years to come."
     }
   ]
 }
