@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:36:57.188Z",
+  "updatedAt": "2026-12-25T05:12:20.071Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -84,6 +84,15 @@
         "movie": 32
       },
       "lastSuccess": "2026-12-25T04:37:02.472Z",
+      "error": null
+    },
+    "tamilcrow": {
+      "name": "TamilCrow",
+      "reachable": true,
+      "counts": {
+        "movie": 34
+      },
+      "lastSuccess": "2026-12-25T05:12:26.301Z",
       "error": null
     }
   }

@@ -125,9 +125,10 @@ function withTimeout(promise, ms) {
 }
 
 const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "piratexplay", "ls2allanimes", "thengamoodi"]);
-const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "einthusan"]);
+const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "einthusan"]);
 const PROVIDER_SPEED = {
   tamilgun: 5,
+  tamilcrow: 4,
   movierulz: 4,
   piratexplay: 4,
   animesalt: 4,
@@ -260,8 +261,9 @@ function toStremioStream(raw, provider, baseUrl) {
 
   const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
   const useProxy = Boolean(baseUrl && hlsProxy.shouldProxyStream(provider.id, raw.url));
+  const proxyKind = String(raw.type || "").toLowerCase() === "mp4" ? "mp4" : "m3u8";
   const finalUrl = useProxy
-    ? hlsProxy.buildProxyUrl(baseUrl, "m3u8", raw.url, reqHeaders || {})
+    ? hlsProxy.buildProxyUrl(baseUrl, proxyKind, raw.url, reqHeaders || {})
     : raw.url;
 
   const stream = {
@@ -465,7 +467,7 @@ const server = http.createServer(async (req, res) => {
   if (pathname === "/hls/playlist.m3u8") {
     return hlsProxy.handlePlaylistRequest(req, res, parsedUrl, requestBaseUrl(req));
   }
-  if (pathname === "/hls/seg.ts") {
+  if (pathname === "/hls/seg.ts" || pathname === "/hls/video.mp4") {
     return hlsProxy.handleSegmentRequest(req, res, parsedUrl);
   }
 

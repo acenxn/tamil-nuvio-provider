@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "scrapers": [
     {
       "id": "animesalt",
@@ -180,6 +180,34 @@
         "Malayalam",
         "Hindi",
         "Movies",
+        "M3U8"
+      ]
+    },
+    {
+      "id": "tamilcrow",
+      "name": "TamilCrow",
+      "description": "TamilCrow (tamilcrow1.com) - Tamil movies in 480p/720p/1080p via OK.ru MP4, VidHide and VOE HLS",
+      "version": "1.0.27",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/tamilcrow.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=tamilcrow1.com&sz=128",
+      "contentLanguage": [
+        "ta"
+      ],
+      "category": "tamil",
+      "maxResolution": "1080p",
+      "tags": [
+        "Tamil",
+        "Movies",
+        "MP4",
         "M3U8"
       ]
     },

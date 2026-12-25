@@ -6,7 +6,7 @@ Fast Tamil, Indian, and multi-audio anime scrapers & catalogs for [Nuvio](https:
 
 ## 🚀 Install
 
-### ⚡ Hosted Addon (Streams + 13 Catalogs — Recommended)
+### ⚡ Hosted Addon (Streams + 14 Catalogs — Recommended)
 **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
 ```text
 https://tamil-nuvio-addon.onrender.com/manifest.json
@@ -37,6 +37,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ad
 | 🎞️ **MovieRulz** | `5movierulz.equipment` | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
 | 🔥 **TamilGun** | `tamilgun.now` | movie | HLS | Tamil |
 | 🎬 **TamilYogi** | `1tamilyogi.ro` | movie, tv | HLS | Tamil |
+| 🐦‍⬛ **TamilCrow** | `tamilcrow1.com` | movie | MP4, HLS | Tamil |
 | 🍿 **Einthusan** | `einthusan.tv` | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
 
 ### 🍥 Anime & Cartoons

@@ -459,6 +459,43 @@ async function scrapeEinthusan() {
   return { movie: dedupeMetas(metas) };
 }
 
+// ── 10. TamilCrow (movies) ───────────────────────────────────────────────────
+
+async function scrapeTamilCrow() {
+  const baseUrl = "https://www.tamilcrow1.com";
+  const urls = [
+    `${baseUrl}/category/tamil-movies/`,
+    `${baseUrl}/category/tamil-movies/page/2/`,
+  ];
+  const raw = [];
+  const seen = new Set();
+
+  for (let i = 0; i < urls.length; i++) {
+    let html;
+    try {
+      html = await fetchText(urls[i], { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
+    } catch (e) {
+      if (i === 0) throw e;
+      break;
+    }
+    const re = /class="post-listing-title"\s+href="(https?:\/\/(?:www\.)?[0-9]*tamilcrow[0-9]*\.[a-z]+\/[^"]+)"\s+title="([^"]+)"/gi;
+    let m;
+    let count = 0;
+    while ((m = re.exec(html))) {
+      if (seen.has(m[1])) continue;
+      seen.add(m[1]);
+      const title = decodeEntities(m[2]).replace(/\s+/g, " ").trim();
+      if (!title || /episode|season|day \d+|live stream|vijay tv|serial|web series/i.test(title)) continue;
+      raw.push({ title });
+      count++;
+    }
+    if (count === 0) break;
+  }
+
+  const movie = await enrichScrapedItems(raw, "movie");
+  return { movie };
+}
+
 const PROVIDER_CATALOGS = [
   { id: "animesalt",    name: "AnimeSalt",    types: ["movie", "series"], scrape: scrapeAnimeSalt },
   { id: "animeworld",   name: "AnimeWorld",   types: ["movie", "series"], scrape: scrapeAnimeWorld },
@@ -468,6 +505,7 @@ const PROVIDER_CATALOGS = [
   { id: "tamilgun",     name: "TamilGun",     types: ["movie"],           scrape: scrapeTamilGun },
   { id: "tamilyogi",    name: "TamilYogi",    types: ["movie"],           scrape: scrapeTamilYogi },
   { id: "movierulz",    name: "MovieRulz",    types: ["movie"],           scrape: scrapeMovieRulz },
+  { id: "tamilcrow",    name: "TamilCrow",    types: ["movie"],           scrape: scrapeTamilCrow },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
 
