@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "scrapers": [
     {
       "id": "animesalt",
@@ -376,6 +376,269 @@
         "Tamil",
         "Telugu",
         "M3U8"
+      ]
+    },
+    {
+      "id": "animesky",
+      "name": "AnimeSky",
+      "description": "AnimeSky - multi-language anime streaming (Hindi, Tamil, Telugu, Malayalam, English, Japanese)",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animesky.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animesky.app&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "en",
+        "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Anime",
+        "Multi-Audio",
+        "Tamil",
+        "Hindi",
+        "Telugu",
+        "Malayalam",
+        "M3U8"
+      ]
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "4KHDHub - 4K UHD, BluRay & multi-audio direct movie and TV series links",
+      "version": "1.0.2",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/4khdhub.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.lol&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Multi-Audio",
+        "Movies",
+        "Series",
+        "Direct"
+      ]
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "HDHub4u - multi-audio Indian & Hollywood movies and series with fast Cloudflare R2/HubCloud links",
+      "version": "1.1.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hdhub4u.fo&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Multi-Audio",
+        "Hindi",
+        "Tamil",
+        "Movies",
+        "Series"
+      ]
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive - Indian & multi-audio movies and series with HubCloud and Google Drive extraction",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=moviesdrives.my&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "Multi-Audio",
+        "Movies",
+        "Series",
+        "Direct"
+      ]
+    },
+    {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "description": "VegaMovies - Bollywood, Hollywood & Dual-Audio movies and TV series",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vegamovies.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vegamovies.rs&sz=128",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "Dual-Audio",
+        "Movies",
+        "Series",
+        "Direct"
+      ]
+    },
+    {
+      "id": "castle",
+      "name": "Castle",
+      "description": "Castle - ultra-fast multi-language HLS/MP4 movies and TV series",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/castle.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "1080p",
+      "tags": [
+        "Multi-Audio",
+        "Fast",
+        "Movies",
+        "Series",
+        "M3U8"
+      ]
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "MovieBox - multi-language movies and TV series (direct MP4 & DASH)",
+      "version": "1.1.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviebox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://moviebox.ph/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "category": "multi",
+      "maxResolution": "1080p",
+      "tags": [
+        "Multi-Audio",
+        "Movies",
+        "Series",
+        "MP4"
+      ]
+    },
+    {
+      "id": "desiflix",
+      "name": "DesiFlix",
+      "description": "DesiFlix - Indian & Dual-Audio movies and series",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/desiflix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=desitvhub.eu.org&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "1080p",
+      "tags": [
+        "Dual-Audio",
+        "Movies",
+        "Series",
+        "Direct"
       ]
     }
   ]

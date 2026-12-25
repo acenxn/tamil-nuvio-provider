@@ -86,9 +86,9 @@ for (const entry of rootManifest.scrapers || []) {
 const ADDON_GROUPS = {
   "movies-fast": {
     name: "Tamil Nuvio · Movies Fast",
-    description: "Fast direct R2 & HLS Tamil/Indian movies (TamilGun, Moviesda, India4Movies).",
-    providerIds: ["tamilgun", "moviesda", "india4movies"],
-    types: ["movie"],
+    description: "Fast direct R2, MP4 & HLS movies (TamilGun, Moviesda, India4Movies, Castle, MovieBox).",
+    providerIds: ["tamilgun", "moviesda", "india4movies", "castle", "moviebox"],
+    types: ["movie", "series"],
     timeoutMs: 14000,
   },
   "movies-more": {
@@ -98,10 +98,17 @@ const ADDON_GROUPS = {
     types: ["movie", "series"],
     timeoutMs: 16000,
   },
+  "multi-4k": {
+    name: "Tamil Nuvio · Multi-Audio & 4K",
+    description: "Multi-Audio & 4K movies/series (4KHDHub, HDHub4u, MoviesDrive, VegaMovies, DesiFlix).",
+    providerIds: ["4khdhub", "hdhub4u", "moviesdrive", "vegamovies", "desiflix"],
+    types: ["movie", "series"],
+    timeoutMs: 16000,
+  },
   anime: {
     name: "Tamil Nuvio · Anime & Cartoons",
-    description: "Multi-audio Tamil/Hindi/Telugu/Japanese anime & cartoons (AnimeSalt, AnimeWorld, PirateXPlay, Ls2allAnimes, ThengaMoodi).",
-    providerIds: ["animesalt", "animeworld", "piratexplay", "ls2allanimes", "thengamoodi"],
+    description: "Multi-audio Tamil/Hindi/Telugu/Japanese anime & cartoons (AnimeSalt, AnimeWorld, AnimeSky, PirateXPlay, Ls2allAnimes, ThengaMoodi).",
+    providerIds: ["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi"],
     types: ["movie", "series"],
     timeoutMs: 15000,
   },
@@ -188,16 +195,24 @@ function withTimeout(promise, ms) {
   });
 }
 
-const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "piratexplay", "ls2allanimes", "thengamoodi"]);
+const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi"]);
 const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "moviesda", "einthusan"]);
 const PROVIDER_SPEED = {
+  castle: 5,
   india4movies: 5,
   moviesda: 5,
   tamilgun: 5,
+  hdhub4u: 5,
+  "4khdhub": 5,
+  moviebox: 4,
+  moviesdrive: 4,
+  vegamovies: 4,
+  desiflix: 4,
   tamilcrow: 4,
   movierulz: 4,
   piratexplay: 4,
   animesalt: 4,
+  animesky: 4,
   tamilyogi: 3,
   thengamoodi: 3,
   animeworld: 2,
@@ -577,9 +592,10 @@ function landingHtml(req) {
 <body>
   <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
   <h3>⚡ Recommended: Progressive Split Addons (Fastest + All Streams)</h3>
-  <p class="hint">Install these 3 URLs in <strong>Nuvio → Settings → Addons</strong> so fast sites appear in 2–4s while other sites keep loading without timing out:</p>
+  <p class="hint">Install these 4 URLs in <strong>Nuvio → Settings → Addons</strong> so fast sites appear in 2–4s while other sites keep loading without timing out:</p>
   <pre>${base}/group/movies-fast/manifest.json</pre>
   <pre>${base}/group/movies-more/manifest.json</pre>
+  <pre>${base}/group/multi-4k/manifest.json</pre>
   <pre>${base}/group/anime/manifest.json</pre>
 
   <h3>📦 All-in-One Addon (Single URL)</h3>
