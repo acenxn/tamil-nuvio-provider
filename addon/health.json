@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:24:34.906Z",
+  "updatedAt": "2026-12-25T06:59:27.940Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -102,6 +102,15 @@
         "movie": 44
       },
       "lastSuccess": "2026-12-25T05:24:40.685Z",
+      "error": null
+    },
+    "moviesda": {
+      "name": "Moviesda",
+      "reachable": true,
+      "counts": {
+        "movie": 35
+      },
+      "lastSuccess": "2026-12-25T06:59:32.613Z",
       "error": null
     }
   }

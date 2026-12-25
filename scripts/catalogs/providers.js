@@ -537,6 +537,45 @@ async function scrapeIndia4Movies() {
   return { movie };
 }
 
+// ── 12. Moviesda (movies) ────────────────────────────────────────────────────
+
+async function scrapeMoviesda() {
+  const baseUrl = "https://moviesda38.com";
+  const year = new Date().getFullYear();
+  const urls = [
+    `${baseUrl}/tamil-${year}-movies/`,
+    `${baseUrl}/tamil-${year}-movies/?page=2`,
+  ];
+  const raw = [];
+  const seen = new Set();
+
+  for (let i = 0; i < urls.length; i++) {
+    let html;
+    try {
+      html = await fetchText(urls[i], { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
+    } catch (e) {
+      if (i === 0) throw e;
+      break;
+    }
+    const re = /<a[^>]+href="([^"#]+-movie\/)"[^>]*>([\s\S]{0,120}?)<\/a>/gi;
+    let m;
+    let count = 0;
+    while ((m = re.exec(html))) {
+      const href = m[1];
+      if (seen.has(href)) continue;
+      seen.add(href);
+      const title = decodeEntities(m[2].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+      if (!title || title.length < 2) continue;
+      raw.push({ title });
+      count++;
+    }
+    if (count === 0) break;
+  }
+
+  const movie = await enrichScrapedItems(raw, "movie");
+  return { movie };
+}
+
 const PROVIDER_CATALOGS = [
   { id: "animesalt",    name: "AnimeSalt",    types: ["movie", "series"], scrape: scrapeAnimeSalt },
   { id: "animeworld",   name: "AnimeWorld",   types: ["movie", "series"], scrape: scrapeAnimeWorld },
@@ -548,6 +587,7 @@ const PROVIDER_CATALOGS = [
   { id: "movierulz",    name: "MovieRulz",    types: ["movie"],           scrape: scrapeMovieRulz },
   { id: "tamilcrow",    name: "TamilCrow",    types: ["movie"],           scrape: scrapeTamilCrow },
   { id: "india4movies", name: "India4Movies", types: ["movie"],           scrape: scrapeIndia4Movies },
+  { id: "moviesda",     name: "Moviesda",     types: ["movie"],           scrape: scrapeMoviesda },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
 
