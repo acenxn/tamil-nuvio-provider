@@ -225,6 +225,16 @@ async function main() {
   writeJsonIfChanged(path.join(ADDON_DIR, "manifest.json"), manifest);
   writeJsonIfChanged(path.join(ADDON_DIR, "health.json"), health);
   console.log(`[DONE] Wrote addon/manifest.json (${manifest.catalogs.length} catalogs) and addon/health.json`);
+
+  // Refresh pre-built sitemap indexes for instant <1ms provider lookups
+  if (!onlyProvider) {
+    try {
+      const { buildAllIndexes } = require("./build-indexes");
+      await buildAllIndexes();
+    } catch (err) {
+      console.warn("[INDEX] refresh warning:", err && err.message ? err.message : err);
+    }
+  }
 }
 
 main().catch((err) => {

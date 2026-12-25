@@ -255,6 +255,26 @@ async function resolveEmbed(src) {
 // ── Entry point ──────────────────────────────────────────────────────────────
 
 async function findPost(info) {
+  // Fast path: check pre-built sitemap index (<1 ms, 0 network calls)
+  const idx = typeof globalThis !== "undefined" && globalThis.__TAMIL_NUVIO_INDEXES__ && globalThis.__TAMIL_NUVIO_INDEXES__.tamilcrow;
+  if (Array.isArray(idx) && idx.length) {
+    let bestIdx = null, bestIdxScore = 0;
+    for (let i = 0; i < idx.length; i++) {
+      const row = idx[i];
+      const rTitle = row[0], rUrl = row[1], rYear = row[2];
+      for (const t of info.titles) {
+        let score = titleSimilarity(t, rTitle);
+        if (info.year && rYear) {
+          const diff = Math.abs(rYear - info.year);
+          if (diff === 0) score += 0.1;
+          else if (diff > 1) score -= 0.3;
+        }
+        if (score > bestIdxScore) { bestIdxScore = score; bestIdx = { url: rUrl, title: rTitle, year: rYear }; }
+      }
+    }
+    if (bestIdx && bestIdxScore >= 0.85) return bestIdx;
+  }
+
   const titles = info.titles.filter((t) => /[a-z]{3}/.test(cleanTitle(t)));
   const queries = [];
   for (const t of titles) {

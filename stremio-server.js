@@ -45,6 +45,24 @@ const staticAddonManifest = fs.existsSync(path.join(ROOT, "addon", "manifest.jso
   ? JSON.parse(fs.readFileSync(path.join(ROOT, "addon", "manifest.json"), "utf8"))
   : { catalogs: [] };
 
+// ── Load pre-built sitemap indexes (0 ms startup lookup for Moviesda/TamilYogi/TamilCrow/AnimeSalt/AnimeWorld) ──
+
+const prebuiltIndexes = {};
+const indexDir = path.join(ROOT, "addon", "indexes");
+if (fs.existsSync(indexDir)) {
+  for (const file of fs.readdirSync(indexDir)) {
+    if (!file.endsWith(".json")) continue;
+    const id = file.replace(/\.json$/i, "").toLowerCase();
+    try {
+      const parsed = JSON.parse(fs.readFileSync(path.join(indexDir, file), "utf8"));
+      if (parsed && Array.isArray(parsed.items)) {
+        prebuiltIndexes[id] = parsed.items;
+      }
+    } catch (_) {}
+  }
+}
+globalThis.__TAMIL_NUVIO_INDEXES__ = prebuiltIndexes;
+
 const providers = [];
 for (const entry of rootManifest.scrapers || []) {
   if (!entry.enabled || DISABLED.has(entry.id.toLowerCase())) continue;
@@ -612,11 +630,14 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (pathname === "/health") {
+    const indexes = {};
+    for (const [k, v] of Object.entries(prebuiltIndexes)) indexes[k] = v.length;
     return sendJson(res, 200, {
       ok: true,
       version: ADDON_MANIFEST.version,
       providers: providers.map((p) => p.id),
       groups: Object.keys(ADDON_GROUPS),
+      indexes,
       catalogs: ADDON_MANIFEST.catalogs.length,
       cache: { providerStreams: providerStreamCache.size, tmdb: tmdbCache.size },
       uptimeSec: Math.floor(process.uptime()),

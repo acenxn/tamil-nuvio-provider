@@ -185,8 +185,40 @@ function fetchListingCached(url) {
     }
   });
 }
+function searchPrebuiltIndex(info) {
+  const idx = typeof globalThis !== "undefined" && globalThis.__TAMIL_NUVIO_INDEXES__ && globalThis.__TAMIL_NUVIO_INDEXES__.moviesda;
+  if (!Array.isArray(idx) || !idx.length) return null;
+  let best = null, bestScore = 0;
+  for (let i = 0; i < idx.length; i++) {
+    const row = idx[i];
+    const rTitle = row[0], rUrl = row[1], rYear = row[2];
+    for (const t of info.titles) {
+      let score = titleSimilarity(t, rTitle);
+      if (info.year && rYear) {
+        const diff = Math.abs(rYear - info.year);
+        if (diff === 0) score += 0.1;
+        else if (diff > 1) score -= 0.3;
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        best = { url: rUrl, title: rTitle, year: rYear };
+      }
+    }
+  }
+  return best && bestScore >= 0.85 ? best : null;
+}
 function findMoviePage(info) {
   return __async(this, null, function* () {
+    const indexed = searchPrebuiltIndex(info);
+    if (indexed) {
+      try {
+        const page2 = yield getText(indexed.url, { Referer: BASE_URL + "/" });
+        const titleM = page2.text.match(/<title>([^<]+)<\/title>/i);
+        const title = titleM ? decodeEntities(titleM[1]).replace(/\s*Tamil Movie Download.*$/i, "").trim() : indexed.title;
+        return { url: page2.url, title, html: page2.text };
+      } catch (e) {
+      }
+    }
     const candidates = [];
     for (const t of info.titles) {
       const slug = slugify(t);

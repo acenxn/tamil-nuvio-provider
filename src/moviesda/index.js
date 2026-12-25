@@ -203,7 +203,38 @@ async function fetchListingCached(url) {
   }
 }
 
+function searchPrebuiltIndex(info) {
+  const idx = typeof globalThis !== "undefined" && globalThis.__TAMIL_NUVIO_INDEXES__ && globalThis.__TAMIL_NUVIO_INDEXES__.moviesda;
+  if (!Array.isArray(idx) || !idx.length) return null;
+  let best = null, bestScore = 0;
+  for (let i = 0; i < idx.length; i++) {
+    const row = idx[i];
+    const rTitle = row[0], rUrl = row[1], rYear = row[2];
+    for (const t of info.titles) {
+      let score = titleSimilarity(t, rTitle);
+      if (info.year && rYear) {
+        const diff = Math.abs(rYear - info.year);
+        if (diff === 0) score += 0.1;
+        else if (diff > 1) score -= 0.3;
+      }
+      if (score > bestScore) { bestScore = score; best = { url: rUrl, title: rTitle, year: rYear }; }
+    }
+  }
+  return best && bestScore >= 0.85 ? best : null;
+}
+
 async function findMoviePage(info) {
+  // 0. Pre-built sitemap index fast path (<1 ms, 0 network calls)
+  const indexed = searchPrebuiltIndex(info);
+  if (indexed) {
+    try {
+      const page = await getText(indexed.url, { Referer: BASE_URL + "/" });
+      const titleM = page.text.match(/<title>([^<]+)<\/title>/i);
+      const title = titleM ? decodeEntities(titleM[1]).replace(/\s*Tamil Movie Download.*$/i, "").trim() : indexed.title;
+      return { url: page.url, title, html: page.text };
+    } catch (e) {}
+  }
+
   // 1. Direct URL fast path: /<slug>-<year>-tamil-movie/ (single request for most Tamil movies)
   const candidates = [];
   for (const t of info.titles) {

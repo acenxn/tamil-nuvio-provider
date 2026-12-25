@@ -157,6 +157,21 @@ function searchAnimeSalt(query) {
   return __async(this, null, function* () {
     var _a;
     try {
+      const idx = typeof globalThis !== "undefined" && globalThis.__TAMIL_NUVIO_INDEXES__ && globalThis.__TAMIL_NUVIO_INDEXES__.animesalt;
+      if (Array.isArray(idx) && idx.length) {
+        const qNorm = String(query || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+        if (qNorm.length >= 2) {
+          const hits = [];
+          for (let i = 0; i < idx.length; i++) {
+            const row = idx[i];
+            const t = String(row[0] || "").toLowerCase();
+            if (t === qNorm || t.includes(qNorm) || qNorm.includes(t)) {
+              hits.push({ title: row[0], href: row[1] });
+            }
+          }
+          if (hits.length) return hits.slice(0, 20);
+        }
+      }
       const res = yield fetch(AJAX_URL, {
         method: "POST",
         headers: __spreadProps(__spreadValues({}, HEADERS), {
