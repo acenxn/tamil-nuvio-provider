@@ -29,7 +29,7 @@ const HEADERS = {
 };
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 5500);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 6e3);
     fetch(url, options).then(
       (r) => {
         clearTimeout(timer);
@@ -95,6 +95,13 @@ function yearOf(s) {
   const m = String(s).match(/\b(19|20)\d{2}\b/);
   return m ? +m[0] : null;
 }
+function parseSlugTitle(url) {
+  const slug = String(url || "").replace(/^https?:\/\/[^/]+\//i, "").replace(/\/+$/, "");
+  const ym = slug.match(/-(\d{4})(?:-|$)/);
+  const year = ym ? +ym[1] : null;
+  const title = slug.replace(/-tamil-web-series.*$/i, "").replace(/-tamil-movie.*$/i, "").replace(/-web-series.*$/i, "").replace(/-movie.*$/i, "").replace(/-original.*$/i, "").replace(/-\d{4}.*$/, "").replace(/-/g, " ").trim();
+  return { title, year };
+}
 function extractLinks(html, baseUrl) {
   const out = [];
   const seen = {};
@@ -110,8 +117,59 @@ function extractLinks(html, baseUrl) {
   }
   return out;
 }
-const LISTING_CACHE_TTL_MS = 15 * 60 * 1e3;
+function extractFolderLinks(html, baseUrl, pageUrl) {
+  const out = [];
+  const seen = {};
+  const add = (url, label) => {
+    if (!url || !label || seen[url] || url === pageUrl) return;
+    if (/\/(tamil-\d{4}-movies|tamil-movies\/[a-z]|tamil-atoz|tamil-hd|tamil-web-series|moviesda-tamil|privacy|dmca|contact)/i.test(url)) return;
+    if (/^(home|a-z|category|telegram|back|next|prev|\d+)$/i.test(label)) return;
+    seen[url] = true;
+    out.push({ url, label });
+  };
+  const fRe = /<div[^>]*class="[^"]*\bf\b[^"]*"[^>]*>[\s\S]*?<a[^>]+href="([^"#]+)"[^>]*>([\s\S]{0,160}?)<\/a>/gi;
+  let fm;
+  while (fm = fRe.exec(html)) {
+    const url = resolveUrl(baseUrl, decodeEntities(fm[1]).trim());
+    const label = decodeEntities(fm[2].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+    add(url, label);
+  }
+  for (const x of extractLinks(html, baseUrl)) {
+    if (/moviesda/i.test(x.url) && /(-movie\b|-original\b|-hd\b|1080p|720p|480p|360p)/i.test(x.url)) {
+      add(x.url, x.label);
+    }
+  }
+  return out;
+}
+const LISTING_CACHE_TTL_MS = 20 * 60 * 1e3;
 const listingCache = {};
+let sitemapCache = null;
+function getSitemapCached() {
+  return __async(this, null, function* () {
+    const now = Date.now();
+    if (sitemapCache && now < sitemapCache.exp) return sitemapCache.items;
+    try {
+      const { text } = yield getText(`${BASE_URL}/sitemap.xml`, { Referer: BASE_URL + "/" });
+      const items = [];
+      const seen = {};
+      const re = /<loc>([^<]+)<\/loc>/gi;
+      let m;
+      while (m = re.exec(text)) {
+        const url = decodeEntities(m[1]).trim();
+        if (seen[url] || !/-tamil-movie\/?$/i.test(url)) continue;
+        seen[url] = true;
+        const parsed = parseSlugTitle(url);
+        if (parsed.title && parsed.title.length >= 2) {
+          items.push({ url, title: parsed.title, year: parsed.year });
+        }
+      }
+      if (items.length) sitemapCache = { items, exp: now + LISTING_CACHE_TTL_MS };
+      return items;
+    } catch (e) {
+      return [];
+    }
+  });
+}
 function fetchListingCached(url) {
   return __async(this, null, function* () {
     const now = Date.now();
@@ -140,7 +198,8 @@ function findMoviePage(info) {
     for (const u of candidates) {
       try {
         const page2 = yield getText(u, { Referer: BASE_URL + "/" });
-        if (/-movie\/"/i.test(page2.text)) {
+        const folders = extractFolderLinks(page2.text, page2.url, page2.url);
+        if (folders.length || /\/download\//i.test(page2.text)) {
           const titleM = page2.text.match(/<title>([^<]+)<\/title>/i);
           const title = titleM ? decodeEntities(titleM[1]).replace(/\s*Tamil Movie Download.*$/i, "").trim() : info.titles[0];
           return { url: page2.url, title, html: page2.text };
@@ -157,9 +216,12 @@ function findMoviePage(info) {
     if (/^[a-z]$/.test(firstChar)) {
       urls.push(`${BASE_URL}/tamil-movies/${firstChar}/`);
     }
-    const pages = yield Promise.all(urls.map(fetchListingCached));
+    const [sitemapItems, ...listPages] = yield Promise.all([
+      getSitemapCached(),
+      ...urls.map(fetchListingCached)
+    ]);
     let best = null, bestScore = 0;
-    for (const items of pages) {
+    for (const items of [sitemapItems, ...listPages]) {
       for (const r of items) {
         const cleaned = r.title.replace(/\(?\b(19|20)\d{2}\b\)?/g, " ").trim();
         for (const t of info.titles) {
@@ -190,9 +252,8 @@ function extractSize(s) {
   const m = String(s || "").match(/(\d+(?:\.\d+)?\s*(?:GB|MB))/i);
   return m ? m[1].replace(/\s+/g, " ").toUpperCase() : "";
 }
-function pickBestEdition(links, movieUrl) {
-  const editions = links.filter((x) => /-movie\/$/i.test(x.url) && x.url !== movieUrl && !/\/tamil-\d{4}-movies/i.test(x.url));
-  if (!editions.length) return null;
+function pickBestEdition(folders) {
+  if (!folders.length) return null;
   const rankEdition = (x) => {
     const s = (x.label + " " + x.url).toLowerCase();
     if (/original|web-?dl|hdrip/.test(s)) return 3;
@@ -200,20 +261,51 @@ function pickBestEdition(links, movieUrl) {
     if (/predvd/.test(s)) return 1;
     return 0;
   };
-  editions.sort((a, b) => rankEdition(b) - rankEdition(a));
-  return editions[0];
+  return folders.slice().sort((a, b) => rankEdition(b) - rankEdition(a))[0];
 }
-function resolveQualityPage(qItem, referer) {
+function resolveFinalMediaUrl(url, referer) {
   return __async(this, null, function* () {
-    const qPage = yield getText(qItem.url, { Referer: referer });
-    const dlLinks = extractLinks(qPage.text, qPage.url).filter((x) => /\/download\//i.test(x.url));
-    if (!dlLinks.length) return null;
-    const chosen = dlLinks[0];
-    const size = extractSize(chosen.label);
-    const dlPage = yield getText(chosen.url, { Referer: qPage.url });
+    const r = yield fetchT(url, {
+      headers: Object.assign({}, HEADERS, { Referer: referer, Range: "bytes=0-1" }),
+      redirect: "manual"
+    });
+    const loc = r.headers.get("location");
+    if (loc && /^https?:\/\//i.test(loc)) return loc;
+    if (r.ok || r.status === 206) {
+      const ct = r.headers.get("content-type") || "";
+      if (/video\//i.test(ct) || /\.(mp4|mkv|m3u8)(\?|$)/i.test(r.url || url)) return r.url || url;
+    }
+    return null;
+  });
+}
+function resolveOnestream(fileId, referer) {
+  return __async(this, null, function* () {
+    try {
+      const osUrl = `https://play.onestream.today/stream/page/${fileId}`;
+      const p = yield getText(osUrl, { Referer: referer });
+      const srcM = p.text.match(/<source[^>]+src=["']([^"']+)["']/i) || p.text.match(/<video[^>]+src=["']([^"']+)["']/i);
+      if (!srcM) return null;
+      const raw = resolveUrl(p.url, decodeEntities(srcM[1]));
+      const finalUrl = yield resolveFinalMediaUrl(raw, p.url);
+      return finalUrl || raw;
+    } catch (e) {
+      return null;
+    }
+  });
+}
+function resolveDownloadPage(dlUrl, referer, qualityHint, labelHint) {
+  return __async(this, null, function* () {
+    const dlPage = yield getText(dlUrl, { Referer: referer });
     const fileLinks = extractLinks(dlPage.text, dlPage.url).filter((x) => /download\/file\/\d+/i.test(x.url));
     if (!fileLinks.length) return null;
     const idM = fileLinks[0].url.match(/\/file\/(\d+)/i);
+    const size = extractSize(labelHint);
+    if (idM) {
+      const osFinal = yield resolveOnestream(idM[1], fileLinks[0].url);
+      if (osFinal) {
+        return { url: osFinal, quality: extractQuality(qualityHint + " " + labelHint), size, label: labelHint };
+      }
+    }
     let serverHtml = "";
     let serverUrl = "";
     if (idM) {
@@ -234,18 +326,22 @@ function resolveQualityPage(qItem, referer) {
     }
     const fastLink = extractLinks(serverHtml, serverUrl).find((x) => /download\.php\?dl=/i.test(x.url));
     if (!fastLink) return null;
-    const r = yield fetchT(fastLink.url, {
-      headers: Object.assign({}, HEADERS, { Referer: serverUrl }),
-      redirect: "manual"
-    });
-    const finalUrl = r.headers.get("location");
-    if (!finalUrl || !/^https?:\/\//i.test(finalUrl)) return null;
+    const finalUrl = yield resolveFinalMediaUrl(fastLink.url, serverUrl);
+    if (!finalUrl) return null;
     return {
       url: finalUrl,
-      quality: extractQuality(qItem.label + " " + chosen.label),
+      quality: extractQuality(qualityHint + " " + labelHint),
       size,
-      label: chosen.label
+      label: labelHint
     };
+  });
+}
+function resolveQualityPage(qItem, referer) {
+  return __async(this, null, function* () {
+    const qPage = yield getText(qItem.url, { Referer: referer });
+    const dlLinks = extractLinks(qPage.text, qPage.url).filter((x) => /\/download\//i.test(x.url));
+    if (!dlLinks.length) return null;
+    return resolveDownloadPage(dlLinks[0].url, qPage.url, qItem.label + " " + qItem.url, dlLinks[0].label);
   });
 }
 function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
@@ -262,41 +358,35 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       if (!info.titles.length) return [];
       const movie = yield findMoviePage(info);
       if (!movie) return [];
-      const links = extractLinks(movie.html, movie.url);
-      let qLinks = links.filter((x) => /(?:1080p|720p|480p|360p)-.*-movie\/$/i.test(x.url));
+      const folders = extractFolderLinks(movie.html, movie.url, movie.url);
+      let qLinks = folders.filter((x) => /(?:1080p|720p|480p|360p)/i.test(x.label + " " + x.url));
       let qReferer = movie.url;
-      if (!qLinks.length) {
-        const edition = pickBestEdition(links, movie.url);
-        if (!edition) return [];
-        const edPage = yield getText(edition.url, { Referer: movie.url });
-        qReferer = edPage.url;
-        qLinks = extractLinks(edPage.text, edPage.url).filter((x) => /-movie\/$/i.test(x.url) && x.url !== edPage.url && !/\/tamil-\d{4}-movies/i.test(x.url));
+      if (!qLinks.length && folders.length) {
+        const edition = pickBestEdition(folders);
+        if (edition) {
+          const edPage = yield getText(edition.url, { Referer: movie.url });
+          qReferer = edPage.url;
+          qLinks = extractFolderLinks(edPage.text, edPage.url, edPage.url);
+          if (!qLinks.length) {
+            const directDls = extractLinks(edPage.text, edPage.url).filter((x) => /\/download\//i.test(x.url));
+            if (directDls.length) {
+              const s = yield resolveDownloadPage(directDls[0].url, edPage.url, edition.label, directDls[0].label).catch(() => null);
+              if (s) {
+                const stream = formatStream(s, movie.title);
+                partial.push(stream);
+                return [stream];
+              }
+            }
+          }
+        }
       }
       if (!qLinks.length) return [];
-      qLinks.sort((a, b) => (QUALITY_RANK[extractQuality(b.label + b.url)] || 0) - (QUALITY_RANK[extractQuality(a.label + a.url)] || 0));
+      qLinks.sort((a, b) => (QUALITY_RANK[extractQuality(b.label + " " + b.url)] || 0) - (QUALITY_RANK[extractQuality(a.label + " " + a.url)] || 0));
       const topQ = qLinks.slice(0, 3);
-      const fmt = (s) => ({
-        name: `Moviesda [R2] (${s.quality})`,
-        title: movie.title,
-        description: [
-          `\u{1F3AC} ${movie.title}`,
-          `\u{1F39E}\uFE0F ${s.quality} \u2022 MP4${s.size ? ` \u2022 ${s.size}` : ""}`,
-          "\u26A1 Source: Moviesda \u2022 Cloudflare R2",
-          "\u{1F3A7} Audio: Tamil"
-        ].join("\n"),
-        url: s.url,
-        quality: `${s.quality} \u2022 MP4 \u2022 R2
-${s.size ? `\u{1F4E6} ${s.size} \u2022 ` : ""}\u{1F3A7} Tamil`,
-        size: s.size || void 0,
-        headers: {},
-        subtitles: [],
-        provider: "moviesda",
-        type: "mp4"
-      });
       const results = yield Promise.all(
         topQ.map(
           (qItem) => resolveQualityPage(qItem, qReferer).catch(() => null).then((s) => {
-            if (s) partial.push(fmt(s));
+            if (s) partial.push(formatStream(s, movie.title));
             return s;
           })
         )
@@ -306,7 +396,7 @@ ${s.size ? `\u{1F4E6} ${s.size} \u2022 ` : ""}\u{1F3A7} Tamil`,
       for (const s of results) {
         if (!s || !s.url || seen[s.url]) continue;
         seen[s.url] = true;
-        streams.push(fmt(s));
+        streams.push(formatStream(s, movie.title));
       }
       streams.sort((a, b) => qRank(b.quality) - qRank(a.quality));
       return streams;
@@ -314,6 +404,26 @@ ${s.size ? `\u{1F4E6} ${s.size} \u2022 ` : ""}\u{1F3A7} Tamil`,
       return [];
     }
   });
+}
+function formatStream(s, movieTitle) {
+  return {
+    name: `Moviesda [R2] (${s.quality})`,
+    title: movieTitle,
+    description: [
+      `\u{1F3AC} ${movieTitle}`,
+      `\u{1F39E}\uFE0F ${s.quality} \u2022 MP4${s.size ? ` \u2022 ${s.size}` : ""}`,
+      "\u26A1 Source: Moviesda \u2022 Cloudflare R2",
+      "\u{1F3A7} Audio: Tamil"
+    ].join("\n"),
+    url: s.url,
+    quality: `${s.quality} \u2022 MP4 \u2022 R2
+${s.size ? `\u{1F4E6} ${s.size} \u2022 ` : ""}\u{1F3A7} Tamil`,
+    size: s.size || void 0,
+    headers: {},
+    subtitles: [],
+    provider: "moviesda",
+    type: "mp4"
+  };
 }
 const OVERALL_DEADLINE_MS = 25e3;
 function qRank(q) {

@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.30",
+  "version": "1.0.31",
   "scrapers": [
     {
       "id": "animesalt",
@@ -250,7 +250,7 @@
       "id": "moviesda",
       "name": "Moviesda",
       "description": "Moviesda (moviesda38.com) - Tamil movies in 360p/720p/1080p direct MP4 via Cloudflare R2",
-      "version": "1.0.29",
+      "version": "1.0.31",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
