@@ -1,122 +1,94 @@
 {
-  "updatedAt": "2026-12-25T17:31:54.304Z",
+  "updatedAt": "2026-12-25T17:44:09.111Z",
   "catalogs": {
     "latest-tamil-releases": {
       "type": "movie",
       "name": "Latest Tamil Releases",
-      "count": 150,
+      "count": 96,
       "usedFallback": false
     },
     "popular-tamil-movies": {
       "type": "movie",
       "name": "Popular Tamil Movies",
-      "count": 108,
+      "count": 100,
       "usedFallback": false
     },
     "popular-tamil-series": {
       "type": "series",
       "name": "Popular Tamil Series",
-      "count": 60,
+      "count": 58,
       "usedFallback": false
     },
     "tamil-dubbed": {
       "type": "movie",
       "name": "Tamil Dubbed",
-      "count": 150,
+      "count": 100,
       "usedFallback": false
     },
     "popular-anime": {
       "type": "series",
       "name": "Popular Anime",
-      "count": 97,
+      "count": 100,
       "usedFallback": false
     },
     "popular-cartoons": {
       "type": "series",
       "name": "Popular Cartoons",
-      "count": 96,
+      "count": 100,
       "usedFallback": false
     },
     "tamil-anime": {
       "type": "series",
       "name": "Tamil Anime",
-      "count": 150,
+      "count": 84,
       "usedFallback": false
     },
     "tamil-cartoons": {
       "type": "series",
       "name": "Tamil Cartoons",
-      "count": 77,
+      "count": 82,
       "usedFallback": false
     }
   },
   "sources": {
-    "moviesda": {
+    "tamil-cartoons": {
       "ok": true,
+      "count": 82,
       "error": null
     },
-    "tamilgun": {
+    "tamil-anime": {
       "ok": true,
+      "count": 84,
       "error": null
     },
-    "tamilyogi": {
+    "popular-tamil-series": {
       "ok": true,
+      "count": 58,
       "error": null
     },
-    "tamilcrow": {
+    "popular-anime": {
       "ok": true,
+      "count": 100,
       "error": null
     },
-    "india4movies": {
+    "tamil-dubbed": {
       "ok": true,
+      "count": 100,
       "error": null
     },
-    "einthusan": {
+    "popular-cartoons": {
       "ok": true,
+      "count": 100,
       "error": null
     },
-    "tamilgun-dub": {
+    "popular-tamil-movies": {
       "ok": true,
+      "count": 100,
       "error": null
     },
-    "tamilyogi-dub": {
+    "latest-tamil-releases": {
       "ok": true,
-      "error": null
-    },
-    "4khdhub": {
-      "ok": true,
-      "error": null
-    },
-    "hdhub4u": {
-      "ok": true,
-      "error": null
-    },
-    "movierulz": {
-      "ok": true,
-      "error": null
-    },
-    "animesalt": {
-      "ok": true,
-      "error": null
-    },
-    "animeworld": {
-      "ok": true,
-      "error": null
-    },
-    "animesky": {
-      "ok": true,
-      "error": null
-    },
-    "piratexplay": {
-      "ok": true,
-      "error": null
-    },
-    "ls2allanimes": {
-      "ok": true,
-      "error": null
-    },
-    "thengamoodi": {
-      "ok": true,
+      "count": 96,
       "error": null
     }
   }
