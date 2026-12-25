@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "scrapers": [
     {
       "id": "animesalt",
@@ -516,96 +516,36 @@
       ]
     },
     {
-      "id": "castle",
-      "name": "Castle",
-      "description": "Castle - ultra-fast multi-language HLS/MP4 movies and TV series",
+      "id": "movieshunt",
+      "name": "MoviesHunt",
+      "description": "MoviesHunt (movieshunt.cam) - Tamil, Indian & Multi-Audio 4K movies and series via HubCloud FSL R2",
       "version": "1.0.0",
-      "author": "Chole Bhature",
+      "author": "acenxn",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/castle.js",
+      "filename": "providers/movieshunt.js",
       "enabled": true,
       "formats": [
-        "mp4",
-        "m3u8"
+        "mkv",
+        "mp4"
       ],
-      "logo": "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
+      "logo": "https://www.google.com/s2/favicons?domain=movieshunt.cam&sz=128",
       "contentLanguage": [
-        "hi",
         "ta",
+        "hi",
         "te",
+        "ml",
+        "kn",
         "en"
       ],
       "category": "multi",
-      "maxResolution": "1080p",
+      "maxResolution": "2160p",
       "tags": [
+        "4K",
+        "Tamil",
         "Multi-Audio",
-        "Fast",
-        "Movies",
-        "Series",
-        "M3U8"
-      ]
-    },
-    {
-      "id": "moviebox",
-      "name": "MovieBox",
-      "description": "MovieBox - multi-language movies and TV series (direct MP4 & DASH)",
-      "version": "1.1.0",
-      "author": "Chole Bhature",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/moviebox.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://moviebox.ph/favicon.ico",
-      "contentLanguage": [
-        "en",
-        "hi",
-        "ta",
-        "te"
-      ],
-      "category": "multi",
-      "maxResolution": "1080p",
-      "tags": [
-        "Multi-Audio",
-        "Movies",
-        "Series",
-        "MP4"
-      ]
-    },
-    {
-      "id": "desiflix",
-      "name": "DesiFlix",
-      "description": "DesiFlix - Indian & Dual-Audio movies and series",
-      "version": "1.0.0",
-      "author": "Chole Bhature",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/desiflix.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=desitvhub.eu.org&sz=128",
-      "contentLanguage": [
-        "hi",
-        "ta",
-        "en"
-      ],
-      "category": "multi",
-      "maxResolution": "1080p",
-      "tags": [
-        "Dual-Audio",
         "Movies",
         "Series",
         "Direct"

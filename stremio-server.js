@@ -86,10 +86,10 @@ for (const entry of rootManifest.scrapers || []) {
 const ADDON_GROUPS = {
   movies: {
     name: "Tamil Nuvio · Movies",
-    description: "Tamil, Indian & Multi-Audio 4K movies/series streams + 4 Tamil catalogs (India4Movies, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, Castle, MovieBox, 4KHDHub, HDHub4u, MoviesDrive, DesiFlix).",
+    description: "Tamil, Indian & Multi-Audio 4K movies/series streams + 4 Tamil catalogs (India4Movies, MoviesHunt, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, 4KHDHub, HDHub4u, MoviesDrive).",
     providerIds: [
-      "india4movies", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
-      "castle", "moviebox", "4khdhub", "hdhub4u", "moviesdrive", "desiflix",
+      "india4movies", "movieshunt", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
+      "4khdhub", "hdhub4u", "moviesdrive",
     ],
     catalogIds: [
       "latest-tamil-releases",
@@ -122,7 +122,7 @@ function buildScopedManifest(scope) {
       id: "org.acenxn.tamilnuvio.addon",
       version: rootManifest.version || "1.0.0",
       name: "Tamil Nuvio Addon",
-      description: `Fast cached Tamil, Indian & multi-audio anime streams + catalogs (${providers.map((p) => p.name).join(", ")}).`,
+      description: `All-in-one Tamil, Indian & multi-audio anime streams + 8 curated catalogs (${providers.map((p) => p.name).join(", ")}).`,
       logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
       resources: allCatalogs.length ? ["catalog", "stream"] : ["stream"],
       types: ["movie", "series"],
@@ -214,16 +214,13 @@ function withTimeout(promise, ms) {
 const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi"]);
 const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "moviesda", "einthusan"]);
 const PROVIDER_SPEED = {
-  castle: 5,
   india4movies: 5,
+  movieshunt: 5,
   moviesda: 5,
   tamilgun: 5,
   hdhub4u: 5,
   "4khdhub": 5,
-  moviebox: 4,
   moviesdrive: 4,
-  vegamovies: 4,
-  desiflix: 4,
   tamilcrow: 4,
   movierulz: 4,
   piratexplay: 4,
@@ -358,7 +355,10 @@ function toStremioStream(raw, provider, baseUrl) {
 
   const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
   const useProxy = Boolean(baseUrl && hlsProxy.shouldProxyStream(provider.id, raw.url));
-  const proxyKind = String(raw.type || "").toLowerCase() === "mp4" ? "mp4" : "m3u8";
+  const rawType = String(raw.type || "").toLowerCase();
+  const proxyKind = rawType === "mp4" || rawType === "mkv" || (!/\.m3u8(?:$|[?#])/i.test(raw.url) && rawType !== "m3u8" && rawType !== "hls")
+    ? "mp4"
+    : "m3u8";
   const finalUrl = useProxy
     ? hlsProxy.buildProxyUrl(baseUrl, proxyKind, raw.url, reqHeaders || {})
     : raw.url;
@@ -622,13 +622,7 @@ function landingHtml(req) {
 </head>
 <body>
   <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
-  <h3>🎥 Movies (13 Providers + 4 Tamil Catalogs)</h3>
-  <pre>${base}/movies/manifest.json</pre>
-
-  <h3>🍥 Anime &amp; Cartoons (6 Providers + 4 Anime/Cartoon Catalogs)</h3>
-  <pre>${base}/anime/manifest.json</pre>
-
-  <h3>📦 All-in-One (All 19 Providers + All ${catCount} Catalogs)</h3>
+  <h3>🚀 Install (All ${providers.length} Providers + All ${catCount} Catalogs)</h3>
   <pre>${base}/manifest.json</pre>
 
   <h3>🧩 Active Providers (${providers.length})</h3>

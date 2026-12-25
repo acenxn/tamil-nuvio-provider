@@ -371,9 +371,11 @@ function resolveDownloadPage(dlUrl, referer, qualityHint, labelHint) {
 function resolveQualityPage(qItem, referer) {
   return __async(this, null, function* () {
     const qPage = yield getText(qItem.url, { Referer: referer });
-    const dlLinks = extractLinks(qPage.text, qPage.url).filter((x) => /\/download\//i.test(x.url));
-    if (!dlLinks.length) return null;
-    return resolveDownloadPage(dlLinks[0].url, qPage.url, qItem.label + " " + qItem.url, dlLinks[0].label);
+    const allDlLinks = extractLinks(qPage.text, qPage.url).filter((x) => /\/download\//i.test(x.url));
+    const dlLinks = allDlLinks.filter((x) => !/\bsample\b/i.test(x.label + " " + x.url));
+    const chosen = dlLinks[0] || allDlLinks[0];
+    if (!chosen) return null;
+    return resolveDownloadPage(chosen.url, qPage.url, qItem.label + " " + qItem.url, chosen.label);
   });
 }
 function getStreamsInner(tmdbId, mediaType, season, episode, partial) {

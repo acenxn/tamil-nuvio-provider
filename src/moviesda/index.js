@@ -400,10 +400,11 @@ async function resolveDownloadPage(dlUrl, referer, qualityHint, labelHint) {
 
 async function resolveQualityPage(qItem, referer) {
   const qPage = await getText(qItem.url, { Referer: referer });
-  const dlLinks = extractLinks(qPage.text, qPage.url).filter((x) => /\/download\//i.test(x.url));
-  if (!dlLinks.length) return null;
-  // Prefer the full-size (first) MP4 over compressed mobile versions
-  return resolveDownloadPage(dlLinks[0].url, qPage.url, qItem.label + " " + qItem.url, dlLinks[0].label);
+  const allDlLinks = extractLinks(qPage.text, qPage.url).filter((x) => /\/download\//i.test(x.url));
+  const dlLinks = allDlLinks.filter((x) => !/\bsample\b/i.test(x.label + " " + x.url));
+  const chosen = dlLinks[0] || allDlLinks[0];
+  if (!chosen) return null;
+  return resolveDownloadPage(chosen.url, qPage.url, qItem.label + " " + qItem.url, chosen.label);
 }
 
 // ── Entry point ──────────────────────────────────────────────────────────────

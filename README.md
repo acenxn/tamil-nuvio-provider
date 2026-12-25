@@ -1,30 +1,20 @@
 # 🎬 Tamil Nuvio Provider
 
-Fast Tamil, Indian, 4K Multi-Audio, and anime scrapers & catalogs for [Nuvio](https://github.com/tapframe/NuvioStreaming) and Stremio.
+Fast Tamil, Indian, 4K Multi-Audio, and anime/cartoon streams & curated catalogs for [Nuvio](https://github.com/tapframe/NuvioStreaming) and Stremio.
 
 ---
 
-## 🚀 Install
+## 🚀 Install (Single Manifest Link)
 
-### 🎥 Movies (13 Providers + 4 Tamil Catalogs)
 **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
-```text
-https://tamil-nuvio-addon.onrender.com/movies/manifest.json
-```
-Includes: 🆕 **Latest Tamil Releases** · 🔥 **Popular Tamil Movies** · 📺 **Popular Tamil Series** · 🎙️ **Tamil Dubbed**
-
-### 🍥 Anime & Cartoons (6 Providers + 4 Anime/Cartoon Catalogs)
-```text
-https://tamil-nuvio-addon.onrender.com/anime/manifest.json
-```
-Includes: ⭐ **Popular Anime** · 🎨 **Popular Cartoons** · 🍥 **Tamil Anime** · 🧸 **Tamil Cartoons**
-
-### 📦 All-in-One (Single URL — All 19 Providers + All 8 Catalogs)
 ```text
 https://tamil-nuvio-addon.onrender.com/manifest.json
 ```
+Includes **all 17 active providers** + **all 8 curated catalogs** in one link:
+- 🎥 **Movies & Series**: 🆕 Latest Tamil Releases · 🔥 Popular Tamil Movies · 📺 Popular Tamil Series · 🎙️ Tamil Dubbed
+- 🍥 **Anime & Cartoons**: ⭐ Popular Anime · 🎨 Popular Cartoons · 🍥 Tamil Anime · 🧸 Tamil Cartoons
 
-### 📱 Local Scrapers (On-Device Streams)
+### 📱 Local Scrapers (On-Device Streams Only)
 **Nuvio → Settings → Local Scrapers** → add:
 ```text
 https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/manifest.json
@@ -34,30 +24,28 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ---
 
-## 🧩 Providers (19)
+## 🧩 Providers (17)
 
 ### 🎥 Tamil & Indian Movies
 
 | Provider | Source | Types | Format | Languages |
 |---|---|---|---|---|
 | ☁️ **India4Movies** | `go.india4movies.cloud` | movie | MKV (up to 4K) | Tamil, Hindi, Telugu, Malayalam, English |
-| 💾 **Moviesda** | `moviesda38.com` | movie | MP4 (Direct R2) | Tamil |
+| 🎯 **MoviesHunt** | `movieshunt.cam` | movie, tv | MKV, MP4 (up to 4K) | Tamil, Hindi, Telugu, Malayalam, Kannada, English |
+| 💾 **Moviesda** | `moviesda38.com` | movie | MP4 / MKV (Proxied R2) | Tamil |
 | 🎞️ **MovieRulz** | `5movierulz.equipment` | movie | HLS | Tamil, Telugu, Malayalam, Hindi, English |
 | 🔥 **TamilGun** | `tamilgun.now` | movie | HLS | Tamil |
 | 🎬 **TamilYogi** | `1tamilyogi.ro` | movie, tv | HLS | Tamil |
 | 🐦‍⬛ **TamilCrow** | `tamilcrow1.com` | movie | MP4, HLS | Tamil |
 | 🍿 **Einthusan** | `einthusan.tv` | movie | MP4 | Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi |
 
-### 🌐 Multi-Audio, 4K & Series
+### 🌐 Multi-Audio & 4K
 
 | Provider | Types | Format | Languages |
 |---|---|---|---|
-| ⚡ **Castle** | movie, tv | HLS, MP4 | Multi-Audio (Hindi, Tamil, Telugu, English) |
-| 🎬 **MovieBox** | movie, tv | MP4, DASH | Multi-Audio (English, Hindi, Tamil, Telugu) |
 | 💎 **4KHDHub** *(Tamil filtered)* | movie, tv | MKV, MP4 (up to 4K) | Tamil Multi-Audio |
 | 🚀 **HDHub4u** *(Tamil filtered)* | movie, tv | MKV, MP4 (up to 4K) | Tamil Dual/Multi-Audio |
 | 📀 **MoviesDrive** | movie, tv | MKV, MP4 (up to 4K) | Multi-Audio (Tamil, Hindi, Telugu, English) |
-| 🌶️ **DesiFlix** | movie, tv | MKV, MP4 | Dual-Audio (Tamil, Hindi, English) |
 
 ### 🍥 Anime & Cartoons
 
@@ -70,7 +58,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | 💎 **Ls2allAnimes** | `ls2allanimes.fun` | movie, tv | MKV (up to 4K) | Tamil, Telugu, Hindi, English, Malayalam, Japanese |
 | 🧸 **ThengaMoodi** | `thengamoodi.blogspot.com` | tv | MP4 (360p) | Tamil |
 
-> 💡 **Notes:** The hosted addon includes a built-in signed HLS/MP4 proxy for IP-locked hosts (`MovieRulz`, `AnimeWorld`, `TamilYogi`, `TamilCrow`), pre-built sitemap indexes for `<1ms` discovery, and Ravok CDN fixes for anime providers. Multi-Audio & AnimeSky scrapers include upstream GPL-3.0 code credited to `SA7ANI/cb-providers` (Chole Bhature).
+> 💡 **Notes:** The hosted addon includes a built-in signed HLS/MP4/MKV proxy for IP-locked hosts & container-type fixes (`Moviesda`, `MovieRulz`, `AnimeWorld`, `TamilYogi`, `TamilCrow`), pre-built sitemap indexes for `<1ms` discovery, and Ravok CDN fixes for anime providers. Multi-Audio & AnimeSky scrapers include upstream GPL-3.0 code credited to `SA7ANI/cb-providers` (Chole Bhature).
 
 ---
 
