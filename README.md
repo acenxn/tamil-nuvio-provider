@@ -6,13 +6,12 @@ Fast Tamil, Indian, 4K Multi-Audio, and anime scrapers & catalogs for [Nuvio](ht
 
 ## 🚀 Install
 
-### 🍿 Tamil Cinemeta (8 Live TMDB Catalogs + Meta — Separate Manifest)
-100% TMDB/IMDb powered (like Cinemeta — zero provider scraping) with **genre filters**, **infinite scroll**, **search**, and full **metadata & episode guides**.
+### 📚 Custom Catalogs (8 Curated Rows — Separate Manifest)
 **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
 ```text
 https://tamil-nuvio-addon.onrender.com/catalogs/manifest.json
 ```
-*(Static GitHub fallback: `https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json`)*
+*(Static GitHub fallback — works anytime: `https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/addon/manifest.json`)*
 
 | Movie Catalogs | Series / Anime / Cartoon Catalogs |
 |---|---|

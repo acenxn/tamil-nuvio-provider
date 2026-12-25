@@ -20,7 +20,6 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const hlsProxy = require("./lib/hls-proxy");
-const cinemetaCatalog = require("./lib/cinemeta-catalog");
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 7000;
@@ -121,7 +120,17 @@ function buildScopedManifest(scope) {
   }
 
   if (scope.kind === "catalogs") {
-    return cinemetaCatalog.buildCatalogsManifest(rootManifest.version || "1.0.0");
+    return {
+      id: scope.manifestId,
+      version: rootManifest.version || "1.0.0",
+      name: scope.name,
+      description: scope.description,
+      logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+      resources: ["catalog"],
+      types: ["movie", "series"],
+      idPrefixes: ["tt", "tmdb:"],
+      catalogs: allCatalogs,
+    };
   }
 
   return {
@@ -579,7 +588,7 @@ function requestBaseUrl(req) {
 
 function landingHtml(req) {
   const base = requestBaseUrl(req);
-  const catCount = cinemetaCatalog.CURATED_CATALOG_DEFS.length;
+  const catCount = (staticAddonManifest.catalogs || []).length;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -597,7 +606,7 @@ function landingHtml(req) {
 </head>
 <body>
   <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
-  <h3>🍿 Tamil Cinemeta (${catCount} Live TMDB Catalogs + Meta)</h3>
+  <h3>📚 Custom Catalogs (${catCount} Rows)</h3>
   <pre>${base}/catalogs/manifest.json</pre>
 
   <h3>🎥 Movies (Streams)</h3>
@@ -612,7 +621,7 @@ function landingHtml(req) {
   <h3>🧩 Active Providers (${providers.length})</h3>
   <div>${providers.map((p) => `<a class="pill" href="${base}/p/${p.id}/manifest.json">${p.name}</a>`).join("")}</div>
 
-  <p class="hint" style="margin-top:24px;">Cached provider entries: ${providerStreamCache.size} · Live TMDB Catalogs: ${catCount} · <a href="/health" style="color:#8be9fd">/health</a></p>
+  <p class="hint" style="margin-top:24px;">Cached provider entries: ${providerStreamCache.size} · Catalogs: ${catCount} · <a href="/health" style="color:#8be9fd">/health</a></p>
 </body>
 </html>`;
 }
@@ -661,7 +670,7 @@ const server = http.createServer(async (req, res) => {
       providers: providers.map((p) => p.id),
       groups: Object.keys(ADDON_GROUPS),
       indexes,
-      catalogs: cinemetaCatalog.CURATED_CATALOG_DEFS.length,
+      catalogs: (staticAddonManifest.catalogs || []).length,
       cache: { providerStreams: providerStreamCache.size, tmdb: tmdbCache.size },
       uptimeSec: Math.floor(process.uptime()),
     });
@@ -678,36 +687,9 @@ const server = http.createServer(async (req, res) => {
 
   const catMatch = innerPath.match(/^\/catalog\/(movie|series)\/([^/]+?)(?:\/([^/]+))?\.json$/);
   if (catMatch) {
-    try {
-      const live = await cinemetaCatalog.getCatalog(catMatch[1], catMatch[2], catMatch[3]);
-      if (live && Array.isArray(live.metas) && live.metas.length > 0) {
-        return sendJson(res, 200, live, "public, max-age=1800");
-      }
-      // Fallback to static snapshot only for unfiltered page 1
-      if (!catMatch[3]) {
-        const fallback = readCatalogFile(catMatch[1], catMatch[2], "");
-        if (fallback && Array.isArray(fallback.metas)) {
-          return sendJson(res, 200, fallback, "public, max-age=600");
-        }
-      }
-      return sendJson(res, 200, { metas: [] }, "public, max-age=300");
-    } catch (err) {
-      console.error(`[catalog] ${catMatch[1]}/${catMatch[2]} error:`, err.message);
-      const fallback = !catMatch[3] ? readCatalogFile(catMatch[1], catMatch[2], "") : null;
-      return sendJson(res, 200, fallback || { metas: [] }, "public, max-age=300");
-    }
-  }
-
-  const metaMatch = innerPath.match(/^\/meta\/(movie|series)\/(.+)\.json$/);
-  if (metaMatch) {
-    try {
-      const meta = await cinemetaCatalog.getMeta(metaMatch[1], metaMatch[2]);
-      if (!meta) return sendJson(res, 404, { meta: null });
-      return sendJson(res, 200, { meta }, "public, max-age=3600");
-    } catch (err) {
-      console.error(`[meta] ${metaMatch[1]}/${metaMatch[2]} error:`, err.message);
-      return sendJson(res, 500, { meta: null });
-    }
+    const data = readCatalogFile(catMatch[1], catMatch[2], catMatch[3]);
+    if (!data) return sendJson(res, 404, { metas: [] });
+    return sendJson(res, 200, data, "public, max-age=1800");
   }
 
   const streamMatch = innerPath.match(/^\/stream\/(movie|series)\/(.+)\.json$/);
