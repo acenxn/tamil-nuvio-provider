@@ -86,18 +86,30 @@ for (const entry of rootManifest.scrapers || []) {
 const ADDON_GROUPS = {
   movies: {
     name: "Tamil Nuvio · Movies",
-    description: "Tamil, Indian & Multi-Audio 4K movies/series (India4Movies, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, Castle, MovieBox, 4KHDHub, HDHub4u, MoviesDrive, DesiFlix).",
+    description: "Tamil, Indian & Multi-Audio 4K movies/series streams + 4 Tamil catalogs (India4Movies, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, Castle, MovieBox, 4KHDHub, HDHub4u, MoviesDrive, DesiFlix).",
     providerIds: [
       "india4movies", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
       "castle", "moviebox", "4khdhub", "hdhub4u", "moviesdrive", "desiflix",
+    ],
+    catalogIds: [
+      "latest-tamil-releases",
+      "popular-tamil-movies",
+      "popular-tamil-series",
+      "tamil-dubbed",
     ],
     types: ["movie", "series"],
     timeoutMs: 15000,
   },
   anime: {
     name: "Tamil Nuvio · Anime & Cartoons",
-    description: "Multi-audio Tamil/Hindi/Telugu/Japanese anime & cartoons (AnimeSalt, AnimeWorld, AnimeSky, PirateXPlay, Ls2allAnimes, ThengaMoodi).",
+    description: "Multi-audio Tamil/Hindi/Telugu/Japanese anime & cartoons streams + 4 anime/cartoon catalogs (AnimeSalt, AnimeWorld, AnimeSky, PirateXPlay, Ls2allAnimes, ThengaMoodi).",
     providerIds: ["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi"],
+    catalogIds: [
+      "popular-anime",
+      "popular-cartoons",
+      "tamil-anime",
+      "tamil-cartoons",
+    ],
     types: ["movie", "series"],
     timeoutMs: 15000,
   },
@@ -110,12 +122,12 @@ function buildScopedManifest(scope) {
       id: "org.acenxn.tamilnuvio.addon",
       version: rootManifest.version || "1.0.0",
       name: "Tamil Nuvio Addon",
-      description: `Fast cached Tamil, Indian & multi-audio anime streams (${providers.map((p) => p.name).join(", ")}).`,
+      description: `Fast cached Tamil, Indian & multi-audio anime streams + catalogs (${providers.map((p) => p.name).join(", ")}).`,
       logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
-      resources: ["stream"],
+      resources: allCatalogs.length ? ["catalog", "stream"] : ["stream"],
       types: ["movie", "series"],
       idPrefixes: ["tt", "tmdb:"],
-      catalogs: [],
+      catalogs: allCatalogs,
     };
   }
 
@@ -133,16 +145,19 @@ function buildScopedManifest(scope) {
     };
   }
 
+  const allowedCats = Array.isArray(scope.catalogIds) ? new Set(scope.catalogIds) : null;
+  const catalogs = allowedCats ? allCatalogs.filter((c) => allowedCats.has(c.id)) : [];
+
   return {
     id: scope.manifestId,
     version: rootManifest.version || "1.0.0",
     name: scope.name,
     description: scope.description,
     logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
-    resources: ["stream"],
+    resources: catalogs.length ? ["catalog", "stream"] : ["stream"],
     types: scope.types,
     idPrefixes: ["tt", "tmdb:"],
-    catalogs: [],
+    catalogs,
   };
 }
 
@@ -534,6 +549,7 @@ function resolveScope(pathname) {
         name: g.name,
         description: g.description,
         providerIds: g.providerIds,
+        catalogIds: g.catalogIds,
         types: g.types,
         timeoutMs: g.timeoutMs,
       },
@@ -606,16 +622,13 @@ function landingHtml(req) {
 </head>
 <body>
   <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
-  <h3>📚 Custom Catalogs (${catCount} Rows)</h3>
-  <pre>${base}/catalogs/manifest.json</pre>
-
-  <h3>🎥 Movies (Streams)</h3>
+  <h3>🎥 Movies (13 Providers + 4 Tamil Catalogs)</h3>
   <pre>${base}/movies/manifest.json</pre>
 
-  <h3>🍥 Anime &amp; Cartoons (Streams)</h3>
+  <h3>🍥 Anime &amp; Cartoons (6 Providers + 4 Anime/Cartoon Catalogs)</h3>
   <pre>${base}/anime/manifest.json</pre>
 
-  <h3>📦 All Streams (Single URL)</h3>
+  <h3>📦 All-in-One (All 19 Providers + All ${catCount} Catalogs)</h3>
   <pre>${base}/manifest.json</pre>
 
   <h3>🧩 Active Providers (${providers.length})</h3>
