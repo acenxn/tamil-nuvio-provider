@@ -1,6 +1,6 @@
 {
   "id": "org.acenxn.tamilnuvio.catalog",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "name": "Tamil Nuvio Catalogs",
   "description": "Movies & Series catalogs for all Tamil Nuvio providers (AnimeSalt, AnimeWorld, PirateXPlay, Ls2allAnimes, ThengaMoodi, TamilGun, TamilYogi, MovieRulz, Einthusan).",
   "logo": "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
@@ -152,6 +152,17 @@
       "type": "movie",
       "id": "tamilcrow-movies",
       "name": "TamilCrow - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "india4movies-movies",
+      "name": "India4Movies - Movies",
       "extra": [
         {
           "name": "skip",

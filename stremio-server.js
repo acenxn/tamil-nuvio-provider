@@ -127,6 +127,7 @@ function withTimeout(promise, ms) {
 const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "piratexplay", "ls2allanimes", "thengamoodi"]);
 const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "einthusan"]);
 const PROVIDER_SPEED = {
+  india4movies: 5,
   tamilgun: 5,
   tamilcrow: 4,
   movierulz: 4,

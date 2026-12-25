@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:12:20.071Z",
+  "updatedAt": "2026-12-25T05:24:34.906Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -93,6 +93,15 @@
         "movie": 34
       },
       "lastSuccess": "2026-12-25T05:12:26.301Z",
+      "error": null
+    },
+    "india4movies": {
+      "name": "India4Movies",
+      "reachable": true,
+      "counts": {
+        "movie": 44
+      },
+      "lastSuccess": "2026-12-25T05:24:40.685Z",
       "error": null
     }
   }

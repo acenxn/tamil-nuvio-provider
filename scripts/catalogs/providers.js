@@ -496,6 +496,47 @@ async function scrapeTamilCrow() {
   return { movie };
 }
 
+// ── 11. India4Movies (movies) ────────────────────────────────────────────────
+
+async function scrapeIndia4Movies() {
+  const baseUrl = "https://go.india4movies.cloud";
+  const urls = [
+    `${baseUrl}/category/tamil-movies/`,
+    `${baseUrl}/category/tamil-movies/page/2/`,
+  ];
+  const raw = [];
+  const seen = new Set();
+
+  for (let i = 0; i < urls.length; i++) {
+    let html;
+    try {
+      html = await fetchText(urls[i], { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
+    } catch (e) {
+      if (i === 0) throw e;
+      break;
+    }
+    const re = /<h2[^>]*class="[^"]*title[^"]*"[^>]*>\s*<a[^>]+href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+    let m;
+    let count = 0;
+    while ((m = re.exec(html))) {
+      if (seen.has(m[1])) continue;
+      seen.add(m[1]);
+      const fullTitle = decodeEntities(m[2].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+      if (!fullTitle) continue;
+      // "Haiwaan (2026) 1080p | 720p | 480p WEB-HDRip [Hindi + Multi Audio]" -> "Haiwaan (2026)"
+      const ym = fullTitle.match(/^(.*?\(\d{4}\))/);
+      const title = ym ? ym[1].trim() : fullTitle.replace(/\[[^\]]*\]/g, "").replace(/\|.*$/, "").trim();
+      if (!title) continue;
+      raw.push({ title });
+      count++;
+    }
+    if (count === 0) break;
+  }
+
+  const movie = await enrichScrapedItems(raw, "movie");
+  return { movie };
+}
+
 const PROVIDER_CATALOGS = [
   { id: "animesalt",    name: "AnimeSalt",    types: ["movie", "series"], scrape: scrapeAnimeSalt },
   { id: "animeworld",   name: "AnimeWorld",   types: ["movie", "series"], scrape: scrapeAnimeWorld },
@@ -506,6 +547,7 @@ const PROVIDER_CATALOGS = [
   { id: "tamilyogi",    name: "TamilYogi",    types: ["movie"],           scrape: scrapeTamilYogi },
   { id: "movierulz",    name: "MovieRulz",    types: ["movie"],           scrape: scrapeMovieRulz },
   { id: "tamilcrow",    name: "TamilCrow",    types: ["movie"],           scrape: scrapeTamilCrow },
+  { id: "india4movies", name: "India4Movies", types: ["movie"],           scrape: scrapeIndia4Movies },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
 

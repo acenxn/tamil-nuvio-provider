@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "scrapers": [
     {
       "id": "animesalt",
@@ -209,6 +209,41 @@
         "Movies",
         "MP4",
         "M3U8"
+      ]
+    },
+    {
+      "id": "india4movies",
+      "name": "India4Movies",
+      "description": "India4Movies (go.india4movies.cloud) - Tamil, Hindi, Telugu, Malayalam & Multi-Audio movies in 480p/720p/1080p/4K MKV via Cloudflare R2 and HubCloud",
+      "version": "1.0.28",
+      "author": "Deepakraj1207",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/india4movies.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=go.india4movies.cloud&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "en"
+      ],
+      "category": "tamil",
+      "maxResolution": "2160p",
+      "tags": [
+        "Tamil",
+        "Hindi",
+        "Telugu",
+        "Multi-Audio",
+        "Movies",
+        "4K",
+        "MKV"
       ]
     },
     {
