@@ -576,9 +576,243 @@ async function scrapeMoviesda() {
   return { movie };
 }
 
+// ── Helper: fetch live rotating domains from phisher98/TVVVV ─────────────────
+
+let _liveDomains = null;
+async function getLiveDomains() {
+  if (_liveDomains) return _liveDomains;
+  try {
+    _liveDomains = await fetchJson("https://cdn.jsdelivr.net/gh/phisher98/TVVVV/domains.json", { timeoutMs: 8000 });
+  } catch (_) {
+    _liveDomains = {};
+  }
+  return _liveDomains || {};
+}
+
+function cleanMultiReleaseTitle(rawTitle) {
+  let s = decodeEntities(String(rawTitle || "").replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+  const ym = s.match(/^(.*?\((?:19|20)\d{2}\))/);
+  if (ym) return ym[1].trim();
+  const sm = s.match(/^(.*?)\s*\(?\bSeason\s*\d+/i);
+  if (sm) {
+    const y2 = s.match(/\b((?:19|20)\d{2})\b/);
+    return y2 ? `${sm[1].trim()} (${y2[1]})` : sm[1].trim();
+  }
+  return s.replace(/\[[^\]]*\]/g, " ").replace(/\|.*$/, "").replace(/\s+/g, " ").trim();
+}
+
+// ── 13. 4KHDHub (movies + series) ────────────────────────────────────────────
+
+async function scrape4KHDHub() {
+  const doms = await getLiveDomains();
+  const baseUrl = String(doms["4khdhub"] || "https://4khdhub.lol").replace(/\/+$/, "");
+  const rawMovies = [];
+  const rawSeries = [];
+  const seen = new Set();
+
+  for (const url of [`${baseUrl}/`, `${baseUrl}/page/2/`, `${baseUrl}/page/3/`]) {
+    let html;
+    try {
+      html = await fetchText(url, { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
+    } catch (e) {
+      if (url === `${baseUrl}/`) throw e;
+      break;
+    }
+    const cardRe = /<a[^>]+href="([^"]+)"[^>]*class="[^"]*movie-card[^"]*"[^>]*>([\s\S]*?)<\/a>/gi;
+    let m;
+    while ((m = cardRe.exec(html))) {
+      const href = m[1];
+      if (seen.has(href)) continue;
+      seen.add(href);
+      const body = m[2];
+      const tM = body.match(/class="movie-card-title"[^>]*>([^<]+)</i);
+      if (!tM) continue;
+      const title = decodeEntities(tM[1]).trim();
+      const metaM = body.match(/class="movie-card-meta"[^>]*>([\s\S]*?)</i);
+      const metaTxt = metaM ? metaM[1] : "";
+      const yM = metaTxt.match(/\b((?:19|20)\d{2})\b/);
+      const year = yM ? Number(yM[1]) : null;
+      const isSeries = /-series-/i.test(href) || /\bS0?\d+/i.test(metaTxt);
+      (isSeries ? rawSeries : rawMovies).push({ title, year });
+    }
+  }
+
+  const [movie, series] = await Promise.all([
+    enrichScrapedItems(rawMovies, "movie"),
+    enrichScrapedItems(rawSeries, "series"),
+  ]);
+  return { movie, series };
+}
+
+// ── 14. HDHub4u (movies + series) ────────────────────────────────────────────
+
+async function scrapeHDHub4u() {
+  const doms = await getLiveDomains();
+  const baseUrl = String(doms.hdhub4u || doms.HDHUB4u || "https://new19.hdhub4u.cl").replace(/\/+$/, "");
+  const html = await fetchText(`${baseUrl}/`, { headers: { Referer: `${baseUrl}/` }, timeoutMs: 15000 });
+  const rawMovies = [];
+  const rawSeries = [];
+  const seen = new Set();
+
+  const re = /<figcaption[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    const full = decodeEntities(m[1].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+    if (!full || seen.has(full)) continue;
+    seen.add(full);
+    const isSeries = /\b(season\s*\d+|series|episode|s0?\d+e0?\d+)\b/i.test(full);
+    const title = cleanMultiReleaseTitle(full);
+    if (!title) continue;
+    if (isSeries) {
+      if (rawSeries.length < 40) rawSeries.push({ title });
+    } else if (rawMovies.length < 60) {
+      rawMovies.push({ title });
+    }
+  }
+
+  const [movie, series] = await Promise.all([
+    enrichScrapedItems(rawMovies, "movie"),
+    enrichScrapedItems(rawSeries, "series"),
+  ]);
+  return { movie, series };
+}
+
+// ── 15. MoviesDrive (movies + series) ────────────────────────────────────────
+
+async function scrapeMoviesDrive() {
+  const doms = await getLiveDomains();
+  const baseUrl = String(doms.moviesdrive || "https://new7.moviesdrive.cyou").replace(/\/+$/, "");
+  const posts = await fetchJson(`${baseUrl}/wp-json/wp/v2/posts?per_page=60&_fields=title,link`, { timeoutMs: 15000 });
+  const rawMovies = [];
+  const rawSeries = [];
+  const seen = new Set();
+
+  for (const post of Array.isArray(posts) ? posts : []) {
+    const full = decodeEntities((post && post.title && post.title.rendered) || "").trim();
+    const link = (post && post.link) || "";
+    if (!full || seen.has(link || full)) continue;
+    seen.add(link || full);
+    const isSeries = /\b(season\s*\d+|series|s0?\d+\s*ep|episode)\b/i.test(full + " " + link);
+    const title = cleanMultiReleaseTitle(full);
+    if (!title) continue;
+    (isSeries ? rawSeries : rawMovies).push({ title });
+  }
+
+  const [movie, series] = await Promise.all([
+    enrichScrapedItems(rawMovies.slice(0, 50), "movie"),
+    enrichScrapedItems(rawSeries.slice(0, 40), "series"),
+  ]);
+  return { movie, series };
+}
+
+// ── 16. VegaMovies (movies + series) ─────────────────────────────────────────
+
+async function scrapeVegaMovies() {
+  const doms = await getLiveDomains();
+  const baseUrl = String(doms.vegamovies || "https://vegamoviez.im").replace(/\/+$/, "");
+  const posts = await fetchJson(`${baseUrl}/wp-json/wp/v2/posts?per_page=60&_fields=title,link`, { timeoutMs: 15000 });
+  const rawMovies = [];
+  const rawSeries = [];
+  const seen = new Set();
+
+  for (const post of Array.isArray(posts) ? posts : []) {
+    const link = (post && post.link) || "";
+    if (!link || seen.has(link)) continue;
+    seen.add(link);
+    let rawTitle = decodeEntities((post && post.title && post.title.rendered) || "").trim();
+    if (!rawTitle) {
+      // Derive title+year from WP slug when title field is stripped by host
+      const slug = link.replace(/^https?:\/\/[^/]+\//i, "").replace(/\/+$/, "");
+      const m = slug.match(/^download-(.+?)-((?:19|20)\d{2})(?:-|$)/i);
+      rawTitle = m
+        ? `${m[1].replace(/-/g, " ")} (${m[2]})`
+        : slug.replace(/^download-/i, "").replace(/-/g, " ");
+    }
+    const isSeries = /\b(season[\s-]*\d+|s0?\d+|series|episode)\b/i.test(rawTitle + " " + link);
+    const title = cleanMultiReleaseTitle(rawTitle);
+    if (!title || title.length < 2) continue;
+    (isSeries ? rawSeries : rawMovies).push({ title });
+  }
+
+  const [movie, series] = await Promise.all([
+    enrichScrapedItems(rawMovies.slice(0, 50), "movie"),
+    enrichScrapedItems(rawSeries.slice(0, 40), "series"),
+  ]);
+  return { movie, series };
+}
+
+// ── 17. DesiFlix (Stremio JSON catalog -> TMDB/IMDb enrichment) ──────────────
+
+async function scrapeDesiFlix() {
+  const base = "https://manifest.desitvhub.eu.org/catalog";
+  const [mData, sData] = await Promise.all([
+    fetchJson(`${base}/movie/dsx-movies.json`, { timeoutMs: 12000 }).catch(() => ({ metas: [] })),
+    fetchJson(`${base}/series/dsx-web.json`, { timeoutMs: 12000 }).catch(() => ({ metas: [] })),
+  ]);
+
+  const toRaw = (list) =>
+    (Array.isArray(list) ? list : [])
+      .filter((x) => x && x.name)
+      .slice(0, 50)
+      .map((x) => {
+        const yM = String(x.releaseInfo || "").match(/\b((?:19|20)\d{2})\b/);
+        return {
+          title: String(x.name).trim(),
+          year: yM ? Number(yM[1]) : null,
+          poster: x.poster || "",
+        };
+      });
+
+  const [movie, series] = await Promise.all([
+    enrichScrapedItems(toRaw(mData && mData.metas), "movie"),
+    enrichScrapedItems(toRaw(sData && sData.metas), "series"),
+  ]);
+  return { movie, series };
+}
+
+// ── 18. AnimeSky (movies + series from sitemap) ──────────────────────────────
+
+async function scrapeAnimeSky() {
+  const idxXml = await fetchText("https://animesky.app/sitemap_index.xml", { timeoutMs: 12000 });
+  const locRe = /<loc>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/loc>/gi;
+  const subMaps = [];
+  let lm;
+  while ((lm = locRe.exec(idxXml))) subMaps.push(lm[1].trim());
+
+  const parseSub = async (url, kind) => {
+    const xml = await fetchText(url, { timeoutMs: 15000 });
+    const items = [];
+    const re = /<loc>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/loc>/gi;
+    let m;
+    while ((m = re.exec(xml))) {
+      const u = m[1].trim();
+      const sm = u.match(/\/(?:movies|series)\/([^/]+)\/?$/i);
+      if (!sm) continue;
+      const slug = sm[1];
+      const title = slug.replace(/-/g, " ").replace(/\s+/g, " ").trim();
+      if (title.length >= 2) items.push({ title, kind });
+    }
+    return items.reverse(); // newest entries are at the end of Yoast sitemaps
+  };
+
+  const movieMap = subMaps.find((u) => /movies-sitemap/i.test(u));
+  const seriesMap = subMaps.find((u) => /series-sitemap/i.test(u));
+  const [rawM, rawS] = await Promise.all([
+    movieMap ? parseSub(movieMap, "movie").catch(() => []) : [],
+    seriesMap ? parseSub(seriesMap, "series").catch(() => []) : [],
+  ]);
+
+  const [movie, series] = await Promise.all([
+    enrichScrapedItems(rawM.slice(0, 45), "movie"),
+    enrichScrapedItems(rawS.slice(0, 50), "series"),
+  ]);
+  return { movie, series };
+}
+
 const PROVIDER_CATALOGS = [
   { id: "animesalt",    name: "AnimeSalt",    types: ["movie", "series"], scrape: scrapeAnimeSalt },
   { id: "animeworld",   name: "AnimeWorld",   types: ["movie", "series"], scrape: scrapeAnimeWorld },
+  { id: "animesky",     name: "AnimeSky",     types: ["movie", "series"], scrape: scrapeAnimeSky },
   { id: "piratexplay",  name: "PirateXPlay",  types: ["movie", "series"], scrape: scrapePirateXPlay },
   { id: "ls2allanimes", name: "Ls2allAnimes", types: ["movie", "series"], scrape: scrapeLs2allAnimes },
   { id: "thengamoodi",  name: "ThengaMoodi",  types: ["series"],          scrape: scrapeThengaMoodi },
@@ -588,6 +822,11 @@ const PROVIDER_CATALOGS = [
   { id: "tamilcrow",    name: "TamilCrow",    types: ["movie"],           scrape: scrapeTamilCrow },
   { id: "india4movies", name: "India4Movies", types: ["movie"],           scrape: scrapeIndia4Movies },
   { id: "moviesda",     name: "Moviesda",     types: ["movie"],           scrape: scrapeMoviesda },
+  { id: "4khdhub",      name: "4KHDHub",      types: ["movie", "series"], scrape: scrape4KHDHub },
+  { id: "hdhub4u",      name: "HDHub4u",      types: ["movie", "series"], scrape: scrapeHDHub4u },
+  { id: "moviesdrive",  name: "MoviesDrive",  types: ["movie", "series"], scrape: scrapeMoviesDrive },
+  { id: "vegamovies",   name: "VegaMovies",   types: ["movie", "series"], scrape: scrapeVegaMovies },
+  { id: "desiflix",     name: "DesiFlix",     types: ["movie", "series"], scrape: scrapeDesiFlix },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];
 

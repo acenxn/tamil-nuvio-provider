@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:02:08.092Z",
+  "updatedAt": "2026-12-25T16:57:28.648Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -111,6 +111,66 @@
         "movie": 35
       },
       "lastSuccess": "2026-12-25T13:02:14.851Z",
+      "error": null
+    },
+    "4khdhub": {
+      "name": "4KHDHub",
+      "reachable": true,
+      "counts": {
+        "movie": 27,
+        "series": 26
+      },
+      "lastSuccess": "2026-12-25T16:56:31.675Z",
+      "error": null
+    },
+    "hdhub4u": {
+      "name": "HDHub4u",
+      "reachable": true,
+      "counts": {
+        "movie": 54,
+        "series": 24
+      },
+      "lastSuccess": "2026-12-25T16:56:38.231Z",
+      "error": null
+    },
+    "moviesdrive": {
+      "name": "MoviesDrive",
+      "reachable": true,
+      "counts": {
+        "movie": 46,
+        "series": 11
+      },
+      "lastSuccess": "2026-12-25T16:56:43.321Z",
+      "error": null
+    },
+    "vegamovies": {
+      "name": "VegaMovies",
+      "reachable": true,
+      "counts": {
+        "movie": 15,
+        "series": 21
+      },
+      "lastSuccess": "2026-12-25T16:56:46.831Z",
+      "error": null
+    },
+    "desiflix": {
+      "name": "DesiFlix",
+      "reachable": true,
+      "counts": {
+        "movie": 49,
+        "series": 50
+      },
+      "lastSuccess": "2026-12-25T16:57:35.854Z",
+      "error": null
+    },
+    "animesky": {
+      "name": "AnimeSky",
+      "reachable": true,
+      "counts": {
+        "movie": 41,
+        "series": 48
+      },
+      "lastSuccess": "2026-12-25T16:56:54.953Z",
       "error": null
     }
   }

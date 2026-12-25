@@ -1,6 +1,6 @@
 {
   "id": "org.acenxn.tamilnuvio.catalog",
-  "version": "1.0.30",
+  "version": "1.0.35",
   "name": "Tamil Nuvio Catalogs",
   "description": "Movies & Series catalogs for all Tamil Nuvio providers (AnimeSalt, AnimeWorld, PirateXPlay, Ls2allAnimes, ThengaMoodi, TamilGun, TamilYogi, MovieRulz, Einthusan).",
   "logo": "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
@@ -53,6 +53,28 @@
       "type": "series",
       "id": "animeworld-series",
       "name": "AnimeWorld - Series",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "animesky-movies",
+      "name": "AnimeSky - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "animesky-series",
+      "name": "AnimeSky - Series",
       "extra": [
         {
           "name": "skip",
@@ -174,6 +196,116 @@
       "type": "movie",
       "id": "moviesda-movies",
       "name": "Moviesda - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "4khdhub-movies",
+      "name": "4KHDHub - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "4khdhub-series",
+      "name": "4KHDHub - Series",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "hdhub4u-movies",
+      "name": "HDHub4u - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "hdhub4u-series",
+      "name": "HDHub4u - Series",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "moviesdrive-movies",
+      "name": "MoviesDrive - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "moviesdrive-series",
+      "name": "MoviesDrive - Series",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "vegamovies-movies",
+      "name": "VegaMovies - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "vegamovies-series",
+      "name": "VegaMovies - Series",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "desiflix-movies",
+      "name": "DesiFlix - Movies",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "desiflix-series",
+      "name": "DesiFlix - Series",
       "extra": [
         {
           "name": "skip",
