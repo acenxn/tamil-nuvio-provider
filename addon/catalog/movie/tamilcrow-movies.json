@@ -1,6 +1,104 @@
 {
   "metas": [
     {
+      "id": "tt28228084",
+      "type": "movie",
+      "name": "King",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments."
+    },
+    {
+      "id": "tmdb:1853496",
+      "type": "movie",
+      "name": "Chitukurinji",
+      "poster": "https://image.tmdb.org/t/p/w500/3vdXL3s7vep6gFMgb8OpZVQDTXT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5U9L2Ld0cGGQvQllyBIjMPF8hFR.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Fantasy"
+      ],
+      "description": "Set against the rich cultural landscapes of South India, Chitukurinji follows a male research scholar from Cochin and a female doctor from Nellore, whose lives intertwine through extraordinary events that shape their destinies.As their journeys unfold, they discover profound connections, timeless love, and remarkable stories that bridge generations. Guided by nature and the power of destiny, their paths lead to an extraordinary revelation where love transcends time, hearts unite across generations, and nature illuminates the beautiful truth that connects them all."
+    },
+    {
+      "id": "tt32915949",
+      "type": "movie",
+      "name": "Udumbanchola Vision",
+      "poster": "https://image.tmdb.org/t/p/w500/il0Dcehjz3cjBRwqlGW34RcgFto.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5gWIT2xAtosvaHgfskoIUNfKNiq.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "description": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges."
+    },
+    {
+      "id": "tmdb:1742115",
+      "type": "movie",
+      "name": "Aotearoa Savior",
+      "poster": "https://image.tmdb.org/t/p/w500/7NereCqpN6F6uQQuN6E8gE47MiQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/np4g7YFvBqIrybrDFmlfITBYXC3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.0",
+      "genres": [
+        "Horror",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "A teenage boy is confronted by a demon that forces him to steal children’s blood being secretly stored by the government."
+    },
+    {
+      "id": "tt7852926",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://image.tmdb.org/t/p/w500/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mKqBgSkWbU1TH3kYTSFJz1SGJOj.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt27730178",
+      "type": "movie",
+      "name": "G.O.A.T",
+      "poster": "https://image.tmdb.org/t/p/w500/jFpQcur0qAVPTLAWGEs2AtJKcir.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Action"
+      ],
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl."
+    },
+    {
       "id": "tt32378175",
       "type": "movie",
       "name": "Haiwaan",
@@ -231,7 +329,7 @@
       "type": "movie",
       "name": "Secret Soldier",
       "poster": "https://image.tmdb.org/t/p/w500/5TxV3jkw5ILJMuyR7APFV39iOiF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zdavSi4tbEiWiWP5S3Sak3aykUK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Ahd28KDgiSKMNTFsnexwOvVvqi.jpg",
       "releaseInfo": "2026",
       "genres": [
         "Action",
@@ -356,21 +454,6 @@
       "description": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery."
     },
     {
-      "id": "tmdb:1742115",
-      "type": "movie",
-      "name": "Aotearoa Savior",
-      "poster": "https://image.tmdb.org/t/p/w500/7NereCqpN6F6uQQuN6E8gE47MiQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/np4g7YFvBqIrybrDFmlfITBYXC3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.0",
-      "genres": [
-        "Horror",
-        "Adventure",
-        "Comedy"
-      ],
-      "description": "A teenage boy is confronted by a demon that forces him to steal children’s blood being secretly stored by the government."
-    },
-    {
       "id": "tt27541778",
       "type": "movie",
       "name": "Anomie",
@@ -398,91 +481,6 @@
         "Thriller"
       ],
       "description": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival."
-    },
-    {
-      "id": "tt39195686",
-      "type": "movie",
-      "name": "Saayavanam",
-      "poster": "https://image.tmdb.org/t/p/w500/tSuqCq3YYLS8VOdiU9ikKOBs5Tz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/anz69m07H9b2zG5Hw5OSQ71dwxJ.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "description": "Sita tries to live an honest and truthful life following all religious and social norms of her upbringing while unraveling the true agenda of men around her. In this process, she emerges victorious as a strong and brave woman."
-    },
-    {
-      "id": "tt39239818",
-      "type": "movie",
-      "name": "Haiku",
-      "poster": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/40bzHa8LA48yUbXeh6TACnUcOu3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive."
-    },
-    {
-      "id": "tt35682855",
-      "type": "movie",
-      "name": "Anbil Avan",
-      "poster": "https://image.tmdb.org/t/p/w500/2cN2WjL4xQvbJIhxSjGmhXL41rX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3We0uVjyoiyL3BcydkN3ePz4Fpj.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "genres": [
-        "Romance",
-        "Thriller"
-      ],
-      "description": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival."
-    },
-    {
-      "id": "tt27512908",
-      "type": "movie",
-      "name": "The Third Murder",
-      "poster": "https://image.tmdb.org/t/p/w500/jNKwDvLdx81UqY4KVl0KybtSTqo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7UDUfWg5l3gvwO12yYLrPwGOals.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.0",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "When businessman Boban is murdered in the same manner as drug peddler Justin, DYSP Christy brings in ex-cop Swamy, an expert in serial killer cases. Their investigation leads to Aditya, a troubled teenager caught in conflict with his eccentric father, as hidden motives emerge and a deadly hunt begins to stop a third murder."
-    },
-    {
-      "id": "tt11947240",
-      "type": "movie",
-      "name": "Sandakari",
-      "poster": "https://image.tmdb.org/t/p/w500/uAxbv8F1m0J2sYUihklnRQpqge1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zHdeIe0REV8FdAalSR75HtWLDql.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Vetri an IT employee  who wants to move abroad, and his harsh, demanding boss."
-    },
-    {
-      "id": "tt32324552",
-      "type": "movie",
-      "name": "Ranabaali",
-      "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "genres": [
-        "History",
-        "Action",
-        "Drama"
-      ],
-      "description": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities."
     }
   ]
 }

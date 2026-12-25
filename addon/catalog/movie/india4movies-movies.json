@@ -1,10 +1,37 @@
 {
   "metas": [
     {
+      "id": "tt39164868",
+      "type": "movie",
+      "name": "Hello Kadhal",
+      "poster": "https://image.tmdb.org/t/p/w500/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together."
+    },
+    {
+      "id": "tt28228084",
+      "type": "movie",
+      "name": "King",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments."
+    },
+    {
       "id": "tt28666886",
       "type": "movie",
       "name": "Vrushakarma",
-      "poster": "https://image.tmdb.org/t/p/w500/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.5",
@@ -34,8 +61,8 @@
     {
       "id": "tt33044571",
       "type": "movie",
-      "name": "Aakasamlo Oka Tara",
-      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "name": "A STAR IN THE SKY",
+      "poster": "https://image.tmdb.org/t/p/w500/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
       "releaseInfo": "2026",
       "imdbRating": "9.3",
@@ -78,8 +105,8 @@
       "id": "tt38866383",
       "type": "movie",
       "name": "Adhure Hum Adhure Tum",
-      "poster": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
       "releaseInfo": "2026",
       "imdbRating": "10.0",
       "genres": [
@@ -108,7 +135,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.3",
       "genres": [
         "Thriller",
         "Crime",
@@ -603,37 +630,6 @@
         "Thriller"
       ],
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain."
-    },
-    {
-      "id": "tt43723233",
-      "type": "movie",
-      "name": "Drones",
-      "poster": "https://image.tmdb.org/t/p/w500/k14luImbnzAhFZzqFKgvVrnOF4D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Mystery",
-        "Horror",
-        "Fantasy"
-      ],
-      "description": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a doll house of trapped souls, and a cop cursed by love collide in a surreal world."
-    },
-    {
-      "id": "tt39239818",
-      "type": "movie",
-      "name": "Haiku",
-      "poster": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/40bzHa8LA48yUbXeh6TACnUcOu3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive."
     }
   ]
 }

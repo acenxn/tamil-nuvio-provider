@@ -1,6 +1,35 @@
 {
   "metas": [
     {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past."
+    },
+    {
+      "id": "tmdb:346893",
+      "type": "series",
+      "name": "GROTESQQQUE",
+      "poster": "https://image.tmdb.org/t/p/w500/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lJbRlE2E0L0f3dzN6fJjy1YSSi8.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology."
+    },
+    {
       "id": "tt0988824",
       "type": "series",
       "name": "Naruto Shippūden",
@@ -1035,7 +1064,7 @@
       "type": "series",
       "name": "Prince of Mollywood",
       "poster": "https://image.tmdb.org/t/p/w500/82TCOlAlhhuTkMclDTDR4bo6lQI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/56uvaQfYILSBI9O37Vi9ad7mCHX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSUW4jz8xTBZxsxQJdWUDKK4h1u.jpg",
       "releaseInfo": "2026",
       "imdbRating": "4.0",
       "genres": [
@@ -1446,36 +1475,6 @@
         "Drama"
       ],
       "description": "One of the Lords of Dark Beasts, Clevatess’s reign shatters when he revives a hero he personally slayed and adopts an orphaned humanoid baby—the last hope to save a dying world. Now bound together, what fate awaits this unlikely trio?"
-    },
-    {
-      "id": "tt2455514",
-      "type": "series",
-      "name": "Marvel's Hulk and the Agents of S.M.A.S.H.",
-      "poster": "https://image.tmdb.org/t/p/w500/gkGIiIIkHOeVXzwjBNFTRqTCnqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7p0QLfjFx1iJzJ6iB82mp7E9qIH.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.3",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Joined by the Agents of S.M.A.S.H., a humorously dysfunctional group of teammates who double as family, Hulk tackles threats that are too enormous for any other heroes to handle."
-    },
-    {
-      "id": "tt26228426",
-      "type": "series",
-      "name": "The Heavenly Idol",
-      "poster": "https://image.tmdb.org/t/p/w500/bJCgCO3NkBpRr7KPTVYrtva9daj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/14jnC8s55jqQA0OhlD9h5OifMJm.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Rembrary, a priest from a supernatural world, is about to defeat the Evil One, but suddenly finds himself incarnated in the body of a K-pop idol."
     }
   ]
 }

@@ -44,6 +44,19 @@
       "description": "The scientists of Jurassic World create a captivating and terrifying new creature that loves hot dogs. But what happens when the hot dogs run out?"
     },
     {
+      "id": "tt0208453",
+      "type": "movie",
+      "name": "The Snowy Day",
+      "poster": "https://image.tmdb.org/t/p/w500/7UXMN24AAmCnifqcdxKKH49jaew.jpg",
+      "releaseInfo": "1965",
+      "imdbRating": "10.0",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "description": "A small boy's enchantment with a city's snowfall has him making snow angels and snowballs, sliding down snow mountains - and looking forward to going outside again."
+    },
+    {
       "id": "tt1282228",
       "type": "movie",
       "name": "Strawberry Shortcake: Rockaberry Roll",
@@ -119,6 +132,23 @@
       "description": "The Avengers are forced to “party” with Ultron when he seeks to disassemble the team by taking control of Iron Man’s armor and enact a nefarious scheme to take over the world."
     },
     {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Horror"
+      ],
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
       "id": "tt23572848",
       "type": "movie",
       "name": "The SpongeBob Movie: Search for SquarePants",
@@ -151,99 +181,87 @@
       "description": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure"
     },
     {
-      "id": "tt10477558",
+      "id": "tt0867418",
       "type": "movie",
-      "name": "Violet Evergarden: Eternity and the Auto Memory Doll",
-      "poster": "https://image.tmdb.org/t/p/w500/3BV1M10SuSi5jOJbSDQQtjX96ov.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fgUacNwfO5paHavroHtHeMHZMDB.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1",
+      "name": "Scooby-Doo! Pirates Ahoy!",
+      "poster": "https://image.tmdb.org/t/p/w500/t1xNRp1oqPAKxPJgJ1F90jvHMGr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t14yKET7koe0TtJw4Pk923Ntqyq.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.4",
       "genres": [
-        "Drama",
         "Fantasy",
-        "Animation"
-      ],
-      "description": "Violet Evergarden, a former soldier returned from war, comes to teach at a women's academy and changes a young girl's life."
-    },
-    {
-      "id": "tt10734928",
-      "type": "movie",
-      "name": "The Legend of Hei",
-      "poster": "https://image.tmdb.org/t/p/w500/nWdES36hGwADWWBGzvgT1Z3Xn86.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/niMCrXNVxEYXHSeQU0GPos0vdED.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "genres": [
         "Animation",
-        "Fantasy",
-        "Action",
+        "Comedy",
+        "Family",
+        "Mystery",
         "Adventure"
       ],
-      "description": "When cat spirit Luo Xiaohei's home is deforested by humans, he must find a new one. He runs into a group of other spirit creatures who take him under their wing with dreams of reconquering the land they say is rightfully theirs. However, they run into a human known as Wuxian who separates Luo Xiaohei from the other spirits and the two go on a journey, with the cat spirit learning to control his abilities as well as forming his own thoughts on whether or not he should ally with the spirits or the humans."
+      "description": "It's horror on the high seas when Scooby-Doo and the gang take a creepy cruise into one of the world's most mysterious places, the Bermuda Triangle! If Scooby, Shaggy and the gang can't solve this mystery, they may have to walk the plank."
     },
     {
-      "id": "tt23951384",
+      "id": "tt1232047",
       "type": "movie",
-      "name": "The Colors Within",
-      "poster": "https://image.tmdb.org/t/p/w500/gOWDvzglcQZOQPqGfVF6hfOhMNT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ikSh3tZGbCp3ZMwHFCBdBwEmClb.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
+      "name": "Ed, Edd n Eddy's Big Picture Show",
+      "poster": "https://image.tmdb.org/t/p/w500/gO6egRDCLllV0pZ5Uch1hN3VQuI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zvYyXc4wfevrxDRhkdyANMqu9KD.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.5",
       "genres": [
-        "Animation",
-        "Drama",
-        "Music"
-      ],
-      "description": "Totsuko is a high school student with the ability to see the 'colors' of others. Colors of bliss, excitement, and serenity, plus a color she treasures as her favorite. Kimi, a classmate at her school, gives off the most beautiful color of all. Although she doesn't play an instrument, Totsuko forms a band with Kimi and Rui, a quiet music enthusiast they meet at a used bookstore in a far corner of town. As they practice at an old church on a remote island, music brings them together, forming friendships and stirring affections."
-    },
-    {
-      "id": "tt7877382",
-      "type": "movie",
-      "name": "LEGO DC Comics Super Heroes: The Flash",
-      "poster": "https://image.tmdb.org/t/p/w500/zxz7Qo3GhiHkkFl26tWJ3uIwXiJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uSVXTWbdPPpiecRlGvIZrz9gc8Q.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.8",
-      "genres": [
-        "Adventure",
-        "Animation",
         "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "description": "Reverse-Flash manipulates the Speed Force to put the Flash into a time loop that forces him to relive the same day over and over again—with progressively disastrous results, including losing his powers and being fired by the Justice League. The Flash must find a way to restore time to its original path and finally apprehend his worst enemy before all is lost for the Flash…and the world!"
-    },
-    {
-      "id": "tt7488208",
-      "type": "movie",
-      "name": "Over the Moon",
-      "poster": "https://image.tmdb.org/t/p/w500/lG0TF0wj1n9p9CPy5xlIUIkF56a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/htBUhLSS7FfHtydgYxUWjL3J1Q1.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.2",
-      "genres": [
         "Animation",
         "Adventure",
-        "Family",
-        "Fantasy"
+        "TV Movie"
       ],
-      "description": "Fueled by memories of her mother, resourceful Fei Fei builds a rocket to the moon on a mission to prove the existence of a legendary moon goddess."
+      "description": "When a scam goes horribly wrong and leaves the neighborhood kids furious, the Eds embark on a journey to find Eddy's brother in the \"Ed, Edd, n Eddy\" series finale."
     },
     {
-      "id": "tt16270512",
+      "id": "tt3646946",
       "type": "movie",
-      "name": "The Birth of Kitaro: The Mystery of GeGeGe",
-      "poster": "https://image.tmdb.org/t/p/w500/5g1i5EJgMNI70titUJSIBKpmEVt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aCWvmJMJ16rij4wLTBOHC7j9iM2.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
+      "name": "Attack on Titan: Wings of Freedom",
+      "poster": "https://image.tmdb.org/t/p/w500/53iOetezK5fJsABy1XykJw4WRq3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dSHJ9JRiuGwhhdS819ifScoYx7x.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "As the Trost District is reclaimed from the Titans, Eren is taken under the wing of Captain Levi and his squad, who decide to try and teach him to master his mysterious abilities."
+    },
+    {
+      "id": "tt0120363",
+      "type": "movie",
+      "name": "Toy Story 2",
+      "poster": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.6",
       "genres": [
         "Animation",
         "Comedy",
-        "Mystery",
+        "Family"
+      ],
+      "description": "Andy heads off to Cowboy Camp, leaving his toys to their own devices. Things shift into high gear when an obsessive toy collector named Al McWhiggen, owner of Al's Toy Barn kidnaps Woody. Andy's toys mount a daring rescue mission, Buzz Lightyear meets his match and Woody has to decide where he and his heart truly belong."
+    },
+    {
+      "id": "tt1147521",
+      "type": "movie",
+      "name": "Doraemon: Nobita and the Tin Labyrinth",
+      "poster": "https://image.tmdb.org/t/p/w500/x0v7xiBYCl1oaujtpkbF6YtglUw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j3pr1JEpKmDL3n6h6CQwXHY0gkU.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.1",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Science Fiction",
+        "Comedy",
         "Fantasy"
       ],
-      "description": "1955. Kitaro's father, Medama Oyaji, comes to Yagura Village in search of his missing wife. The village was ruled by the Ryuga clan, which controls Japan's political and business circles behind the scenes. Mizuki, who works at a blood bank, visits the village with a secret mission to mourn the death of the head of his family, and meets Kitaro's father. While an ugly fight unfolds over the succession of the head of the family, a member of the family is brutally murdered at the village shrine. It was the beginning of a terrifying chain of events."
+      "description": "Nobita and his friends find a portal to a mysterious resort filled with metal buildings. They soon discover that the person who opened the portal for them has an ulterior motive."
     }
   ]
 }

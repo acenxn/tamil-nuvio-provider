@@ -1,13 +1,43 @@
 {
   "metas": [
     {
+      "id": "tt28666886",
+      "type": "movie",
+      "name": "Vrushakarma",
+      "poster": "https://image.tmdb.org/t/p/w500/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Adventure"
+      ],
+      "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way."
+    },
+    {
+      "id": "tt41075537",
+      "type": "movie",
+      "name": "Bachelor Party D'eux",
+      "poster": "https://image.tmdb.org/t/p/w500/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path."
+    },
+    {
       "id": "tt28228084",
       "type": "movie",
       "name": "King",
       "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.0",
       "genres": [
         "Action",
         "Thriller"
@@ -89,7 +119,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.3",
       "genres": [
         "Thriller",
         "Crime",
@@ -306,21 +336,6 @@
       "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever."
     },
     {
-      "id": "tt41075537",
-      "type": "movie",
-      "name": "Bachelor Party D'eux",
-      "poster": "https://image.tmdb.org/t/p/w500/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path."
-    },
-    {
       "id": "tt43625955",
       "type": "movie",
       "name": "L&O - Law and Order",
@@ -473,20 +488,6 @@
         "Crime"
       ],
       "description": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people."
-    },
-    {
-      "id": "tt32758159",
-      "type": "movie",
-      "name": "Once More",
-      "poster": "https://image.tmdb.org/t/p/w500/ljk9oaU1AtLYZWULmNLtJdtAKzX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nO6FYYAH71vOk6MKNiYzY3akBdM.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:59:27.940Z",
+  "updatedAt": "2026-12-25T13:02:08.092Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -7,7 +7,7 @@
       "counts": {
         "movie": 195
       },
-      "lastSuccess": "2026-12-25T04:36:58.565Z",
+      "lastSuccess": "2026-12-25T13:02:09.875Z",
       "error": null
     },
     "thengamoodi": {
@@ -16,7 +16,7 @@
       "counts": {
         "series": 10
       },
-      "lastSuccess": "2026-12-25T04:36:58.463Z",
+      "lastSuccess": "2026-12-25T13:02:09.314Z",
       "error": null
     },
     "animesalt": {
@@ -46,17 +46,17 @@
         "movie": 100,
         "series": 100
       },
-      "lastSuccess": "2026-12-25T04:37:12.116Z",
+      "lastSuccess": "2026-12-25T13:02:24.974Z",
       "error": null
     },
     "piratexplay": {
       "name": "PirateXPlay",
       "reachable": true,
       "counts": {
-        "movie": 116,
-        "series": 56
+        "movie": 117,
+        "series": 61
       },
-      "lastSuccess": "2026-12-25T04:37:12.757Z",
+      "lastSuccess": "2026-12-25T13:02:25.119Z",
       "error": null
     },
     "tamilyogi": {
@@ -65,7 +65,7 @@
       "counts": {
         "movie": 55
       },
-      "lastSuccess": "2026-12-25T04:37:13.041Z",
+      "lastSuccess": "2026-12-25T13:02:25.546Z",
       "error": null
     },
     "tamilgun": {
@@ -74,7 +74,7 @@
       "counts": {
         "movie": 64
       },
-      "lastSuccess": "2026-12-25T04:37:11.255Z",
+      "lastSuccess": "2026-12-25T13:02:22.762Z",
       "error": null
     },
     "movierulz": {
@@ -83,7 +83,7 @@
       "counts": {
         "movie": 32
       },
-      "lastSuccess": "2026-12-25T04:37:02.472Z",
+      "lastSuccess": "2026-12-25T13:02:14.258Z",
       "error": null
     },
     "tamilcrow": {
@@ -92,7 +92,7 @@
       "counts": {
         "movie": 34
       },
-      "lastSuccess": "2026-12-25T05:12:26.301Z",
+      "lastSuccess": "2026-12-25T13:02:16.975Z",
       "error": null
     },
     "india4movies": {
@@ -101,7 +101,7 @@
       "counts": {
         "movie": 44
       },
-      "lastSuccess": "2026-12-25T05:24:40.685Z",
+      "lastSuccess": "2026-12-25T13:02:17.329Z",
       "error": null
     },
     "moviesda": {
@@ -110,7 +110,7 @@
       "counts": {
         "movie": 35
       },
-      "lastSuccess": "2026-12-25T06:59:32.613Z",
+      "lastSuccess": "2026-12-25T13:02:14.851Z",
       "error": null
     }
   }
