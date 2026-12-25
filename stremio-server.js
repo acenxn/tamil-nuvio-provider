@@ -86,10 +86,10 @@ for (const entry of rootManifest.scrapers || []) {
 const ADDON_GROUPS = {
   movies: {
     name: "Tamil Nuvio · Movies",
-    description: "Tamil, Indian & Multi-Audio 4K movies/series (India4Movies, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, Castle, MovieBox, 4KHDHub, HDHub4u, MoviesDrive, VegaMovies, DesiFlix).",
+    description: "Tamil, Indian & Multi-Audio 4K movies/series (India4Movies, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, Castle, MovieBox, 4KHDHub, HDHub4u, MoviesDrive, DesiFlix).",
     providerIds: [
       "india4movies", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
-      "castle", "moviebox", "4khdhub", "hdhub4u", "moviesdrive", "vegamovies", "desiflix",
+      "castle", "moviebox", "4khdhub", "hdhub4u", "moviesdrive", "desiflix",
     ],
     types: ["movie", "series"],
     timeoutMs: 15000,

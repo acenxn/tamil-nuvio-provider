@@ -601,7 +601,7 @@ function cleanMultiReleaseTitle(rawTitle) {
   return s.replace(/\[[^\]]*\]/g, " ").replace(/\|.*$/, "").replace(/\s+/g, " ").trim();
 }
 
-// ── 13. 4KHDHub (movies + series) ────────────────────────────────────────────
+// ── 13. 4KHDHub (Tamil-only 4K movies + series) ──────────────────────────────
 
 async function scrape4KHDHub() {
   const doms = await getLiveDomains();
@@ -610,12 +610,12 @@ async function scrape4KHDHub() {
   const rawSeries = [];
   const seen = new Set();
 
-  for (const url of [`${baseUrl}/`, `${baseUrl}/page/2/`, `${baseUrl}/page/3/`]) {
+  for (const url of [`${baseUrl}/?s=Tamil`, `${baseUrl}/page/2/?s=Tamil`, `${baseUrl}/page/3/?s=Tamil`]) {
     let html;
     try {
       html = await fetchText(url, { headers: { Referer: `${baseUrl}/` }, timeoutMs: 12000 });
     } catch (e) {
-      if (url === `${baseUrl}/`) throw e;
+      if (url.endsWith("/?s=Tamil")) throw e;
       break;
     }
     const cardRe = /<a[^>]+href="([^"]+)"[^>]*class="[^"]*movie-card[^"]*"[^>]*>([\s\S]*?)<\/a>/gi;
@@ -625,6 +625,7 @@ async function scrape4KHDHub() {
       if (seen.has(href)) continue;
       seen.add(href);
       const body = m[2];
+      if (!/\btamil\b/i.test(body)) continue;
       const tM = body.match(/class="movie-card-title"[^>]*>([^<]+)</i);
       if (!tM) continue;
       const title = decodeEntities(tM[1]).trim();
@@ -644,29 +645,42 @@ async function scrape4KHDHub() {
   return { movie, series };
 }
 
-// ── 14. HDHub4u (movies + series) ────────────────────────────────────────────
+// ── 14. HDHub4u (Tamil-only movies + series) ─────────────────────────────────
 
 async function scrapeHDHub4u() {
   const doms = await getLiveDomains();
   const baseUrl = String(doms.hdhub4u || doms.HDHUB4u || "https://new19.hdhub4u.cl").replace(/\/+$/, "");
-  const html = await fetchText(`${baseUrl}/`, { headers: { Referer: `${baseUrl}/` }, timeoutMs: 15000 });
+  const urls = [
+    `${baseUrl}/`,
+    `${baseUrl}/category/south-hindi-movies/`,
+    `${baseUrl}/category/south-hindi-movies/page/2/`,
+  ];
   const rawMovies = [];
   const rawSeries = [];
   const seen = new Set();
 
-  const re = /<figcaption[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/gi;
-  let m;
-  while ((m = re.exec(html))) {
-    const full = decodeEntities(m[1].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
-    if (!full || seen.has(full)) continue;
-    seen.add(full);
-    const isSeries = /\b(season\s*\d+|series|episode|s0?\d+e0?\d+)\b/i.test(full);
-    const title = cleanMultiReleaseTitle(full);
-    if (!title) continue;
-    if (isSeries) {
-      if (rawSeries.length < 40) rawSeries.push({ title });
-    } else if (rawMovies.length < 60) {
-      rawMovies.push({ title });
+  for (let i = 0; i < urls.length; i++) {
+    let html;
+    try {
+      html = await fetchText(urls[i], { headers: { Referer: `${baseUrl}/` }, timeoutMs: 15000 });
+    } catch (e) {
+      if (i === 0) throw e;
+      break;
+    }
+    const re = /<figcaption[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/gi;
+    let m;
+    while ((m = re.exec(html))) {
+      const full = decodeEntities(m[1].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+      if (!full || seen.has(full) || !/\btamil\b/i.test(full)) continue;
+      seen.add(full);
+      const isSeries = /\b(season\s*\d+|series|episode|s0?\d+e0?\d+)\b/i.test(full);
+      const title = cleanMultiReleaseTitle(full);
+      if (!title) continue;
+      if (isSeries) {
+        if (rawSeries.length < 40) rawSeries.push({ title });
+      } else if (rawMovies.length < 60) {
+        rawMovies.push({ title });
+      }
     }
   }
 
@@ -695,42 +709,6 @@ async function scrapeMoviesDrive() {
     const isSeries = /\b(season\s*\d+|series|s0?\d+\s*ep|episode)\b/i.test(full + " " + link);
     const title = cleanMultiReleaseTitle(full);
     if (!title) continue;
-    (isSeries ? rawSeries : rawMovies).push({ title });
-  }
-
-  const [movie, series] = await Promise.all([
-    enrichScrapedItems(rawMovies.slice(0, 50), "movie"),
-    enrichScrapedItems(rawSeries.slice(0, 40), "series"),
-  ]);
-  return { movie, series };
-}
-
-// ── 16. VegaMovies (movies + series) ─────────────────────────────────────────
-
-async function scrapeVegaMovies() {
-  const doms = await getLiveDomains();
-  const baseUrl = String(doms.vegamovies || "https://vegamoviez.im").replace(/\/+$/, "");
-  const posts = await fetchJson(`${baseUrl}/wp-json/wp/v2/posts?per_page=60&_fields=title,link`, { timeoutMs: 15000 });
-  const rawMovies = [];
-  const rawSeries = [];
-  const seen = new Set();
-
-  for (const post of Array.isArray(posts) ? posts : []) {
-    const link = (post && post.link) || "";
-    if (!link || seen.has(link)) continue;
-    seen.add(link);
-    let rawTitle = decodeEntities((post && post.title && post.title.rendered) || "").trim();
-    if (!rawTitle) {
-      // Derive title+year from WP slug when title field is stripped by host
-      const slug = link.replace(/^https?:\/\/[^/]+\//i, "").replace(/\/+$/, "");
-      const m = slug.match(/^download-(.+?)-((?:19|20)\d{2})(?:-|$)/i);
-      rawTitle = m
-        ? `${m[1].replace(/-/g, " ")} (${m[2]})`
-        : slug.replace(/^download-/i, "").replace(/-/g, " ");
-    }
-    const isSeries = /\b(season[\s-]*\d+|s0?\d+|series|episode)\b/i.test(rawTitle + " " + link);
-    const title = cleanMultiReleaseTitle(rawTitle);
-    if (!title || title.length < 2) continue;
     (isSeries ? rawSeries : rawMovies).push({ title });
   }
 
@@ -825,7 +803,6 @@ const PROVIDER_CATALOGS = [
   { id: "4khdhub",      name: "4KHDHub",      types: ["movie", "series"], scrape: scrape4KHDHub },
   { id: "hdhub4u",      name: "HDHub4u",      types: ["movie", "series"], scrape: scrapeHDHub4u },
   { id: "moviesdrive",  name: "MoviesDrive",  types: ["movie", "series"], scrape: scrapeMoviesDrive },
-  { id: "vegamovies",   name: "VegaMovies",   types: ["movie", "series"], scrape: scrapeVegaMovies },
   { id: "desiflix",     name: "DesiFlix",     types: ["movie", "series"], scrape: scrapeDesiFlix },
   { id: "einthusan",    name: "Einthusan",    types: ["movie"],           scrape: scrapeEinthusan },
 ];

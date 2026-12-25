@@ -595,19 +595,28 @@ function getStreams(tmdbId, type, season, episode) {
         const seasonStr = "S" + String(season).padStart(2, "0");
         const episodeStr = "Episode-" + String(episode).padStart(2, "0");
         $(".episode-item").each((_, el) => {
+          const epBlockText = $(el).text();
           if ($(".episode-title", el).text().includes(seasonStr)) {
             const downloadItems = $(".episode-download-item", el).filter((_2, item) => $(item).text().includes(episodeStr));
             downloadItems.each((_2, item) => {
-              itemsToProcess.push(item);
+              if (/\btamil\b/i.test($(item).text()) || /\btamil\b/i.test(epBlockText)) {
+                itemsToProcess.push(item);
+              }
             });
           }
         });
       } else {
         $(".download-item").each((_, el) => {
-          itemsToProcess.push(el);
+          if (/\btamil\b/i.test($(el).text())) {
+            itemsToProcess.push(el);
+          }
         });
       }
-      console.log(`[4KHDHub] Processing ${itemsToProcess.length} items`);
+      if (!itemsToProcess.length) {
+        console.log(`[4KHDHub] No Tamil-audio items on ${pageUrl}`);
+        return [];
+      }
+      console.log(`[4KHDHub] Processing ${itemsToProcess.length} Tamil items`);
       const streamPromises = itemsToProcess.map((item) => __async(this, null, function* () {
         try {
           const sourceResult = yield extractSourceResults($, item);

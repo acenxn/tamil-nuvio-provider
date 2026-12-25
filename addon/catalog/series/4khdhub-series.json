@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt5753856",
-      "type": "series",
-      "name": "Dark",
-      "poster": "https://image.tmdb.org/t/p/w500/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.4",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Mystery"
-      ],
-      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
-    },
-    {
       "id": "tt13918446",
       "type": "series",
       "name": "Harry Potter",
@@ -29,20 +13,6 @@
         "Action & Adventure"
       ],
       "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past."
-    },
-    {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily in Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.5",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris."
     },
     {
       "id": "tt31812476",
@@ -97,194 +67,6 @@
       "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community."
     },
     {
-      "id": "tt28288478",
-      "type": "series",
-      "name": "The Cage",
-      "poster": "https://image.tmdb.org/t/p/w500/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry."
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself."
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe."
-    },
-    {
-      "id": "tt41743360",
-      "type": "series",
-      "name": "Nine to Six",
-      "poster": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?"
-    },
-    {
-      "id": "tt7612548",
-      "type": "series",
-      "name": "The Outpost",
-      "poster": "https://image.tmdb.org/t/p/w500/pqHFkhlO4xRRNOzWEEl3yV9KXiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fjrye2LYD8fu4tuaQdZCrkTbGVe.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.4",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "Talon, the lone survivor of a race called the Blackbloods, sets off to the edge of civilisation to track her family's killers. On her journey she discovers she has supernatural powers which she must learn to harness in order to achieve her goals."
-    },
-    {
-      "id": "tt1601141",
-      "type": "series",
-      "name": "WWE NXT",
-      "poster": "https://image.tmdb.org/t/p/w500/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Reality"
-      ],
-      "description": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches."
-    },
-    {
-      "id": "tmdb:281678",
-      "type": "series",
-      "name": "WWE Raw Classics",
-      "poster": "https://image.tmdb.org/t/p/w500/f6xIVdQeAKVL8qZR1500MKUTtLe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/90ceOXlFWCsqwk9W1dW0Ou4wPGn.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "genres": [
-        "Action & Adventure",
-        "Reality"
-      ],
-      "description": "Big E hosts this collection of must-see Raw matches and moments, featuring WWE Superstars and Legends including CM Punk, Becky Lynch and Triple H."
-    },
-    {
-      "id": "tt14164730",
-      "type": "series",
-      "name": "Dexter: New Blood",
-      "poster": "https://image.tmdb.org/t/p/w500/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e6v08948EZVvLrx0sWpmglguY9e.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "10 years after Dexter went missing in the eye of Hurricane Laura, we find him living under an assumed name in the small town of Iron Lake, New York.  Dexter may be embracing his new life, but in the wake of unexpected events in this close-knit community, his Dark Passenger beckons."
-    },
-    {
-      "id": "tt13884052",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.7",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Drama"
-      ],
-      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!"
-    },
-    {
-      "id": "tt27618756",
-      "type": "series",
-      "name": "The Love You Give Me",
-      "poster": "https://image.tmdb.org/t/p/w500/qL282eKyVyYanby06A4dzNNWsxK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wDzN04z2SUx0nODtLTmW7XHrj7t.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Years after a painful breakup caused by illness and misunderstanding, former lovers Min Hui and Xin Qi reunite in the business world, only for a paternity test to reveal that Min Hui’s son may be Xin Qi’s — forcing them to navigate past wounds, parenthood, and the possibility of rekindled love."
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Stick",
-      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself."
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.6",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami."
-    },
-    {
       "id": "tt5332206",
       "type": "series",
       "name": "Signal",
@@ -316,21 +98,6 @@
       "description": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives"
     },
     {
-      "id": "tt7263328",
-      "type": "series",
-      "name": "Classroom of the Elite",
-      "poster": "https://image.tmdb.org/t/p/w500/ejzwSIch2VEoQL5pyUWfEJ8vh8R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system."
-    },
-    {
       "id": "tt41939482",
       "type": "series",
       "name": "Sacred Jewel",
@@ -345,36 +112,132 @@
       "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit."
     },
     {
-      "id": "tt32766897",
+      "id": "tt32639706",
       "type": "series",
-      "name": "Ranma1/2",
-      "poster": "https://image.tmdb.org/t/p/w500/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qWQVi9ScSAlU14ktjULqzFxSZPP.jpg",
+      "name": "Blue Box",
+      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "8.1",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water."
-    },
-    {
-      "id": "tt13196080",
-      "type": "series",
-      "name": "Tokyo Revengers",
-      "poster": "https://image.tmdb.org/t/p/w500/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Crime",
         "Drama"
       ],
-      "description": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life."
+      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!"
+    },
+    {
+      "id": "tt36475261",
+      "type": "series",
+      "name": "Pride and Prejudice",
+      "poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Drama"
+      ],
+      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love."
+    },
+    {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell."
+    },
+    {
+      "id": "tt7134908",
+      "type": "series",
+      "name": "Elite",
+      "poster": "https://image.tmdb.org/t/p/w500/3NTAbAiao4JLzFQw6YxP1YZppM8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1qOA3kMtQO8bjnW8M2smjA8tp10.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
+      ],
+      "description": "When three working class kids enroll in the most exclusive school in Spain, the clash between the wealthy and the poor students leads to tragedy."
+    },
+    {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "War & Politics",
+        "Drama",
+        "Crime"
+      ],
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
+    },
+    {
+      "id": "tt10220588",
+      "type": "series",
+      "name": "Hotel Del Luna",
+      "poster": "https://image.tmdb.org/t/p/w500/8bizZsXoAsOTbhyFKfBogC8mgG2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/epq6I0AwVaHldCrQ6xJ5ZsAyHCF.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Comedy"
+      ],
+      "description": "When he's invited to manage a hotel for dead souls, an elite hotelier gets to know the establishment's ancient owner and her strange world."
+    },
+    {
+      "id": "tt11290960",
+      "type": "series",
+      "name": "Falling Into Your Smile",
+      "poster": "https://image.tmdb.org/t/p/w500/tUZIA55rA44TazA11urdbHRtYJK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l3QyCntq6m4E7WTCLsq4DC7NLW1.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "After joining an all-male e-sports team, an amateur gamer tests her skills and leads her team to the world championships."
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone."
+    },
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city."
     }
   ]
 }

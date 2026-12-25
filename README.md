@@ -6,7 +6,7 @@ Fast Tamil, Indian, 4K Multi-Audio, and anime scrapers & catalogs for [Nuvio](ht
 
 ## 🚀 Install
 
-### 🎥 Movies (14 Providers)
+### 🎥 Movies (13 Providers)
 **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
 ```text
 https://tamil-nuvio-addon.onrender.com/movies/manifest.json
@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ad
 
 ---
 
-## 🧩 Providers (20)
+## 🧩 Providers (19)
 
 ### 🎥 Tamil & Indian Movies
 
@@ -58,11 +58,10 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ad
 |---|---|---|---|
 | ⚡ **Castle** | movie, tv | HLS, MP4 | Multi-Audio (Hindi, Tamil, Telugu, English) |
 | 🎬 **MovieBox** | movie, tv | MP4, DASH | Multi-Audio (English, Hindi, Tamil, Telugu) |
-| 💎 **4KHDHub** | movie, tv | MKV, MP4 (up to 4K) | Multi-Audio (English, Hindi, Tamil, Telugu) |
-| 🚀 **HDHub4u** | movie, tv | MKV, MP4 (up to 4K) | Multi-Audio (Hindi, Tamil, Telugu, English) |
-| 📀 **MoviesDrive** | movie, tv | MKV, MP4 (up to 4K) | Multi-Audio (Hindi, Tamil, Telugu, English) |
-| 🎥 **VegaMovies** | movie, tv | MKV, MP4 (up to 4K) | Dual-Audio (Hindi, English, Tamil) |
-| 🌶️ **DesiFlix** | movie, tv | MKV, MP4 | Dual-Audio (Hindi, Tamil, English) |
+| 💎 **4KHDHub** *(Tamil filtered)* | movie, tv | MKV, MP4 (up to 4K) | Tamil Multi-Audio |
+| 🚀 **HDHub4u** *(Tamil filtered)* | movie, tv | MKV, MP4 (up to 4K) | Tamil Dual/Multi-Audio |
+| 📀 **MoviesDrive** | movie, tv | MKV, MP4 (up to 4K) | Multi-Audio (Tamil, Hindi, Telugu, English) |
+| 🌶️ **DesiFlix** | movie, tv | MKV, MP4 | Dual-Audio (Tamil, Hindi, English) |
 
 ### 🍥 Anime & Cartoons
 

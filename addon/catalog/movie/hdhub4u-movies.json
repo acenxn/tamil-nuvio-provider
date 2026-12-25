@@ -30,463 +30,6 @@
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
     },
     {
-      "id": "tt28666886",
-      "type": "movie",
-      "name": "Vrushakarma",
-      "poster": "https://image.tmdb.org/t/p/w500/7G1GaDcuznElF1VgC9GnHH9imiH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Adventure"
-      ],
-      "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way."
-    },
-    {
-      "id": "tt38958590",
-      "type": "movie",
-      "name": "Mission: Cross 2",
-      "poster": "https://image.tmdb.org/t/p/w500/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure."
-    },
-    {
-      "id": "tt27811608",
-      "type": "movie",
-      "name": "Nakhrewaalii",
-      "poster": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q8ZjNnXhyDffGFrDYfxxtL1rdUB.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance"
-      ],
-      "description": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi."
-    },
-    {
-      "id": "tt33044571",
-      "type": "movie",
-      "name": "A STAR IN THE SKY",
-      "poster": "https://image.tmdb.org/t/p/w500/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "9.3",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her."
-    },
-    {
-      "id": "tt39139918",
-      "type": "movie",
-      "name": "Cosmic Samson",
-      "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Science Fiction",
-        "Fantasy",
-        "Comedy",
-        "Action"
-      ],
-      "description": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny."
-    },
-    {
-      "id": "tt39379564",
-      "type": "movie",
-      "name": "Lambodhara 2.0",
-      "poster": "https://image.tmdb.org/t/p/w500/2Ez13KUWfiaAQ4UFLglaj75GSlI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l6JOBrfyn79juHWoDvdqRZ4tKpW.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Science Fiction",
-        "Thriller",
-        "Comedy"
-      ],
-      "description": "A young man is drawn into a revolutionary AI-powered game that promises true happiness, only to discover it is a hidden system designed to study and control human emotion."
-    },
-    {
-      "id": "tt36591419",
-      "type": "movie",
-      "name": "Man Finds Tape",
-      "poster": "https://image.tmdb.org/t/p/w500/1WMaJEwwsw8ALCo1mRGjjTV5e8T.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kieO4beSjRrjROR21p7iFmoeQsJ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.5",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community."
-    },
-    {
-      "id": "tt37369064",
-      "type": "movie",
-      "name": "Lockbox",
-      "poster": "https://image.tmdb.org/t/p/w500/eRLuOfJyVJBN6htK6pGoVDUxkPa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5NO5ZasDjCaRgU1Efmtiv1nwLjq.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A woman puts her life on the line to protect her troubled and enigmatic cousin, who has been targeted and hunted by a powerful supernatural force."
-    },
-    {
-      "id": "tt38866383",
-      "type": "movie",
-      "name": "Adhure Hum Adhure Tum",
-      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches."
-    },
-    {
-      "id": "tt11995650",
-      "type": "movie",
-      "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role."
-    },
-    {
-      "id": "tt44090225",
-      "type": "movie",
-      "name": "Hail Mary",
-      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Mystery",
-        "Action"
-      ],
-      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl."
-    },
-    {
-      "id": "tt46065968",
-      "type": "movie",
-      "name": "Pehla Pyaar Doosri Baar",
-      "poster": "https://image.tmdb.org/t/p/w500/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love."
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
-    },
-    {
-      "id": "tt9123066",
-      "type": "movie",
-      "name": "Doosra",
-      "poster": "https://image.tmdb.org/t/p/w500/aKPfPohFekQdwBkmW5dXTtkKMDb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ftWFF6CgMXEmnVa7pI6XhDgjPkk.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "The 2002 NatWest Final was more than a cricketing victory for India. It was a moment when a nation found its voice, and a young girl found the courage to speak her truth."
-    },
-    {
-      "id": "tt27730178",
-      "type": "movie",
-      "name": "G.O.A.T",
-      "poster": "https://image.tmdb.org/t/p/w500/jFpQcur0qAVPTLAWGEs2AtJKcir.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Crime"
-      ],
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
-    },
-    {
-      "id": "tt36580813",
-      "type": "movie",
-      "name": "Pluto",
-      "poster": "https://image.tmdb.org/t/p/w500/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cSiQqEN2IbNxWXNZ2YLd32DSVrK.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "3.0",
-      "genres": [
-        "Science Fiction",
-        "Comedy"
-      ],
-      "description": "Vicky, down on his luck after multiple failed businesses, accidentally befriends an alien named Pluto. Both considered losers, they navigate life together while a gang of thugs attempts to capture the alien."
-    },
-    {
-      "id": "tt33321821",
-      "type": "movie",
-      "name": "Tu Hai Meri Kiran",
-      "poster": "https://image.tmdb.org/t/p/w500/jjlqHKzDTPJXDl0eb77Q20Aipuc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zoiFEZmuX2dYQcYSIlxlgaLXWKQ.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Thriller"
-      ],
-      "description": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades."
-    },
-    {
-      "id": "tt13878694",
-      "type": "movie",
-      "name": "Maarrich",
-      "poster": "https://image.tmdb.org/t/p/w500/nF951LtB1YoOm7OoN4ZhhnpUHPj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/plmx2cHO9f8dz3eQlATszRV3qGO.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "genres": [
-        "Thriller",
-        "Crime"
-      ],
-      "description": "2 brutal murders, 6 suspects and one fearless cop - Rajiv Dixit, a sharp-witted Mumbai police officer , is on a mission to track down the unidentified killer behind these murders."
-    },
-    {
-      "id": "tt2321555",
-      "type": "movie",
-      "name": "The Cat in the Hat",
-      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever."
-    },
-    {
-      "id": "tt35309713",
-      "type": "movie",
-      "name": "Citizen Vigilante",
-      "poster": "https://image.tmdb.org/t/p/w500/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Crime",
-        "Action"
-      ],
-      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief."
-    },
-    {
-      "id": "tt39018561",
-      "type": "movie",
-      "name": "Sengkolo: Petaka Satu Suro",
-      "poster": "https://image.tmdb.org/t/p/w500/aIUwa380i4HNaLyQFfzHjP9WZlN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kUAXfX2xi9zVfxU6OdCrAyCpwg8.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.8",
-      "genres": [
-        "Horror"
-      ],
-      "description": "The village terror grew increasingly tense due to the many strange occurrences occurring in the village, especially since many of the victims were pregnant women. The succession of terrifying and disturbing incidents angered the villagers, angering them. The terrifying terrors and apparitions intensified as the night of Suro approached."
-    },
-    {
-      "id": "tt1764551",
-      "type": "movie",
-      "name": "Psycho Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
-      ],
-      "description": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined."
-    },
-    {
-      "id": "tt51000136",
-      "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "poster": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Drama"
-      ],
-      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever."
-    },
-    {
-      "id": "tt31378509",
-      "type": "movie",
-      "name": "Dune: Part Three",
-      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Action"
-      ],
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
-    },
-    {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana: Rise of a Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
-    },
-    {
-      "id": "tt32338669",
-      "type": "movie",
-      "name": "Mutiny",
-      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
-    },
-    {
-      "id": "tt40039371",
-      "type": "movie",
-      "name": "Love Lottery",
-      "poster": "https://image.tmdb.org/t/p/w500/nDyZIYsg9aguRWWOUkR5x4OQxD1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5B7fMzkGoxedU5SPPBuBiUUqiBM.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "When a young woman, Bharani Verma, is found dead under mysterious circumstances, the police quickly arrest Kartik Saxena, making him the prime suspect in a seemingly open-and-shut murder case. But as the courtroom battle begins, every testimony uncovers new questions instead of answers. Hidden relationships, conflicting statements, and buried secrets gradually transform a simple murder trial into a gripping mystery where nothing is as it appears. Beyond the suspense, the film also explores a thought-provoking question: Have marriage and legal battles become a silent punishment for some innocent men, or is the truth far more complex than it seems? With every hearing, the truth becomes more elusive, and just when the verdict seems certain, an unexpected twist changes the entire direction of the case. A taut courtroom suspense thriller that keeps the audience guessing until the very last moment."
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Action",
-        "Drama"
-      ],
-      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
-    },
-    {
-      "id": "tt39219651",
-      "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "2.0",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right."
-    },
-    {
-      "id": "tt39949888",
-      "type": "movie",
-      "name": "Ishqnama",
-      "poster": "https://image.tmdb.org/t/p/w500/3pymBJAICNM2EYxrrhyRYGldKPw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A9XygLAzNTvIg2SRNovUrZNyg9v.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.3",
-      "genres": [
-        "Romance",
-        "Music"
-      ],
-      "description": "Set in the early 1980s along the India-Pakistan border in Punjab, the story follows Nimma, a young Sikh student and poet from Indian Punjab, who falls deeply in love with Nasima, a Muslim girl from Pakistani Punjab."
-    },
-    {
-      "id": "tt18270542",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
-    },
-    {
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
@@ -500,116 +43,6 @@
         "Thriller"
       ],
       "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within."
-    },
-    {
-      "id": "tt31806773",
-      "type": "movie",
-      "name": "Udta Teer",
-      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.7",
-      "genres": [
-        "Comedy",
-        "Action"
-      ],
-      "description": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer."
-    },
-    {
-      "id": "tt41296534",
-      "type": "movie",
-      "name": "Melcow Pondicherry",
-      "poster": "https://image.tmdb.org/t/p/w500/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ybs7HMG2emanRD1n9goaVAtXiVn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds."
-    },
-    {
-      "id": "tt38354266",
-      "type": "movie",
-      "name": "Chor Nikal Ke Bhaga 2",
-      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.4",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown."
-    },
-    {
-      "id": "tt37501891",
-      "type": "movie",
-      "name": "ENE Repeat",
-      "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams."
-    },
-    {
-      "id": "tt33529930",
-      "type": "movie",
-      "name": "Bandaa Singh Chaudhary",
-      "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg",
-      "releaseInfo": "2024",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "Set during 1971 Indo-Pak war's aftermath, communal riots in Punjab. A man fights for rights, family's survival amid division, violence. An ordinary man fights to protect his family's rights and survive amidst deep divisions and violence."
-    },
-    {
-      "id": "tt51200460",
-      "type": "movie",
-      "name": "Pyaade",
-      "poster": "https://image.tmdb.org/t/p/w500/e4p7gt2ZFMIX1wG4zheixVy2A5C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eRGkTmudNYnW29X5t98J2X4eBF3.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "In a game where everyone believes they are in control, invisible forces are quietly moving the pieces. Every player pulling the strings is being pulled by someone else, and the true architect behind the entire system has always remained unknown."
-    },
-    {
-      "id": "tt29225502",
-      "type": "movie",
-      "name": "Mr & Mrs Grey",
-      "poster": "https://image.tmdb.org/t/p/w500/cQH3XPV97MLdJ5oEmWFW66zCJMp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zLQaHRQoNp3ajngC6YTauNes3Pv.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a dangerous game, the line between what’s right and what’s wrong begins to blur.  Because in their world, nothing is black or white. Everything is Grey."
-    },
-    {
-      "id": "tt31176520",
-      "type": "movie",
-      "name": "Eddington",
-      "poster": "https://image.tmdb.org/t/p/w500/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.5",
-      "genres": [
-        "Western",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico."
     },
     {
       "id": "tt15029754",
@@ -627,144 +60,77 @@
       "description": "A man with partial blindness embarks on a journey to solve the mystery behind his father's death and uncovers a sinister political conspiracy."
     },
     {
-      "id": "tt14371256",
+      "id": "tt49855692",
       "type": "movie",
-      "name": "Klara and the Sun",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+      "name": "John Doe",
+      "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Science Fiction",
-        "Drama"
-      ],
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world."
-    },
-    {
-      "id": "tt44879082",
-      "type": "movie",
-      "name": "WWE Wrestlepalooza 2026",
-      "poster": "https://image.tmdb.org/t/p/w500/n18NpTq0IUIZO2ANz94I8QrIBAj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7RsSWMksvVbEfdEzOXwtYRy4IaD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
-        "Drama"
-      ],
-      "description": "The 2026 Wrestlepalooza, also promoted as Wrestlepalooza: Perth, is an upcoming professional wrestling pay-per-view and livestreaming event produced by WWE. It will be the sixth overall Wrestlepalooza event and the second under the WWE banner, as well as the first Wrestlepalooza to be held outside of North America. The event will take place on Saturday, December 12, 2026, at RAC Arena in Perth, Western Australia."
-    },
-    {
-      "id": "tt31192372",
-      "type": "movie",
-      "name": "Fall 2: Deadpoint",
-      "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
+        "Mystery",
         "Thriller"
       ],
-      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town."
     },
     {
-      "id": "tt37593192",
+      "id": "tt38192494",
       "type": "movie",
-      "name": "Bad Day",
-      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter."
-    },
-    {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "Proxies",
-      "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "name": "Scene",
+      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.8",
       "genres": [
-        "Mystery",
-        "Thriller",
-        "Crime"
-      ],
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder."
-    },
-    {
-      "id": "tt33056753",
-      "type": "movie",
-      "name": "Bhogi",
-      "poster": "https://image.tmdb.org/t/p/w500/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4osberDmqjznGiwm6jjaw9AXejw.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him."
-    },
-    {
-      "id": "tt39131708",
-      "type": "movie",
-      "name": "Itllu Arjuna",
-      "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Action",
-        "Romance",
+        "Comedy",
         "Thriller"
       ],
-      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot."
+      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride."
     },
     {
-      "id": "tt43738410",
+      "id": "tt9872558",
       "type": "movie",
-      "name": "DNK",
-      "poster": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "name": "Takkar",
+      "poster": "https://image.tmdb.org/t/p/w500/jEnH2OP8ram32kTaeShZGgkd6zP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ivHbWkndNzE5bPo1hHhXEmi1SlB.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "4.8",
       "genres": [
-        "Comedy",
-        "Crime"
+        "Action",
+        "Romance"
       ],
-      "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions."
+      "description": "Gunz, a youngster has the urge to mint money stumble upon a filthy rich girl Lucky, who believes Money is the cause of all distress in life. How does their life transform together despite all the problems that arise in the form of money, abuse, and power?"
     },
     {
-      "id": "tt39460608",
+      "id": "tt32909364",
       "type": "movie",
-      "name": "Aaram",
-      "poster": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
+      "name": "Mookuthi Amman 2",
+      "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
+      "imdbRating": "4.0",
       "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide."
-    },
-    {
-      "id": "tt40855841",
-      "type": "movie",
-      "name": "Nayyi Navelli",
-      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.5",
-      "genres": [
-        "Horror",
+        "Fantasy",
+        "Drama",
         "Comedy"
       ],
-      "description": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch."
+      "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil."
+    },
+    {
+      "id": "tt14902008",
+      "type": "movie",
+      "name": "Oh My Ghost",
+      "poster": "https://image.tmdb.org/t/p/w500/6dZODFnxcUdzlKDCerHanAJ5sBG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vIW8ZDMjRFZkQWLmTdFV4WRlqbG.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "1.0",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Fantasy"
+      ],
+      "description": "An aspiring adult filmmaker and his girlfriend explore a haunted bungalow located in a small village, not realising that he had a past that has led him to a ghost, who was once a powerful queen."
     }
   ]
 }

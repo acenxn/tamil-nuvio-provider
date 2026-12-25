@@ -993,7 +993,15 @@ function getStreams(tmdbId, mediaType = "movie", season = null, episode = null) 
       if (searchResults.length === 0)
         return [];
       const bestMatch = findBestTitleMatch(mediaInfo, searchResults, mediaType, season);
-      const selectedMedia = bestMatch || searchResults[0];
+      if (!bestMatch) {
+        console.log(`[HDHub4u] No matching title found for "${mediaInfo.title}"`);
+        return [];
+      }
+      const selectedMedia = bestMatch;
+      if (!/\b(tamil|tam|multi[\s-]*audio)\b/i.test(selectedMedia.title || "")) {
+        console.log(`[HDHub4u] Skipping non-Tamil post: "${selectedMedia.title}"`);
+        return [];
+      }
       console.log(`[HDHub4u] Selected: "${selectedMedia.title}" (${selectedMedia.url})`);
       const result = yield getDownloadLinks(selectedMedia.url);
       const finalLinks = result.finalLinks;

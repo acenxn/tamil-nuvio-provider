@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:57:28.648Z",
+  "updatedAt": "2026-12-25T17:04:02.668Z",
   "providers": {
     "einthusan": {
       "name": "Einthusan",
@@ -117,20 +117,20 @@
       "name": "4KHDHub",
       "reachable": true,
       "counts": {
-        "movie": 27,
-        "series": 26
+        "movie": 37,
+        "series": 17
       },
-      "lastSuccess": "2026-12-25T16:56:31.675Z",
+      "lastSuccess": "2026-12-25T17:04:02.519Z",
       "error": null
     },
     "hdhub4u": {
       "name": "HDHub4u",
       "reachable": true,
       "counts": {
-        "movie": 54,
+        "movie": 9,
         "series": 24
       },
-      "lastSuccess": "2026-12-25T16:56:38.231Z",
+      "lastSuccess": "2026-12-25T17:04:04.532Z",
       "error": null
     },
     "moviesdrive": {
