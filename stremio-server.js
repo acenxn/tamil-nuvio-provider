@@ -84,26 +84,15 @@ for (const entry of rootManifest.scrapers || []) {
 }
 
 const ADDON_GROUPS = {
-  "movies-fast": {
-    name: "Tamil Nuvio · Movies Fast",
-    description: "Fast direct R2, MP4 & HLS movies (TamilGun, Moviesda, India4Movies, Castle, MovieBox).",
-    providerIds: ["tamilgun", "moviesda", "india4movies", "castle", "moviebox"],
+  movies: {
+    name: "Tamil Nuvio · Movies",
+    description: "Tamil, Indian & Multi-Audio 4K movies/series (India4Movies, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, Castle, MovieBox, 4KHDHub, HDHub4u, MoviesDrive, VegaMovies, DesiFlix).",
+    providerIds: [
+      "india4movies", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
+      "castle", "moviebox", "4khdhub", "hdhub4u", "moviesdrive", "vegamovies", "desiflix",
+    ],
     types: ["movie", "series"],
-    timeoutMs: 14000,
-  },
-  "movies-more": {
-    name: "Tamil Nuvio · Movies More",
-    description: "More Tamil & Indian movie mirrors (MovieRulz, TamilYogi, TamilCrow, Einthusan).",
-    providerIds: ["movierulz", "tamilyogi", "tamilcrow", "einthusan"],
-    types: ["movie", "series"],
-    timeoutMs: 16000,
-  },
-  "multi-4k": {
-    name: "Tamil Nuvio · Multi-Audio & 4K",
-    description: "Multi-Audio & 4K movies/series (4KHDHub, HDHub4u, MoviesDrive, VegaMovies, DesiFlix).",
-    providerIds: ["4khdhub", "hdhub4u", "moviesdrive", "vegamovies", "desiflix"],
-    types: ["movie", "series"],
-    timeoutMs: 16000,
+    timeoutMs: 15000,
   },
   anime: {
     name: "Tamil Nuvio · Anime & Cartoons",
@@ -507,23 +496,22 @@ function readCatalogFile(type, id, extra) {
 // ── Scope resolver (/group/<id>/... or /p/<providerId>/...) ──────────────────
 
 function resolveScope(pathname) {
-  const grpMatch = pathname.match(/^\/group\/([a-z0-9-]+)(\/.*)$/i);
-  if (grpMatch) {
-    const key = grpMatch[1].toLowerCase();
+  const directMatch = pathname.match(/^\/(movies|anime)(\/.*)$/i);
+  if (directMatch) {
+    const key = directMatch[1].toLowerCase();
     const g = ADDON_GROUPS[key];
-    if (!g) return { error: 404 };
     return {
       scope: {
         kind: "group",
         key,
-        manifestId: `org.acenxn.tamilnuvio.group.${key}`,
+        manifestId: `org.acenxn.tamilnuvio.${key}`,
         name: g.name,
         description: g.description,
         providerIds: g.providerIds,
         types: g.types,
         timeoutMs: g.timeoutMs,
       },
-      innerPath: grpMatch[2],
+      innerPath: directMatch[2],
     };
   }
 
@@ -591,18 +579,16 @@ function landingHtml(req) {
 </head>
 <body>
   <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
-  <h3>⚡ Recommended: Progressive Split Addons (Fastest + All Streams)</h3>
-  <p class="hint">Install these 4 URLs in <strong>Nuvio → Settings → Addons</strong> so fast sites appear in 2–4s while other sites keep loading without timing out:</p>
-  <pre>${base}/group/movies-fast/manifest.json</pre>
-  <pre>${base}/group/movies-more/manifest.json</pre>
-  <pre>${base}/group/multi-4k/manifest.json</pre>
-  <pre>${base}/group/anime/manifest.json</pre>
+  <h3>🎥 Movies</h3>
+  <pre>${base}/movies/manifest.json</pre>
 
-  <h3>📦 All-in-One Addon (Single URL)</h3>
+  <h3>🍥 Anime &amp; Cartoons</h3>
+  <pre>${base}/anime/manifest.json</pre>
+
+  <h3>📦 All-in-One (Single URL)</h3>
   <pre>${base}/manifest.json</pre>
 
-  <h3>🧩 Individual Provider Addons (${providers.length})</h3>
-  <p class="hint">Click any provider for its standalone <code>/p/&lt;id&gt;/manifest.json</code>:</p>
+  <h3>🧩 Active Providers (${providers.length})</h3>
   <div>${providers.map((p) => `<a class="pill" href="${base}/p/${p.id}/manifest.json">${p.name}</a>`).join("")}</div>
 
   <p class="hint" style="margin-top:24px;">Cached provider entries: ${providerStreamCache.size} · Catalogs: ${ADDON_MANIFEST.catalogs.length} · <a href="/health" style="color:#8be9fd">/health</a></p>

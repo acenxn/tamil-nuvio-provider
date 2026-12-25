@@ -6,20 +6,21 @@ Fast Tamil, Indian, 4K Multi-Audio, and anime scrapers & catalogs for [Nuvio](ht
 
 ## 🚀 Install
 
-### ⚡ Progressive Split Addons (Recommended — Fastest + All Streams)
-Install these 4 URLs in **Nuvio → Settings → Addons → Add Addon** *(or Stremio)* so fast sites appear in 2–4s while other sites load progressively without timing out:
+### 🎥 Movies (14 Providers)
+**Nuvio → Settings → Addons → Add Addon** *(or Stremio)* → paste:
 ```text
-https://tamil-nuvio-addon.onrender.com/group/movies-fast/manifest.json
-https://tamil-nuvio-addon.onrender.com/group/movies-more/manifest.json
-https://tamil-nuvio-addon.onrender.com/group/multi-4k/manifest.json
-https://tamil-nuvio-addon.onrender.com/group/anime/manifest.json
+https://tamil-nuvio-addon.onrender.com/movies/manifest.json
 ```
 
-### 📦 All-in-One Addon (Single URL — 20 Providers + 16 Catalogs)
+### 🍥 Anime & Cartoons (6 Providers)
+```text
+https://tamil-nuvio-addon.onrender.com/anime/manifest.json
+```
+
+### 📦 All-in-One (Single URL)
 ```text
 https://tamil-nuvio-addon.onrender.com/manifest.json
 ```
-*(Or pick any single website at `https://tamil-nuvio-addon.onrender.com/p/<provider>/manifest.json`.)*
 
 ### 📱 Local Scrapers (On-Device Streams)
 **Nuvio → Settings → Local Scrapers** → add:
