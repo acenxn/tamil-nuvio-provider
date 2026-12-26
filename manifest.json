@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "scrapers": [
     {
       "id": "animesalt",
@@ -487,7 +487,7 @@
       "id": "moviesdrive",
       "name": "MoviesDrive",
       "description": "MoviesDrive - Indian & multi-audio movies and series with HubCloud and Google Drive extraction",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "Chole Bhature",
       "supportedTypes": [
         "movie",

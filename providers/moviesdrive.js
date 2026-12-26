@@ -482,24 +482,28 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
           qEntries.push({ url: full, q, rank: QUALITY_RANK[q] || 3, isHuge });
         });
         qEntries.sort((a, b) => a.isHuge - b.isHuge || b.rank - a.rank);
-        for (const entry of qEntries.slice(0, 4)) {
-          const mirrors = yield extractMdrive(entry.url);
-          const uniqueMirrors = [];
-          const seenM = {};
-          for (const m of mirrors) {
-            if (!m || seenM[m]) continue;
-            seenM[m] = true;
-            uniqueMirrors.push(m);
+        const topEntries = qEntries.slice(0, 3);
+        const mirrorGroups = yield Promise.all(
+          topEntries.map(
+            (entry) => extractMdrive(entry.url).then((ms) => ms.map((m) => ({ m, ref: entry.url }))).catch(() => [])
+          )
+        );
+        const uniqueMirrors = [];
+        const seenM = {};
+        for (const grp of mirrorGroups) {
+          for (const item of grp) {
+            if (!item.m || seenM[item.m]) continue;
+            seenM[item.m] = true;
+            uniqueMirrors.push(item);
           }
-          const results = yield Promise.allSettled(
-            uniqueMirrors.slice(0, 4).map((m) => loadExtractor(m, entry.url))
-          );
-          for (const r of results) {
-            if (r.status === "fulfilled" && Array.isArray(r.value)) {
-              for (const s of r.value) addStream(s);
-            }
+        }
+        const results = yield Promise.allSettled(
+          uniqueMirrors.slice(0, 6).map(({ m, ref }) => loadExtractor(m, ref))
+        );
+        for (const r of results) {
+          if (r.status === "fulfilled" && Array.isArray(r.value)) {
+            for (const s of r.value) addStream(s);
           }
-          if (out.length >= 4) break;
         }
       } else {
         const stag = `Season ${seasonNum}`;
