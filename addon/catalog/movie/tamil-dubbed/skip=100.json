@@ -16,19 +16,18 @@
       "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
     },
     {
-      "id": "tt4357198",
+      "id": "tt32261958",
       "type": "movie",
-      "name": "How to Make a Killing",
-      "poster": "https://image.tmdb.org/t/p/w500/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
+      "name": "Verity",
+      "poster": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
-        "Comedy",
-        "Thriller",
-        "Crime"
+        "Mystery",
+        "Thriller"
       ],
-      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way."
+      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy."
     },
     {
       "id": "tt8879928",
@@ -62,17 +61,19 @@
       "description": "Female adventurer Parker joins a crew of male trophy hunters in a remote wilderness park. Their goal: slaughter genetically recreated dinosaurs for sport using rifles, arrows, and grenades. After their guide is killed by raptors, the team tries to escape the park – but the hunters quickly become the hunted. Even worse, the park’s manager suspects Parker of being a spy and sends a hit squad after her. This battle’s about to become primitive!"
     },
     {
-      "id": "tt31192372",
+      "id": "tt4357198",
       "type": "movie",
-      "name": "Fall 2: Deadpoint",
-      "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+      "name": "How to Make a Killing",
+      "poster": "https://image.tmdb.org/t/p/w500/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "6.8",
       "genres": [
-        "Thriller"
+        "Comedy",
+        "Thriller",
+        "Crime"
       ],
-      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way."
     },
     {
       "id": "tt4154796",
@@ -106,19 +107,17 @@
       "description": "One woman's journey for self-discovery and turns into a harrowing tale of survival."
     },
     {
-      "id": "tt27369017",
+      "id": "tt31192372",
       "type": "movie",
-      "name": "Hope",
-      "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+      "name": "Fall 2: Deadpoint",
+      "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.1",
       "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Action"
+        "Thriller"
       ],
-      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
+      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
     },
     {
       "id": "tt39309264",
@@ -164,20 +163,19 @@
       "description": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory."
     },
     {
-      "id": "tt1801552",
+      "id": "tt27369017",
       "type": "movie",
-      "name": "Gotti",
-      "poster": "https://image.tmdb.org/t/p/w500/6vdCoMp68u6JbnlqeXEvxrTNPSm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2ONQC1jV5ucuNmbJjd4JtGx5NFp.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.3",
+      "name": "Hope",
+      "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
       "genres": [
-        "Crime",
-        "Drama",
-        "History",
-        "Thriller"
+        "Science Fiction",
+        "Mystery",
+        "Action"
       ],
-      "description": "John Gotti rises to the top of the New York underworld to become the boss of the Gambino crime family. His life takes a tumultuous turn as he faces tragedy, multiple trials and a prison sentence."
+      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
     },
     {
       "id": "tt39313274",
@@ -220,6 +218,22 @@
         "Fantasy"
       ],
       "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
+    },
+    {
+      "id": "tt1801552",
+      "type": "movie",
+      "name": "Gotti",
+      "poster": "https://image.tmdb.org/t/p/w500/6vdCoMp68u6JbnlqeXEvxrTNPSm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2ONQC1jV5ucuNmbJjd4JtGx5NFp.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "5.3",
+      "genres": [
+        "Crime",
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "description": "John Gotti rises to the top of the New York underworld to become the boss of the Gambino crime family. His life takes a tumultuous turn as he faces tragedy, multiple trials and a prison sentence."
     },
     {
       "id": "tt39453578",
@@ -305,20 +319,6 @@
       "description": "In a dark and fractured kingdom, General Macbeth returns victorious from war, only to encounter three mysterious witches who prophesy his rise to the throne. Meanwhile, Prince Hamlet, mourning his father's death."
     },
     {
-      "id": "tt1726592",
-      "type": "movie",
-      "name": "Before I Go to Sleep",
-      "poster": "https://image.tmdb.org/t/p/w500/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9W1hXFUEb5twyuDgUhPBnMdmN1h.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.5",
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "A woman wakes up every day, remembering nothing as a result of a traumatic accident in her past. One day, new terrifying truths emerge that force her to question everyone around her."
-    },
-    {
       "id": "tt1477834",
       "type": "movie",
       "name": "Aquaman",
@@ -348,20 +348,18 @@
       "description": "Years into their relationship, Tim and Millie find themselves at a crossroads as they move to the country, abandoning all that is familiar in their lives except each other. With tensions already flaring, a nightmarish encounter with a mysterious, unnatural force threatens to corrupt their lives, their love, and their flesh."
     },
     {
-      "id": "tt34375721",
+      "id": "tt1726592",
       "type": "movie",
-      "name": "Operation Kabul",
-      "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
+      "name": "Before I Go to Sleep",
+      "poster": "https://image.tmdb.org/t/p/w500/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9W1hXFUEb5twyuDgUhPBnMdmN1h.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.5",
       "genres": [
-        "Action",
-        "History",
-        "Drama",
-        "War"
+        "Thriller",
+        "Mystery"
       ],
-      "description": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city."
+      "description": "A woman wakes up every day, remembering nothing as a result of a traumatic accident in her past. One day, new terrifying truths emerge that force her to question everyone around her."
     },
     {
       "id": "tt9663764",
@@ -392,6 +390,22 @@
         "Drama"
       ],
       "description": "When a raging flood traps a researcher and her young son, a call to a crucial mission puts their escape — and the future of humanity — on the line."
+    },
+    {
+      "id": "tt34375721",
+      "type": "movie",
+      "name": "Operation Kabul",
+      "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "History",
+        "Drama",
+        "War"
+      ],
+      "description": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city."
     },
     {
       "id": "tt37522541",
@@ -453,20 +467,6 @@
       "description": "Two married spies caught in the crosshairs of an international intelligence network will stop at nothing to obtain a critical asset. Joe and Lara are agents living off the grid whose quiet retreat at a winter resort is blown to shreds when members of the old guard suspect the two may have joined an elite team of rogue spies, known as Alarum."
     },
     {
-      "id": "tt27419420",
-      "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
-    },
-    {
       "id": "tt27419466",
       "type": "movie",
       "name": "Moana",
@@ -496,18 +496,18 @@
       "description": "When a Catholic youth ministry is invited to spend the night in a vacant Mexican church, they're suddenly trapped by the ghostly apparition of a vengeful nun. Now their only hope is to break the curse before she claims them all, one deadly sin at a time."
     },
     {
-      "id": "tt36413910",
+      "id": "tt27419420",
       "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "name": "Street Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "6.5",
       "genres": [
-        "War",
-        "Drama"
+        "Action",
+        "Fantasy"
       ],
-      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war."
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
     },
     {
       "id": "tt32246771",
@@ -521,6 +521,20 @@
         "Horror"
       ],
       "description": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret."
+    },
+    {
+      "id": "tt36413910",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war."
     },
     {
       "id": "tt31425731",
@@ -705,21 +719,6 @@
         "Adventure"
       ],
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see."
-    },
-    {
-      "id": "tt32141377",
-      "type": "movie",
-      "name": "28 Years Later: The Bone Temple",
-      "poster": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape."
     }
   ]
 }

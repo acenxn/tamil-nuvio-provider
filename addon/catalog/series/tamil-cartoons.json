@@ -16,50 +16,20 @@
       "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
     },
     {
-      "id": "tt5515212",
+      "id": "tt4549142",
       "type": "series",
-      "name": "Big Hero 6 The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/ldG4xXImCPyv5U5gbRmlB8On842.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Picking up immediately following the events in the feature film, these are the continuing adventures and friendship of 14-year-old tech genius Hiro and his compassionate, cutting-edge robot Baymax. As the new prodigy at San Fransokyo Institute of Technology, Hiro now faces daunting academic challenges and the social trials of being the little man on campus. Off campus, the stakes are raised for the high-tech heroes as they must protect their city from an array of scientifically enhanced villains."
-    },
-    {
-      "id": "tt9561862",
-      "type": "series",
-      "name": "Love, Death & Robots",
-      "poster": "https://image.tmdb.org/t/p/w500/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.2",
+      "name": "Elena of Avalor",
+      "poster": "https://image.tmdb.org/t/p/w500/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7xO1zDXvTZAqccijxA77gMNkR87.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.4",
       "genres": [
         "Animation",
-        "Sci-Fi & Fantasy"
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "description": "Terrifying creatures, wicked surprises and dark comedy converge in this NSFW anthology of animated stories presented by Tim Miller and David Fincher."
-    },
-    {
-      "id": "tt4839610",
-      "type": "series",
-      "name": "We Bare Bears",
-      "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "Three brother bears awkwardly attempt to find their place in civilized  society, whether they're looking for food, trying to make human friends,  or scheming to become famous on the internet. Grizzly, Panda and Ice  Bear stack atop one another when they leave their cave and explore the  hipster environs of the San Francisco Bay Area, and it's clear the  siblings have a lot to learn about a technologically driven world. By  their side on many adventures are best friend Chloe (the only human  character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka  Bigfoot."
+      "description": "The story of a brave teenager who has saved her kingdom from an evil sorceress and must now learn to rule as a crown princess until she’s old enough to be queen."
     },
     {
       "id": "tt0206512",
@@ -94,51 +64,18 @@
       "description": "When 10-year-old Ben Tennyson discovers a mysterious device, he gains the power to change into ten different alien heroes, each with uniquely awesome powers. With such abilities at his disposal, Ben realizes a greater responsibility to help others and stop evildoers, but that doesn't mean he's above a little superpowered mischief now and then."
     },
     {
-      "id": "tt41538904",
+      "id": "tt10231312",
       "type": "series",
-      "name": "LEGO ONE PIECE",
-      "poster": "https://image.tmdb.org/t/p/w500/hTUHZ337JzqPvRXBQ3lu0GBkOvz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qA8U2ABepV5E2BcNIBcgUaFy4fM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "name": "Inside Job",
+      "poster": "https://image.tmdb.org/t/p/w500/qwJUDMJ4i3KBYjeUFK9Js87iJEa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tiLJNqQuCwIIgK30iavU6x0SFQj.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
         "Comedy",
-        "Family"
+        "Animation"
       ],
-      "description": "The Straw Hats hit the high seas in a two-part LEGO special! Join Luffy, Nami, Usopp and the crew on their epic journey, fully reimagined brick by brick."
-    },
-    {
-      "id": "tt10009170",
-      "type": "series",
-      "name": "Blood of Zeus",
-      "poster": "https://image.tmdb.org/t/p/w500/zXRR5tgGLtKrRmuN4ko9SLAdCiZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4jDkm8KrOPFf7HpnFxkcvtaAAWp.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In a brewing war between the gods of Olympus and the titans, Heron, a commoner living on the outskirts of ancient Greece, becomes mankind's best hope of surviving an evil demon army, when he discovers the secrets of his past."
-    },
-    {
-      "id": "tt2455546",
-      "type": "series",
-      "name": "Marvel's Avengers",
-      "poster": "https://image.tmdb.org/t/p/w500/aVYPq7FSvsdNQOXVIFnndXJPCXn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vQo0a7zj2Ba45IKLXDRsFBopR20.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "The further adventures of the Marvel Universe's mightiest general membership superhero team. With an all-star roster consisting of Iron Man, Captain America, Thor, Hulk, Hawkeye, Falcon and, occasionally--when she feels like it and only when she feels like it--Black Widow, the Avengers are a team in the truest sense. The Avengers save the world from the biggest threats imaginable--threats no single super hero could withstand."
+      "description": "For employees of the Deep State, conspiracies aren't just theories — they're fact. And keeping them a secret is a full-time job."
     },
     {
       "id": "tt0165052",
@@ -171,67 +108,21 @@
       "description": "Roundhouse is an American sketch comedy television series that aired on Nickelodeon from 1992 through 1996."
     },
     {
-      "id": "tt0103584",
+      "id": "tt29899148",
       "type": "series",
-      "name": "X-Men",
-      "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "8.2",
-      "genres": [
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Animation",
-        "Action & Adventure"
-      ],
-      "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
-    },
-    {
-      "id": "tt15599734",
-      "type": "series",
-      "name": "Murder Drones",
-      "poster": "https://image.tmdb.org/t/p/w500/mooF7UXq8HPxw1WUjQP74YfmxiE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/acK2nRUIjL8YaSSoJAKapTneHZL.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.5",
+      "name": "Jurassic World: Chaos Theory",
+      "poster": "https://image.tmdb.org/t/p/w500/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
       "genres": [
         "Animation",
         "Action & Adventure",
         "Sci-Fi & Fantasy",
-        "Comedy"
-      ],
-      "description": "Uzi, a sardonic teen worker robot gone rogue befriends N, an excitable optimistic disassembly drone sent to destroy her, creating what we can assume is a very bad relationship for mankind."
-    },
-    {
-      "id": "tt16027074",
-      "type": "series",
-      "name": "Your Friendly Neighborhood Spider-Man",
-      "poster": "https://image.tmdb.org/t/p/w500/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary."
-    },
-    {
-      "id": "tt4549142",
-      "type": "series",
-      "name": "Elena of Avalor",
-      "poster": "https://image.tmdb.org/t/p/w500/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7xO1zDXvTZAqccijxA77gMNkR87.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animation",
         "Kids",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Family"
       ],
-      "description": "The story of a brave teenager who has saved her kingdom from an evil sorceress and must now learn to rule as a crown princess until she’s old enough to be queen."
+      "description": "The Camp Cretaceous gang comes together to unravel a mystery when they discover a global conspiracy that brings danger to dinosaurs — and to themselves."
     },
     {
       "id": "tt1925095",
@@ -241,52 +132,19 @@
       "description": "My Generation, hosted by Leeza Gibbons, is a lively lifestyle show covering issues from health and money to relationships and enjoying life. It also profiles inspiring individuals who make a difference by giving back. One full episode called, “Quiet Heroes”, nominated for an Emmy Award, includes stories about a running club started to help homeless men get back on their feet and African American Giving Circles."
     },
     {
-      "id": "tt43701180",
+      "id": "tt10684374",
       "type": "series",
-      "name": "The Legend of Karna",
-      "poster": "https://image.tmdb.org/t/p/w500/jzVP9rqT2YH2nTx3l3csmmU9B1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jmmr3OXtO3Dmg8VK0UW6N2ty3YJ.jpg",
-      "releaseInfo": "2026",
+      "name": "The Ghost and Molly McGee",
+      "poster": "https://image.tmdb.org/t/p/w500/u86g1KKPwsysQx6gA9LJt93xrtA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p2NeKlgduO58dORS0Fim1BXVaZu.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Drama"
+        "Sci-Fi & Fantasy",
+        "Kids"
       ],
-      "description": "A warrior from the Mahabharata who is born to Kunti and the Sun God Surya but raised in a charioteer’s household. He possesses the gift of bow mastery that rivals the greatest warriors of his age, compelling him to enter a grand tournament usually reserved only for kings and princes, altering the course of an empire forever."
-    },
-    {
-      "id": "tt6148376",
-      "type": "series",
-      "name": "Ben 10",
-      "poster": "https://image.tmdb.org/t/p/w500/a4H0UR7aUkGZlT6Q9r9grBrjJWR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t1cHoPn9Igq4eKavtauVourdLFv.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "5.9",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "With the fifth offshoot of the \"Ben 10\" franchise, the animated series returns to its roots and its original name, bringing 10-year-old Benjamin \"Ben\" Tennyson, his cousin Gwen, and Grandpa Max back to life on a new summer vacation journey. As in the original, the stories in the remake of the series also spin around an alien wristwatch called \"the Omnitrix,\" with the help of Ben can turn into ten different aliens, which come up with different supernatural powers. He fights enemy aliens and experiences with his grandfather and cousin the most exciting vacation imaginable."
-    },
-    {
-      "id": "tt0175058",
-      "type": "series",
-      "name": "The Powerpuff Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gnK2nptRXra4RnKgGqAWFSqP5aG.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Comedy",
-        "Kids",
-        "Family"
-      ],
-      "description": "A series about Blossom, Bubbles, and Buttercup, three kindergarten-aged girls with superpowers, as well as their \"father\", the brainy scientist Professor Utonium, who all live in the fictional city of Townsville, USA. The girls are frequently called upon by the town's childlike and naive mayor to help fight nearby criminals using their powers."
+      "description": "When a curse from Scratch backfires, he finds himself forever bound to Molly. Despite that, Scratch and Molly form an unlikely friendship that guides each of them through the ups and downs of their respective worlds!"
     },
     {
       "id": "tt1865718",
@@ -312,47 +170,18 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tt7533146",
+      "id": "tt28480255",
       "type": "series",
-      "name": "Barbie Dreamtopia",
-      "poster": "https://image.tmdb.org/t/p/w500/pZIqoUstOEyaoImA1Uk3lSNO5hq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z7b8Z2gddtCxTNC5O9gdRrC6g25.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "5.0",
-      "genres": [
-        "Kids",
-        "Animation"
-      ],
-      "description": "Barbie and her little sister Chelsea travel through the whimsical worlds of Dreamtopia. Through the eyes of Chelsea's imagination, viewers explore delicious and delightful worlds and meet colorful characters who live there."
-    },
-    {
-      "id": "tt7768502",
-      "type": "series",
-      "name": "Shinchan (Vitello Dub)",
-      "poster": "https://image.tmdb.org/t/p/w500/vW7DzHvoeVLqOqYDghI6SiWumyX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qtPSlzzgjlnOPHTcrqqRn0bY0xe.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "6.0",
+      "name": "Ninja Kamui",
+      "poster": "https://image.tmdb.org/t/p/w500/A7mYSloFonDcQtHTqyLqEg9rIkh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/834v3mld18rCJuIUYC2JJvthifT.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
       "genres": [
         "Animation",
-        "Comedy"
+        "Action & Adventure"
       ],
-      "description": "Crayon Shin-chan is a popular yet controversial Japanese anime series. Shin is a 5 year old boy who is constantly doing and saying inappropriate things, much to the dismay and annoyance of those around him, with hilarious results. Shin along with his family including his little sister Himawari and his dog Shiro, as well as his friends from kindergarten, ends up turning everyday situations into funny adventures.\n\nThe show has aired in Japan since 1992 and broadcast over a thousand episodes. It has been dubbed into English by a variety of different companies. This is a list of episodes dubbed in English by Vitello Productions in 2002."
-    },
-    {
-      "id": "tt39957390",
-      "type": "series",
-      "name": "Bass X Machina",
-      "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animation",
-        "Western",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family."
+      "description": "A team of assassins exacts a bloody retribution on Joe Logan – a former ninja who escaped his clan – and his family for betraying their ancient code. Rising from his seeming \"death,\" Joe will re-emerge as his former self – Ninja Kamui – to avenge his family and friends and bring down the very clan that made him."
     },
     {
       "id": "tt1307224",
@@ -389,18 +218,19 @@
       "description": "Archaeologist Jackie Chan joins forces with his adventurous 11-year-old niece, Jade, to race around the world in search of twelve powerful magical talismans before they fall into the hands of the sinister Dark Hand crime syndicate. Along the way, they're aided by Uncle, Jackie's eccentric yet brilliant uncle, whose ancient knowledge and mystical expertise often prove to be the key to defeating dark forces."
     },
     {
-      "id": "tt27621333",
+      "id": "tt2795864",
       "type": "series",
-      "name": "BAT-FAM",
-      "poster": "https://image.tmdb.org/t/p/w500/8C34YTylNBt4DWM1a9oAAXqmTSr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xqIHplE0FP3he3QM7d3NegURAIf.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "4.2",
+      "name": "The New Adventures of Peter Pan",
+      "poster": "https://image.tmdb.org/t/p/w500/o1ZhgwAHX2OqdG3XyF7GryKKTUp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/olOGyGEOpv3d1011RLoD8cmFaEp.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "5.5",
       "genres": [
         "Animation",
+        "Kids",
         "Family"
       ],
-      "description": "Follow Batman, Alfred, and young Damian Wayne—who has taken on the mantle of Little Batman—alongside a few newcomers to Wayne Manor, as they navigate the fun and frustrations of life as a super family"
+      "description": "Featuring first-in-class animation, comedy and adventure, The New Adventures of Peter Pan transports Peter Pan, Wendy, John, Michael and the Lost Boys and Girls to wondrous places that often turn out to be far more dangerous than anyone would have ever expected! In order to keep Neverland safe from Captain Hook, Peter and his friends fly head on into adventure to protect their right to never grow up."
     },
     {
       "id": "tt0115218",
@@ -433,36 +263,19 @@
       "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
     },
     {
-      "id": "tt27486290",
+      "id": "tt39957390",
       "type": "series",
-      "name": "Stranger Things: Tales from '85",
-      "poster": "https://image.tmdb.org/t/p/w500/xyVpiSZNA2fYJUuuagkqiSHJqjr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
+      "name": "Bass X Machina",
+      "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
-        "Sci-Fi & Fantasy",
-        "Mystery",
-        "Action & Adventure"
+        "Western",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Winter. Hawkins. 1985. Welcome back to a town crawling with secrets, where beloved heroes are facing fresh mysteries... and an all-new breed of strange."
-    },
-    {
-      "id": "tt13961348",
-      "type": "series",
-      "name": "Sonic Prime",
-      "poster": "https://image.tmdb.org/t/p/w500/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pYiIcenKt7L2cMrhn67xAxCGgzR.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "When an explosive battle with Dr. Eggman shatters the universe, Sonic races through parallel dimensions to reconnect with his friends and save the world."
+      "description": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family."
     },
     {
       "id": "tt0278238",
@@ -496,36 +309,20 @@
       "description": "Dinosaucers is an animated television series co-produced in the United States and Canada. It was created by DIC Entertainment which has done the overseas animation and in association with Ellipse Programmé and Nelvana. This animated program originally aired in syndication in the USA in 1987 by Coca-Cola Telecommunications. 65 total episodes were made throughout the show's broadcasting, but it only lasted one season during the 1987-1988 television season.\n\nThe show's first 21 episodes can be purchased individually by episode or as a set from online retailer Amazon.com.\n\nThere were originally plans by Galoob to release a Dinosaucers toyline, and prototype figures were produced; however, the line was scrapped after the show was canceled. The toys included Stego, Bronto-Thunder, Allo, Bonehead, Plesio, Quackpot, Ankylo, and Genghis Rex."
     },
     {
-      "id": "tt1629042",
+      "id": "tt13351446",
       "type": "series",
-      "name": "Little Krishna",
-      "poster": "https://image.tmdb.org/t/p/w500/pCrB6WALVxDbpZ7MoPGuq9UNdk5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9ubDmvxuAbO9MwsxIuQYq2eNoBq.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "5.7",
+      "name": "Spirit Rangers",
+      "poster": "https://image.tmdb.org/t/p/w500/o7NV5naNFB1kv0NZTJMKPQ4H0gl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m4U8TXHBK1G5lmDJS02xiEPUYkU.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
       "genres": [
-        "Animation",
         "Kids",
-        "Family"
-      ],
-      "description": "Little Krishna, the darling of Vrindavan, defends the land of peace and tranquility from the evil king Kamsa. Kamsa sends ferocious demons to end Krishna, but Krishna is born to be a savoir and crushes them with heroic poise."
-    },
-    {
-      "id": "tt0092345",
-      "type": "series",
-      "name": "DuckTales",
-      "poster": "https://image.tmdb.org/t/p/w500/l39HDf6WYzV8VLY5EnCRC81DWOy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xITlloKrbhwDsY1L8eaMMHHXCf.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "7.7",
-      "genres": [
         "Animation",
-        "Mystery",
         "Sci-Fi & Fantasy",
-        "Comedy",
-        "Kids"
+        "Action & Adventure"
       ],
-      "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
+      "description": "Native American siblings Kodi, Summer and Eddy have a secret: They’re \"Spirit Rangers\" who help protect the national park they call home!"
     },
     {
       "id": "tt0220880",
@@ -553,36 +350,19 @@
       "description": "Drudge is a television series on Fox News Channel hosted by Matt Drudge. Drudge left the show in 1999 after network executives refused to let him show a picture of 21-week old fetus."
     },
     {
-      "id": "tt19178656",
+      "id": "tt6741278",
       "type": "series",
-      "name": "Barbie: It Takes Two",
-      "poster": "https://image.tmdb.org/t/p/w500/4KFeoNVIAKKxETRrbika8mAbswl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qEv08XhfNqux57ZWNiAG4fSajS.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.9",
-      "genres": [
-        "Family",
-        "Kids",
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Barbie \"Malibu\" Roberts and Barbie \"Brooklyn\" Roberts chase their dreams of musical stardom."
-    },
-    {
-      "id": "tt7661472",
-      "type": "series",
-      "name": "Barbie: Dreamhouse Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/6MraV12DdZjQEgQztjTQ2s9t5CK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vDPYtN7cdfYMFA8apUueyW5eiJs.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.7",
+      "name": "INVINCIBLE",
+      "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.6",
       "genres": [
         "Animation",
-        "Family",
-        "Kids",
-        "Comedy"
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "description": "Barbie, her sisters, friends and neighbour Ken share vlogs filmed in her Dreamhouse."
+      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
     },
     {
       "id": "tt3061046",
@@ -617,20 +397,21 @@
       "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters."
     },
     {
-      "id": "tt38235589",
+      "id": "tt0092345",
       "type": "series",
-      "name": "Kurukshetra: The Great War of Mahabharata",
-      "poster": "https://image.tmdb.org/t/p/w500/xbafLh6kWkWf87dqHdoHFDWGot9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u39VepT8l7cgDy9nsXG76t4av9n.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1",
+      "name": "DuckTales",
+      "poster": "https://image.tmdb.org/t/p/w500/l39HDf6WYzV8VLY5EnCRC81DWOy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xITlloKrbhwDsY1L8eaMMHHXCf.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "7.7",
       "genres": [
-        "Action & Adventure",
-        "Drama",
         "Animation",
-        "War & Politics"
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Kids"
       ],
-      "description": "An epic 18-day battle unfolds through the perspectives of 18 warriors, revealing their inner struggles and ethical challenges during a war between brothers."
+      "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
     },
     {
       "id": "tt24215446",
@@ -647,6 +428,23 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "A creative young boy named Amato befriends MechaBot, a powerful robot capable of transforming everyday objects into advanced devices. Together with his friends, they become Mechamato and protect Kota Hilir by capturing dangerous rogue robots."
+    },
+    {
+      "id": "tt0105935",
+      "type": "series",
+      "name": "Aladdin",
+      "poster": "https://image.tmdb.org/t/p/w500/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Coming on the heels of the direct-to-video sequel The Return of Jafar, the series picked up where that installment left off, with Aladdin now living in the palace, engaged to beautiful and spunky Princess Jasmine. \"Al\" and Jasmine went together into peril among sorcerers, monsters, thieves, and more. Monkey sidekick Abu, the animated Magic Carpet, and the fast-talking, shape-shifting Genie came along to help, as did sassy, complaining parrot Iago, formerly Jafar’s pet but now an antihero."
     },
     {
       "id": "tt4215734",
@@ -732,19 +530,21 @@
       "description": "15-year-old Ben Tennyson chooses to once again put on the Omnitrix and discovers that it has recalibrated and can now transform him into 10 brand-new aliens. Joined by his super-powered cousin Gwen Tennyson and his equally powerful former enemy Kevin Levin, Ben is on a mission to find his missing Grandpa Max."
     },
     {
-      "id": "tt6741278",
+      "id": "tt6148376",
       "type": "series",
-      "name": "INVINCIBLE",
-      "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.6",
+      "name": "Ben 10",
+      "poster": "https://image.tmdb.org/t/p/w500/a4H0UR7aUkGZlT6Q9r9grBrjJWR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t1cHoPn9Igq4eKavtauVourdLFv.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "5.9",
       "genres": [
+        "Kids",
         "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
+      "description": "With the fifth offshoot of the \"Ben 10\" franchise, the animated series returns to its roots and its original name, bringing 10-year-old Benjamin \"Ben\" Tennyson, his cousin Gwen, and Grandpa Max back to life on a new summer vacation journey. As in the original, the stories in the remake of the series also spin around an alien wristwatch called \"the Omnitrix,\" with the help of Ben can turn into ten different aliens, which come up with different supernatural powers. He fights enemy aliens and experiences with his grandfather and cousin the most exciting vacation imaginable."
     },
     {
       "id": "tt3559124",
@@ -776,6 +576,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "When the power-hungry Ravan tore through the world to unleash evil, in his way stood a humble vaanar awoken to his divinity to become an immortal legend. The series follows Hanuman and his transformation from a mighty warrior to a god and how Hanuman became the beacon of hope amidst the harrowing darkness."
+    },
+    {
+      "id": "tt4839610",
+      "type": "series",
+      "name": "We Bare Bears",
+      "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Three brother bears awkwardly attempt to find their place in civilized  society, whether they're looking for food, trying to make human friends,  or scheming to become famous on the internet. Grizzly, Panda and Ice  Bear stack atop one another when they leave their cave and explore the  hipster environs of the San Francisco Bay Area, and it's clear the  siblings have a lot to learn about a technologically driven world. By  their side on many adventures are best friend Chloe (the only human  character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka  Bigfoot."
     },
     {
       "id": "tt1695360",
@@ -1076,6 +891,23 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark."
+    },
+    {
+      "id": "tt0175058",
+      "type": "series",
+      "name": "The Powerpuff Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gnK2nptRXra4RnKgGqAWFSqP5aG.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Family"
+      ],
+      "description": "A series about Blossom, Bubbles, and Buttercup, three kindergarten-aged girls with superpowers, as well as their \"father\", the brainy scientist Professor Utonium, who all live in the fictional city of Townsville, USA. The girls are frequently called upon by the town's childlike and naive mayor to help fight nearby criminals using their powers."
     },
     {
       "id": "tt0063950",

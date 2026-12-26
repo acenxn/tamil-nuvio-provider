@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt33354945",
+      "type": "movie",
+      "name": "Gandhari",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33354945.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows a mother's relentless pursuit to find and rescue her kidnapped daughter, exploring themes of revenge and redemption amidst her harrowing journey."
+    },
+    {
       "id": "tt41874413",
       "type": "movie",
       "name": "Vadhala",
@@ -391,14 +399,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34942608.jpg?fallback=true",
       "releaseInfo": "2025",
       "description": "In a lawless border town where lines are drawn in blood and sand, four inseparable friends rule the local Kabaddi clay. But when a dangerous cross-border smuggling feud forces them to choose sides, their brotherhood is dragged into a game where the price of losing is death."
-    },
-    {
-      "id": "tt23865918",
-      "type": "movie",
-      "name": "Peddi",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt23865918.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Set in the dust and sweat of 1980s Andhra Pradesh, a spirited villager turns a traditional, forgotten local sport into a battlefield of honor—uniting his fractured village to defeat a ruthless landlord who wagers their entire land on a single game."
     }
   ]
 }

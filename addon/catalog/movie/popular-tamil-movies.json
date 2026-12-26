@@ -714,7 +714,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/g7bsLSuEg3FuCY1o7uSzbxMUJLB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rQR3f4d0Ix9eT0ecekJBKmE0OVC.jpg",
       "releaseInfo": "2010",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Action",
         "Drama"
@@ -820,22 +820,6 @@
         "Romance"
       ],
       "description": "A young couple is made to exchange their phones for a day. What follows is a hilarious and emotional sequence of events that puts their lives in misery."
-    },
-    {
-      "id": "tt0376127",
-      "type": "movie",
-      "name": "Anniyan",
-      "poster": "https://image.tmdb.org/t/p/w500/fT9m4g5aWvwNVjHf0cUTqtTLJvh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ed4iq5kHCDnrsvCaXDItZGEUV6f.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "description": "Unable to tolerate society's injustices and devastated by rejection from the woman he loves, a meek lawyer develops a split personality: one side a vengeful vigilante killer punishing evildoers, the other a dashing playboy capable of winning her heart. Complications arise when the three sides begin to collide."
     },
     {
       "id": "tt31945132",
@@ -1004,7 +988,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/f6BhexotEqO3GejXa3FopBNGL6M.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yzoyr6nuB3ChA38MSHjYKlMpU6W.jpg",
       "releaseInfo": "2016",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Action",
         "Crime",
@@ -1166,7 +1150,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/39kVh9CWrY8cE6rIzRqwo6Dn1cZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8WtaU1fpr9pqQV544PDoldP97lp.jpg",
       "releaseInfo": "2020",
-      "imdbRating": "5.9",
+      "imdbRating": "5.8",
       "genres": [
         "Action",
         "Drama",
@@ -1231,6 +1215,22 @@
         "Thriller"
       ],
       "description": "An army officer sets out to save the people of his country when he learns that an entire network of terrorists are operating in the city and are planning to carry out multiple terror attacks."
+    },
+    {
+      "id": "tt0376127",
+      "type": "movie",
+      "name": "Anniyan",
+      "poster": "https://image.tmdb.org/t/p/w500/fT9m4g5aWvwNVjHf0cUTqtTLJvh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ed4iq5kHCDnrsvCaXDItZGEUV6f.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Unable to tolerate society's injustices and devastated by rejection from the woman he loves, a meek lawyer develops a split personality: one side a vengeful vigilante killer punishing evildoers, the other a dashing playboy capable of winning her heart. Complications arise when the three sides begin to collide."
     },
     {
       "id": "tt9477520",
