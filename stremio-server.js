@@ -21,6 +21,7 @@ const fs = require("fs");
 const path = require("path");
 const hlsProxy = require("./lib/hls-proxy");
 const configPage = require("./lib/config-page");
+const streamFormatter = require("./lib/stream-formatter");
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 7000;
@@ -87,7 +88,7 @@ for (const entry of rootManifest.scrapers || []) {
 const ADDON_GROUPS = {
   movies: {
     name: "Tamil Nuvio · Movies",
-    description: "Tamil, Indian & Multi-Audio 4K movies/series streams + 4 Tamil catalogs (India4Movies, MoviesHunt, Moviesda, TamilGun, MovieRulz, TamilYogi, TamilCrow, Einthusan, 4KHDHub, HDHub4u, MoviesDrive).",
+    description: "Tamil, Indian & multi-audio movie/series streams with 4 curated catalogs.",
     providerIds: [
       "india4movies", "movieshunt", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
       "4khdhub", "hdhub4u", "moviesdrive",
@@ -103,7 +104,7 @@ const ADDON_GROUPS = {
   },
   anime: {
     name: "Tamil Nuvio · Anime & Cartoons",
-    description: "Multi-audio Tamil/Hindi/Telugu/Japanese anime & cartoons streams + 4 anime/cartoon catalogs (AnimeSalt, AnimeWorld, AnimeSky, PirateXPlay, Ls2allAnimes, ThengaMoodi).",
+    description: "Multi-audio Tamil & Indian anime/cartoon streams with 4 curated catalogs.",
     providerIds: ["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi"],
     catalogIds: [
       "popular-anime",
@@ -133,7 +134,7 @@ function buildScopedManifest(scope) {
       id: "org.acenxn.tamilnuvio.addon",
       version: rootManifest.version || "1.0.0",
       name: "Tamil Nuvio Addon",
-      description: `All-in-one Tamil, Indian & multi-audio anime streams + 8 curated catalogs (${providers.map((p) => p.name).join(", ")}).`,
+      description: `Tamil, Indian & anime streams from ${providers.length} sources with ${allCatalogs.length} curated catalogs.`,
       logo: ADDON_LOGO,
       resources: allCatalogs.length ? ["catalog", "stream"] : ["stream"],
       types: ["movie", "series"],
@@ -340,11 +341,7 @@ async function resolveTmdbMeta(rawId, mediaType) {
 
 const QUALITY_RANK = { "2160p": 7, "4k": 7, "1440p": 6, "1080p": 5, "720p": 4, "480p": 3, "360p": 2, "240p": 1, hd: 3.8, auto: 2.5 };
 
-function extractQualityToken(s) {
-  const src = `${s.quality || ""} ${s.name || ""}`;
-  const m = src.match(/\b(2160p|4K|1440p|1080p|720p|480p|360p|240p|HD)\b/i);
-  return m ? m[1].toUpperCase().replace("P", "p") : "Auto";
-}
+const extractQualityToken = streamFormatter.extractQualityToken;
 
 function qualityScore(s, providerId) {
   const tok = extractQualityToken(s).toLowerCase();
@@ -358,18 +355,10 @@ function qualityScore(s, providerId) {
   return score;
 }
 
-function toStremioStream(raw, provider, baseUrl) {
+function toStremioStream(raw, provider, baseUrl, ctx) {
   if (!raw || typeof raw.url !== "string" || !raw.url.trim()) return null;
   const providerName = provider.name;
-  const qToken = extractQualityToken(raw);
-  const name = `🎬 ${providerName}\n${qToken}`;
-
-  const desc = raw.description || [
-    raw.title ? `🎬 ${raw.title}` : "",
-    `🎞️ ${qToken} • ${String(raw.type || "m3u8").toUpperCase()}`,
-    raw.size ? `📦 ${raw.size}` : "",
-    `⚡ Source: ${raw.name || providerName}`,
-  ].filter(Boolean).join("\n");
+  const { name, description } = streamFormatter.formatStremioStream(raw, provider, ctx);
 
   const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
   const isDataHls = Boolean(baseUrl && hlsProxy.isDataPlaylist(raw.url));
@@ -386,7 +375,7 @@ function toStremioStream(raw, provider, baseUrl) {
 
   const stream = {
     name,
-    description: desc,
+    description,
     url: finalUrl,
   };
 
@@ -519,7 +508,7 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
         .then(({ provider, list }) => {
           if (!settled) {
             for (const item of list) {
-              const mapped = toStremioStream(item, provider, opts.baseUrl);
+              const mapped = toStremioStream(item, provider, opts.baseUrl, { mediaType, season, episode, tmdbMeta });
               if (!mapped || seen.has(mapped.url)) continue;
               seen.add(mapped.url);
               collected.push(mapped);
@@ -578,8 +567,10 @@ function resolveScope(pathname) {
         manifestId: "org.acenxn.tamilnuvio.addon",
         name: "Tamil Nuvio Addon",
         description: selectedNames.length
-          ? `Custom Tamil Nuvio (${selectedNames.length} websites: ${selectedNames.join(", ")}) + ${cfg.catalogIds.length} catalogs.`
-          : `Custom Tamil Nuvio (${cfg.catalogIds.length} catalogs).`,
+          ? (cfg.catalogIds.length
+              ? `Tamil, Indian & anime streams (${selectedNames.length} sources, ${cfg.catalogIds.length} catalogs).`
+              : `Tamil, Indian & anime streams (${selectedNames.length} sources).`)
+          : `Curated Tamil, anime & cartoon catalogs (${cfg.catalogIds.length} catalogs).`,
         providerIds: cfg.providerIds,
         catalogIds: cfg.catalogIds,
         types: ["movie", "series"],

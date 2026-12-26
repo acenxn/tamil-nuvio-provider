@@ -144,7 +144,7 @@ function buildManifest() {
     id: "org.acenxn.tamilnuvio.catalogs",
     version: rootManifest.version || "1.0.0",
     name: "Tamil Nuvio · Catalogs",
-    description: "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs (Latest Tamil Releases, Popular Tamil Movies/Series, Tamil Dubbed, Popular & Tamil Anime/Cartoons).",
+    description: "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs.",
     logo: "https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/assets/logo.png",
     resources: ["catalog"],
     types: ["movie", "series"],
