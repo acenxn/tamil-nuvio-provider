@@ -9,7 +9,7 @@
  *
  * Environment variables (all optional):
  *   PORT                Server port (default: 7000; Render sets this automatically)
- *   PROVIDER_TIMEOUT_MS Per-provider timeout in ms (default: 15000)
+ *   PROVIDER_TIMEOUT_MS Per-provider timeout in ms (default: 12000)
  *   STREAM_CACHE_TTL_MS In-memory stream cache TTL in ms (default: 900000 = 15 min)
  *   DISABLED_PROVIDERS  Comma-separated provider IDs to skip (e.g. "animesalt,animeworld")
  */
@@ -24,7 +24,7 @@ const configPage = require("./lib/config-page");
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 7000;
-const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 8000;
+const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 12000;
 const STREAM_CACHE_TTL_MS = Number(process.env.STREAM_CACHE_TTL_MS) || 15 * 60 * 1000;
 const TMDB_CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 const MAX_CACHE_ENTRIES = 500;
@@ -152,7 +152,7 @@ function buildScopedManifest(scope) {
       logo: scope.logo || ADDON_LOGO,
       resources: ["catalog"],
       types: ["movie", "series"],
-      idPrefixes: ["tt", "tmdb:"],
+      idPrefixes: ["tt"],
       catalogs: allCatalogs,
       behaviorHints,
     };
@@ -494,7 +494,6 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   if (!active.length) return { streams: [], cached: false };
 
   const waitMs = (opts.scope && opts.scope.timeoutMs) || PROVIDER_TIMEOUT_MS;
-  const earlyReturnMs = Math.min(3800, waitMs);
   let allCached = true;
 
   const seen = new Set();
@@ -503,29 +502,15 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   await new Promise((resolve) => {
     let remaining = active.length;
     let settled = false;
-    let earlyTimer = null;
-    let softTimer = null;
 
     const finish = () => {
       if (settled) return;
       settled = true;
       clearTimeout(hardTimer);
-      if (earlyTimer) clearTimeout(earlyTimer);
-      if (softTimer) clearTimeout(softTimer);
       resolve();
     };
 
     const hardTimer = setTimeout(finish, waitMs);
-
-    // If fast providers already returned streams, respond quickly while slow ones finish caching in background
-    if (!opts.scope || opts.scope.kind !== "provider") {
-      earlyTimer = setTimeout(() => {
-        if (collected.length >= 2) finish();
-      }, earlyReturnMs);
-      softTimer = setTimeout(() => {
-        if (collected.length >= 1) finish();
-      }, Math.min(5200, waitMs));
-    }
 
     for (const p of active) {
       const { promise, fromCache } = runProviderCached(p, tmdbMeta.id, mediaType, season, episode);

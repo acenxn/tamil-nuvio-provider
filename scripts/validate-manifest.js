@@ -34,7 +34,35 @@ if (fs.existsSync(addonManifestPath)) {
         bad++;
         continue;
       }
-      console.log("OK catalog", `${c.type}/${c.id}`, `(${data.metas.length} items on page 1)`);
+      const allPages = [{ file: `${c.id}.json`, metas: data.metas }];
+      const skipDir = path.join(root, "addon", "catalog", c.type, c.id);
+      if (fs.existsSync(skipDir)) {
+        const skipFiles = fs.readdirSync(skipDir).filter((f) => /^skip=\d+\.json$/.test(f)).sort();
+        for (const sf of skipFiles) {
+          const sp = JSON.parse(fs.readFileSync(path.join(skipDir, sf), "utf8"));
+          if (!Array.isArray(sp.metas)) {
+            console.error("INVALID CATALOG PAGE", c.type, c.id, sf, "metas is not an array");
+            bad++;
+            continue;
+          }
+          allPages.push({ file: `${c.id}/${sf}`, metas: sp.metas });
+        }
+      }
+      let totalItems = 0;
+      let badIds = 0;
+      for (const page of allPages) {
+        for (const item of page.metas) {
+          totalItems++;
+          if (!item || !/^tt\d+$/.test(String(item.id || ""))) {
+            console.error("NON-IMDB CATALOG ID", c.type, c.id, page.file, item && item.id);
+            badIds++;
+            bad++;
+          }
+        }
+      }
+      if (!badIds) {
+        console.log("OK catalog", `${c.type}/${c.id}`, `(${data.metas.length} on page 1, ${totalItems} total, 100% IMDb tt IDs)`);
+      }
     }
   } catch (e) {
     console.error("FAIL addon/manifest.json", e.message);

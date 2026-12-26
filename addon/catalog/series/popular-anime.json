@@ -1163,6 +1163,286 @@
       "description": "Sakura Kinomoto, an elementary school student who discovers that she possesses magical powers after accidentally freeing a set of magical cards from the book they had been sealed in for years. She is then tasked with retrieving those cards in order to avoid an unknown catastrophe from befalling the world."
     },
     {
+      "id": "tt11034066",
+      "type": "series",
+      "name": "Welcome to Demon School! Iruma-kun",
+      "poster": "https://image.tmdb.org/t/p/w500/msqjiRwQiaGQpPdnG0Y4OYjDqL9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Fourteen-year-old Iruma Suzuki has just been abandoned and sold to a demon by his irresponsible parents! Surprisingly, the next thing he knows he's living with the demon who has adopted him as his new grandson and has been transferred into a school in the Netherworld where his new demon grandfather works as the principal. Thus begins the cowardly Iruma-kun's extraordinary school life among the otherworldly as he faces his true self, takes on challenges, and rises to become someone great."
+    },
+    {
+      "id": "tt0159208",
+      "type": "series",
+      "name": "City Hunter",
+      "poster": "https://image.tmdb.org/t/p/w500/4BA0FDKiJD0N4ljYhlwOVjQKszR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nyyZ7co7wypIqSwkgoBBMe9jDK4.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Mystery"
+      ],
+      "description": "Ryo Saeba works the streets of Tokyo as the City Hunter. He's a \"sweeper\" and with his sidekick Kaori Makimura, he keeps the city clean. People hire the City Hunter to solve their dangerous problems, which he does with a Colt Python. When Ryo's not working on a case, he's working on getting the ladies, and Kaori must keep him in check with her trusty 10 kg hammer."
+    },
+    {
+      "id": "tt8673610",
+      "type": "series",
+      "name": "Cells at Work!",
+      "poster": "https://image.tmdb.org/t/p/w500/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aOQL8UYduNxDePbynZROLZ1nfsf.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "This is a story about you. A tale about the inside of your body... According to a new study, the human body consists of approximately 37 trillion cells. These cells are hard at work every day within a world that is your body. From the oxygen-carrying red blood cells to the bacteria-fighting white blood cells, get to know the unsung heroes and the drama that unfolds inside of you! It's the oddly relatable and interesting story that is the life of cells!"
+    },
+    {
+      "id": "tt1584000",
+      "type": "series",
+      "name": "Durarara!!",
+      "poster": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kH9iK6krt0VBwAv5xbsYyhn8AW5.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Mikado Ryugamine moves to Ikebukuro at his friend’s invitation and quickly becomes entangled in the city’s dangerous underworld. After witnessing the legendary Headless Rider, he finds himself caught up in escalating violence and gang conflict that begin to throw Ikebukuro into chaos."
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://image.tmdb.org/t/p/w500/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z8IPicmEKXUO4I2UDdMEqw7RqOE.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
+    },
+    {
+      "id": "tt1316554",
+      "type": "series",
+      "name": "Black Butler",
+      "poster": "https://image.tmdb.org/t/p/w500/iXGs130TRoUplHf0o86zp9MqAYc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBJhKrPaGWyq9SwjeJf5z8jrolN.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In Victorian London, 12-year-old business magnate Ciel Phantomhive thwarts dangers to the queen as he's watched over by his demon butler, Sebastian."
+    },
+    {
+      "id": "tt1214085",
+      "type": "series",
+      "name": "Soul Eater",
+      "poster": "https://image.tmdb.org/t/p/w500/8ROoGBnHBscVIIomFl7DjlGidYk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Set in the Shinigami technical school for weapon meisters, the series revolves around 3 groups of each a weapon meister and a human weapon. Trying to make the latter a \"Death Scythe\" which is the highest title for a weapon and thus fit for use by the Shinigami, they must collect the souls of 99 evil humans and 1 witch. Maka & Soul Eater, Black Star & Tsubaki, and Death the Kid with Patty and Liz Thompson are the characters Soul Eater revolves around. Besides taking the time to gather souls, these students of Shibusen defend Death City from some of the most powerful of creatures while still attending school and trying to become stronger."
+    },
+    {
+      "id": "tt7742120",
+      "type": "series",
+      "name": "Laid-Back Camp",
+      "poster": "https://image.tmdb.org/t/p/w500/1c5xBDBQQwa1bvX5fibAeymReGg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cm3lmKnEAYLs2eJmn4AcFIu18X4.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Nadeshiko, a high school student who had moved from Shizuoka to Yamanashi, decides to see the famous, 1000 yen-bill-featured Mount Fuji. Even though she manages to bike all the way to Motosu, she's forced to turn back because of worsening weather. Unable to set her eyes on her goal, she faints partway to her destination. When she wakes up, it's night, in a place she's never been before, with no way of knowing how to get home. Nadeshiko is saved when she encounters Rin, a girl who is out camping by herself. This outdoorsy girls story begins with this first encounter between Nadeshiko and Rin."
+    },
+    {
+      "id": "tt21975436",
+      "type": "series",
+      "name": "Kaiju No. 8",
+      "poster": "https://image.tmdb.org/t/p/w500/83yDUQVpdhv8ePy3nbTRzFaKYuQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9DrORnlwnjt5SeJKcuE5sqOoIdV.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a world plagued by creatures known as Kaiju, Kafka Hibino aspired to enlist in The Defense Force. He makes a promise to enlist with his childhood friend, Mina Ashiro. Soon, life takes them in separate ways. While employed cleaning up after Kaiju battles, Kafka meets Reno Ichikawa. Reno's determination to join The Defense Force reawakens Kafka's promise to join Mina and protect humanity."
+    },
+    {
+      "id": "tt1799631",
+      "type": "series",
+      "name": "Blue Exorcist",
+      "poster": "https://image.tmdb.org/t/p/w500/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJzHFl5mq6JFbD6equTleJuzlnk.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Mystery",
+        "Action & Adventure"
+      ],
+      "description": "Humans live in the world of Assiah, demons in Gehenna. The two dimensions are not meant to interfere with each other, but demons still possess creatures in Assiah in spite of this. The humans who can fight these demons are known as exorcists. Rin Okumura is a boy who bears the curse of being Satan's illegitimate son. His foster father sacrificed himself to save him from demons. To avenge his foster father's death as well as to prove himself, Rin decides to follow the path of an exorcist and defeat his own father, Satan. To hone his raw skills, Rin enters True Cross Academy to train with other exorcist candidates."
+    },
+    {
+      "id": "tt1224144",
+      "type": "series",
+      "name": "REBORN!",
+      "poster": "https://image.tmdb.org/t/p/w500/ewYjHmmyxIaM3heRO0eZaOA6xo2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3wztM15Bq7TX3Kc8IzApqsOQQjK.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure"
+      ],
+      "description": "Tsuna, a timid junior high student, is a failure at school, sports, and social life. But everything around Tsuna has been completely changed when a baby called Reborn, who claims to be an Italian hit man from Vongola family shows up! Reborn was sent to groom Tsuna for his future life as a mafia boss of the family!"
+    },
+    {
+      "id": "tt0972713",
+      "type": "series",
+      "name": "Shakugan no Shana",
+      "poster": "https://image.tmdb.org/t/p/w500/3Y3DxgbIZQAj3M8VsB3oG0oL5qC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bOYtdiBKBnrbfPTwZaAEJOfDmW.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "Murdered by a demonic being, 15-year-old Yuji Sakai has his life force replaced by a flame that dims with each day. When the flame dies, no one will remember he was ever alive. This is how he meets Shana: a warrior with a burning sword, and the will of a god as her guide. The two form a bond as Yuji becomes Shana’s accomplice in her battles to keep the balance between the ordinary world and hers."
+    },
+    {
+      "id": "tt1410218",
+      "type": "series",
+      "name": "K-ON!",
+      "poster": "https://image.tmdb.org/t/p/w500/70hf2538UAf7mzzNgvqTlWq6PDf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pYa81GUfKspR81chpcyVuTDqPCC.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Yui Hirasawa has no clue which club to join, but she’s determined to do something this year. As luck would have it, she discovers a flyer for the Light Music Club and decides this is the club for her. But there's one problem: She first must learn guitar!"
+    },
+    {
+      "id": "tt2942218",
+      "type": "series",
+      "name": "Log Horizon",
+      "poster": "https://image.tmdb.org/t/p/w500/xLGdRuWCn2AlByL5Y9OLB3ZwItg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/73bAnTfBQpgIN7EBinQhnlZViM2.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "One day, while playing the online game Elder Tales, 30,000 players suddenly find themselves trapped in another world. There, eight-year veteran gamer Shiroe also gets left behind. The trapped players are still alive, but they remain in combat with the monsters. The players don't understand what has happened to them, and they flee to Akiba, the largest city in Tokyo, where they are thrown into chaos. Once proud of his loner lifestyle, Shiroe forms a guild called Log Horizon with his old friend Naotsugu, female assassin Akatsuki and others."
+    },
+    {
+      "id": "tt14115938",
+      "type": "series",
+      "name": "The Eminence in Shadow",
+      "poster": "https://image.tmdb.org/t/p/w500/7JKYmtLydAwo9ZsEmAknZiO4U8g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/htD5SJpPOvkmAowU80KrWnN59WO.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Shadowbrokers are those who go unnoticed, posing as unremarkable people, when in truth, they control everything from behind the scenes. Sid wants to be someone just like that more than anything, and something as insignificant as boring reality isn’t going to get in his way! He trains in secret every single night, preparing for his eventual rise to power—only to be denied his destiny by a run-of-the-mill (yet deadly) traffic accident. But when he wakes up in a another world and suddenly finds himself at the head of an actual secret organization doing battle with evil in the shadows, he’ll finally get a chance to act out all of his delusional fantasies!"
+    },
+    {
+      "id": "tt5370118",
+      "type": "series",
+      "name": "KONOSUBA - God's blessing on this wonderful world!",
+      "poster": "https://image.tmdb.org/t/p/w500/oRaOeQlwktbGSd2T31FYAcgHZlh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvZJxD36tKoglL8fXoMMWKGQfM.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After a traffic accident, Kazuma Sato’s  disappointingly brief life was supposed to be over, but he wakes up to  see a beautiful girl before him. She claims to be a goddess, Aqua, and  asks if he would like to go to another world and bring only one thing  with him. Kazuma decides to bring the goddess herself, and they are  transported to a fantasy world filled with adventure, ruled by a demon  king. Now Kazuma only wants to live in peace, but Aqua wants to solve  many of this world’s problems, and the demon king will only turn a blind  eye for so long…"
+    },
+    {
+      "id": "tt0856348",
+      "type": "series",
+      "name": "Basilisk",
+      "poster": "https://image.tmdb.org/t/p/w500/oqLJUgkLjL7FK3NdSpnG7NZHPva.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4rqrdFjoNcR1xaR7AoqibHFrRQF.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "The story takes place in the year 1614. Two ninja clans, Tsubagakure of the Iga and Manjidani of Kouga, battle each other to determine which grandson of Tokugawa Ieyasu will become the next shogun. The deadly competition between 10 elite ninja from each clan unleashes a centuries-old hatred that threatens to destroy all hope for peace between them."
+    },
+    {
+      "id": "tt13911284",
+      "type": "series",
+      "name": "Hell's Paradise",
+      "poster": "https://image.tmdb.org/t/p/w500/1V9I7SvZbYoMbSvdtnlkkq9SB1k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zlXW7Y5LvqTQBlhalMKc0gUrYYE.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "For a chance at a pardon, a ninja assassin joins other condemned criminals on a journey to a mysterious island to retrieve an elixir of immortality."
+    },
+    {
       "id": "tt2560140",
       "type": "series",
       "name": "Attack on Titan",
@@ -1223,21 +1503,6 @@
       "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?"
     },
     {
-      "id": "tt0877057",
-      "type": "series",
-      "name": "Death Note",
-      "poster": "https://image.tmdb.org/t/p/w500/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z8IPicmEKXUO4I2UDdMEqw7RqOE.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
-    },
-    {
       "id": "tt3909224",
       "type": "series",
       "name": "The Seven Deadly Sins",
@@ -1267,190 +1532,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Saitama is a hero who only became a hero for fun. After three years of “special” training, though, he’s become so strong that he’s practically invincible. In fact, he’s too strong—even his mightiest opponents are taken out with a single punch, and it turns out that being devastatingly powerful is actually kind of a bore. With his passion for being a hero lost along with his hair, yet still faced with new enemies every day, how much longer can he keep it going?"
-    },
-    {
-      "id": "tt0088509",
-      "type": "series",
-      "name": "Dragon Ball",
-      "poster": "https://image.tmdb.org/t/p/w500/onCLyCOgszTIyyVs2XKYSkKPOPG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg",
-      "releaseInfo": "1986",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Young Goku sets off on a quest with his teenage friend Bulma to find the seven Dragon Balls, which grant whoever possesses them a single wish."
-    },
-    {
-      "id": "tt8433216",
-      "type": "series",
-      "name": "Super Dragon Ball Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/8jq6xv5c1WK7KAPOXCsodm8eUxp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xlKKD1TXJvh0YYlVPqqQ3g3ZUjM.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Trunks returns from the future to train with Goku and Vegeta. However, it disappears without warning. Then the mysterious Fu bursts in, telling them that Trunks has been imprisoned in the Prison Planet, a mysterious complex in an unknown place in the universes. The group seeks the dragon balls to free Trunks, but an endless battle awaits them! Will Goku and the others rescue Trunks and escape the Prison Planet?"
-    },
-    {
-      "id": "tt6342474",
-      "type": "series",
-      "name": "Boruto: Naruto Next Generations",
-      "poster": "https://image.tmdb.org/t/p/w500/e0B6i48kxdRkMcK4tR4YNfXGWOc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4jDRuUk02VGAVMBJXabI9r0Cj6j.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy"
-      ],
-      "description": "The life of the shinobi is beginning to change. Boruto Uzumaki, son of Seventh Hokage Naruto Uzumaki, has enrolled in the Ninja Academy to learn the ways of the ninja. Now, as a series of mysterious events unfolds, Boruto’s story is about to begin!"
-    },
-    {
-      "id": "tt13616990",
-      "type": "series",
-      "name": "Chainsaw Man",
-      "poster": "https://image.tmdb.org/t/p/w500/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "description": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash."
-    },
-    {
-      "id": "tt7441658",
-      "type": "series",
-      "name": "Black Clover",
-      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic."
-    },
-    {
-      "id": "tt0139774",
-      "type": "series",
-      "name": "Dragon Ball GT",
-      "poster": "https://image.tmdb.org/t/p/w500/rLHhDpv6rrhuzBjNzaMRNv2fng.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xLoQu249IIlQtFsFgF6VZhMYWfz.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Ten years have passed since Goku left his friends and family to hone his skills. But Goku soon finds himself helpless against the mystical power of the Dragon Balls and an accidental wish made by the devious Emperor Pilaf. The wish; that Goku once again become a child! Goku, together with Trunks, and his own granddaughter Pan, blast off into the outer reaches of space in search of the mysterious Black Star Dragon Balls. But these Dragon Balls have a fatal secret: if not collected within one year Earth will be destroyed."
-    },
-    {
-      "id": "tt7865090",
-      "type": "series",
-      "name": "DARLING in the FRANXX",
-      "poster": "https://image.tmdb.org/t/p/w500/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKh3pc5MEjCIGV7hSJX76qi8aGA.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Comedy"
-      ],
-      "description": "The distant future: Humanity established the mobile fort city, Plantation, upon the ruined wasteland. Within the city were pilot quarters, Mistilteinn, otherwise known as the “Birdcage.” That is where the children live... Their only mission in life was the fight. Their enemies are the mysterious giant organisms known as Kyoryu. The children operate robots known as FRANXX in order to face these still unseen enemies. Among them was a boy who was once called a child prodigy: Code number 016, Hiro. One day, a mysterious girl called Zero Two appears in front of Hiro. “I’ve found you, my Darling.”"
-    },
-    {
-      "id": "tt13676344",
-      "type": "series",
-      "name": "Record of Ragnarok",
-      "poster": "https://image.tmdb.org/t/p/w500/t6GEKms3JgLhC6pXjFHhDvPP65y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6pSkqecoNsxSA467Z28uhVDrjXo.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.4",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Before eradicating humankind from the world, the gods give them one last chance to prove themselves worthy of survival. Let the Ragnarok battles begin."
-    },
-    {
-      "id": "tt9679542",
-      "type": "series",
-      "name": "Dr. STONE",
-      "poster": "https://image.tmdb.org/t/p/w500/xbZQ3fDl0y5mt0ARwfeyrgQ4JTw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "One fateful day, all of humanity was petrified by a blinding flash of light. After several millennia, high schooler Taiju awakens and finds himself lost in a world of statues. However, he’s not alone! His science-loving friend Senku’s been up and running for a few months and he's got a grand plan in mind—to kickstart civilization with the power of science!"
-    },
-    {
-      "id": "tt9529546",
-      "type": "series",
-      "name": "The Rising of the Shield Hero",
-      "poster": "https://image.tmdb.org/t/p/w500/yjq2n0agGJfmZQ9NpbYIhuBofcq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/de6iC707SwuMsE3y2fo5OHCOsvj.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "description": "Iwatani Naofumi, a run-of-the-mill otaku, finds a book in the library that summons him to another world. He is tasked with joining the sword, spear, and bow as one of the Four Cardinal Heroes and fighting the Waves of Catastrophe as the Shield Hero. Excited by the prospect of a grand adventure, Naofumi sets off with his party. However, merely a few days later, he is betrayed and loses all his money, dignity, and respect. Unable to trust anyone anymore, he employs a slave named Raphtalia and takes on the Waves and the world. But will he really find a way to overturn this desperate situation?"
-    },
-    {
-      "id": "tt7131720",
-      "type": "series",
-      "name": "Kakegurui",
-      "poster": "https://image.tmdb.org/t/p/w500/xsZOMx3ojsER12lRHNe7TcT7YqM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n35AGT8JMMcbdPMxXLg4KMUuLx.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "description": "Run by a corrupt and sadistic school council, the “system” at Hyakkaou is based on gambling, with losers who cannot cover their debts being demeaned by their peers and forced to serve their debtholders. And if that’s not terrifying enough, some games can result in losing an eye, one’s fingernails, or even their life! But the system is shocked when transfer student Yumeko Jabami arrives. Dark, mysterious and attractive, she’s a wildcard who plays for the thrill of it…"
-    },
-    {
-      "id": "tt12311976",
-      "type": "series",
-      "name": "TONIKAWA: Over the Moon for You",
-      "poster": "https://image.tmdb.org/t/p/w500/jJKTrIfZKoFV66HGMzSa4tkObK0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rnf2BDKeF1sxPEPhAcdvL0auuxr.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Nasa Yuzaki falls in love at first sight after an encounter with the mysterious Tsukasa. When Nasa earnestly confesses his feelings, she replies, \"I'll date you, but only if we're married.\" Nasa and Tsukasa's cute and precious newlywed life of love is about to begin!"
     }
   ]
 }

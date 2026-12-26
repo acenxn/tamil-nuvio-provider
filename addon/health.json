@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-26T12:26:08.992Z",
+  "updatedAt": "2026-12-26T14:42:54.827Z",
   "catalogs": {
     "latest-tamil-releases": {
       "type": "movie",
       "name": "Latest Tamil Releases",
-      "count": 150,
+      "count": 133,
       "usedFallback": false
     },
     "popular-tamil-movies": {
       "type": "movie",
       "name": "Popular Tamil Movies",
-      "count": 108,
+      "count": 126,
       "usedFallback": false
     },
     "popular-tamil-series": {
       "type": "series",
       "name": "Popular Tamil Series",
-      "count": 60,
+      "count": 76,
       "usedFallback": false
     },
     "tamil-dubbed": {
@@ -28,94 +28,30 @@
     "popular-anime": {
       "type": "series",
       "name": "Popular Anime",
-      "count": 95,
+      "count": 128,
       "usedFallback": false
     },
     "popular-cartoons": {
       "type": "series",
       "name": "Popular Cartoons",
-      "count": 94,
+      "count": 115,
       "usedFallback": false
     },
     "tamil-anime": {
       "type": "series",
       "name": "Tamil Anime",
-      "count": 75,
+      "count": 112,
       "usedFallback": false
     },
     "tamil-cartoons": {
       "type": "series",
       "name": "Tamil Cartoons",
-      "count": 77,
+      "count": 118,
       "usedFallback": false
     }
   },
   "sources": {
-    "moviesda": {
-      "ok": true,
-      "error": null
-    },
-    "tamilgun": {
-      "ok": true,
-      "error": null
-    },
-    "tamilyogi": {
-      "ok": true,
-      "error": null
-    },
-    "tamilcrow": {
-      "ok": true,
-      "error": null
-    },
-    "india4movies": {
-      "ok": true,
-      "error": null
-    },
-    "einthusan": {
-      "ok": true,
-      "error": null
-    },
-    "tamilgun-dub": {
-      "ok": true,
-      "error": null
-    },
-    "tamilyogi-dub": {
-      "ok": true,
-      "error": null
-    },
-    "4khdhub": {
-      "ok": true,
-      "error": null
-    },
-    "hdhub4u": {
-      "ok": true,
-      "error": null
-    },
-    "movierulz": {
-      "ok": true,
-      "error": null
-    },
-    "animesalt": {
-      "ok": false,
-      "error": "HTTP 403 for https://animesalt.cx/movies/"
-    },
-    "animeworld": {
-      "ok": false,
-      "error": "HTTP 403 for https://watchanimeworld.one/movies/"
-    },
-    "animesky": {
-      "ok": false,
-      "error": "HTTP 403 for https://animesky.app/sitemap_index.xml"
-    },
-    "piratexplay": {
-      "ok": true,
-      "error": null
-    },
-    "ls2allanimes": {
-      "ok": true,
-      "error": null
-    },
-    "thengamoodi": {
+    "tmdb": {
       "ok": true,
       "error": null
     }

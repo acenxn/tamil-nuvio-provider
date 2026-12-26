@@ -1,0 +1,436 @@
+{
+  "metas": [
+    {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "poster": "https://image.tmdb.org/t/p/w500/onCLyCOgszTIyyVs2XKYSkKPOPG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Young Goku sets off on a quest with his teenage friend Bulma to find the seven Dragon Balls, which grant whoever possesses them a single wish."
+    },
+    {
+      "id": "tt8433216",
+      "type": "series",
+      "name": "Super Dragon Ball Heroes",
+      "poster": "https://image.tmdb.org/t/p/w500/8jq6xv5c1WK7KAPOXCsodm8eUxp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xlKKD1TXJvh0YYlVPqqQ3g3ZUjM.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Trunks returns from the future to train with Goku and Vegeta. However, it disappears without warning. Then the mysterious Fu bursts in, telling them that Trunks has been imprisoned in the Prison Planet, a mysterious complex in an unknown place in the universes. The group seeks the dragon balls to free Trunks, but an endless battle awaits them! Will Goku and the others rescue Trunks and escape the Prison Planet?"
+    },
+    {
+      "id": "tt6342474",
+      "type": "series",
+      "name": "Boruto: Naruto Next Generations",
+      "poster": "https://image.tmdb.org/t/p/w500/e0B6i48kxdRkMcK4tR4YNfXGWOc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4jDRuUk02VGAVMBJXabI9r0Cj6j.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "The life of the shinobi is beginning to change. Boruto Uzumaki, son of Seventh Hokage Naruto Uzumaki, has enrolled in the Ninja Academy to learn the ways of the ninja. Now, as a series of mysterious events unfolds, Boruto’s story is about to begin!"
+    },
+    {
+      "id": "tt13616990",
+      "type": "series",
+      "name": "Chainsaw Man",
+      "poster": "https://image.tmdb.org/t/p/w500/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash."
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic."
+    },
+    {
+      "id": "tt0139774",
+      "type": "series",
+      "name": "Dragon Ball GT",
+      "poster": "https://image.tmdb.org/t/p/w500/rLHhDpv6rrhuzBjNzaMRNv2fng.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xLoQu249IIlQtFsFgF6VZhMYWfz.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ten years have passed since Goku left his friends and family to hone his skills. But Goku soon finds himself helpless against the mystical power of the Dragon Balls and an accidental wish made by the devious Emperor Pilaf. The wish; that Goku once again become a child! Goku, together with Trunks, and his own granddaughter Pan, blast off into the outer reaches of space in search of the mysterious Black Star Dragon Balls. But these Dragon Balls have a fatal secret: if not collected within one year Earth will be destroyed."
+    },
+    {
+      "id": "tt7865090",
+      "type": "series",
+      "name": "DARLING in the FRANXX",
+      "poster": "https://image.tmdb.org/t/p/w500/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKh3pc5MEjCIGV7hSJX76qi8aGA.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "The distant future: Humanity established the mobile fort city, Plantation, upon the ruined wasteland. Within the city were pilot quarters, Mistilteinn, otherwise known as the “Birdcage.” That is where the children live... Their only mission in life was the fight. Their enemies are the mysterious giant organisms known as Kyoryu. The children operate robots known as FRANXX in order to face these still unseen enemies. Among them was a boy who was once called a child prodigy: Code number 016, Hiro. One day, a mysterious girl called Zero Two appears in front of Hiro. “I’ve found you, my Darling.”"
+    },
+    {
+      "id": "tt13676344",
+      "type": "series",
+      "name": "Record of Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/t6GEKms3JgLhC6pXjFHhDvPP65y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6pSkqecoNsxSA467Z28uhVDrjXo.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Before eradicating humankind from the world, the gods give them one last chance to prove themselves worthy of survival. Let the Ragnarok battles begin."
+    },
+    {
+      "id": "tt9679542",
+      "type": "series",
+      "name": "Dr. STONE",
+      "poster": "https://image.tmdb.org/t/p/w500/xbZQ3fDl0y5mt0ARwfeyrgQ4JTw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "One fateful day, all of humanity was petrified by a blinding flash of light. After several millennia, high schooler Taiju awakens and finds himself lost in a world of statues. However, he’s not alone! His science-loving friend Senku’s been up and running for a few months and he's got a grand plan in mind—to kickstart civilization with the power of science!"
+    },
+    {
+      "id": "tt9529546",
+      "type": "series",
+      "name": "The Rising of the Shield Hero",
+      "poster": "https://image.tmdb.org/t/p/w500/yjq2n0agGJfmZQ9NpbYIhuBofcq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/de6iC707SwuMsE3y2fo5OHCOsvj.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "Iwatani Naofumi, a run-of-the-mill otaku, finds a book in the library that summons him to another world. He is tasked with joining the sword, spear, and bow as one of the Four Cardinal Heroes and fighting the Waves of Catastrophe as the Shield Hero. Excited by the prospect of a grand adventure, Naofumi sets off with his party. However, merely a few days later, he is betrayed and loses all his money, dignity, and respect. Unable to trust anyone anymore, he employs a slave named Raphtalia and takes on the Waves and the world. But will he really find a way to overturn this desperate situation?"
+    },
+    {
+      "id": "tt7131720",
+      "type": "series",
+      "name": "Kakegurui",
+      "poster": "https://image.tmdb.org/t/p/w500/xsZOMx3ojsER12lRHNe7TcT7YqM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n35AGT8JMMcbdPMxXLg4KMUuLx.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Run by a corrupt and sadistic school council, the “system” at Hyakkaou is based on gambling, with losers who cannot cover their debts being demeaned by their peers and forced to serve their debtholders. And if that’s not terrifying enough, some games can result in losing an eye, one’s fingernails, or even their life! But the system is shocked when transfer student Yumeko Jabami arrives. Dark, mysterious and attractive, she’s a wildcard who plays for the thrill of it…"
+    },
+    {
+      "id": "tt12311976",
+      "type": "series",
+      "name": "TONIKAWA: Over the Moon for You",
+      "poster": "https://image.tmdb.org/t/p/w500/jJKTrIfZKoFV66HGMzSa4tkObK0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rnf2BDKeF1sxPEPhAcdvL0auuxr.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Nasa Yuzaki falls in love at first sight after an encounter with the mysterious Tsukasa. When Nasa earnestly confesses his feelings, she replies, \"I'll date you, but only if we're married.\" Nasa and Tsukasa's cute and precious newlywed life of love is about to begin!"
+    },
+    {
+      "id": "tt0480489",
+      "type": "series",
+      "name": "Elfen Lied",
+      "poster": "https://image.tmdb.org/t/p/w500/mYakikF9MYpiRRQKnXQD6ubRHwr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1g7fMpp0c5tOlHoLMABx6LI7gMu.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The Diclonius, a mutated homo sapien that is said to be selected by God and will eventually become the destruction of mankind, possesses two horns in their heads, and has a \"sixth sense\" which gives it telekinetic abilities. Due to this dangerous power, they have been captured and isolated in laboratories by the government. Lucy, a young and psychotic Diclonius, manages to break free of her confines and brutally murder most of the guards in the laboratory, only to get shot in the head as she makes her escape. She survives and manages to drift along to a beach, where two teenagers named Kouta and Yuka discovers her. Having lost her memories, she was named after the only thing that she can now say, \"Nyuu,\" and the two allow her to stay at Kouta's home. However, it appears that the evil \"Lucy\" is not dead just yet..."
+    },
+    {
+      "id": "tt3358020",
+      "type": "series",
+      "name": "Parasyte -the maxim-",
+      "poster": "https://image.tmdb.org/t/p/w500/cXBfjZSdJelu2r0wKD7qCxS71kb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zfk6siC4KRXurG4jJzSXHy9szGQ.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "A species of parasitic aliens descends on Earth and quickly infiltrates humanity by entering the brains of vulnerable targets; insatiable beings that gain total control of their host and are capable of transforming themselves to feed on unsuspecting prey. High school student Shinichi Izumi falls victim to one of these parasites, but the creature fails to take over his brain and ends up in his right hand."
+    },
+    {
+      "id": "tt0161952",
+      "type": "series",
+      "name": "Saint Seiya",
+      "poster": "https://image.tmdb.org/t/p/w500/dhtiYYbob8saEUFWle3aWgVY28M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xqi7xzgzed2TyVuoXBmm6neYGee.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ages ago, the goddess Athena was served by fighters called Saints who channeled the power of the Cosmos within them. Now a youth named Seiya has trained to become a Saint himself by earning the mystical Cloth of Pegasus. He is joined by other Saints with Cloths of their own to fight for Athena."
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://image.tmdb.org/t/p/w500/vR7hwaGQ0ySRoq1WobiNRaPs4WO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
+    },
+    {
+      "id": "tt6357658",
+      "type": "series",
+      "name": "BAKI",
+      "poster": "https://image.tmdb.org/t/p/w500/zILdYTEETOdaigYkoTvifxzdufN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qbxoEhlxNcyr7GjG2SXTShWn32m.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "description": "While martial arts champion Baki Hanma trains hard to surpass his legendary father, five violent death row inmates descend upon Tokyo to take him on."
+    },
+    {
+      "id": "tt9458304",
+      "type": "series",
+      "name": "Dororo",
+      "poster": "https://image.tmdb.org/t/p/w500/mLSJO9lj2RMHdzHJMNMoksmwlbv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lLjIOxGIVnUVBHQFCBYzo7OAMHt.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "During the Warring States period, the young thief Dororo encounters Hyakkimaru, a strange, sightless boy who wields fearsome prosthetics in place of his missing limbs. Parts of Hyakkimaru’s body were traded to a group of 12 demons by his father in exchange for power, but thanks to a kindly medicine man, Hyakkimaru survived his horrifying ordeal. Now he roams the land in search of his missing body, and together he and Dororo will fight to survive in an unforgiving, demon-plagued world."
+    },
+    {
+      "id": "tt11043632",
+      "type": "series",
+      "name": "BEASTARS",
+      "poster": "https://image.tmdb.org/t/p/w500/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/11Pfh4yqjKbOgn5vY3AQD9VU4Vc.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "In a world where beasts of all kinds coexist, a gentle wolf awakens to his own predatory urges as his school deals with a murder within its midst."
+    },
+    {
+      "id": "tt8993398",
+      "type": "series",
+      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "poster": "https://image.tmdb.org/t/p/w500/bZ7ih7sC7VJ7Lmm6177lqwXt5PI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4i7jjgEXSZbp5e2eOM7OeMKP1NU.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Puberty Syndrome—a rumored, mysterious syndrome that only affects those in their puberty. For example, a bunny girl suddenly appeared in front of Sakuta Azusagawa. The bunny girl's real identity is Mai Sakurajima, a teenage celebrity who is currently an inactive high school senior. For some reason, her charming figure does not reflect in the eyes of others. In the course of revealing the mystery behind this phenomenon, Sakuta begins to explore his feelings towards Mai. Set in a city where the skies and seas shine, Sakuta unfolds the meaning behind his bizarre encounters on women with the said syndrome."
+    },
+    {
+      "id": "tt8788458",
+      "type": "series",
+      "name": "The Promised Neverland",
+      "poster": "https://image.tmdb.org/t/p/w500/oBgRCpAbtMpk1v8wfdsIph7lPQE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u7Q2C10SQlhPoKm7ersFL5f991q.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing."
+    },
+    {
+      "id": "tt5249462",
+      "type": "series",
+      "name": "ERASED",
+      "poster": "https://image.tmdb.org/t/p/w500/EljUwZJhpuYfVuSfqY8Pt1xxpH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rRGnjRCHdDl3m3oCVSvo5z2E5c5.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Satoru Fujinuma is a struggling manga artist who has the ability to turn back time and prevent deaths. When his mother is killed he turns back time to solve the mystery, but ends up back in elementary school, just before the disappearance of his classmate Kayo."
+    },
+    {
+      "id": "tt3742982",
+      "type": "series",
+      "name": "Akame ga Kill!",
+      "poster": "https://image.tmdb.org/t/p/w500/rMpvMbSlPbm5QYfFem9fx2Jnttq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3XAGgklKkJhv5M9m5NkfhBYb7l8.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "description": "Young Tatsumi travels to the capital of the Empire in order to earn money for his starving people and encounters a world of unimaginable depravity, dominated by the ruthless Prime Minister who controls the child Emperor. Tatsumi is recruited by Night Raid, a group of assassins dedicated to eliminating corruption by mercilessly killing officials and privileged nobles."
+    },
+    {
+      "id": "tt3837246",
+      "type": "series",
+      "name": "Assassination Classroom",
+      "poster": "https://image.tmdb.org/t/p/w500/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8RCV0YwnmtG0VRX1fZwvFn5e6yv.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?"
+    },
+    {
+      "id": "tt3895150",
+      "type": "series",
+      "name": "Your Lie in April",
+      "poster": "https://image.tmdb.org/t/p/w500/rRjfH3ckTYz8z8aSkJshFL4VyK9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x6jWDL4H9TaBLGEvyej0qKiirBU.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Kousei Arima was a genius pianist until his mother's sudden death took away his ability to play. Each day was dull for Kousei. But, then he meets a violinist named Kaori Miyazono who has an eccentric playing style. Can the heartfelt sounds of the girl's violin lead the boy to play the piano again?"
+    },
+    {
+      "id": "tt13103134",
+      "type": "series",
+      "name": "Horimiya",
+      "poster": "https://image.tmdb.org/t/p/w500/iSOKGl5KIeOCAtigUDCfFZe2cOi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ldUbhEbyI28M6PiAkL0hZ2o8bOT.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A secret life is the one thing they have in common. At school, Hori is a prim and perfect social butterfly, but the truth is she's a brash homebody. Meanwhile, under a gloomy facade, Miyamura hides a gentle heart, along with piercings and tattoos. In a chance meeting, they both reveal a side they've never shown. Could this blossom into something new?"
+    },
+    {
+      "id": "tt0421357",
+      "type": "series",
+      "name": "Fullmetal Alchemist",
+      "poster": "https://image.tmdb.org/t/p/w500/kKOQbCKbGB75h1d3Jlx9Gy4ZTfv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/baQdSpsFReJUxUiQb7CnQYwbqqG.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Two young brothers are raised as alchemists, but when they are severely injured trying to perform a forbidden act, they begin searching for the one thing that can save them; the fabled philosopher's stone."
+    },
+    {
+      "id": "tt2176165",
+      "type": "series",
+      "name": "Another",
+      "poster": "https://image.tmdb.org/t/p/w500/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "When Kouichi arrives at his new school, he immediately senses something frightening in the atmosphere of his new class, something that no student wants to talk about and that seems to be related to a mysterious and silent girl."
+    }
+  ]
+}

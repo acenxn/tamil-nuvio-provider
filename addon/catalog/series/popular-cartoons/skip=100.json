@@ -1,0 +1,235 @@
+{
+  "metas": [
+    {
+      "id": "tt6517102",
+      "type": "series",
+      "name": "Castlevania",
+      "poster": "https://image.tmdb.org/t/p/w500/WzFHnJY44uDERER0xi1jOdoafT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jLE5bsPA9xOKzBWOaOmKbp1DWQS.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "A vampire hunter fights to save a besieged city from an army of otherworldly beasts controlled by Dracula himself."
+    },
+    {
+      "id": "tt10332508",
+      "type": "series",
+      "name": "Primal",
+      "poster": "https://image.tmdb.org/t/p/w500/mf12pRakr3eYdJtv6klQtoznnbU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zBfnpI8883yeQkXK2kpLavHv9Yw.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama",
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "A caveman forms a bond with a dinosaur as they struggle to survive in a hostile world."
+    },
+    {
+      "id": "tt8610082",
+      "type": "series",
+      "name": "Monsters at Work",
+      "poster": "https://image.tmdb.org/t/p/w500/2gxgwhcuSmI5xtexb0t9zGj43FS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2O3ZRECju00Jod6LrVB3uRgZMXK.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Animation"
+      ],
+      "description": "Ever since he was a kid, Tylor Tuskmon has dreamed of becoming a Scarer just like his idol James P. Sullivan, and now that dream is about to come true... or not. The day he arrives at Monsters Incorporated to begin his dream job as a Scarer, he learns that scaring is out and laughter is in! After being reassigned to the Monsters, Inc. Facilities Team, Tylor sets his sights on a new goal: figuring out how to be funny and becoming a Jokester."
+    },
+    {
+      "id": "tt5363918",
+      "type": "series",
+      "name": "Disenchantment",
+      "poster": "https://image.tmdb.org/t/p/w500/1WynayCqKRzrl4cFZR8NOfiDwd6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hHEqDPbO6z4Xje5tOf3Wm1mdMtI.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Set in a ruined medieval city called Dreamland, Disenchantment follows the grubby adventures of a hard-drinking princess, her feisty elf companion and her personal demon."
+    },
+    {
+      "id": "tt0386180",
+      "type": "series",
+      "name": "Drawn Together",
+      "poster": "https://image.tmdb.org/t/p/w500/xhshQ2WgAa5zyXqwRcxKMDwRBGd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3XnIGiGjXfhvWxmOUiu8NFwovCR.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Reality"
+      ],
+      "description": "The world's first animated reality series gathers icons from all corners of the cartoon universe and lets them loose, with plenty of cameras to catch their exploits. Here's what happens when eight cartoon characters stop being polite and start getting real."
+    },
+    {
+      "id": "tt6524350",
+      "type": "series",
+      "name": "Big Mouth",
+      "poster": "https://image.tmdb.org/t/p/w500/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "description": "Teenage friends find their lives upended by the wonders and horrors of puberty in this edgy comedy from real-life pals Nick Kroll and Andrew Goldberg."
+    },
+    {
+      "id": "tt12708542",
+      "type": "series",
+      "name": "Star Wars: The Bad Batch",
+      "poster": "https://image.tmdb.org/t/p/w500/5mHus672nuinyaE0FtqvD0AddcY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sjxtIUCWR74yPPcZFfTsToepfWm.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The 'Bad Batch' of elite and experimental clones make their way through an ever-changing galaxy in the immediate aftermath of the Clone Wars."
+    },
+    {
+      "id": "tt1192169",
+      "type": "series",
+      "name": "Ben 10: Alien Force",
+      "poster": "https://image.tmdb.org/t/p/w500/sEocAE3h5iu8CUNhdx1gHan7QJf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dE28FZ6HKbsM8cJxlYk4WL0vuhU.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "15-year-old Ben Tennyson chooses to once again put on the Omnitrix and discovers that it has recalibrated and can now transform him into 10 brand-new aliens. Joined by his super-powered cousin Gwen Tennyson and his equally powerful former enemy Kevin Levin, Ben is on a mission to find his missing Grandpa Max."
+    },
+    {
+      "id": "tt7658402",
+      "type": "series",
+      "name": "Harley Quinn",
+      "poster": "https://image.tmdb.org/t/p/w500/9Dm1SEh8Wxt8LNNg02exHQ595zg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sNHoOagykUU0WpVBa162w1NP0mP.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Harley Quinn has finally broken things off once and for all with the Joker. Now, she's trying to make it on her own as the criminal Queenpin of Gotham City, with help from Poison Ivy and a ragtag crew of DC castoffs."
+    },
+    {
+      "id": "tt1734135",
+      "type": "series",
+      "name": "Trollhunters: Tales of Arcadia",
+      "poster": "https://image.tmdb.org/t/p/w500/9VZmMzINVdO3ZYGsKItU39pNO2l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oyi9AeavhrKTbISf4tZ83S7xp29.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "genres": [
+        "Family",
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After uncovering a mysterious amulet, an average teen assumes an unlikely destiny and sets out to save two worlds."
+    },
+    {
+      "id": "tt0130417",
+      "type": "series",
+      "name": "The Tom and Jerry Show",
+      "poster": "https://image.tmdb.org/t/p/w500/um2758jtENjV7WwgP56aCPLfQGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/waTv8ADDYO7AVjBQxtakCOjZqOe.jpg",
+      "releaseInfo": "1975",
+      "imdbRating": "7.7",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "description": "The New Tom & Jerry Show is an animated television series produced for Saturday mornings by Hanna-Barbera Productions in association with Metro-Goldwyn-Mayer Television in 1975 for ABC based on the theatrical shorts and characters Tom and Jerry."
+    },
+    {
+      "id": "tt0088631",
+      "type": "series",
+      "name": "ThunderCats",
+      "poster": "https://image.tmdb.org/t/p/w500/6TO2Ma9S6lhlZaXRNH7OVuPwh0U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lWsof34OJY8VV691mZxNq97cKkX.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Kids"
+      ],
+      "description": "The inhabitants of the planet Thundera evacuate just before it is destroyed. They were pursued by a band of mutants. All but one of their escape ships was destroyed. Only a small group of Thunderians (Thundercats) remained. With only half engine power, the group, which was led by Jaga, had to set a course for the nearest planet. Jaga commanded their ship while the other seven were in their stasis tubes. Jaga died on their journey to Third Earth and their ship crashed there. Soon they made friends with various groups in the area and they designed a fortress. Mumm-Ra the centuries-old embodiment of evil, along with the mutants that destroyed the rest of the Thunderians are a constant threat. But Lion-O, the new leader of the Thundercats, with his weapon the \"Sword of Omens\" will help the Thundercats to have a standing chance."
+    },
+    {
+      "id": "tt1722512",
+      "type": "series",
+      "name": "Marvel's Ultimate Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/jK3pc8XOQT8UgdvSjMFk8xLQOxE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gXeCzYmCRBlpbbhhKrYM1ZpIDAA.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "While being trained by S.H.I.E.L.D., Spider-Man battles evil with a new team of teen colleagues."
+    },
+    {
+      "id": "tt2930604",
+      "type": "series",
+      "name": "Star Wars Rebels",
+      "poster": "https://image.tmdb.org/t/p/w500/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8BNjxMJMFp0BgqMh4PyuwZMXxh1.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Set between the events of Star Wars: Episodes III and IV, the story unfolds during a dark time when the evil Galactic Empire is tightening its grip of power on the galaxy. Imperial forces have occupied a remote planet and are ruining the lives of its people. The motley but clever crew of the starship Ghost — cowboy Jedi Kanan, ace pilot Hera, street-smart teenager Ezra, the “muscle” Zeb, warrior firebrand Sabine, and cantankerous old astromech droid Chopper — is among a select few who are brave enough to stand against the Empire. Together, they will face threatening new villains, encounter colorful adversaries, embark on thrilling adventures, and become heroes with the power to ignite a rebellion."
+    },
+    {
+      "id": "tt10231312",
+      "type": "series",
+      "name": "Inside Job",
+      "poster": "https://image.tmdb.org/t/p/w500/qwJUDMJ4i3KBYjeUFK9Js87iJEa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tiLJNqQuCwIIgK30iavU6x0SFQj.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "description": "For employees of the Deep State, conspiracies aren't just theories — they're fact. And keeping them a secret is a full-time job."
+    }
+  ]
+}

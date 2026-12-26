@@ -1,6 +1,94 @@
 {
   "metas": [
     {
+      "id": "tt7715202",
+      "type": "movie",
+      "name": "Sarkar",
+      "poster": "https://image.tmdb.org/t/p/w500/plaMZ1r11u7D9JTd4vkmhQJlYfa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dhifkRV8UMaZgE4lS6yIT82n3xt.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "5.7",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "NRI corporate Sundar Ramasamy comes to India to vote, only to learn that his vote has already been cast. While he reclaims his right legally, it also sets in motion a chain of events that eventually lead to him entering the political fray, trying to change the system."
+    },
+    {
+      "id": "tt0367495",
+      "type": "movie",
+      "name": "Anbe Sivam",
+      "poster": "https://image.tmdb.org/t/p/w500/nT556HbikCCLABe8xQ4zQ2QIb0O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9QaebfA43SkffIy6sDFje5q0jdk.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Anbarasu, an arrogant advertisement director, and Nallasivam, a physically deformed social activist, meet while waiting for a flight in Bhubaneswar. Both men are desperate to reach Chennai: the former has to attend his upcoming wedding, and the latter has to deliver a ₹32 lakh compensation to a group of union workers. Heavy rainfall causes total flight cancellations and floods the city, leaving Anbarasu with no choice but to share a hotel room with Sivam for the night, and soon, the pair find themselves embarking on a journey to Chennai together."
+    },
+    {
+      "id": "tt8042292",
+      "type": "movie",
+      "name": "Kannum Kannum Kollaiyadithaal",
+      "poster": "https://image.tmdb.org/t/p/w500/mwIdGye0iAmaHCBAqzfiHoRb0f2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ihc061apXLejGlSm0o9zBS096mW.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Two wily online scammers mend their fraudulent ways after meeting the girls of their dreams — until a deceitful discovery throws their world for a loop."
+    },
+    {
+      "id": "tt0112553",
+      "type": "movie",
+      "name": "Bombay",
+      "poster": "https://image.tmdb.org/t/p/w500/g1FXpdQogl84eztCsLI3h8Kmp69.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mxpBKB25cWU8YahkWyn1i5OJ04y.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A Hindu man and a Muslim woman fall in love in a small village and move to Mumbai, where they have two children. However, growing religious tensions and erupting riots threaten to tear the family apart."
+    },
+    {
+      "id": "tt4991384",
+      "type": "movie",
+      "name": "Visaranai",
+      "poster": "https://image.tmdb.org/t/p/w500/3Mkx7h2NqMHFKezc0uuZUxqeiwD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oqHhm3GPIPVw4Pip2TgREJ9WmlA.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Pandi and his friends, immigrant workers in Andhra Pradesh, are picked up by cops for a crime they never committed. And thus begins their nightmare, where they become pawns in a vicious game where the voiceless are strangled by those with power."
+    },
+    {
+      "id": "tt2585562",
+      "type": "movie",
+      "name": "Pizza",
+      "poster": "https://image.tmdb.org/t/p/w500/mdcEraw1DFG3INWiRkuaOc0xV6o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y7fySMqq4A8RkXSkeqsFx0wlLuJ.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
+      "genres": [
+        "Thriller",
+        "Comedy",
+        "Romance",
+        "Horror"
+      ],
+      "description": "Michael, a pizza delivery boy, lives with Anu, an aspiring horror fiction writer. One day, on a delivery run, he goes to a bungalow, where mysterious events begin to unfold."
+    },
+    {
       "id": "tt9260636",
       "type": "movie",
       "name": "Bigil",
@@ -74,6 +162,20 @@
       "description": "A law student from a lower caste begins a friendship with his classmate, a girl who belongs to a higher caste, and the men in her family start giving him trouble over this."
     },
     {
+      "id": "tt1180583",
+      "type": "movie",
+      "name": "Vaaranam Aayiram",
+      "poster": "https://image.tmdb.org/t/p/w500/3PxkiDTObsws7pzkdUiHCjOxVA4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f27VwvczS7VqAwDwVChQrQqprFX.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A son deals with the death of his father and examines how their relationship influences him through growing up, romance, tragedy and adventure."
+    },
+    {
       "id": "tt3822396",
       "type": "movie",
       "name": "Velaiyilla Pattathari",
@@ -104,18 +206,179 @@
       "description": "A guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?"
     },
     {
-      "id": "tt1705772",
+      "id": "tt9263550",
       "type": "movie",
-      "name": "Mankatha",
-      "poster": "https://image.tmdb.org/t/p/w500/tZnDKJyUYfZKKPfBgVheU9vKlUo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7ww65iiS05l5qc1dGi0Q2Jswnrg.jpg",
-      "releaseInfo": "2011",
+      "name": "Rocketry: The Nambi Effect",
+      "poster": "https://image.tmdb.org/t/p/w500/o7A1agEoXvwyyOmIbHnUhfnC34j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nkdXBPZmX7i2Dt8MKSYjmPPF7ov.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "description": "The story of the great Indian rocket scientist, Shri Nambi Narayanan's life, a true patriot, who was turned into a villain in the blink of an eye after being falsely accused of treason."
+    },
+    {
+      "id": "tt6929642",
+      "type": "movie",
+      "name": "Kaala",
+      "poster": "https://image.tmdb.org/t/p/w500/xVAZZN4Av3e6YxwLgUWTYDNtta1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fwoJ2KvqWHpdVW6HC6x0DpDEpJ.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Karikaalan consistently fights to keep the people of Dharavi, a slum in Mumbai, safe from the clutches of mighty politicians and the land mafia don, Hari Dhadha."
+    },
+    {
+      "id": "tt6186910",
+      "type": "movie",
+      "name": "Imaikkaa Nodigal",
+      "poster": "https://image.tmdb.org/t/p/w500/mHkeMrAqW4TnRkeI1Xl8qwuGyPg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6TKLf5HdE8bCkzHvhmL5xctim6g.jpg",
+      "releaseInfo": "2018",
       "imdbRating": "6.9",
       "genres": [
         "Action",
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "description": "A CBI officer goes in search of a ruthless serial killer. Things get worse when the murderer targets the former and her family"
+    },
+    {
+      "id": "tt6522546",
+      "type": "movie",
+      "name": "Spyder",
+      "poster": "https://image.tmdb.org/t/p/w500/tjHOHJ8RtmUle2tSpyumEf4ryeh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bmqA5ZGbuHx23pIbIBnAfd5qSa8.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "5.3",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "A surveillance expert who wants to help people comes across a foe who is the very definition of evil. Can he stop the man before he destroys everything?"
+    },
+    {
+      "id": "tt1725795",
+      "type": "movie",
+      "name": "7Aum Arivu",
+      "poster": "https://image.tmdb.org/t/p/w500/lsQGGZxIztBnk5HzAu79Ug6TKpu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2puhyqxtRfWhPDCuxXa2KyaLIW5.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Science Fiction",
         "Thriller"
       ],
-      "description": "Vinayak, a suspended cop, helps a group of four men rob cricket betting money amounting to 500 crores INR. When it comes to splitting the amount, betrayal hits the team hard and a chase ensues."
+      "description": "A genetic engineering student tries to bring back the skills of a legend of the past and use his skills to save India from a deadly virus attack by China."
+    },
+    {
+      "id": "tt11581174",
+      "type": "movie",
+      "name": "Karnan",
+      "poster": "https://image.tmdb.org/t/p/w500/z5SxDcVWa9nokynVqBHb2IKk78J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t4BafoETA8JKbB9x5cbqEA5gLMU.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "description": "A fearless young villager rises against caste oppression and ruthless policing to win basic dignity and transit rights for his isolated community."
+    },
+    {
+      "id": "tt2678948",
+      "type": "movie",
+      "name": "Jilla",
+      "poster": "https://image.tmdb.org/t/p/w500/kUBsvLoyzgxTqTvuiE0PmJHpsRU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n06GR0Jmd1gwglNVKdyJIphQG3d.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "5.7",
+      "genres": [
+        "Action"
+      ],
+      "description": "Shakthi is the adopted son of Sivan, a powerful gangster based in Madurai. Although Shakthi bitterly hates the police, he is forced to become a policeman at his father's behest."
+    },
+    {
+      "id": "tt2123129",
+      "type": "movie",
+      "name": "3",
+      "poster": "https://image.tmdb.org/t/p/w500/3JB3worSWdCp64oGxpncfotoAG0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7FR9Srj28AWUAojaUVjSYn1rcp8.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Ram and Janani are high school sweethearts who eventually get married. However, Janani is mystified when Ram commits suicide all of a sudden and she tries to find out the truth behind his death."
+    },
+    {
+      "id": "tt4020624",
+      "type": "movie",
+      "name": "Lingaa",
+      "poster": "https://image.tmdb.org/t/p/w500/595P2VmfbSOegsfAWK9A5j9MFoG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dlV2XKessikY1fEk0BGsJPvSSqo.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "5.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "After being turned down by the ruling Britons, the rightful heir to a famous dynasty inspires local villagers to build a dam themselves. A small-time thief reforms after learning about the role played by his grandfather in building a dam."
+    },
+    {
+      "id": "tt2877108",
+      "type": "movie",
+      "name": "Soodhu Kavvum",
+      "poster": "https://image.tmdb.org/t/p/w500/xItyli68pnToohrriXVhWlKe15B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mCprpDjgemFqjKvfbxDJUfR9JWy.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Dass specialises in small time kidnapping and has his own set of rules. The primary and most important among them is not to get involved with influential people. Three jobless youngsters meet Dass and the four take up an assignment for a hefty sum that throws away this primary rule and end up being chased by a dreaded policeman."
+    },
+    {
+      "id": "tt1451409",
+      "type": "movie",
+      "name": "Pokkiri",
+      "poster": "https://image.tmdb.org/t/p/w500/uuLSscvrnDcxE9e0peMGRHbY2IW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bQK2y9E17dCeii0NmGUoUW1jPBg.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Crime",
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Tamizh, a hardened criminal who does dirty jobs for money, falls in love with Shruthi, a charming girl, who hates his violent nature. His true purpose and identity are revealed after a turn of events."
+    },
+    {
+      "id": "tt5867800",
+      "type": "movie",
+      "name": "Aruvi",
+      "poster": "https://image.tmdb.org/t/p/w500/dqyDZ3B5R7OrTjioigQ7kqt20eH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8Tk0pyAAdq0KFgeV9leRgEbNVT2.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A gentle girl born and brought up amidst the ever growing eco-social-consumeristic environment finds it difficult to fit in the society. She decides to take it hard on the people."
     }
   ]
 }

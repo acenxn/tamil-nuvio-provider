@@ -1,52 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0168366",
-      "type": "series",
-      "name": "Pokémon",
-      "poster": "https://image.tmdb.org/t/p/w500/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
-    },
-    {
-      "id": "tt4549142",
-      "type": "series",
-      "name": "Elena of Avalor",
-      "poster": "https://image.tmdb.org/t/p/w500/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7xO1zDXvTZAqccijxA77gMNkR87.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "The story of a brave teenager who has saved her kingdom from an evil sorceress and must now learn to rule as a crown princess until she’s old enough to be queen."
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-    },
-    {
       "id": "tt0760437",
       "type": "series",
       "name": "Ben 10",
@@ -64,439 +18,19 @@
       "description": "When 10-year-old Ben Tennyson discovers a mysterious device, he gains the power to change into ten different alien heroes, each with uniquely awesome powers. With such abilities at his disposal, Ben realizes a greater responsibility to help others and stop evildoers, but that doesn't mean he's above a little superpowered mischief now and then."
     },
     {
-      "id": "tt10231312",
+      "id": "tt1192169",
       "type": "series",
-      "name": "Inside Job",
-      "poster": "https://image.tmdb.org/t/p/w500/qwJUDMJ4i3KBYjeUFK9Js87iJEa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tiLJNqQuCwIIgK30iavU6x0SFQj.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Animation"
-      ],
-      "description": "For employees of the Deep State, conspiracies aren't just theories — they're fact. And keeping them a secret is a full-time job."
-    },
-    {
-      "id": "tt0165052",
-      "type": "series",
-      "name": "The New Adventures of Winnie the Pooh",
-      "poster": "https://image.tmdb.org/t/p/w500/c6GAZawF8ssx1v8zsunhDNsq8If.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pFRX1VUIm0j7a9VI1lQke9tOMZY.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.7",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "An American animated children's television series inspired by A. A. Milne's Winnie-the-Pooh stories."
-    },
-    {
-      "id": "tt0103530",
-      "type": "series",
-      "name": "Roundhouse",
-      "poster": "https://image.tmdb.org/t/p/w500/ump8G8r65DgY4ErnucAqrMjunEN.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
-      "genres": [
-        "Kids",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Roundhouse is an American sketch comedy television series that aired on Nickelodeon from 1992 through 1996."
-    },
-    {
-      "id": "tt29899148",
-      "type": "series",
-      "name": "Jurassic World: Chaos Theory",
-      "poster": "https://image.tmdb.org/t/p/w500/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
-      "releaseInfo": "2024",
+      "name": "Ben 10: Alien Force",
+      "poster": "https://image.tmdb.org/t/p/w500/sEocAE3h5iu8CUNhdx1gHan7QJf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dE28FZ6HKbsM8cJxlYk4WL0vuhU.jpg",
+      "releaseInfo": "2008",
       "imdbRating": "8.3",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Family"
-      ],
-      "description": "The Camp Cretaceous gang comes together to unravel a mystery when they discover a global conspiracy that brings danger to dinosaurs — and to themselves."
-    },
-    {
-      "id": "tt1925095",
-      "type": "series",
-      "name": "My Generation",
-      "releaseInfo": "2010",
-      "description": "My Generation, hosted by Leeza Gibbons, is a lively lifestyle show covering issues from health and money to relationships and enjoying life. It also profiles inspiring individuals who make a difference by giving back. One full episode called, “Quiet Heroes”, nominated for an Emmy Award, includes stories about a running club started to help homeless men get back on their feet and African American Giving Circles."
-    },
-    {
-      "id": "tt10684374",
-      "type": "series",
-      "name": "The Ghost and Molly McGee",
-      "poster": "https://image.tmdb.org/t/p/w500/u86g1KKPwsysQx6gA9LJt93xrtA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p2NeKlgduO58dORS0Fim1BXVaZu.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "When a curse from Scratch backfires, he finds himself forever bound to Molly. Despite that, Scratch and Molly form an unlikely friendship that guides each of them through the ups and downs of their respective worlds!"
-    },
-    {
-      "id": "tt1865718",
-      "type": "series",
-      "name": "Gravity Falls",
-      "poster": "https://image.tmdb.org/t/p/w500/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Mystery",
-        "Family",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon."
-    },
-    {
-      "id": "tmdb:44374",
-      "type": "series",
-      "name": "Ben 10: Omniverse",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tt28480255",
-      "type": "series",
-      "name": "Ninja Kamui",
-      "poster": "https://image.tmdb.org/t/p/w500/A7mYSloFonDcQtHTqyLqEg9rIkh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/834v3mld18rCJuIUYC2JJvthifT.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Action & Adventure"
-      ],
-      "description": "A team of assassins exacts a bloody retribution on Joe Logan – a former ninja who escaped his clan – and his family for betraying their ancient code. Rising from his seeming \"death,\" Joe will re-emerge as his former self – Ninja Kamui – to avenge his family and friends and bring down the very clan that made him."
-    },
-    {
-      "id": "tt1307224",
-      "type": "series",
-      "name": "Kid vs. Kat",
-      "poster": "https://image.tmdb.org/t/p/w500/gZoKC6Ltlia89f5Nrj4Or5duXPy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sEOXPdfhXcZwxLAFEqkhuSIHquL.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Family",
-        "Kids"
-      ],
-      "description": "Ten-year-old Coop Burtonburger's life takes a turn for the worse when his little sister, Millie, brings home a mysterious stray cat who, in reality, is an evil cybernetic alien in disguise. To make matters worse, neither his family nor anyone else believes him, except for his best friend, Dennis. Now, Coop risks his life every day as he attempts to foil the cat's diabolical schemes and prove to the world that the family pet is an evil mastermind."
-    },
-    {
-      "id": "tt0259141",
-      "type": "series",
-      "name": "Jackie Chan Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/by2GTFpd2BQ5uJxWPlfcmfrNrfB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cjvyqIvCKQtUzd3J5TbVnCFbSNZ.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.1",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Archaeologist Jackie Chan joins forces with his adventurous 11-year-old niece, Jade, to race around the world in search of twelve powerful magical talismans before they fall into the hands of the sinister Dark Hand crime syndicate. Along the way, they're aided by Uncle, Jackie's eccentric yet brilliant uncle, whose ancient knowledge and mystical expertise often prove to be the key to defeating dark forces."
-    },
-    {
-      "id": "tt2795864",
-      "type": "series",
-      "name": "The New Adventures of Peter Pan",
-      "poster": "https://image.tmdb.org/t/p/w500/o1ZhgwAHX2OqdG3XyF7GryKKTUp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/olOGyGEOpv3d1011RLoD8cmFaEp.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "5.5",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Family"
-      ],
-      "description": "Featuring first-in-class animation, comedy and adventure, The New Adventures of Peter Pan transports Peter Pan, Wendy, John, Michael and the Lost Boys and Girls to wondrous places that often turn out to be far more dangerous than anyone would have ever expected! In order to keep Neverland safe from Captain Hook, Peter and his friends fly head on into adventure to protect their right to never grow up."
-    },
-    {
-      "id": "tt0115218",
-      "type": "series",
-      "name": "Iron Man",
-      "poster": "https://image.tmdb.org/t/p/w500/i8bNw4L6PkEn9hkIVX3oxNISrr9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dLlymUGv7SonWkvPJAr3peh4uCj.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Industrialist Tony Stark leads a private team of superheroes as Iron Man against the forces of evil."
-    },
-    {
-      "id": "tt0417299",
-      "type": "series",
-      "name": "Avatar: The Last Airbender",
-      "poster": "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
-    },
-    {
-      "id": "tt39957390",
-      "type": "series",
-      "name": "Bass X Machina",
-      "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animation",
-        "Western",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family."
-    },
-    {
-      "id": "tt0278238",
-      "type": "series",
-      "name": "Samurai Jack",
-      "poster": "https://image.tmdb.org/t/p/w500/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/CrVAqxtdmvelqVcj8pVeQg7wNV.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.4",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure",
-        "Animation"
-      ],
-      "description": "A great warrior is displaced to the distant future by the evil shape-shifting wizard Aku. The world has become a bleak place under the rule of Aku, segregated into fantastic tribes and ruled by Aku's evil robot warlords. Jack travels this foreign landscape in search of a time portal that can return him to his home time so he can \"undo the future that is Aku!\"."
-    },
-    {
-      "id": "tt0213341",
-      "type": "series",
-      "name": "Dinosaucers",
-      "poster": "https://image.tmdb.org/t/p/w500/3x79WIHve9Az6N61jQItrfuqW3C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j9OV2wlBJkKvNDFReDQlQ7FIMK8.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Action & Adventure",
-        "Family"
-      ],
-      "description": "Dinosaucers is an animated television series co-produced in the United States and Canada. It was created by DIC Entertainment which has done the overseas animation and in association with Ellipse Programmé and Nelvana. This animated program originally aired in syndication in the USA in 1987 by Coca-Cola Telecommunications. 65 total episodes were made throughout the show's broadcasting, but it only lasted one season during the 1987-1988 television season.\n\nThe show's first 21 episodes can be purchased individually by episode or as a set from online retailer Amazon.com.\n\nThere were originally plans by Galoob to release a Dinosaucers toyline, and prototype figures were produced; however, the line was scrapped after the show was canceled. The toys included Stego, Bronto-Thunder, Allo, Bonehead, Plesio, Quackpot, Ankylo, and Genghis Rex."
-    },
-    {
-      "id": "tt13351446",
-      "type": "series",
-      "name": "Spirit Rangers",
-      "poster": "https://image.tmdb.org/t/p/w500/o7NV5naNFB1kv0NZTJMKPQ4H0gl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m4U8TXHBK1G5lmDJS02xiEPUYkU.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Kids",
-        "Animation",
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "description": "Native American siblings Kodi, Summer and Eddy have a secret: They’re \"Spirit Rangers\" who help protect the national park they call home!"
-    },
-    {
-      "id": "tt0220880",
-      "type": "series",
-      "name": "Courage the Cowardly Dog",
-      "poster": "https://image.tmdb.org/t/p/w500/dzD8EWDvtg7rBCINu0RCH5EUejh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
-    },
-    {
-      "id": "tt0287212",
-      "type": "series",
-      "name": "Drudge",
-      "releaseInfo": "1995",
-      "imdbRating": "7.0",
-      "description": "Drudge is a television series on Fox News Channel hosted by Matt Drudge. Drudge left the show in 1999 after network executives refused to let him show a picture of 21-week old fetus."
-    },
-    {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "INVINCIBLE",
-      "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
-    },
-    {
-      "id": "tt3061046",
-      "type": "series",
-      "name": "Steven Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/qkcZqbfvXEenUAwoFi6YTBB3WLO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e5YSF0Inv9eL77jv2WQtNOOB3Bg.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Family"
-      ],
-      "description": "A young boy takes his mother's place in a group of gemstone-based beings, and must learn to control his powers."
-    },
-    {
-      "id": "tt0106064",
-      "type": "series",
-      "name": "Power Rangers",
-      "poster": "https://image.tmdb.org/t/p/w500/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i01wnWz0Z3rMATqbkAVLHEaGbNP.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "7.1",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters."
-    },
-    {
-      "id": "tt0092345",
-      "type": "series",
-      "name": "DuckTales",
-      "poster": "https://image.tmdb.org/t/p/w500/l39HDf6WYzV8VLY5EnCRC81DWOy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xITlloKrbhwDsY1L8eaMMHHXCf.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
-    },
-    {
-      "id": "tt24215446",
-      "type": "series",
-      "name": "Mechamato",
-      "poster": "https://image.tmdb.org/t/p/w500/jagT7HipKPJ09alDcQgyiNYqUpS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b1GjqdWiUm1WnIL1AMKzNrBLkt1.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "9.3",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "A creative young boy named Amato befriends MechaBot, a powerful robot capable of transforming everyday objects into advanced devices. Together with his friends, they become Mechamato and protect Kota Hilir by capturing dangerous rogue robots."
-    },
-    {
-      "id": "tt0105935",
-      "type": "series",
-      "name": "Aladdin",
-      "poster": "https://image.tmdb.org/t/p/w500/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "Coming on the heels of the direct-to-video sequel The Return of Jafar, the series picked up where that installment left off, with Aladdin now living in the palace, engaged to beautiful and spunky Princess Jasmine. \"Al\" and Jasmine went together into peril among sorcerers, monsters, thieves, and more. Monkey sidekick Abu, the animated Magic Carpet, and the fast-talking, shape-shifting Genie came along to help, as did sassy, complaining parrot Iago, formerly Jafar’s pet but now an antihero."
-    },
-    {
-      "id": "tt4215734",
-      "type": "series",
-      "name": "Be Cool, Scooby-Doo!",
-      "poster": "https://image.tmdb.org/t/p/w500/rJksJvJnvrVQL9dMdqy1XwjD5KQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cbX2t9bg9rhpmABQYI5tLbxT3xD.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Family"
-      ],
-      "description": "The gang decide to go traveling in the Mystery Machine, seeking fun and adventure during what could possibly be their last summer break together. However, havoc-wreaking monsters seem to be drawn to them, appearing almost every stop of the way."
-    },
-    {
-      "id": "tt2918872",
-      "type": "series",
-      "name": "BoBoiBoy",
-      "poster": "https://image.tmdb.org/t/p/w500/zRZ1Y90mhKXrLDYnnfJf4By8hca.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j6b8PmmENSGvBXrUW1aCQsJHT7L.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "A kid name boboiboy found out there was an alien that try to invade their planet.a robot name ochobot give boboiboy and his friend a power to save their planet"
-    },
-    {
-      "id": "tt0213363",
-      "type": "series",
-      "name": "Oggy and the Cockroaches",
-      "poster": "https://image.tmdb.org/t/p/w500/aFAN9aKm0OblOr30ROejJCV8rGf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fVO7r9tAnauny8DAqbetlQ1tVtu.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Oggy, an anthropomorphic cat, would prefer to spend his days watching television and eating, but is continuously pestered by three roaches: Joey, Marky and Dee Dee. The cockroaches' slapstick mischief ranges from plundering Oggy's refrigerator to hijacking the train he just boarded. In many situations Oggy is also helped by Jack, who is more violent and short-tempered than him and is also annoyed by the cockroaches. Bob, a short-tempered bulldog, also appears in the show, and is Oggy's neighbor."
+      "description": "15-year-old Ben Tennyson chooses to once again put on the Omnitrix and discovers that it has recalibrated and can now transform him into 10 brand-new aliens. Joined by his super-powered cousin Gwen Tennyson and his equally powerful former enemy Kevin Levin, Ben is on a mission to find his missing Grandpa Max."
     },
     {
       "id": "tt1622696",
@@ -515,82 +49,51 @@
       "description": "With his secret identity now revealed to the world, Ben Tennyson continues to fight evil as a superhero with the help of the newly acquired Ultimatrix."
     },
     {
-      "id": "tt1192169",
+      "id": "tt2293002",
       "type": "series",
-      "name": "Ben 10: Alien Force",
-      "poster": "https://image.tmdb.org/t/p/w500/sEocAE3h5iu8CUNhdx1gHan7QJf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dE28FZ6HKbsM8cJxlYk4WL0vuhU.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.3",
+      "name": "Ben 10: Omniverse",
+      "poster": "https://image.tmdb.org/t/p/w500/Re9I5tauOspaJxYCIqRqavKT4F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2FCDydVqTYsIO0d16DT32nxm7g8.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.2",
       "genres": [
+        "Action & Adventure",
         "Animation",
         "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "15-year-old Ben Tennyson chooses to once again put on the Omnitrix and discovers that it has recalibrated and can now transform him into 10 brand-new aliens. Joined by his super-powered cousin Gwen Tennyson and his equally powerful former enemy Kevin Levin, Ben is on a mission to find his missing Grandpa Max."
-    },
-    {
-      "id": "tt6148376",
-      "type": "series",
-      "name": "Ben 10",
-      "poster": "https://image.tmdb.org/t/p/w500/a4H0UR7aUkGZlT6Q9r9grBrjJWR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t1cHoPn9Igq4eKavtauVourdLFv.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "5.9",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "With the fifth offshoot of the \"Ben 10\" franchise, the animated series returns to its roots and its original name, bringing 10-year-old Benjamin \"Ben\" Tennyson, his cousin Gwen, and Grandpa Max back to life on a new summer vacation journey. As in the original, the stories in the remake of the series also spin around an alien wristwatch called \"the Omnitrix,\" with the help of Ben can turn into ten different aliens, which come up with different supernatural powers. He fights enemy aliens and experiences with his grandfather and cousin the most exciting vacation imaginable."
-    },
-    {
-      "id": "tt3559124",
-      "type": "series",
-      "name": "The Tom and Jerry Show",
-      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy",
         "Kids"
       ],
-      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
+      "description": "A year after the events that took place during the \"Final Battle\" and equipped with an all-new completed Omnitrix, 16-year-old Ben Tennyson has to face new enemies."
     },
     {
-      "id": "tt13854248",
+      "id": "tt0259141",
       "type": "series",
-      "name": "The Legend of Hanuman",
-      "poster": "https://image.tmdb.org/t/p/w500/5PBsrG43twpomowfSHjNfug7FWF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jdMiCJqZQn2yyHYZbdUl3btvtGF.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.5",
+      "name": "Jackie Chan Adventures",
+      "poster": "https://image.tmdb.org/t/p/w500/by2GTFpd2BQ5uJxWPlfcmfrNrfB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cjvyqIvCKQtUzd3J5TbVnCFbSNZ.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Archaeologist Jackie Chan joins forces with his adventurous 11-year-old niece, Jade, to race around the world in search of twelve powerful magical talismans before they fall into the hands of the sinister Dark Hand crime syndicate. Along the way, they're aided by Uncle, Jackie's eccentric yet brilliant uncle, whose ancient knowledge and mystical expertise often prove to be the key to defeating dark forces."
+    },
+    {
+      "id": "tt0417299",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.8",
       "genres": [
         "Animation",
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "description": "When the power-hungry Ravan tore through the world to unleash evil, in his way stood a humble vaanar awoken to his divinity to become an immortal legend. The series follows Hanuman and his transformation from a mighty warrior to a god and how Hanuman became the beacon of hope amidst the harrowing darkness."
-    },
-    {
-      "id": "tt4839610",
-      "type": "series",
-      "name": "We Bare Bears",
-      "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "Three brother bears awkwardly attempt to find their place in civilized  society, whether they're looking for food, trying to make human friends,  or scheming to become famous on the internet. Grizzly, Panda and Ice  Bear stack atop one another when they leave their cave and explore the  hipster environs of the San Francisco Bay Area, and it's clear the  siblings have a lot to learn about a technologically driven world. By  their side on many adventures are best friend Chloe (the only human  character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka  Bigfoot."
+      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
     },
     {
       "id": "tt1695360",
@@ -640,6 +143,21 @@
       "description": "Shin-chan, the boy next door, is a walking disaster, creating chaos wherever he goes. With the body of a child and the mind of an adult, Shinchan is wreaking more havoc than any child before. Shin-chan is carefree, optimistic and gets excited about everything. This 5 year-old likes to do things his way."
     },
     {
+      "id": "tt0168366",
+      "type": "series",
+      "name": "Pokémon",
+      "poster": "https://image.tmdb.org/t/p/w500/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
+    },
+    {
       "id": "tt2787558",
       "type": "series",
       "name": "Ninja Hattori-kun",
@@ -657,16 +175,21 @@
       "description": "11-year-old Kenichi Mitsuba is an average kid who goes to secondary school and struggles with his studies, he is very stubborn and is very lazy and therefore always ends up frustrating his parents and teacher. He loves to find an easy way of things. He befriends Hattori Kanzo, a ninja from the Iga Clan, and he becomes part of the Mitsuba family along with his brother, Shinzo and his ninja dog, Shishimaru. Hattori helps Kenichi with his problems, and constantly keeps an eye on him, as a good friend. The main antagonist Kemumaki, a Koga ninja and his ninja cat, Kagechiyo always troubles Kenichi, mainly because of their feud over one girl, Yumeko. Kenichi asks Hattori to take revenge as a recurring storyline in many episodes. Although Hattori is a good friend, Kenichi sometimes fights with Hattori due to misunderstandings created by Kemumaki. Sometimes Jippou, Togejirou and Tsubame help him."
     },
     {
-      "id": "tmdb:346924",
+      "id": "tt0213363",
       "type": "series",
-      "name": "Tom and Jerry: The Golden Era Anthology (1940–1958)",
-      "poster": "https://image.tmdb.org/t/p/w500/gC3Q3UAmS7lsNkz60zofqsPqmF4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lkz33M1UNLbn54xY0FcxpKlyBjg.jpg",
-      "releaseInfo": "1940",
+      "name": "Oggy and the Cockroaches",
+      "poster": "https://image.tmdb.org/t/p/w500/aFAN9aKm0OblOr30ROejJCV8rGf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fVO7r9tAnauny8DAqbetlQ1tVtu.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.5",
       "genres": [
         "Animation",
-        "Comedy"
-      ]
+        "Comedy",
+        "Family",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Oggy, an anthropomorphic cat, would prefer to spend his days watching television and eating, but is continuously pestered by three roaches: Joey, Marky and Dee Dee. The cockroaches' slapstick mischief ranges from plundering Oggy's refrigerator to hijacking the train he just boarded. In many situations Oggy is also helped by Jack, who is more violent and short-tempered than him and is also annoyed by the cockroaches. Bob, a short-tempered bulldog, also appears in the show, and is Oggy's neighbor."
     },
     {
       "id": "tt0280277",
@@ -780,6 +303,23 @@
       "description": "Shaun the Sheep thinks and acts like a person in a barnyard, which usually gets him into trouble. The farmer's sheepdog, Bitzer, tries to keep Shaun and his friends out of trouble. The farmer is oblivious to the humanlike features of his flock, who are like one big, happy family."
     },
     {
+      "id": "tt0220880",
+      "type": "series",
+      "name": "Courage the Cowardly Dog",
+      "poster": "https://image.tmdb.org/t/p/w500/dzD8EWDvtg7rBCINu0RCH5EUejh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
+    },
+    {
       "id": "tt4570986",
       "type": "series",
       "name": "Little Bheem",
@@ -814,6 +354,36 @@
       "description": "Inspired by the characters of Lot Pot Comics, Motu Patlu is a lively comic caper for the kids as well as the entire family. Set in the beautiful city of Furfuri Nagariya, the story is about Motu and Patlu, who are as similar as chalk and cheese. The Awesome Twosome are always on an adventurous expedition and have an uncanny ability to get into tricky situations every single day! It was premiered on 16 October 2012, beginning with the episode \"John Banega Don\". It focuses on two friends, Motu and Patlu, living in the fictional city Furfuri Nagar."
     },
     {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
+    },
+    {
+      "id": "tt4839610",
+      "type": "series",
+      "name": "We Bare Bears",
+      "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Three brother bears awkwardly attempt to find their place in civilized  society, whether they're looking for food, trying to make human friends,  or scheming to become famous on the internet. Grizzly, Panda and Ice  Bear stack atop one another when they leave their cave and explore the  hipster environs of the San Francisco Bay Area, and it's clear the  siblings have a lot to learn about a technologically driven world. By  their side on many adventures are best friend Chloe (the only human  character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka  Bigfoot."
+    },
+    {
       "id": "tt1305826",
       "type": "series",
       "name": "Adventure Time",
@@ -827,6 +397,23 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo."
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Gravity Falls",
+      "poster": "https://image.tmdb.org/t/p/w500/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Mystery",
+        "Family",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon."
     },
     {
       "id": "tt0343314",
@@ -1054,6 +641,21 @@
       "description": "Three adolescent boys, Ed, Edd \"Double D\", and Eddy, collectively known as \"the Eds\", constantly invent schemes to make money from their peers to purchase their favorite confectionery, jawbreakers. Their plans usually fail though, leaving them in various predicaments."
     },
     {
+      "id": "tt0278238",
+      "type": "series",
+      "name": "Samurai Jack",
+      "poster": "https://image.tmdb.org/t/p/w500/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/CrVAqxtdmvelqVcj8pVeQg7wNV.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Animation"
+      ],
+      "description": "A great warrior is displaced to the distant future by the evil shape-shifting wizard Aku. The world has become a bleak place under the rule of Aku, segregated into fantastic tribes and ruled by Aku's evil robot warlords. Jack travels this foreign landscape in search of a time portal that can return him to his home time so he can \"undo the future that is Aku!\"."
+    },
+    {
       "id": "tt0366005",
       "type": "series",
       "name": "Danny Phantom",
@@ -1135,6 +737,51 @@
       "description": "Masha is an energetic three-year-old who can’t seem to keep herself out of trouble. Bear is a warm, fatherly figure that does his best to guide his friend and keep her from harm, often ending up the unintended victim of her misadventures."
     },
     {
+      "id": "tt0433286",
+      "type": "series",
+      "name": "Dragon Booster",
+      "poster": "https://image.tmdb.org/t/p/w500/8cZfTI1IoAI8kqem5gRVaAUkQa2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a6Dgj1pkJHyxX6YbveusEkjW61Z.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Artha Penn, a stable boy becomes a Dragon Booster, a hero to protect the world from the impending Dragon-Human war and unite humans and dragons for all time."
+    },
+    {
+      "id": "tt0112197",
+      "type": "series",
+      "name": "Timon and Pumbaa",
+      "poster": "https://image.tmdb.org/t/p/w500/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/px5mLaDKXmRAp9MxVGaXswmzDyh.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Family"
+      ],
+      "description": "Set after the events of the \"The Lion King,\" follow Timon and Pumbaa as they go on misadventures in the jungle, as well as across the globe in various."
+    },
+    {
+      "id": "tt0106064",
+      "type": "series",
+      "name": "Power Rangers",
+      "poster": "https://image.tmdb.org/t/p/w500/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i01wnWz0Z3rMATqbkAVLHEaGbNP.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters."
+    },
+    {
       "id": "tt1794595",
       "type": "series",
       "name": "The Jungle Book",
@@ -1191,6 +838,759 @@
         "Animation"
       ],
       "description": "With dreams of becoming Super League champions, a talented striker named Shakes and his football team take on rivals while going on global adventures."
+    },
+    {
+      "id": "tt0306365",
+      "type": "series",
+      "name": "Ninja Boy Rantaro",
+      "poster": "https://image.tmdb.org/t/p/w500/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Action & Adventure",
+        "Kids",
+        "Animation",
+        "Family"
+      ],
+      "description": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes."
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small."
+    },
+    {
+      "id": "tt0069576",
+      "type": "series",
+      "name": "Doraemon",
+      "poster": "https://image.tmdb.org/t/p/w500/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6oVBODwFvbDJczBFlf4J930jKZg.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Family"
+      ],
+      "description": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime."
+    },
+    {
+      "id": "tt0404597",
+      "type": "series",
+      "name": "Duel Masters",
+      "poster": "https://image.tmdb.org/t/p/w500/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "A mysterious organization is interested in fledging duelist Shobu Kirifuda's ability to bring Duel Master creatures to life. With the support of his friends, Shobu duels with passion, discipline, and heart as he strives to be like his father and become the next Kaijudo master."
+    },
+    {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Peppa Pig is an energetic piggy who lives with Mummy, Daddy, and little brother George. She loves to jump in mud puddles and make loud snorting noises."
+    },
+    {
+      "id": "tt0103369",
+      "type": "series",
+      "name": "Sailor Moon",
+      "poster": "https://image.tmdb.org/t/p/w500/3cIE7XXtV9ADjvYNZNBBvWpsigR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sNCpbcCcRadDBMTh6An1dBMakqr.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "One day, Usagi Tsukino, clumsy 2nd-year middle school student, stumbles upon a talking cat named Luna. Luna tells her that she is destined to be Sailor Moon, \"champion of love and justice\", and she must search for the fabled Moon Princess. Usagi finds friends that turn out to be destined senshi as well, and together they fight to save the world from the certain doom brought upon by the Dark Kingdom."
+    },
+    {
+      "id": "tt3600266",
+      "type": "series",
+      "name": "Super Wings",
+      "poster": "https://image.tmdb.org/t/p/w500/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!"
+    },
+    {
+      "id": "tt26692417",
+      "type": "series",
+      "name": "Pokémon Horizons",
+      "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!"
+    },
+    {
+      "id": "tt1871731",
+      "type": "series",
+      "name": "Ninjago: Masters of Spinjitzu",
+      "poster": "https://image.tmdb.org/t/p/w500/wz6ZqlyndVpdRayZi1gbYHWcqFi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/flychdbFnPuxl4SjMeODR8RmuKr.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "When the fate of their world, Ninjago, is challenged by great threats, it's up to the ninja: Kai, Jay, Cole, Zane, Lloyd and Nya to save the world."
+    },
+    {
+      "id": "tt0101188",
+      "type": "series",
+      "name": "Rugrats",
+      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
+      "releaseInfo": "1991",
+      "imdbRating": "7.6",
+      "genres": [
+        "Family",
+        "Animation",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
+    },
+    {
+      "id": "tt0235918",
+      "type": "series",
+      "name": "The Fairly OddParents",
+      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
+    },
+    {
+      "id": "tt1751105",
+      "type": "series",
+      "name": "My Little Pony: Friendship Is Magic",
+      "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOyIKp7adMCzFrYjc5rxmt2PNhi.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
+    },
+    {
+      "id": "tt4859164",
+      "type": "series",
+      "name": "The Loud House",
+      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
+    },
+    {
+      "id": "tt0086815",
+      "type": "series",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
+    },
+    {
+      "id": "tt0449545",
+      "type": "series",
+      "name": "Curious George",
+      "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Family",
+        "Kids"
+      ],
+      "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
+    },
+    {
+      "id": "tt0303503",
+      "type": "series",
+      "name": "Magical DoReMi",
+      "poster": "https://image.tmdb.org/t/p/w500/iCINo8JNXswWelsEycO1frahHS1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Ojamajo Doremi, known as Magical DoReMi internationally, is a magical girl anime television series created by Toei Animation in 1999. It focuses on elementary school students who become witch apprentices. Led by Doremi Harukaze, the girls must maintain their double lives in secret.\n\nOjamajo Doremi has been followed up by three direct sequels, lasting until its end in 2003. During the television series' runtime, two companion films were released in theaters. The English dub, produced by 4Kids Entertainment, released a preview episode in the US airing on August 13, 2005, and the first episode on September 10, 2005."
+    },
+    {
+      "id": "tt8677202",
+      "type": "series",
+      "name": "Pleasant Goat and Big Big Wolf",
+      "poster": "https://image.tmdb.org/t/p/w500/3TEX73koX9NroUA9lVwFDMTZtaC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4rqGhqQ3aHv5TN7z59OsnLFhD8t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Pleasant Goat and Big Big Wolf is a Chinese animated television series which was created by Huang Weiming, Lin Yuting and Luo Yinggeng, and produced by Creative Power Entertaining. The show is about a group of goats living on the Green Pasture, Qing Qing Grasslands/Plains, and the story revolving around a clumsy wolf who wants to eat them.  Toon Express Group owns the copyrights of the characters."
+    },
+    {
+      "id": "tt0105941",
+      "type": "series",
+      "name": "Animaniacs",
+      "poster": "https://image.tmdb.org/t/p/w500/c1b2UtrhbMOdHKISB2ZvINo9eyc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8TThBwlIZnzCFkj21rv5Nv2lTNG.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Family"
+      ],
+      "description": "The two Warner Brothers Yakko and Wakko and their Warner sister Dot had been (supposedly) created in the 1930's, but their cartoons were too screwy for the general public to handle. The three Warners were locked up in the studio water tower until they escaped in the 90's. There, they run wild, causing chaos everywhere!"
+    },
+    {
+      "id": "tt0122356",
+      "type": "series",
+      "name": "The Mysterious Cities of Gold",
+      "poster": "https://image.tmdb.org/t/p/w500/sGQCk60oV5OWK5JPr66jeTFhiDS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ocRWQvMe0LwzbtseQ1B1xExkPm1.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The adventures of a young Spanish boy named Esteban who joins a voyage to the New World in search of the lost Cities of Gold and his father."
+    },
+    {
+      "id": "tt1877889",
+      "type": "series",
+      "name": "Teenage Mutant Ninja Turtles",
+      "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r2OD0vzsClTl3RD8H1zYjI0QqJ3.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "The Teenage Mutant Ninja Turtles are back in an all-new animated series on Nickelodeon! Surfacing topside for the first time on their fifteenth birthday, the titular turtles, Leonardo, Michelangelo, Raphael and Donatello, find that life out of the sewers isn't exactly what they thought it would be. Now the turtles must work together as a team to take on new enemies that arise to take over New York City."
+    },
+    {
+      "id": "tt0853174",
+      "type": "series",
+      "name": "Kikoriki",
+      "poster": "https://image.tmdb.org/t/p/w500/cR5Jzs1JpfIkVZGAGJPkLm85pKC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/trRaDnVmmzCxjO1nLUH8Jr8bruk.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.5",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Family"
+      ],
+      "description": "The Smeshariki are stylized rounded animals. Each of the nine characters has a unique personality and a range of interests with no negative characters among them. Plots are built not on the battle of opposing forces but on the unexpected situations the animated characters stumble upon in their interactions deemed similar to the ones that children may encounter in their everyday lives. Many of the topics foreground the guidance that friendship and community provide to the individual making his or her way in the world. Complex themes and specific cultural references place this cartoon firmly within the Russian tradition of animation. Much attention was devoted to the humor in the series, some of which has attracted adults as well."
+    },
+    {
+      "id": "tt0270761",
+      "type": "series",
+      "name": "Candy Candy",
+      "poster": "https://image.tmdb.org/t/p/w500/uO9V1FkqLTJdAodHn9Sdg3Nwy1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
+      "releaseInfo": "1976",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Kids"
+      ],
+      "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage.\n\nShe was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
+    },
+    {
+      "id": "tt4558858",
+      "type": "series",
+      "name": "New Looney Tunes",
+      "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
+    },
+    {
+      "id": "tt0056739",
+      "type": "series",
+      "name": "Astro Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/imCrEQ7DXqM83SKgvk0l8atUaUO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pAEOrnk8VLf4aDv2fFowdUPN4Ii.jpg",
+      "releaseInfo": "1963",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "In the year 2000, Dr. Boyton creates a super-robot in his deceased son's image. He calls the robot Astro Boy. Astro Boy can swim oceans, leap over mountains, even fly into space on his own power. However, Astro Boy can't replace his son. Dr. Boyton becomes dissatisfied with the boy robot and disowns him.\n\nAstro Boy is befriended by Dr. Packadermus J. Elefun of the Institute of Science, who guides him through his adventures. Endowed with super strength, rocket-powered flight, a selfless heart and a kind demeanor, Astro Boy fights a never-ending crusade against the forces of evil!"
+    },
+    {
+      "id": "tt0455295",
+      "type": "series",
+      "name": "Zatch Bell!",
+      "poster": "https://image.tmdb.org/t/p/w500/cBcHLTG8UgtKi1i1iN0XVcRAB78.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n4MfPSRk5PzHeVrm43NHam8oH5d.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Takamine Kiyomaro, a depressed don't-care-about-the-world guy, was suddenly given a little demon named Zatch Bell to take care of. Little does he know that Zatch is embroiled in an intense fight to see who is the ruler of the demon world."
+    },
+    {
+      "id": "tt1133480",
+      "type": "series",
+      "name": "Shugo Chara!",
+      "poster": "https://image.tmdb.org/t/p/w500/cP1oeOZCDv1KlQcaV7IpDAUpoFc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6htIjVL46IZoTvX2KfXRbTVGrBb.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Drama",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Shugo Chara! centers on elementary school girl Amu Hinamori, whose popular exterior, referred to as \"cool and spicy\" by her classmates, contrasts with her introverted personality. When Amu wishes for the courage to be reborn as her would-be self, she is surprised to find three colorful eggs the next morning, which hatch into three Guardian Characters: Ran, Miki, and Su."
+    },
+    {
+      "id": "tt3559124",
+      "type": "series",
+      "name": "The Tom and Jerry Show",
+      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
+      "genres": [
+        "Family",
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
+    },
+    {
+      "id": "tt1710177",
+      "type": "series",
+      "name": "Octonauts",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Action & Adventure"
+      ],
+      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
+    },
+    {
+      "id": "tt0210418",
+      "type": "series",
+      "name": "Digimon: Digital Monsters",
+      "poster": "https://image.tmdb.org/t/p/w500/vFJAiBNUlzEVa54mXgHGumr1z1s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/naP3oYVX0vSxpx0HjUkdeKbkfiA.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces."
+    },
+    {
+      "id": "tt0198254",
+      "type": "series",
+      "name": "Tom & Jerry Kids Show",
+      "poster": "https://image.tmdb.org/t/p/w500/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vLCIWnDNPC9bWDN7cAEMvTdqe1j.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "6.4",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Tom and Jerry in their childhood days, playing cat-and-mouse games even then."
+    },
+    {
+      "id": "tt0247117",
+      "type": "series",
+      "name": "Moomin",
+      "poster": "https://image.tmdb.org/t/p/w500/oNwa7eEqZpnPaNGkFrvvd3mSKeJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rhgQsL0c44uS3B6KSdEXZJ4gkXh.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Family",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "In the remote and mysterious Moominvalley live the Moomins, gentle and peaceful creatures. Young Moomintroll and his family experience many strange adventures, both magical and mundane."
+    },
+    {
+      "id": "tt0892700",
+      "type": "series",
+      "name": "The Penguins of Madagascar",
+      "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tdDRR3qnwwicr2DJbaaF8CDW168.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "The adventures of four penguins—Skipper, Kowalski, Private, and Rico, who perform various commando-like missions to protect their home in the Central Park Zoo. The penguins often have to deal with problems caused, or made worse, by their zoo neighbors, King Julien XIII (a ring-tailed lemur), Maurice (an aye-aye), and Mort (a mouse lemur)."
+    },
+    {
+      "id": "tt0094469",
+      "type": "series",
+      "name": "Garfield and Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
+    },
+    {
+      "id": "tt0053502",
+      "type": "series",
+      "name": "The Flintstones",
+      "poster": "https://image.tmdb.org/t/p/w500/30P6ifagQ3fguTsI33KMmDLTAx6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wtIJW0ee02l9FDnklPIMAuYdhqS.jpg",
+      "releaseInfo": "1960",
+      "imdbRating": "7.4",
+      "genres": [
+        "Family",
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles."
+    },
+    {
+      "id": "tt1710295",
+      "type": "series",
+      "name": "Doc McStuffins",
+      "poster": "https://image.tmdb.org/t/p/w500/eeGWJaFkxX0vvOFFpNFXrh9QVxl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5hXkZ1CQlH24OB5Nr32boR4RgmT.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Family"
+      ],
+      "description": "A young African-American girl aspires to be a doctor like her mom."
+    },
+    {
+      "id": "tt0052507",
+      "type": "series",
+      "name": "The Bullwinkle Show",
+      "poster": "https://image.tmdb.org/t/p/w500/cAMWBJyYynFWxJNrIvVnHlN2e9P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6wVEWwNpOOIWalkqsoV8SNGBryI.jpg",
+      "releaseInfo": "1959",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Family"
+      ],
+      "description": "A variety show, with the main feature being the serialized adventures of the two title characters, the anthropomorphic moose Bullwinkle and flying squirrel Rocky. The main adversaries in most of their adventures are the Russian-like spies Boris Badenov and Natasha Fatale. Supporting segments include Dudley Do-Right, Peabody's Improbable History, and Fractured Fairy Tales, among others."
+    },
+    {
+      "id": "tt23858980",
+      "type": "series",
+      "name": "Rubble & Crew",
+      "poster": "https://image.tmdb.org/t/p/w500/5MA1tqT0yI57IlPBy0KRN6G2mhN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5SWWe369D4Fjs2RDVhMagNJLlps.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Follow Rubble and his pup family as they use their awesome construction vehicles to build and repair whatever the town of Builder Cove needs in high-stakes adventures."
+    },
+    {
+      "id": "tt4458594",
+      "type": "series",
+      "name": "Blaze and the Monster Machines",
+      "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5KrC0kondGLZ6cgZNrOazPYSXGb.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.5",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "description": "AJ is an 8-year-old techie who drives monster-truck Blaze, the top racer in Axle City. The two go on adventures that have them taking on problems involving science and math. Many predicaments they face are caused by Blaze's rival, Crusher, a tractor-trailer that will do anything to beat other vehicles to the finish line. The animated series is billed as the first TV show for preschoolers to comprehensively cover areas of science, technology, engineering and math. Each episode introduces different STEM concepts, including buoyancy and trajectory."
+    },
+    {
+      "id": "tt0131613",
+      "type": "series",
+      "name": "Teenage Mutant Ninja Turtles",
+      "poster": "https://image.tmdb.org/t/p/w500/AaihPizftZo5YCqzEgHMwkceaEo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s1Kr1RntP2b8MdUKTYJxNmcVEBP.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Four turtles fall into the sewers and are befriended by Hamato Yoshi a Japanese man sent to New York who was forced to live in the sewers. One day he sees a strange green glow which transforms the four turtles into human-like creatures. Hamato (now Master Splinter) changes into a giant rat from the green glow and teaches the turtles the skills of the ninja as they team up with news reporter April O'Neil to battle against Yoshi's arch enemy Shredder and Krang, an alien warlord from Dimension X."
+    },
+    {
+      "id": "tt1441577",
+      "type": "series",
+      "name": "Pretty Cure",
+      "poster": "https://image.tmdb.org/t/p/w500/f98O7QVHpOlB8ySyN1vVq1ttHHe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/49KwlG377i8sBNBAZ8k3PZfkBOj.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Kids",
+        "Family",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Nagisa Misumi and Honoka Yukishiro couldn't be more different. Nagisa is sporty and Honoka bookish, and while they attend the same school, they have very little in common - until one day, a shower of shooting stars brings two very unlikely visitors into their lives: Mepple and Mipple, refugees from the Garden of Light, which has been conquered by Darkness. Endowed with new and startling powers, Nagisa and Honoka become Cure Black and Cure White, the legendary warriors of light - together, they are Pretty Cure."
+    },
+    {
+      "id": "tt0262153",
+      "type": "series",
+      "name": "Caillou",
+      "poster": "https://image.tmdb.org/t/p/w500/86fn0dy8u6vVa2KahZEkc31msm4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3x1jwRo3v14zIqjIBAxqY45uFZw.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "5.5",
+      "genres": [
+        "Animation",
+        "Family",
+        "Kids"
+      ],
+      "description": "Follow Caillou, the lovable 4-year-old with a big imagination, as he and his friends go on adventures and experience all the wonders of being a child."
+    },
+    {
+      "id": "tt0293731",
+      "type": "series",
+      "name": "Medabots",
+      "poster": "https://image.tmdb.org/t/p/w500/x4bQto8Jsphbd0VxLKcvqDQS0Mj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wbrbdpdEBuNCtgiqL9xObpma1zu.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Set in the near future, Medabots revolves around the super charged battling adventures of a group of kids and their pet robots. Fueled with artificial intelligence and a specialized arsenal of high powered weapons, Medabots compete against each other in exciting Robattles, with the winners acquiring Medaparts from the defeated Medabot.\n\nWith over 370 unique robots ready to Robattle, Medabots is filled with explosive adventures in a world where kids have the ultimate power. But more than anything else, these challenges are about courage and mind power, where the soul of the Medafighter and Medabot combine to emerge victorious."
+    },
+    {
+      "id": "tt4415288",
+      "type": "series",
+      "name": "Mermaid Melody: Pichi Pichi Pitch",
+      "poster": "https://image.tmdb.org/t/p/w500/5oBVsHvSjYGULRI68yuTkUQpQOm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mMdQssCoupVTmOWz7thJeSURimh.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Family",
+        "Action & Adventure"
+      ],
+      "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
+    },
+    {
+      "id": "tt0081933",
+      "type": "series",
+      "name": "The Smurfs",
+      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
+    },
+    {
+      "id": "tt7713450",
+      "type": "series",
+      "name": "Craig of the Creek",
+      "poster": "https://image.tmdb.org/t/p/w500/u4LaONJSBi0khRe2L8nqBk81dlc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c1CBVe8UzltKScrjnM3aBFd8SA1.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Craig and his two friends, Kelsey and JP, embark on adventures in the untamed wilderness of the Creek, a place where children can run wild and free. The group of friends solve mysteries, fulfil quests and compete in battles against the other kids."
+    },
+    {
+      "id": "tt0784896",
+      "type": "series",
+      "name": "Mickey Mouse Clubhouse",
+      "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.8",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
+    },
+    {
+      "id": "tt1660055",
+      "type": "series",
+      "name": "Scooby-Doo! Mystery Incorporated",
+      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
     }
   ]
 }

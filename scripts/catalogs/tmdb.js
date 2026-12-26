@@ -246,13 +246,19 @@ async function searchTmdb(title, mediaType, year) {
   return finalObj;
 }
 
+function isImdbId(id) {
+  return /^tt\d+$/.test(String(id || ""));
+}
+
 /**
  * Convert a TMDB details object into a clean Stremio/Nuvio MetaPreview object.
  */
-function tmdbToMeta(d, stremioType, fallback = {}) {
+function tmdbToMeta(d, stremioType, fallback = {}, opts = {}) {
   if (!d || !d.id) return null;
   const imdbId = (d.external_ids && d.external_ids.imdb_id) || d.imdb_id || null;
-  const id = (imdbId && /^tt\d+$/.test(imdbId)) ? imdbId : `tmdb:${d.id}`;
+  const hasImdb = Boolean(imdbId && /^tt\d+$/.test(imdbId));
+  if (opts && opts.requireImdb && !hasImdb) return null;
+  const id = hasImdb ? imdbId : `tmdb:${d.id}`;
   const name = d.title || d.name || fallback.name || "";
   if (!name) return null;
 
@@ -349,6 +355,7 @@ module.exports = {
   getTmdbById,
   searchTmdb,
   tmdbToMeta,
+  isImdbId,
   getMetaOriginalLanguage,
   mapPool,
   dedupeMetas,

@@ -1,7 +1,9 @@
 /**
  * Curated custom catalogs for Tamil Nuvio.
  *
- * Builds 8 clean, focused Stremio/Nuvio catalog rows:
+ * All 8 catalogs are built purely from TMDB with strict IMDb (tt...) IDs only —
+ * zero provider-site scraping — so every catalog item resolves across all
+ * installed addons (Cinemeta, Torrentio, Moviesda, Tamil Nuvio, etc.):
  *   1. latest-tamil-releases (movie)  - Latest Tamil Releases
  *   2. popular-tamil-movies  (movie)  - Popular Tamil Movies
  *   3. popular-tamil-series  (series) - Popular Tamil Series
@@ -19,30 +21,10 @@ const {
   getTmdbById,
   searchTmdb,
   tmdbToMeta,
-  getMetaOriginalLanguage,
+  isImdbId,
   mapPool,
   dedupeMetas,
 } = require("./tmdb");
-const {
-  enrichByTmdbIds,
-  scrapeAnimeSalt,
-  scrapeAnimeWorld,
-  scrapeAnimeSky,
-  scrapePirateXPlay,
-  scrapeLs2allAnimes,
-  scrapeThengaMoodi,
-  scrapeTamilGun,
-  scrapeTamilGunDubbed,
-  scrapeTamilYogi,
-  scrapeTamilYogiDubbed,
-  scrapeMovieRulz,
-  scrapeTamilCrow,
-  scrapeIndia4Movies,
-  scrapeMoviesda,
-  scrape4KHDHub,
-  scrapeHDHub4u,
-  scrapeEinthusan,
-} = require("./providers");
 
 const CURATED_CATALOG_DEFS = [
   { id: "latest-tamil-releases", type: "movie",  name: "Latest Tamil Releases" },
@@ -58,9 +40,9 @@ const CURATED_CATALOG_DEFS = [
 // Iconic Tamil-dubbed TV cartoons (Chutti TV, CN Tamil, Hungama Tamil, Disney XD Tamil, Nick Tamil, Pogo Tamil)
 const TAMIL_CARTOON_TITLES = [
   { title: "Ben 10", year: 2005, tmdbId: 4686 },
-  { title: "Ben 10: Alien Force", year: 2008, tmdbId: 6594 },
-  { title: "Ben 10: Ultimate Alien", year: 2010, tmdbId: 33134 },
-  { title: "Ben 10: Omniverse", year: 2012, tmdbId: 44374 },
+  { title: "Ben 10: Alien Force", year: 2008, tmdbId: 6040 },
+  { title: "Ben 10: Ultimate Alien", year: 2010 },
+  { title: "Ben 10: Omniverse", year: 2012 },
   { title: "Jackie Chan Adventures", year: 2000, tmdbId: 240 },
   { title: "Avatar: The Last Airbender", year: 2005, tmdbId: 246 },
   { title: "The Legend of Korra", year: 2012, tmdbId: 33880 },
@@ -104,8 +86,8 @@ const TAMIL_CARTOON_TITLES = [
   { title: "Kung Fu Panda: Legends of Awesomeness", year: 2011 },
   { title: "DreamWorks Dragons", year: 2012 },
   { title: "Masha and the Bear", year: 2009 },
-  { title: "Dragon Booster", year: 2004, tmdbId: 2158 },
-  { title: "Timon & Pumbaa", year: 1995, tmdbId: 3918 },
+  { title: "Dragon Booster", year: 2004, tmdbId: 2826 },
+  { title: "Timon & Pumbaa", year: 1995, tmdbId: 4429 },
   { title: "Power Rangers", year: 1993, tmdbId: 2328 },
   { title: "The Jungle Book", year: 2010 },
   { title: "Horrid Henry", year: 2006 },
@@ -113,7 +95,68 @@ const TAMIL_CARTOON_TITLES = [
   { title: "Supa Strikas", year: 2009 },
 ];
 
-// Popular Hollywood & Pan-Indian Tamil-dubbed hits (appended after live-scraped dubbed releases)
+// Iconic anime series popular with Tamil-dubbed releases
+const TAMIL_ANIME_TITLES = [
+  { title: "Naruto", year: 2002 },
+  { title: "Naruto Shippuden", year: 2007 },
+  { title: "One Piece", year: 1999 },
+  { title: "Dragon Ball Z", year: 1989 },
+  { title: "Dragon Ball Super", year: 2015 },
+  { title: "Dragon Ball", year: 1986 },
+  { title: "Attack on Titan", year: 2013 },
+  { title: "Demon Slayer: Kimetsu no Yaiba", year: 2019 },
+  { title: "Jujutsu Kaisen", year: 2020 },
+  { title: "Solo Leveling", year: 2024 },
+  { title: "Death Note", year: 2006 },
+  { title: "One-Punch Man", year: 2015 },
+  { title: "My Hero Academia", year: 2016 },
+  { title: "Bleach", year: 2004 },
+  { title: "Hunter x Hunter", year: 2011 },
+  { title: "Chainsaw Man", year: 2022 },
+  { title: "SPY x FAMILY", year: 2022 },
+  { title: "Fullmetal Alchemist: Brotherhood", year: 2009 },
+  { title: "Tokyo Revengers", year: 2021 },
+  { title: "BLUELOCK", year: 2022 },
+  { title: "Black Clover", year: 2017 },
+  { title: "Boruto: Naruto Next Generations", year: 2017 },
+  { title: "Vinland Saga", year: 2019 },
+  { title: "Dr. STONE", year: 2019 },
+  { title: "Kaiju No. 8", year: 2024 },
+  { title: "DAN DA DAN", year: 2024 },
+  { title: "Sakamoto Days", year: 2025 },
+  { title: "Wind Breaker", year: 2024 },
+  { title: "Mashle: Magic and Muscles", year: 2023 },
+  { title: "Haikyu!!", year: 2014 },
+  { title: "Inazuma Eleven", year: 2008 },
+  { title: "Beyblade", year: 2001 },
+  { title: "Pokémon", year: 1997, tmdbId: 60572 },
+  { title: "Doraemon", year: 2005 },
+  { title: "Crayon Shin-chan", year: 1992 },
+  { title: "Digimon Adventure", year: 1999 },
+  { title: "Yu-Gi-Oh!", year: 2000 },
+  { title: "Fairy Tail", year: 2009 },
+  { title: "Sword Art Online", year: 2012 },
+  { title: "Tokyo Ghoul", year: 2014 },
+  { title: "Mob Psycho 100", year: 2016 },
+  { title: "Fire Force", year: 2019 },
+  { title: "The Seven Deadly Sins", year: 2014 },
+  { title: "Steins;Gate", year: 2011 },
+  { title: "Code Geass: Lelouch of the Rebellion", year: 2006 },
+  { title: "Cowboy Bebop", year: 1998 },
+  { title: "Re:ZERO -Starting Life in Another World-", year: 2016 },
+  { title: "That Time I Got Reincarnated as a Slime", year: 2018 },
+  { title: "The Rising of the Shield Hero", year: 2019 },
+  { title: "Overlord", year: 2015 },
+  { title: "Frieren: Beyond Journey's End", year: 2023 },
+  { title: "Oshi no Ko", year: 2023 },
+  { title: "Baki", year: 2018 },
+  { title: "Hajime no Ippo", year: 2000 },
+  { title: "Captain Tsubasa", year: 2018 },
+  { title: "Gintama", year: 2006 },
+  { title: "JoJo's Bizarre Adventure", year: 2012 },
+];
+
+// Popular Hollywood & Pan-Indian Tamil-dubbed hits
 const TAMIL_DUBBED_CLASSICS = [
   { title: "Pushpa: The Rule - Part 2", year: 2024 },
   { title: "Pushpa: The Rise", year: 2021 },
@@ -169,7 +212,7 @@ function interleaveMetas(lists) {
 }
 
 /**
- * Query TMDB /discover/<ep> across multiple pages and enrich with IMDb IDs + full details.
+ * Query TMDB /discover/<ep> across multiple pages and keep only items with IMDb tt... IDs.
  */
 async function discoverTmdbMetas(stremioType, query, pages = 4, { requirePoster = true } = {}) {
   const ep = stremioType === "series" || stremioType === "tv" ? "tv" : "movie";
@@ -192,14 +235,14 @@ async function discoverTmdbMetas(stremioType, query, pages = 4, { requirePoster 
 
   const enriched = await mapPool(raw, 10, async (item) => {
     const d = await getTmdbById(item.id, ep);
-    return tmdbToMeta(d || item, stremioType);
+    return tmdbToMeta(d || item, stremioType, {}, { requireImdb: true });
   });
 
-  return dedupeMetas(enriched);
+  return dedupeMetas(enriched.filter((m) => m && isImdbId(m.id)));
 }
 
 /**
- * Enrich a curated title list (using known tmdbId when present, else searchTmdb).
+ * Enrich a curated title list via TMDB and keep only items with IMDb tt... IDs.
  */
 async function enrichCuratedList(entries, stremioType, concurrency = 8) {
   const metas = await mapPool(entries, concurrency, async (e) => {
@@ -208,249 +251,163 @@ async function enrichCuratedList(entries, stremioType, concurrency = 8) {
       ? await getTmdbById(e.tmdbId, stremioType)
       : await searchTmdb(e.title, stremioType, e.year || null);
     if (!d) return null;
-    return tmdbToMeta(d, stremioType, {
-      name: e.title,
-      releaseInfo: e.year ? String(e.year) : "",
-    });
+    return tmdbToMeta(
+      d,
+      stremioType,
+      {
+        name: e.title,
+        releaseInfo: e.year ? String(e.year) : "",
+      },
+      { requireImdb: true }
+    );
   });
-  return dedupeMetas(metas);
-}
-
-async function safeScrape(name, fn) {
-  const t0 = Date.now();
-  try {
-    const res = await fn();
-    const sec = ((Date.now() - t0) / 1000).toFixed(1);
-    const count = Array.isArray(res)
-      ? res.length
-      : ((res && res.movie ? res.movie.length : 0) + (res && res.series ? res.series.length : 0));
-    console.log(`  [src] ${name.padEnd(16)} ${count} items (${sec}s)`);
-    return { ok: true, data: res, error: null };
-  } catch (err) {
-    const sec = ((Date.now() - t0) / 1000).toFixed(1);
-    const msg = err && err.message ? err.message : String(err);
-    console.warn(`  [src] ${name.padEnd(16)} FAILED (${sec}s): ${msg}`);
-    return { ok: false, data: null, error: msg };
-  }
+  return dedupeMetas(metas.filter((m) => m && isImdbId(m.id)));
 }
 
 /**
- * Build all 8 curated catalogs in one coordinated run (reusing shared scrapes).
- * Returns { catalogs: { [id]: MetaPreview[] }, sources: { [name]: { ok, error } } }.
+ * Build all 8 curated catalogs purely from TMDB with strict IMDb tt... IDs only.
+ * Returns { catalogs: { [id]: MetaPreview[] }, sources: { tmdb: { ok, error } } }.
  */
 async function buildAllCuratedCatalogs() {
   const today = new Date().toISOString().slice(0, 10);
   const currentYear = new Date().getUTCFullYear();
 
-  console.log("[1/2] Fetching live provider feeds & TMDB discover pages in parallel...");
+  console.log("[1/2] Fetching pure TMDB discover feeds & curated lists in parallel...");
 
   const [
-    // Live Tamil movie sites
-    moviesda,
-    tamilgun,
-    tamilyogi,
-    tamilcrow,
-    india4movies,
-    einthusan,
-    // Live Tamil dubbed sites
-    tamilgunDubbed,
-    tamilyogiDubbed,
-    hub4k,
-    hdhub4u,
-    movierulz,
-    // Live Tamil anime & cartoon sites
-    animesalt,
-    animeworld,
-    animesky,
-    piratexplay,
-    ls2allanimes,
-    thengamoodi,
-    // TMDB Discover feeds
-    tmdbLatestTamil,
+    tmdbLatestTamilQuality,
+    tmdbLatestTamilMore,
     tmdbPopTamilMovies1,
     tmdbPopTamilMovies2,
     tmdbPopTamilSeries1,
     tmdbPopTamilSeries2,
+    tmdbPanIndianHits,
+    tmdbHollywoodAction,
+    curatedTamilDubbed,
     tmdbPopAnime1,
     tmdbPopAnime2,
     tmdbPopCartoons1,
     tmdbPopCartoons2,
-    // Curated fallback/supplement lists
+    curatedTamilAnime,
+    tmdbTopAnime,
     curatedTamilCartoons,
-    curatedTamilDubbed,
+    tmdbKidsCartoons,
   ] = await Promise.all([
-    safeScrape("moviesda", scrapeMoviesda),
-    safeScrape("tamilgun", scrapeTamilGun),
-    safeScrape("tamilyogi", scrapeTamilYogi),
-    safeScrape("tamilcrow", scrapeTamilCrow),
-    safeScrape("india4movies", scrapeIndia4Movies),
-    safeScrape("einthusan", scrapeEinthusan),
-    safeScrape("tamilgun-dub", scrapeTamilGunDubbed),
-    safeScrape("tamilyogi-dub", scrapeTamilYogiDubbed),
-    safeScrape("4khdhub", scrape4KHDHub),
-    safeScrape("hdhub4u", scrapeHDHub4u),
-    safeScrape("movierulz", scrapeMovieRulz),
-    safeScrape("animesalt", scrapeAnimeSalt),
-    safeScrape("animeworld", scrapeAnimeWorld),
-    safeScrape("animesky", scrapeAnimeSky),
-    safeScrape("piratexplay", scrapePirateXPlay),
-    safeScrape("ls2allanimes", scrapeLs2allAnimes),
-    safeScrape("thengamoodi", scrapeThengaMoodi),
     discoverTmdbMetas(
       "movie",
-      `with_original_language=ta&sort_by=primary_release_date.desc&primary_release_date.lte=${today}&vote_count.gte=1`,
-      4
+      `with_original_language=ta&primary_release_date.lte=${today}&primary_release_date.gte=${currentYear - 1}-01-01&sort_by=primary_release_date.desc&vote_count.gte=3`,
+      5
+    ),
+    discoverTmdbMetas(
+      "movie",
+      `with_original_language=ta&primary_release_date.lte=${today}&sort_by=primary_release_date.desc&vote_count.gte=1`,
+      5
     ),
     discoverTmdbMetas(
       "movie",
       "with_original_language=ta&sort_by=popularity.desc&vote_count.gte=25",
-      4
+      5
     ),
     discoverTmdbMetas(
       "movie",
       "with_original_language=ta&sort_by=vote_count.desc&vote_count.gte=50",
-      3
+      4
     ),
     discoverTmdbMetas(
       "series",
       "with_original_language=ta&without_genres=10763,10764,10766,10767&sort_by=popularity.desc&vote_count.gte=2",
-      4
+      5
     ),
     discoverTmdbMetas(
       "series",
       "with_original_language=ta&without_genres=10763,10764,10766,10767&sort_by=vote_count.desc",
-      3
+      4
     ),
+    discoverTmdbMetas(
+      "movie",
+      "with_original_language=te|ml|kn|hi&sort_by=popularity.desc&vote_count.gte=50",
+      5
+    ),
+    discoverTmdbMetas(
+      "movie",
+      "with_original_language=en&with_genres=28|12|878&sort_by=popularity.desc&vote_count.gte=500",
+      4
+    ),
+    enrichCuratedList(TAMIL_DUBBED_CLASSICS, "movie", 8),
     discoverTmdbMetas(
       "series",
       "with_genres=16&with_original_language=ja&sort_by=popularity.desc&vote_count.gte=50",
-      4
+      5
     ),
     discoverTmdbMetas(
       "series",
       "with_genres=16&with_original_language=ja&sort_by=vote_count.desc",
-      2
+      3
     ),
     discoverTmdbMetas(
       "series",
       "with_genres=16&with_original_language=en&sort_by=popularity.desc&vote_count.gte=50",
-      4
+      5
     ),
     discoverTmdbMetas(
       "series",
       "with_genres=16&with_original_language=en&sort_by=vote_count.desc",
-      2
+      3
+    ),
+    enrichCuratedList(TAMIL_ANIME_TITLES, "series", 8),
+    discoverTmdbMetas(
+      "series",
+      "with_genres=16&with_original_language=ja&sort_by=vote_count.desc&vote_count.gte=200",
+      5
     ),
     enrichCuratedList(TAMIL_CARTOON_TITLES, "series", 8),
-    enrichCuratedList(TAMIL_DUBBED_CLASSICS, "movie", 8),
+    discoverTmdbMetas(
+      "series",
+      "with_genres=16,10762&sort_by=popularity.desc&vote_count.gte=20",
+      4
+    ),
   ]);
 
-  console.log("[2/2] Assembling 8 curated catalogs...");
+  console.log("[2/2] Assembling 8 pure TMDB/IMDb catalogs...");
 
-  const getMovies = (r) => (r && r.ok && r.data && Array.isArray(r.data.movie) ? r.data.movie : []);
-  const getSeries = (r) => (r && r.ok && r.data && Array.isArray(r.data.series) ? r.data.series : []);
-  const getArr = (r) => (r && r.ok && Array.isArray(r.data) ? r.data : []);
-
-  const isNativeTamil = (m) => {
-    const lang = getMetaOriginalLanguage(m.id);
-    return !lang || lang === "ta";
-  };
-  const isNotTamil = (m) => {
-    const lang = getMetaOriginalLanguage(m.id);
-    return lang && lang !== "ta";
-  };
-  const isRecent = (m) => {
-    const y = Number(m.releaseInfo || 0);
-    return y >= currentYear - 1;
-  };
-
-  // 1. Latest Tamil Releases (freshly scraped streamable Tamil releases + TMDB latest Tamil)
-  const tamilSiteMovieLists = [
-    getMovies(moviesda).filter(isNativeTamil),
-    getMovies(tamilgun).filter(isNativeTamil),
-    getMovies(tamilyogi).filter(isNativeTamil),
-    getMovies(tamilcrow).filter(isNativeTamil),
-    getMovies(india4movies).filter(isNativeTamil),
-    getMovies(einthusan).filter(isNativeTamil),
-  ];
-  const recentScrapedTamil = interleaveMetas(tamilSiteMovieLists.map((l) => l.filter(isRecent)));
-  const olderScrapedTamil = interleaveMetas(tamilSiteMovieLists.map((l) => l.filter((m) => !isRecent(m))));
   const latestTamilReleases = dedupeMetas([
-    ...recentScrapedTamil,
-    ...tmdbLatestTamil,
-    ...olderScrapedTamil,
+    ...tmdbLatestTamilQuality,
+    ...tmdbLatestTamilMore,
   ]).slice(0, 150);
 
-  // 2. Popular Tamil Movies
   const popularTamilMovies = dedupeMetas([
     ...tmdbPopTamilMovies1,
     ...tmdbPopTamilMovies2,
   ]).slice(0, 150);
 
-  // 3. Popular Tamil Series
   const popularTamilSeries = dedupeMetas([
     ...tmdbPopTamilSeries1,
     ...tmdbPopTamilSeries2,
   ]).slice(0, 150);
 
-  // 4. Tamil Dubbed (non-Tamil movies dubbed in Tamil from live sites + curated dubbed hits)
-  const liveDubbed = interleaveMetas([
-    getArr(tamilgunDubbed).filter(isNotTamil),
-    getArr(tamilyogiDubbed).filter(isNotTamil),
-    getMovies(hub4k).filter(isNotTamil),
-    getMovies(hdhub4u).filter(isNotTamil),
-    getMovies(india4movies).filter(isNotTamil),
-    getMovies(movierulz).filter(isNotTamil),
-  ]);
   const tamilDubbed = dedupeMetas([
-    ...liveDubbed,
+    ...interleaveMetas([tmdbPanIndianHits, tmdbHollywoodAction]),
     ...curatedTamilDubbed,
   ]).slice(0, 150);
 
-  // 5. Popular Anime
   const popularAnime = dedupeMetas([
     ...tmdbPopAnime1,
     ...tmdbPopAnime2,
   ]).slice(0, 150);
 
-  // 6. Popular Cartoons
   const popularCartoons = dedupeMetas([
     ...tmdbPopCartoons1,
     ...tmdbPopCartoons2,
   ]).slice(0, 150);
 
-  // 7. Tamil Anime (live Tamil-dubbed anime series from our 5 anime providers; exclude Western cartoons)
-  const animeSeriesLists = [
-    getSeries(animesalt),
-    getSeries(animeworld),
-    getSeries(animesky),
-    getSeries(piratexplay),
-    getSeries(ls2allanimes),
-  ];
-  const isAsianAnime = (m) => {
-    const lang = getMetaOriginalLanguage(m.id);
-    const genres = Array.isArray(m.genres) ? m.genres : [];
-    const isAnim = !genres.length || genres.includes("Animation");
-    return Boolean(isAnim && (!lang || lang === "ja" || lang === "zh" || lang === "ko"));
-  };
-  const isWesternCartoon = (m) => {
-    const lang = getMetaOriginalLanguage(m.id);
-    const genres = Array.isArray(m.genres) ? m.genres : [];
-    const isAnim = genres.includes("Animation");
-    return Boolean(isAnim && lang && lang !== "ja" && lang !== "zh" && lang !== "ko");
-  };
-  const tamilAnime = interleaveMetas(
-    animeSeriesLists.map((l) => l.filter(isAsianAnime))
-  ).slice(0, 150);
+  const tamilAnime = dedupeMetas([
+    ...curatedTamilAnime,
+    ...tmdbTopAnime,
+  ]).slice(0, 150);
 
-  // 8. Tamil Cartoons (ThengaMoodi + Western cartoons from anime/cartoon providers + curated Tamil TV cartoons)
-  const scrapedCartoons = interleaveMetas([
-    getSeries(thengamoodi),
-    ...animeSeriesLists.map((l) => l.filter(isWesternCartoon)),
-  ]);
   const tamilCartoons = dedupeMetas([
-    ...scrapedCartoons,
     ...curatedTamilCartoons,
+    ...tmdbKidsCartoons,
   ]).slice(0, 120);
 
   const catalogs = {
@@ -464,27 +421,12 @@ async function buildAllCuratedCatalogs() {
     "tamil-cartoons":        tamilCartoons,
   };
 
-  const sources = {
-    moviesda:        { ok: moviesda.ok, error: moviesda.error },
-    tamilgun:        { ok: tamilgun.ok, error: tamilgun.error },
-    tamilyogi:       { ok: tamilyogi.ok, error: tamilyogi.error },
-    tamilcrow:       { ok: tamilcrow.ok, error: tamilcrow.error },
-    india4movies:    { ok: india4movies.ok, error: india4movies.error },
-    einthusan:       { ok: einthusan.ok, error: einthusan.error },
-    "tamilgun-dub":  { ok: tamilgunDubbed.ok, error: tamilgunDubbed.error },
-    "tamilyogi-dub": { ok: tamilyogiDubbed.ok, error: tamilyogiDubbed.error },
-    "4khdhub":       { ok: hub4k.ok, error: hub4k.error },
-    hdhub4u:         { ok: hdhub4u.ok, error: hdhub4u.error },
-    movierulz:       { ok: movierulz.ok, error: movierulz.error },
-    animesalt:       { ok: animesalt.ok, error: animesalt.error },
-    animeworld:      { ok: animeworld.ok, error: animeworld.error },
-    animesky:        { ok: animesky.ok, error: animesky.error },
-    piratexplay:     { ok: piratexplay.ok, error: piratexplay.error },
-    ls2allanimes:    { ok: ls2allanimes.ok, error: ls2allanimes.error },
-    thengamoodi:     { ok: thengamoodi.ok, error: thengamoodi.error },
+  return {
+    catalogs,
+    sources: {
+      tmdb: { ok: true, error: null },
+    },
   };
-
-  return { catalogs, sources };
 }
 
 module.exports = {

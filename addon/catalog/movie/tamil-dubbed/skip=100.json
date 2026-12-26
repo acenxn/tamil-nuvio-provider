@@ -1,208 +1,224 @@
 {
   "metas": [
     {
-      "id": "tt5950044",
+      "id": "tt1839596",
       "type": "movie",
-      "name": "Superman",
-      "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "releaseInfo": "2025",
+      "name": "Rockstar",
+      "poster": "https://image.tmdb.org/t/p/w500/cJZC9riwrdATBUonkZJZD6y9g40.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3UseBwzKsUmMN37XcahJSVYRWkf.jpg",
+      "releaseInfo": "2011",
       "imdbRating": "7.3",
       "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Action"
+        "Drama",
+        "Music",
+        "Romance"
       ],
-      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
+      "description": "College student Janardhan is a simpleton who desperately seeks inspiration for the musician inside him. Although heartbreak helps him reach his goal, it also leads him to self-destruction."
     },
     {
-      "id": "tt32261958",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "Verity",
-      "poster": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "name": "Backrooms",
+      "poster": "https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy."
-    },
-    {
-      "id": "tt8879928",
-      "type": "movie",
-      "name": "Cold Storage",
-      "poster": "https://image.tmdb.org/t/p/w500/pfqkETJ2A3zXZJuNcufZbAJNnKA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "7.0",
       "genres": [
         "Horror",
-        "Science Fiction",
-        "Comedy"
+        "Mystery",
+        "Science Fiction"
       ],
-      "description": "When a mutating, highly contagious fungus escapes a sealed facility, a former bioterrorism agent is called back into action. Alongside two young employees, he must confront an invisible, out-of-control threat and survive the wildest night shift ever to save humanity from extinction."
+      "description": "A strange doorway appears in the basement of a furniture showroom."
     },
     {
-      "id": "tt14442328",
+      "id": "tt0238936",
       "type": "movie",
-      "name": "Jurassic Hunt",
-      "poster": "https://image.tmdb.org/t/p/w500/bZnOioDq1ldaxKfUoj3DenHU7mp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gzppdxEJ6fofhtLzSVSUJZEVxvq.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.0",
+      "name": "Devdas",
+      "poster": "https://image.tmdb.org/t/p/w500/4IJObbE9c3rO0bZxMwMtt5n9g2n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqIOQ5UrEGgRTq35BNbwgy7MIU2.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
       "genres": [
-        "Action",
-        "Science Fiction",
-        "Thriller",
-        "Horror"
+        "Drama",
+        "Romance"
       ],
-      "description": "Female adventurer Parker joins a crew of male trophy hunters in a remote wilderness park. Their goal: slaughter genetically recreated dinosaurs for sport using rifles, arrows, and grenades. After their guide is killed by raptors, the team tries to escape the park – but the hunters quickly become the hunted. Even worse, the park’s manager suspects Parker of being a spy and sends a hit squad after her. This battle’s about to become primitive!"
+      "description": "In 1900s India, Calcuttan zamindar Devdas Mukherjee — unable to marry his lover — takes up alcohol and the company of a courtesan to alleviate the pain."
     },
     {
-      "id": "tt4357198",
+      "id": "tt0167261",
       "type": "movie",
-      "name": "How to Make a Killing",
-      "poster": "https://image.tmdb.org/t/p/w500/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Comedy",
-        "Thriller",
-        "Crime"
-      ],
-      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way."
-    },
-    {
-      "id": "tt4154796",
-      "type": "movie",
-      "name": "Avengers: Endgame",
-      "poster": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.2",
+      "name": "The Lord of the Rings: The Two Towers",
+      "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "8.4",
       "genres": [
         "Adventure",
-        "Science Fiction",
+        "Fantasy",
         "Action"
       ],
-      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
+      "description": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
     },
     {
-      "id": "tt14060232",
+      "id": "tt0449994",
       "type": "movie",
-      "name": "Infinite Storm",
-      "poster": "https://image.tmdb.org/t/p/w500/4B34NKfHCFVHriYfKhbsunHYl4x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o0JpLYCadyUCR4KwxN7hrzFE968.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.7",
+      "name": "Jodhaa Akbar",
+      "poster": "https://image.tmdb.org/t/p/w500/gPjgeywFNTlh9IUuXWy85nn4h8J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dwdH8HykILUADCIupGsqjcq1ygv.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romance",
+        "History",
+        "Drama"
+      ],
+      "description": "A sixteenth century love story about a marriage of alliance that gave birth to true love between a Mughal emperor and a Rajput princess."
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl."
+    },
+    {
+      "id": "tt1188996",
+      "type": "movie",
+      "name": "My Name Is Khan",
+      "poster": "https://image.tmdb.org/t/p/w500/5Y36lCiNyyV71mjq6LavgiggbhT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zGCnIADWwpjGllYv8DgT8HIuIQl.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Rizwan Khan, a Muslim from the Borivali section of Mumbai, has Asperger's syndrome. He marries a Hindu single mother, Mandira, in San Francisco. After 9/11, Rizwan is detained by authorities at LAX who treat him as a terrorist because of his condition and his race."
+    },
+    {
+      "id": "tt3498820",
+      "type": "movie",
+      "name": "Captain America: Civil War",
+      "poster": "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
       "genres": [
         "Adventure",
-        "Drama",
-        "Mystery",
-        "Thriller"
+        "Action",
+        "Science Fiction"
       ],
-      "description": "One woman's journey for self-discovery and turns into a harrowing tale of survival."
+      "description": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies."
     },
     {
-      "id": "tt31192372",
+      "id": "tt11976134",
       "type": "movie",
-      "name": "Fall 2: Deadpoint",
-      "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "name": "Singham Again",
+      "poster": "https://image.tmdb.org/t/p/w500/2JbNkHg8m7LaBy61LyrnnlenaxY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yLKkuYMcibmNEvb97I4t6eDSSwk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "4.8",
       "genres": [
-        "Thriller"
+        "Action",
+        "Drama"
       ],
-      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+      "description": "Bajirao Singham and his allies from the police force unite when his wife Avni is abducted by the ruthless criminal Danger Lanka. Drawing parallels with the Ramayana, the team launches a high-stakes mission to rescue her and dismantle the enemy network."
     },
     {
-      "id": "tt39309264",
+      "id": "tt2250912",
       "type": "movie",
-      "name": "Crazy Kalyanam",
-      "poster": "https://image.tmdb.org/t/p/w500/2PkDjtB12KHFE4tj7P1oVMHrCbO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
+      "name": "Spider-Man: Homecoming",
+      "poster": "https://image.tmdb.org/t/p/w500/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "description": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges."
+    },
+    {
+      "id": "tt7430722",
+      "type": "movie",
+      "name": "War",
+      "poster": "https://image.tmdb.org/t/p/w500/7JeHrXR1FU57Y6b90YDpFJMhmVO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aOSDKvqglKVa3SYy4CPXYUAfDlf.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Adventure"
+      ],
+      "description": "Khalid, entrusted with the task of eliminating former soldier turned rogue Kabir, engages in an epic battle with his mentor who taught him everything."
+    },
+    {
+      "id": "tt1228705",
+      "type": "movie",
+      "name": "Iron Man 2",
+      "poster": "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.9",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies."
+    },
+    {
+      "id": "tt27922706",
+      "type": "movie",
+      "name": "Chhaava",
+      "poster": "https://image.tmdb.org/t/p/w500/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s37s21YPqS7txyB0x0TRel24vgi.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "History",
+        "Action",
+        "Drama"
+      ],
+      "description": "Shivaji's death sparks the Maratha-Mughal conflict. His son Sambhaji leads resistance against Aurangzeb's forces. Amid battles and intrigue, both sides face challenges in a struggle for power."
+    },
+    {
+      "id": "tt0304141",
+      "type": "movie",
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
+    },
+    {
+      "id": "tt0437238",
+      "type": "movie",
+      "name": "Hulchul",
+      "poster": "https://image.tmdb.org/t/p/w500/ve6YjkjNAbY2r2djFxrw6v9IXfy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/OjP8C3HY5jdSE9Ob0H19e9ahpW.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.6",
       "genres": [
         "Romance",
         "Comedy"
       ],
-      "description": "The story focuses on a village girl, played by Anupama Parameswaran, who faces struggles regarding her inability to get married, which drives the comedic and family-oriented plot."
-    },
-    {
-      "id": "tt38420997",
-      "type": "movie",
-      "name": "The Gospel of Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Music",
-        "Family",
-        "Drama"
-      ],
-      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas."
-    },
-    {
-      "id": "tt16311594",
-      "type": "movie",
-      "name": "F1",
-      "poster": "https://image.tmdb.org/t/p/w500/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory."
-    },
-    {
-      "id": "tt27369017",
-      "type": "movie",
-      "name": "Hope",
-      "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Action"
-      ],
-      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
-    },
-    {
-      "id": "tt39313274",
-      "type": "movie",
-      "name": "Son Of",
-      "poster": "https://image.tmdb.org/t/p/w500/fQGZgfMgSc2x2h2sKlh5KEPQh7b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5aqBRax2svn3zRQd6VTq1xXj9MI.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Family",
-        "Thriller"
-      ],
-      "description": "An entitled son sues his father for neglecting his duties. The father's powerful response sparks a courtroom battle that teaches the son about responsibility, love, and family."
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires."
+      "description": "A man and woman from feuding families each pretend to fall in love, as part of a revenge plot. Chaos ensues when their fake romance becomes a reality."
     },
     {
       "id": "tt1757678",
@@ -220,505 +236,513 @@
       "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
     },
     {
-      "id": "tt1801552",
+      "id": "tt0499375",
       "type": "movie",
-      "name": "Gotti",
-      "poster": "https://image.tmdb.org/t/p/w500/6vdCoMp68u6JbnlqeXEvxrTNPSm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2ONQC1jV5ucuNmbJjd4JtGx5NFp.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.3",
+      "name": "Guru",
+      "poster": "https://image.tmdb.org/t/p/w500/xX2BJ5sn3ElTZqhnOEod8ZXsCQg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kvPC6aN10MJVZh5L4BSzhB3iYh5.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.9",
       "genres": [
-        "Crime",
         "Drama",
-        "History",
-        "Thriller"
-      ],
-      "description": "John Gotti rises to the top of the New York underworld to become the boss of the Gambino crime family. His life takes a tumultuous turn as he faces tragedy, multiple trials and a prison sentence."
-    },
-    {
-      "id": "tt39453578",
-      "type": "movie",
-      "name": "The Good Lawyer",
-      "poster": "https://image.tmdb.org/t/p/w500/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "description": "After a courtroom overdose lands him in rehab, a lawyer has one week to save his career and prepare for his own trial, with the help of a dogged intern."
-    },
-    {
-      "id": "tt10799690",
-      "type": "movie",
-      "name": "Trap House",
-      "poster": "https://image.tmdb.org/t/p/w500/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oIJjO1CvEdTMFNkWfHaV0RB584G.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "description": "An undercover DEA agent and his partner embark on a game of cat and mouse with an audacious, and surprising group of thieves – their own rebellious teenagers, who have begun robbing from a dangerous cartel, using their parents' tactics and top-secret intel to do it."
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "The Mongoose",
-      "poster": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway."
-    },
-    {
-      "id": "tt33244668",
-      "type": "movie",
-      "name": "Anaconda",
-      "poster": "https://image.tmdb.org/t/p/w500/hBxN6dwrANN1ic3a4G9x6JZcR3C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/swxhEJsAWms6X1fDZ4HdbvYBSf9.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.8",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Horror"
-      ],
-      "description": "A group of friends facing mid-life crises head to the rainforest with the intention of remaking their favorite movie from their youth, only to find themselves in a fight for their lives against natural disasters, giant snakes and violent criminals."
-    },
-    {
-      "id": "tt38515310",
-      "type": "movie",
-      "name": "A Dog's Perfect Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve."
-    },
-    {
-      "id": "tt3778121",
-      "type": "movie",
-      "name": "The Crown Of Shadows",
-      "poster": "https://image.tmdb.org/t/p/w500/1jcCEzJlhlzqh8caFVrvaYFpRQV.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drama"
-      ],
-      "description": "In a dark and fractured kingdom, General Macbeth returns victorious from war, only to encounter three mysterious witches who prophesy his rise to the throne. Meanwhile, Prince Hamlet, mourning his father's death."
-    },
-    {
-      "id": "tt1477834",
-      "type": "movie",
-      "name": "Aquaman",
-      "poster": "https://image.tmdb.org/t/p/w500/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9QusGjxcYvfPD1THg6oW3RLeNn7.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Half-human, half-Atlantean Arthur Curry is taken on the journey of his lifetime to discover if he is worth of being a king."
-    },
-    {
-      "id": "tt31184028",
-      "type": "movie",
-      "name": "Together",
-      "poster": "https://image.tmdb.org/t/p/w500/80slKYVM5teFH3kz6ouWrZXveqj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Horror",
         "Romance"
       ],
-      "description": "Years into their relationship, Tim and Millie find themselves at a crossroads as they move to the country, abandoning all that is familiar in their lives except each other. With tensions already flaring, a nightmarish encounter with a mysterious, unnatural force threatens to corrupt their lives, their love, and their flesh."
+      "description": "A villager, Gurukant Desai, arrives in Bombay in 1958, and rises from its streets to become the biggest tycoon in India."
     },
     {
-      "id": "tt1726592",
+      "id": "tt14948432",
       "type": "movie",
-      "name": "Before I Go to Sleep",
-      "poster": "https://image.tmdb.org/t/p/w500/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9W1hXFUEb5twyuDgUhPBnMdmN1h.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.5",
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "A woman wakes up every day, remembering nothing as a result of a traumatic accident in her past. One day, new terrifying truths emerge that force her to question everyone around her."
-    },
-    {
-      "id": "tt9663764",
-      "type": "movie",
-      "name": "Aquaman and the Lost Kingdom",
-      "poster": "https://image.tmdb.org/t/p/w500/7lTnXOy0iNtBAdRP3TZvaKJ77F6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bckxSN9ueOgm0gJpVJmPQrecWul.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.5",
+      "name": "Red One",
+      "poster": "https://image.tmdb.org/t/p/w500/cdqLnri3NEGcmfnqwk2TSIYtddg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Adventure",
-        "Fantasy"
-      ],
-      "description": "Black Manta seeks revenge on Aquaman for his father's death. Wielding the Black Trident's power, he becomes a formidable foe. To defend Atlantis, Arthur (Aquaman) forges an alliance with his imprisoned brother. They must protect the kingdom."
-    },
-    {
-      "id": "tt29927663",
-      "type": "movie",
-      "name": "The Great Flood",
-      "poster": "https://image.tmdb.org/t/p/w500/1tUOZQDgZaGqZtrB21MieiXARL2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/218MafWtM9XpPRuNdh0uhrNezi5.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.0",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Drama"
-      ],
-      "description": "When a raging flood traps a researcher and her young son, a call to a crucial mission puts their escape — and the future of humanity — on the line."
-    },
-    {
-      "id": "tt34375721",
-      "type": "movie",
-      "name": "Operation Kabul",
-      "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "History",
-        "Drama",
-        "War"
-      ],
-      "description": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city."
-    },
-    {
-      "id": "tt37522541",
-      "type": "movie",
-      "name": "Apocalypse Z: New World",
-      "poster": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Horror"
-      ],
-      "description": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties."
-    },
-    {
-      "id": "tt31844586",
-      "type": "movie",
-      "name": "Sisu: Road to Revenge",
-      "poster": "https://image.tmdb.org/t/p/w500/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dblYnDLvHAjTcjpYgWUEZyNYbqP.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "War",
-        "Thriller"
-      ],
-      "description": "Returning to the house where his family was brutally murdered during the war, \"the man who refuses to die\" dismantles it, loads it on a truck, and is determined to rebuild it somewhere safe in their honor. When the commander who killed his family comes back hellbent on finishing the job, a relentless, eye-popping cross-country chase ensues."
-    },
-    {
-      "id": "tt37180686",
-      "type": "movie",
-      "name": "Drive - The Pretenders",
-      "poster": "https://image.tmdb.org/t/p/w500/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romance",
-        "Thriller"
-      ],
-      "description": "A young mechanic fakes an engagement with racing's most scandalous star — officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything — including what's already become so much more than just a deal."
-    },
-    {
-      "id": "tt31456973",
-      "type": "movie",
-      "name": "Alarum",
-      "poster": "https://image.tmdb.org/t/p/w500/3ns0BjXLeaCuGFsdtwqceDsnW5n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qSOMdbZ6AOdHR999HWwVAh6ALFI.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.6",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Two married spies caught in the crosshairs of an international intelligence network will stop at nothing to obtain a critical asset. Joe and Lara are agents living off the grid whose quiet retreat at a winter resort is blown to shreds when members of the old guard suspect the two may have joined an elite team of rogue spies, known as Alarum."
-    },
-    {
-      "id": "tt27419466",
-      "type": "movie",
-      "name": "Moana",
-      "poster": "https://image.tmdb.org/t/p/w500/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Family",
-        "Fantasy",
         "Comedy",
-        "Adventure"
-      ],
-      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people."
-    },
-    {
-      "id": "tt38265135",
-      "type": "movie",
-      "name": "Evil Nun",
-      "poster": "https://image.tmdb.org/t/p/w500/nTB8j4LhL2HG9aezru58f9h4GYN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nGuxAvrVQ379yRMW1NSEVEguGgL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.0",
-      "genres": [
-        "Horror"
-      ],
-      "description": "When a Catholic youth ministry is invited to spend the night in a vacant Mexican church, they're suddenly trapped by the ghostly apparition of a vengeful nun. Now their only hope is to break the curse before she claims them all, one deadly sin at a time."
-    },
-    {
-      "id": "tt27419420",
-      "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Action",
         "Fantasy"
       ],
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
+      "description": "After Santa Claus (codename: Red One) is kidnapped, the North Pole's Head of Security must team up with the world's most infamous tracker in a globe-trotting, action-packed mission to save Christmas."
     },
     {
-      "id": "tt32246771",
+      "id": "tt27510174",
       "type": "movie",
-      "name": "Bring Her Back",
-      "poster": "https://image.tmdb.org/t/p/w500/1Q3GlCXGYWELifxANYZ5OVMRVZl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2IIKts2A9vnUdM9tTC76B8tDmuZ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret."
-    },
-    {
-      "id": "tt36413910",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "War",
-        "Drama"
-      ],
-      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war."
-    },
-    {
-      "id": "tt31425731",
-      "type": "movie",
-      "name": "Playdate",
-      "poster": "https://image.tmdb.org/t/p/w500/fGodXWqJkkkbSebPIlxLSygV8GY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lQ4euO30sDin5nCifvi0vURFNd.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.1",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "description": "When out-of-work accountant Brian joins stay-at-home dad Jeff for a playdate with their sons, he expects a laid-back afternoon. Instead, they're chased by mercenaries, and Brian—totally unprepared—must survive one absurd obstacle after another."
-    },
-    {
-      "id": "tt12446086",
-      "type": "movie",
-      "name": "Legend of the White Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "description": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good."
-    },
-    {
-      "id": "tt33311244",
-      "type": "movie",
-      "name": "Our Fault",
-      "poster": "https://image.tmdb.org/t/p/w500/yzqHt4m1SeY9FbPrfZ0C2Hi9x1s.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QirCB1o80NEFpQGlQRZerZbQEp.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "description": "Jenna and Lion's wedding brings about the long-awaited reunion between Noah and Nick after their breakup. Nick's inability to forgive Noah stands as an insurmountable barrier. He, heir to his grandfather's businesses, and she, starting her professional life, resist fueling a flame that's still alive. But now that their paths have crossed again, will love be stronger than resentment?"
-    },
-    {
-      "id": "tt34384900",
-      "type": "movie",
-      "name": "Love of Your Life",
-      "poster": "https://image.tmdb.org/t/p/w500/dL3Tcv4FU2K85bgnGRBgLjFSrLr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
-      "releaseInfo": "2026",
+      "name": "Stree 2",
+      "poster": "https://image.tmdb.org/t/p/w500/nfnhwfUEFuSOxxf4jDdBlY6Lccw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8D6M5ZqoM1cL5oeVenlSzLvTM5c.jpg",
+      "releaseInfo": "2024",
       "imdbRating": "6.7",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "description": "After a chance encounter sparks a sweeping romance, Maya's future is suddenly upended, sending her on an unexpected journey to love and live again."
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Masterplan",
-      "poster": "https://image.tmdb.org/t/p/w500/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "When a legendary thief sets his sights on the Mona Lisa, he recruits two young strangers to help him before revealing they are long-lost siblings… and oh yes, by the way, he is their father. Thrown into a chaotic reunion they never asked for, this new family must learn to work together — and try not to kill each other — if they want any chance at pulling off the heist of the century."
-    },
-    {
-      "id": "tt34385135",
-      "type": "movie",
-      "name": "Colony",
-      "poster": "https://image.tmdb.org/t/p/w500/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
       "genres": [
         "Horror",
-        "Action",
-        "Science Fiction"
-      ],
-      "description": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations."
-    },
-    {
-      "id": "tmdb:1751622",
-      "type": "movie",
-      "name": "Rush",
-      "poster": "https://image.tmdb.org/t/p/w500/wl5MrEyfB6qM6QifBi4h3tnyCPN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oqhWHMoPS7XBNitLm1VYbP6rpOc.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
         "Comedy"
       ],
-      "description": "A 17-year-old is given a final ultimatum to hand in an assignment by 9:00am or fail his class. After staying up all night to finish it, he wakes up late and begins a frantic race to school, facing a series of increasingly chaotic obstacles along the way."
+      "description": "Following the events of 'Stree', the town of Chanderi is being haunted again. This time, women are mysteriously abducted by a terrifying headless entity. Once again, it's up to Vicky and friends to save their town and loved ones."
     },
     {
-      "id": "tt38286171",
+      "id": "tt0295297",
       "type": "movie",
-      "name": "Unmadham",
-      "poster": "https://image.tmdb.org/t/p/w500/6AIMHBUY6PCHVYASWZ0GcTA9Kph.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o0Ai0yCq1jyLE3K55Nk3bAl4D9h.jpg",
-      "releaseInfo": "2026",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
+    },
+    {
+      "id": "tt6277462",
+      "type": "movie",
+      "name": "Brahmāstra Part One: Shiva",
+      "poster": "https://image.tmdb.org/t/p/w500/x61qdvHIsr9U53FwoLVDQqAGur0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9oAqll65ytlOBLzZwUwkmo5RwIK.jpg",
+      "releaseInfo": "2022",
       "imdbRating": "6.2",
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Action",
+        "Romance",
+        "Fantasy"
       ],
-      "description": "Haunted by his past, a police constable reopens an unsolved cold case. As hidden secrets surface, he must confront truths that challenge his beliefs forever."
+      "description": "The story of Shiva – a young man on the brink of an epic love, with a girl named Isha. But their world is turned upside down when Shiva learns that he has a mysterious connection to the Brahmāstra... and a great power within him that he doesn’t understand just yet - the power of Fire."
     },
     {
-      "id": "tt34564059",
+      "id": "tt6320628",
       "type": "movie",
-      "name": "The Runner",
-      "poster": "https://image.tmdb.org/t/p/w500/uxCaBoYXsDC4A0SqTm3SISj0OwK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jzBWExXacS33rMQ2zLBrqIVweyG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "name": "Spider-Man: Far From Home",
+      "poster": "https://image.tmdb.org/t/p/w500/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.4",
       "genres": [
-        "Thriller",
-        "Action"
+        "Action",
+        "Adventure",
+        "Science Fiction"
       ],
-      "description": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child."
+      "description": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent."
     },
     {
-      "id": "tt26445387",
+      "id": "tt4430212",
       "type": "movie",
-      "name": "I, Nobody",
-      "poster": "https://image.tmdb.org/t/p/w500/xBiqrT3ZIyjJorVsyQdt3P1wQOX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hqKiCVuNRJSJEvg8tmiQRxiVvlp.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.7",
+      "name": "Drishyam",
+      "poster": "https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5jxesZtbjNtsDitSBvK1amtd7o2.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
       "genres": [
         "Crime",
-        "Action",
         "Thriller"
       ],
-      "description": "Rajeevan, an ordinary government employee, witnesses something he was never meant to see and is thrust into the centre of a serious crime. Branded a troublemaker and hunted by the system, he must protect his family while fighting to survive against forces far beyond his control."
+      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot."
     },
     {
-      "id": "tt37161651",
+      "id": "tt1745960",
       "type": "movie",
-      "name": "Chennai Love Story",
-      "poster": "https://image.tmdb.org/t/p/w500/qrtPpMEdWCAM6ybsTvD9rcwdWIS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bccUtSQMXlZ5Cy2pYGuxg4bwHAr.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
+      "name": "Top Gun: Maverick",
+      "poster": "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
       "genres": [
-        "Romance",
+        "Action",
         "Drama"
       ],
-      "description": "Two young people navigate their first experience of love, dealing with its powerful emotions and obstacles while discovering the delicate nature of newfound romance."
+      "description": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen."
     },
     {
-      "id": "tt43657327",
+      "id": "tt0254481",
       "type": "movie",
-      "name": "Big Chicken: A Fast Food Conspiracy",
-      "poster": "https://image.tmdb.org/t/p/w500/vNvkzG9HpVbnAPqAgkDJBzYi8be.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d4p2sqbxC2AYkuyxT7tRBSsP4IM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "In a bold 28-day experiment, comedian Mo Gilligan tours the UK and US on a fried chicken diet to uncover the impact of the craving — and industry behind it."
-    },
-    {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
+      "name": "Koi... Mil Gaya",
+      "poster": "https://image.tmdb.org/t/p/w500/2iJVauDYcYxRRGciTmAOSjiATf9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytQ9bT5TuDbSIXgmOC1wy49dkpM.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.0",
       "genres": [
         "Science Fiction",
         "Action",
         "Adventure"
       ],
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see."
+      "description": "A developmentally disabled boy's life changes after he encounters an extraterrestrial being."
+    },
+    {
+      "id": "tt26443597",
+      "type": "movie",
+      "name": "Zootopia 2",
+      "poster": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Mystery",
+        "Family"
+      ],
+      "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before."
+    },
+    {
+      "id": "tt2016894",
+      "type": "movie",
+      "name": "Ek Tha Tiger",
+      "poster": "https://image.tmdb.org/t/p/w500/jGTyeAH5KZuCX6Qat1VcTBXnqth.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jM8C4mURyEkQorqyGF5wPFp4M5J.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Romance"
+      ],
+      "description": "A top Indian agent is sent to observe the actions of a scientist but the mission complicates when he falls in love with the scientist's Pakistani caretaker."
+    },
+    {
+      "id": "tt0800369",
+      "type": "movie",
+      "name": "Thor",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.8",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "description": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth."
+    },
+    {
+      "id": "tt34365591",
+      "type": "movie",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://image.tmdb.org/t/p/w500/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "description": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon."
+    },
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "genres": [
+        "Family",
+        "Animation",
+        "Music",
+        "Adventure"
+      ],
+      "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history."
+    },
+    {
+      "id": "tt8108198",
+      "type": "movie",
+      "name": "Andhadhun",
+      "poster": "https://image.tmdb.org/t/p/w500/cAtK4YBeVxObK9mZqQfNaVWAFAM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/73aKTjdQ46jpv3InqNVnV76Nl0K.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller",
+        "Comedy"
+      ],
+      "description": "A series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him."
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Alien",
+      "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "8.2",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "description": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed."
+    },
+    {
+      "id": "tt20850406",
+      "type": "movie",
+      "name": "Sita Ramam",
+      "poster": "https://image.tmdb.org/t/p/w500/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/28EqsZDeEAy4VMZfrYbiyJZznKn.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "History",
+        "Romance",
+        "Drama"
+      ],
+      "description": "Afreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter."
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Back to the Future",
+      "poster": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.3",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "description": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985."
+    },
+    {
+      "id": "tt8239946",
+      "type": "movie",
+      "name": "Tumbbad",
+      "poster": "https://image.tmdb.org/t/p/w500/z1xOCxw780WFJC5uCTMfCkQ4Agi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0YKBu3LaehIFzBNjseLjx7MbaN.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "India, 1918. On the outskirts of Tumbbad, a cursed village where it always rains, Vinayak, along with his mother and his brother, care of a mysterious old woman who keeps the secret of an ancestral treasure that Vinayak gets obsessed with."
+    },
+    {
+      "id": "tt6791350",
+      "type": "movie",
+      "name": "Guardians of the Galaxy Vol. 3",
+      "poster": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "description": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them."
+    },
+    {
+      "id": "tt15428134",
+      "type": "movie",
+      "name": "Dunki",
+      "poster": "https://image.tmdb.org/t/p/w500/kPRb1mbVHGop0egQ7153y0lhzGL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uuw0PRR4sgGi1IV4CYYpEYtez9y.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Four friends from a sleepy little village in Punjab share a common dream: to go to England. Their problem is that they have neither the visa nor the ticket. A soldier alights from a train one day, and their lives change. He gives them a soldier's promise: He will take them to the land of their dreams. What follows is a hilarious and heartwarming tale of a perilous journey through the desert and the sea, but most crucially through the hinterlands of their mind."
+    },
+    {
+      "id": "tt2543164",
+      "type": "movie",
+      "name": "Arrival",
+      "poster": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "description": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat."
+    },
+    {
+      "id": "tt0441048",
+      "type": "movie",
+      "name": "Dhoom 2",
+      "poster": "https://image.tmdb.org/t/p/w500/3zJLnrP9g9LSMpX5C1wau49gGUv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5vWEcjru7dUIuTgMbwOVfuGMU60.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.6",
+      "genres": [
+        "Drama",
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Jai and Ali return, this time on the trail of an international thief who steals priceless artifacts and has chosen Mumbai as his next target."
+    },
+    {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vLmHH8jAy8Jq8uBsLucd3592WGh.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela."
+    },
+    {
+      "id": "tt0249371",
+      "type": "movie",
+      "name": "Aśoka",
+      "poster": "https://image.tmdb.org/t/p/w500/ckFDMqLjhsYo2kH3X5auV1NnjPM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jyGiG4wcr0BHpqIXiep5MRCQ7Kz.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "6.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "History",
+        "Romance",
+        "War"
+      ],
+      "description": "A young Prince Asoka works to perfect his skills in battle and also deals with family conflict. During a struggle with one of his step-brothers, his mother urges Asoka to escape to stay alive. While away, Asoka meets Kaurwaki and falls in love, but must use his skills as a warrior to protect her. A dangerous and heartbreaking web of conspiracy follows, which leads Asoka to embrace a Buddhist path."
+    },
+    {
+      "id": "tt0910970",
+      "type": "movie",
+      "name": "WALL·E",
+      "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Family",
+        "Science Fiction"
+      ],
+      "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE."
+    },
+    {
+      "id": "tt1833673",
+      "type": "movie",
+      "name": "Dhoom 3",
+      "poster": "https://image.tmdb.org/t/p/w500/rUVTM5EQUQ2I0fcfE46AkvBYWae.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/asmCFd6BnqPkwIj0jHzcJXgNJvi.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "description": "To avenge his father's death, a circus entertainer trained in magic and acrobatics robs banks to take down a corrupt bank owner. Two cops from Mumbai are assigned to the case."
+    },
+    {
+      "id": "tt0330373",
+      "type": "movie",
+      "name": "Harry Potter and the Goblet of Fire",
+      "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named."
+    },
+    {
+      "id": "tt27235410",
+      "type": "movie",
+      "name": "Sitaare Zameen Par",
+      "poster": "https://image.tmdb.org/t/p/w500/adYjCJGSNiL7CIaDW3g0Bcg7r2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pdbML7ol4HvsI1xWX0s9LZpUGfL.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A disgraced basketball coach is given the chance to coach a team of players who are intellectually disabled as part of community services. Gulshan has apprehensions at first and feels out of place but soon realizes they just might have what it takes to make it to the national championships."
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life."
+    },
+    {
+      "id": "tt0367110",
+      "type": "movie",
+      "name": "Swades",
+      "poster": "https://image.tmdb.org/t/p/w500/jAu4UhlBWVcpWVUgZvxvn67Hh42.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AmRfsOyEXpVhnaYXZMoDlZd9Siq.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A successful Indian scientist returns home to his village to take his nanny back to America with him, and in the process rediscovers his roots."
+    },
+    {
+      "id": "tt2948356",
+      "type": "movie",
+      "name": "Zootopia",
+      "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "description": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery."
+    },
+    {
+      "id": "tt6836936",
+      "type": "movie",
+      "name": "Saaho",
+      "poster": "https://image.tmdb.org/t/p/w500/rWXIpR2uPkwb1Hrhjj2FA62FGdu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eSB7soBeENdZQsC9hsOau0b4ySH.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "5.7",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "A battle for power ensues as warring gangters thrive to gain possession of a \"black box\" that can make them richer than they already are, and an undercover cop intervenes with the help of his sharp intellect and an instinct to kill."
+    },
+    {
+      "id": "tt0499549",
+      "type": "movie",
+      "name": "Avatar",
+      "poster": "https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.6",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "description": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization."
     }
   ]
 }

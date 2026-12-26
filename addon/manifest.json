@@ -1,6 +1,6 @@
 {
   "id": "org.acenxn.tamilnuvio.catalogs",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "name": "Tamil Nuvio · Catalogs",
   "description": "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs (Latest Tamil Releases, Popular Tamil Movies/Series, Tamil Dubbed, Popular & Tamil Anime/Cartoons).",
   "logo": "https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/assets/logo.png",
@@ -12,8 +12,7 @@
     "series"
   ],
   "idPrefixes": [
-    "tt",
-    "tmdb:"
+    "tt"
   ],
   "catalogs": [
     {

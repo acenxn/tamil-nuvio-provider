@@ -19,7 +19,7 @@
 const fs = require("fs");
 const path = require("path");
 const { CURATED_CATALOG_DEFS, buildAllCuratedCatalogs } = require("./curated");
-const { dedupeMetas } = require("./tmdb");
+const { dedupeMetas, isImdbId } = require("./tmdb");
 
 const ROOT = path.join(__dirname, "..", "..");
 const ADDON_DIR = path.join(ROOT, "addon");
@@ -71,7 +71,7 @@ function readExistingCatalog(type, catalogId) {
  * Write a catalog in Stremio-compatible pages of PAGE_SIZE (100).
  */
 function writePaginatedCatalog(type, catalogId, metas) {
-  const clean = dedupeMetas(metas || []);
+  const clean = dedupeMetas(metas || []).filter((m) => m && isImdbId(m.id));
   const firstPage = clean.slice(0, PAGE_SIZE);
   writeJsonIfChanged(path.join(CATALOG_DIR, type, `${catalogId}.json`), { metas: firstPage });
 
@@ -148,7 +148,7 @@ function buildManifest() {
     logo: "https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/assets/logo.png",
     resources: ["catalog"],
     types: ["movie", "series"],
-    idPrefixes: ["tt", "tmdb:"],
+    idPrefixes: ["tt"],
     catalogs,
   };
 }

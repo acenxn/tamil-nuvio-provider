@@ -1,0 +1,184 @@
+{
+  "metas": [
+    {
+      "id": "tt7263328",
+      "type": "series",
+      "name": "Classroom of the Elite",
+      "poster": "https://image.tmdb.org/t/p/w500/ejzwSIch2VEoQL5pyUWfEJ8vh8R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system."
+    },
+    {
+      "id": "tt4731072",
+      "type": "series",
+      "name": "Food Wars! Shokugeki no Soma",
+      "poster": "https://image.tmdb.org/t/p/w500/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bx5aQGsWOYfvNhVGmuLD0ztGqX3.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Young chef Soma enters the prestigious Totsuki Culinary Academy, where he must emerge victorious in over-the-top cooking battles or face expulsion."
+    },
+    {
+      "id": "tt0423731",
+      "type": "series",
+      "name": "Samurai Champloo",
+      "poster": "https://image.tmdb.org/t/p/w500/lYpHeSm7BcUxAbBx1ucuEH7oGAe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aZRGh7ccNAdqQWhHypvlT9UuXjZ.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "Break-dancing but fierce warrior Mugen has to deal with the cold-blooded and conceited Jin, a samurai who believes he is above all. These sworn enemies are brought together by Fuu for a special task."
+    },
+    {
+      "id": "tt0294023",
+      "type": "series",
+      "name": "Captain Tsubasa",
+      "poster": "https://image.tmdb.org/t/p/w500/qHVVaYYlD509eh1V4LYE0M927uw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bwQHVs25LNYpPzfvDIYdVJjk2fW.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Animation"
+      ],
+      "description": "Tsubasa Ozora loves playing football since he was a little child. After moving to the japanese town of Nankatsu together with his mother, the 11-year-old boy quickly finds friends and joins the local football team of his elementary school. Together with his newly made friends and Brazilian mentor Roberto, Tsubasa starts his exciting journey to chase after his most desired dream - one day winning the FIFA World Cup."
+    },
+    {
+      "id": "tt1409055",
+      "type": "series",
+      "name": "Dragon Ball Z Kai",
+      "poster": "https://image.tmdb.org/t/p/w500/ojsPI8fNwcecKLhVC4rB4ZZhFMc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oz5zbMBKCUsb7hsbjdxvK8yagPD.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "Rejoin Goku and his friends in a series of cosmic battles! Toei has redubbed, recut, and cleaned up the animation of the original 1989 animated series. The show's story arc has been refined to better follow the comic book series on which it is based. The show also features a new opening and ending. In the series, martial artist Goku, and his various friends, battle increasingly powerful enemies to defend the world against evil. Can Earth's defender defeat demons, aliens, and other villains?"
+    },
+    {
+      "id": "tt0182629",
+      "type": "series",
+      "name": "Rurouni Kenshin",
+      "poster": "https://image.tmdb.org/t/p/w500/lQ4p6OF9KjagTfs8otZt0VTe3Al.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xogL7RDFo7c21nrGDabYT9FFzTH.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "description": "The Meiji Era was one of great renewal for Japan, where swords and killing were outlawed. However, many survivors from the time of Revolution still live, lurking in the shadows and waiting for a chance to use their killing blades again. Only Kenshin Himura, formerly one of the most brutal of killers, hopes to keep his swordsman's honor and still live in the new era."
+    },
+    {
+      "id": "tt12635162",
+      "type": "series",
+      "name": "DON'T TOY WITH ME, MISS NAGATORO",
+      "poster": "https://image.tmdb.org/t/p/w500/ogXmggjfiDHBOBwA3JyuEzCr814.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8dNNxQMx4hOLwihNoAyDkreboiP.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "\"A girl in a lower grade just made me cry!\" One day, Senpai visits the library after school and becomes the target of a super sadistic junior! The name of the girl who teases, torments, and tantalizes Senpai is \"Nagatoro!\" She's annoying yet adorable. It's painful, but you still want to be by her side. This is a story about an extremely sadistic and temperamental girl and you'll feel something awaken inside of you."
+    },
+    {
+      "id": "tt0221735",
+      "type": "series",
+      "name": "Cardcaptor Sakura",
+      "poster": "https://image.tmdb.org/t/p/w500/dj0uI34MOkZMTE233tfRebs0YYx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Sakura Kinomoto, an elementary school student who discovers that she possesses magical powers after accidentally freeing a set of magical cards from the book they had been sealed in for years. She is then tasked with retrieving those cards in order to avoid an unknown catastrophe from befalling the world."
+    },
+    {
+      "id": "tt10479420",
+      "type": "series",
+      "name": "given",
+      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them."
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "poster": "https://image.tmdb.org/t/p/w500/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Mystery",
+        "Comedy"
+      ],
+      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason."
+    },
+    {
+      "id": "tt0488477",
+      "type": "series",
+      "name": "xxxHOLiC",
+      "poster": "https://image.tmdb.org/t/p/w500/5yY74hwLcG5rQSe6cEUW3HjO3J9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/93Zwr1UckwikK8ZAcL9KmxKhszu.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Kimihiro Watanuki is a high school student plagued by ayakashi spirits, both of which are invisible to everyone else but him. The series begins when Watanuki stumbles, seemingly by chance, into a shop that grants wishes. The shop is owned by Yūko Ichihara, a mysterious witch of many names and esoteric renown. For a price, she offers to grant Watanuki's wish to be rid of the spirits. The price, according to Yūko, must be of equal value; so, as payment, he must become Yūko's temporary, part-time cook and housekeeper."
+    },
+    {
+      "id": "tt11418324",
+      "type": "series",
+      "name": "Plunderer",
+      "poster": "https://image.tmdb.org/t/p/w500/A0XboGeodpGlj33QUtjPMMwrMkN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7BP3aJUCk8Iv20YFAqHcbXpTMwR.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Animation"
+      ],
+      "description": "In a post-apocalyptic world dominated by the so-called \"Numbers,\" each human will have their identity branded with their own \"Count,\" which could define any number related to their life. May it be one's walked distance or amount of compliments given to them by others, this Count could lead them to the abyss when it has dropped to zero. In the year 305 of the Alcian calendar, Hina has inherited a mission from her Mother, whose Count has depreciated to zero, to search for the Legendary Red Baron. In her adventure, she meets a half-masked swordsman named Licht who tries to hide his identity, as he is known as a degenerate for having an incredibly low Count."
+    }
+  ]
+}
