@@ -20,6 +20,7 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const hlsProxy = require("./lib/hls-proxy");
+const configPage = require("./lib/config-page");
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 7000;
@@ -117,6 +118,11 @@ const ADDON_GROUPS = {
 
 function buildScopedManifest(scope) {
   const allCatalogs = staticAddonManifest.catalogs || [];
+  const behaviorHints = {
+    configurable: true,
+    configurationRequired: false,
+  };
+
   if (!scope) {
     return {
       id: "org.acenxn.tamilnuvio.addon",
@@ -128,6 +134,7 @@ function buildScopedManifest(scope) {
       types: ["movie", "series"],
       idPrefixes: ["tt", "tmdb:"],
       catalogs: allCatalogs,
+      behaviorHints,
     };
   }
 
@@ -142,11 +149,16 @@ function buildScopedManifest(scope) {
       types: ["movie", "series"],
       idPrefixes: ["tt", "tmdb:"],
       catalogs: allCatalogs,
+      behaviorHints,
     };
   }
 
   const allowedCats = Array.isArray(scope.catalogIds) ? new Set(scope.catalogIds) : null;
   const catalogs = allowedCats ? allCatalogs.filter((c) => allowedCats.has(c.id)) : [];
+  const hasStreams = !Array.isArray(scope.providerIds) || scope.providerIds.length > 0;
+  const resources = [];
+  if (catalogs.length) resources.push("catalog");
+  if (hasStreams) resources.push("stream");
 
   return {
     id: scope.manifestId,
@@ -154,10 +166,11 @@ function buildScopedManifest(scope) {
     name: scope.name,
     description: scope.description,
     logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
-    resources: catalogs.length ? ["catalog", "stream"] : ["stream"],
+    resources: resources.length ? resources : ["stream"],
     types: scope.types,
     idPrefixes: ["tt", "tmdb:"],
     catalogs,
+    behaviorHints,
   };
 }
 
@@ -399,13 +412,15 @@ function selectProviders(mediaType, tmdbMeta, scope) {
   if (scope && Array.isArray(scope.providerIds)) {
     const allowed = new Set(scope.providerIds);
     active = active.filter((p) => allowed.has(p.id));
-    return active;
+    if (scope.kind !== "custom") return active;
   }
-  if (mediaType === "movie" && tmdbMeta) {
-    if (tmdbMeta.isAnimation === false) {
+  if (mediaType === "movie" && tmdbMeta && active.length > 1) {
+    const hasMovie = active.some((p) => !ANIME_PROVIDERS.has(p.id));
+    const hasAnime = active.some((p) => ANIME_PROVIDERS.has(p.id));
+    if (tmdbMeta.isAnimation === false && hasMovie) {
       // Live-action movie: skip anime-only sites so they don't stall the request or return false matches.
       active = active.filter((p) => !ANIME_PROVIDERS.has(p.id));
-    } else if (tmdbMeta.isAnimation === true && tmdbMeta.lang === "ja") {
+    } else if (tmdbMeta.isAnimation === true && tmdbMeta.lang === "ja" && hasAnime) {
       // Japanese anime movie: skip Indian-only live-action providers.
       active = active.filter((p) => !INDIAN_MOVIE_PROVIDERS.has(p.id));
     }
@@ -553,7 +568,35 @@ function readCatalogFile(type, id, extra) {
 // ── Scope resolver (/group/<id>/... or /p/<providerId>/...) ──────────────────
 
 function resolveScope(pathname) {
-  const catalogsMatch = pathname.match(/^\/catalogs(\/.*)$/i);
+  const customMatch = pathname.match(/^\/(c-[A-Za-z0-9_-]+)(\/.*)?$/);
+  if (customMatch) {
+    const token = customMatch[1];
+    const allProviderIds = providers.map((p) => p.id.toLowerCase());
+    const allCatalogIds = (staticAddonManifest.catalogs || []).map((c) => c.id.toLowerCase());
+    const cfg = configPage.decodeConfig(token, allProviderIds, allCatalogIds);
+    if (!cfg) return { error: 400 };
+    const selectedNames = providers
+      .filter((p) => cfg.providerIds.includes(p.id.toLowerCase()))
+      .map((p) => p.name);
+    return {
+      scope: {
+        kind: "custom",
+        key: token,
+        manifestId: "org.acenxn.tamilnuvio.addon",
+        name: "Tamil Nuvio Addon",
+        description: selectedNames.length
+          ? `Custom Tamil Nuvio (${selectedNames.length} websites: ${selectedNames.join(", ")}) + ${cfg.catalogIds.length} catalogs.`
+          : `Custom Tamil Nuvio (${cfg.catalogIds.length} catalogs).`,
+        providerIds: cfg.providerIds,
+        catalogIds: cfg.catalogIds,
+        types: ["movie", "series"],
+        timeoutMs: PROVIDER_TIMEOUT_MS,
+      },
+      innerPath: customMatch[2] || "/configure",
+    };
+  }
+
+  const catalogsMatch = pathname.match(/^\/catalogs(\/.*)?$/i);
   if (catalogsMatch) {
     return {
       scope: {
@@ -562,12 +605,14 @@ function resolveScope(pathname) {
         manifestId: "org.acenxn.tamilnuvio.catalogs",
         name: "Tamil Nuvio · Catalogs",
         description: "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs.",
+        providerIds: [],
+        catalogIds: (staticAddonManifest.catalogs || []).map((c) => c.id),
       },
-      innerPath: catalogsMatch[1],
+      innerPath: catalogsMatch[1] || "/configure",
     };
   }
 
-  const directMatch = pathname.match(/^\/(movies|anime)(\/.*)$/i);
+  const directMatch = pathname.match(/^\/(movies|anime)(\/.*)?$/i);
   if (directMatch) {
     const key = directMatch[1].toLowerCase();
     const g = ADDON_GROUPS[key];
@@ -583,11 +628,11 @@ function resolveScope(pathname) {
         types: g.types,
         timeoutMs: g.timeoutMs,
       },
-      innerPath: directMatch[2],
+      innerPath: directMatch[2] || "/configure",
     };
   }
 
-  const provMatch = pathname.match(/^\/p\/([a-z0-9-]+)(\/.*)$/i);
+  const provMatch = pathname.match(/^\/p\/([a-z0-9-]+)(\/.*)?$/i);
   if (provMatch) {
     const pid = provMatch[1].toLowerCase();
     const p = providers.find((x) => x.id.toLowerCase() === pid);
@@ -605,10 +650,11 @@ function resolveScope(pathname) {
         description: (manifestEntry && manifestEntry.description) || `${p.name} streams.`,
         logo: manifestEntry && manifestEntry.logo,
         providerIds: [p.id],
+        catalogIds: [],
         types: types.length ? types : ["movie"],
         timeoutMs: 18000,
       },
-      innerPath: provMatch[2],
+      innerPath: provMatch[2] || "/configure",
     };
   }
 
@@ -632,35 +678,24 @@ function requestBaseUrl(req) {
   return `${proto}://${host}`;
 }
 
-function landingHtml(req) {
-  const base = requestBaseUrl(req);
-  const catCount = (staticAddonManifest.catalogs || []).length;
-  return `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Tamil Nuvio Addon</title>
-<style>
-  body { font-family: system-ui, sans-serif; background: #0f1115; color: #e8ecf1; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.5; }
-  code, pre { background: #1a1f29; padding: 10px 14px; border-radius: 8px; display: block; overflow-x: auto; color: #8be9fd; font-size: 13px; }
-  .pill { display: inline-block; background: #1e293b; color: #e8ecf1; text-decoration: none; padding: 5px 11px; border-radius: 999px; margin: 4px 4px 0 0; font-size: 13px; }
-  .pill:hover { background: #334155; }
-  h3 { margin-top: 26px; }
-  .hint { color: #94a3b8; font-size: 13px; }
-</style>
-</head>
-<body>
-  <h1>🎬 Tamil Nuvio Addon <small>v${ADDON_MANIFEST.version}</small></h1>
-  <h3>🚀 Install (All ${providers.length} Providers + All ${catCount} Catalogs)</h3>
-  <pre>${base}/manifest.json</pre>
+function renderConfigureForScope(req, scope) {
+  const allCatalogs = staticAddonManifest.catalogs || [];
+  const selectedProviderIds = scope && Array.isArray(scope.providerIds)
+    ? scope.providerIds
+    : providers.map((p) => p.id);
+  const selectedCatalogIds = scope && Array.isArray(scope.catalogIds)
+    ? scope.catalogIds
+    : allCatalogs.map((c) => c.id);
 
-  <h3>🧩 Active Providers (${providers.length})</h3>
-  <div>${providers.map((p) => `<a class="pill" href="${base}/p/${p.id}/manifest.json">${p.name}</a>`).join("")}</div>
-
-  <p class="hint" style="margin-top:24px;">Cached provider entries: ${providerStreamCache.size} · Catalogs: ${catCount} · <a href="/health" style="color:#8be9fd">/health</a></p>
-</body>
-</html>`;
+  return configPage.renderConfigureHtml({
+    baseUrl: requestBaseUrl(req),
+    version: ADDON_MANIFEST.version,
+    providers,
+    catalogs: allCatalogs,
+    selectedProviderIds,
+    selectedCatalogIds,
+    cacheCount: providerStreamCache.size,
+  });
 }
 
 const server = http.createServer(async (req, res) => {
@@ -692,12 +727,6 @@ const server = http.createServer(async (req, res) => {
     return hlsProxy.handleSegmentRequest(req, res, parsedUrl);
   }
 
-  if (pathname === "/" || pathname === "/configure") {
-    const html = landingHtml(req);
-    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
-    return res.end(req.method === "HEAD" ? undefined : html);
-  }
-
   if (pathname === "/health") {
     const indexes = {};
     for (const [k, v] of Object.entries(prebuiltIndexes)) indexes[k] = v.length;
@@ -716,6 +745,12 @@ const server = http.createServer(async (req, res) => {
   const scoped = resolveScope(pathname);
   if (scoped.error) return sendJson(res, scoped.error, { error: "Not found" });
   const { scope, innerPath } = scoped;
+
+  if (innerPath === "/" || innerPath === "/configure" || innerPath === "/configure/") {
+    const html = renderConfigureForScope(req, scope);
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+    return res.end(req.method === "HEAD" ? undefined : html);
+  }
 
   if (innerPath === "/manifest.json") {
     const manifest = scope ? buildScopedManifest(scope) : ADDON_MANIFEST;

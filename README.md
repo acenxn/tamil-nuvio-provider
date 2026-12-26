@@ -10,7 +10,8 @@ Fast Tamil, Indian, 4K Multi-Audio, and anime/cartoon streams & curated catalogs
 ```text
 https://tamil-nuvio-addon.onrender.com/manifest.json
 ```
-Includes **all 17 active providers** + **all 8 curated catalogs** in one link:
+Includes **all 17 active providers** + **all 8 curated catalogs** in one link — and shows a **⚙️ Settings (`Configurable`)** button in Nuvio/Stremio so you can pick only the websites & catalogs you want anytime:
+- ⚙️ **Configure Website:** https://tamil-nuvio-addon.onrender.com/configure
 - 🎥 **Movies & Series**: 🆕 Latest Tamil Releases · 🔥 Popular Tamil Movies · 📺 Popular Tamil Series · 🎙️ Tamil Dubbed
 - 🍥 **Anime & Cartoons**: ⭐ Popular Anime · 🎨 Popular Cartoons · 🍥 Tamil Anime · 🧸 Tamil Cartoons
 
