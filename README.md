@@ -27,25 +27,25 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ## Providers (17)
 
-| # | Provider Name | ID | Status | Supported Media | Content Languages |
-|---|---|---|---|---|---|
-| 1 | **India4Movies** | `india4movies` | ✅ Active | Movies | `ta`, `hi`, `te`, `ml`, `en` |
-| 2 | **MoviesHunt** | `movieshunt` | ✅ Active | Movies, TV | `ta`, `hi`, `te`, `ml`, `kn`, `en` |
-| 3 | **Moviesda** | `moviesda` | ✅ Active | Movies | `ta` |
-| 4 | **MovieRulz** | `movierulz` | ✅ Active | Movies | `ta`, `te`, `ml`, `hi`, `en` |
-| 5 | **TamilGun** | `tamilgun` | ✅ Active | Movies | `ta` |
-| 6 | **TamilYogi** | `tamilyogi` | ✅ Active | Movies, TV | `ta` |
-| 7 | **TamilCrow** | `tamilcrow` | ✅ Active | Movies | `ta` |
-| 8 | **Einthusan** | `einthusan` | ✅ Active | Movies | `ta`, `hi`, `te`, `ml`, `kn`, `bn`, `mr`, `pa` |
-| 9 | **4KHDHub** | `4khdhub` | ✅ Active | Movies, TV | `ta`, `en`, `hi`, `te` |
-| 10 | **HDHub4u** | `hdhub4u` | ✅ Active | Movies, TV | `ta`, `hi`, `te`, `en` |
-| 11 | **MoviesDrive** | `moviesdrive` | ✅ Active | Movies, TV | `hi`, `ta`, `te`, `en` |
-| 12 | **AnimeSalt** | `animesalt` | ✅ Active | Anime, Movies, TV | `hi`, `ta`, `te`, `en`, `ja` |
-| 13 | **AnimeWorld** | `animeworld` | ✅ Active | Anime, Movies, TV | `hi`, `ta`, `te`, `en`, `ja` |
-| 14 | **AnimeSky** | `animesky` | ✅ Active | Anime, Movies, TV | `hi`, `ta`, `te`, `ml`, `en`, `ja` |
-| 15 | **PirateXPlay** | `piratexplay` | ✅ Active | Anime, Movies, TV | `hi`, `ta`, `te`, `en`, `ja` |
-| 16 | **Ls2allAnimes** | `ls2allanimes` | ✅ Active | Anime, Movies, TV | `ta`, `te`, `hi`, `en`, `ml`, `ja` |
-| 17 | **ThengaMoodi** | `thengamoodi` | ✅ Active | Cartoons, TV | `ta` |
+| Provider | Type | Languages |
+|---|---|---|
+| **India4Movies** | Movies | Tamil, Multi |
+| **MoviesHunt** | Movies, TV | Tamil, Multi |
+| **Moviesda** | Movies | Tamil |
+| **MovieRulz** | Movies | Tamil, Multi |
+| **TamilGun** | Movies | Tamil |
+| **TamilYogi** | Movies, TV | Tamil |
+| **TamilCrow** | Movies | Tamil |
+| **Einthusan** | Movies | Tamil, Indian |
+| **4KHDHub** | Movies, TV | Tamil, Multi |
+| **HDHub4u** | Movies, TV | Tamil, Multi |
+| **MoviesDrive** | Movies, TV | Multi-Audio |
+| **AnimeSalt** | Anime | Tamil, Multi |
+| **AnimeWorld** | Anime | Tamil, Multi |
+| **AnimeSky** | Anime | Tamil, Multi |
+| **PirateXPlay** | Anime | Tamil, Multi |
+| **Ls2allAnimes** | Anime | Tamil, Multi |
+| **ThengaMoodi** | Cartoons | Tamil |
 
 ---
 
