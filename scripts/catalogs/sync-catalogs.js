@@ -145,7 +145,7 @@ function buildManifest() {
     version: rootManifest.version || "1.0.0",
     name: "Tamil Nuvio · Catalogs",
     description: "Curated Tamil movies, Tamil series, Tamil dubbed, anime & cartoon catalogs (Latest Tamil Releases, Popular Tamil Movies/Series, Tamil Dubbed, Popular & Tamil Anime/Cartoons).",
-    logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+    logo: "https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/assets/logo.png",
     resources: ["catalog"],
     types: ["movie", "series"],
     idPrefixes: ["tt", "tmdb:"],

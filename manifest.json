@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.42",
+  "version": "1.0.43",
   "scrapers": [
     {
       "id": "animesalt",

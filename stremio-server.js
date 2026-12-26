@@ -116,6 +116,11 @@ const ADDON_GROUPS = {
   },
 };
 
+const ADDON_LOGO = "https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/assets/logo.png";
+const LOGO_BUFFER = fs.existsSync(path.join(ROOT, "assets", "logo.png"))
+  ? fs.readFileSync(path.join(ROOT, "assets", "logo.png"))
+  : null;
+
 function buildScopedManifest(scope) {
   const allCatalogs = staticAddonManifest.catalogs || [];
   const behaviorHints = {
@@ -129,7 +134,7 @@ function buildScopedManifest(scope) {
       version: rootManifest.version || "1.0.0",
       name: "Tamil Nuvio Addon",
       description: `All-in-one Tamil, Indian & multi-audio anime streams + 8 curated catalogs (${providers.map((p) => p.name).join(", ")}).`,
-      logo: "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+      logo: ADDON_LOGO,
       resources: allCatalogs.length ? ["catalog", "stream"] : ["stream"],
       types: ["movie", "series"],
       idPrefixes: ["tt", "tmdb:"],
@@ -144,7 +149,7 @@ function buildScopedManifest(scope) {
       version: rootManifest.version || "1.0.0",
       name: scope.name,
       description: scope.description,
-      logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+      logo: scope.logo || ADDON_LOGO,
       resources: ["catalog"],
       types: ["movie", "series"],
       idPrefixes: ["tt", "tmdb:"],
@@ -165,7 +170,7 @@ function buildScopedManifest(scope) {
     version: rootManifest.version || "1.0.0",
     name: scope.name,
     description: scope.description,
-    logo: scope.logo || "https://www.google.com/s2/favicons?domain=1tamilyogi.ro&sz=128",
+    logo: scope.logo || ADDON_LOGO,
     resources: resources.length ? resources : ["stream"],
     types: scope.types,
     idPrefixes: ["tt", "tmdb:"],
@@ -725,6 +730,15 @@ const server = http.createServer(async (req, res) => {
   }
   if (pathname === "/hls/seg.ts" || pathname === "/hls/video.mp4") {
     return hlsProxy.handleSegmentRequest(req, res, parsedUrl);
+  }
+
+  if ((pathname === "/logo.png" || pathname === "/favicon.ico") && LOGO_BUFFER) {
+    res.writeHead(200, {
+      "Content-Type": "image/png",
+      "Content-Length": LOGO_BUFFER.length,
+      "Cache-Control": "public, max-age=604800",
+    });
+    return res.end(req.method === "HEAD" ? undefined : LOGO_BUFFER);
   }
 
   if (pathname === "/health") {

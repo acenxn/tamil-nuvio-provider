@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Tamil Nuvio Logo" width="110" />
+</p>
+
 # 🎬 Tamil Nuvio Provider
 
 Fast Tamil, Indian, 4K Multi-Audio, and anime/cartoon streams & curated catalogs for [Nuvio](https://github.com/tapframe/NuvioStreaming) and Stremio.
