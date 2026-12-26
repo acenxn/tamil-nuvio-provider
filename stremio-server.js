@@ -372,14 +372,17 @@ function toStremioStream(raw, provider, baseUrl) {
   ].filter(Boolean).join("\n");
 
   const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
-  const useProxy = Boolean(baseUrl && hlsProxy.shouldProxyStream(provider.id, raw.url));
+  const isDataHls = Boolean(baseUrl && hlsProxy.isDataPlaylist(raw.url));
+  const useProxy = Boolean(!isDataHls && baseUrl && hlsProxy.shouldProxyStream(provider.id, raw.url));
   const rawType = String(raw.type || "").toLowerCase();
   const proxyKind = rawType === "mp4" || rawType === "mkv" || (!/\.m3u8(?:$|[?#])/i.test(raw.url) && rawType !== "m3u8" && rawType !== "hls")
     ? "mp4"
     : "m3u8";
-  const finalUrl = useProxy
-    ? hlsProxy.buildProxyUrl(baseUrl, proxyKind, raw.url, reqHeaders || {})
-    : raw.url;
+  const finalUrl = isDataHls
+    ? hlsProxy.registerDataPlaylist(baseUrl, raw.url)
+    : useProxy
+      ? hlsProxy.buildProxyUrl(baseUrl, proxyKind, raw.url, reqHeaders || {})
+      : raw.url;
 
   const stream = {
     name,
@@ -724,7 +727,11 @@ const server = http.createServer(async (req, res) => {
     return sendJson(res, 400, { error: "Bad request" });
   }
 
-  // Signed HLS/MP4 proxy endpoints for IP-locked hosts & PNG-wrapped TS segments
+  // Signed HLS/MP4 proxy endpoints for IP-locked hosts, PNG-wrapped TS segments & materialized data: playlists
+  const memMatch = pathname.match(/^\/hls\/mem\/([a-f0-9]{16})\.m3u8$/i);
+  if (memMatch) {
+    return hlsProxy.handleMemoryPlaylistRequest(req, res, memMatch[1]);
+  }
   if (pathname === "/hls/playlist.m3u8") {
     return hlsProxy.handlePlaylistRequest(req, res, parsedUrl, requestBaseUrl(req));
   }

@@ -49,7 +49,12 @@ const HEADERS = {
 // ── General utilities ─────────────────────────────────────────────────────────
 
 function cleanTitle(str) {
-  return (str || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return (str || "")
+    .toLowerCase()
+    .replace(/[-_–—/:]+/g, " ")
+    .replace(/[^a-z0-9\s]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 function titleSimilarity(a, b) {

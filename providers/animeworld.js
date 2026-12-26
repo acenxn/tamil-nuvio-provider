@@ -71,7 +71,7 @@ const HEADERS = {
   "Accept-Language": "en-US,en;q=0.5"
 };
 function cleanTitle(str) {
-  return (str || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return (str || "").toLowerCase().replace(/[-_–—/:]+/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
 }
 function titleSimilarity(a, b) {
   const ca = cleanTitle(a);

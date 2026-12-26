@@ -78,7 +78,7 @@ function stripAccents(str) {
   }
 }
 function cleanTitle(str) {
-  return stripAccents(str).toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return stripAccents(str).toLowerCase().replace(/[-_–—/:]+/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
 }
 const FILLER_WORDS = /* @__PURE__ */ new Set(["the", "movie", "a", "an", "of", "and"]);
 function titleMatchScore(a, b) {
@@ -762,18 +762,27 @@ function expandRavokStream(stream, maxQualities = 1) {
 }
 function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
   return __async(this, null, function* () {
+    const isServer = typeof process !== "undefined" && process.env && (process.env.PORT || process.env.RENDER);
+    const diag = (msg) => {
+      if (isServer) console.warn(`[animesalt] ${mediaType}/${tmdbId} S${seasonNum}E${episodeNum}: ${msg}`);
+    };
     try {
       const details = yield fetchTmdbDetails(tmdbId, mediaType);
-      if (!(details == null ? void 0 : details.title)) return [];
+      if (!(details == null ? void 0 : details.title)) {
+        diag("tmdb lookup returned no title");
+        return [];
+      }
       const kind = mediaType === "movie" ? "/movies/" : "/series/";
       const slug = cleanTitle(details.title).replace(/\s+/g, "-");
       let targetUrl = null;
       let targetHtml = null;
       let directSeriesUrl = null;
       let directSeriesHtml = null;
+      let fastStatus = 0;
       if (slug) {
         const fastUrl = mediaType === "movie" ? `${MAIN_URL}/movies/${slug}/` : `${MAIN_URL}/episode/${slug}-${seasonNum}x${episodeNum}/`;
         const fastRes = yield fetch(fastUrl, { headers: __spreadProps(__spreadValues({}, HEADERS), { "Referer": MAIN_URL }) }).catch(() => null);
+        fastStatus = fastRes ? fastRes.status : 0;
         if (fastRes && fastRes.ok) {
           const html = yield fastRes.text();
           const h1M = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
@@ -807,10 +816,12 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
           }
           if (bestSim >= 1) break;
         }
+        let directStatus = 0;
         if (bestSim < 1 && mediaType === "tv" && slug) {
           const direct = `${MAIN_URL}${kind}${slug}/`;
           if (!best || best.href !== direct) {
             const res = yield fetch(direct, { headers: HEADERS }).catch(() => null);
+            directStatus = res ? res.status : 0;
             if (res && res.ok) {
               best = { title: details.title, href: direct };
               bestSim = 1;
@@ -819,7 +830,10 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
             }
           }
         }
-        if (!best || bestSim < 0.6) return [];
+        if (!best || bestSim < 0.6) {
+          diag(`no title match for "${details.title}" (fast HTTP ${fastStatus}, direct HTTP ${directStatus}, bestSim=${bestSim.toFixed(2)})`);
+          return [];
+        }
         targetUrl = best.href;
         if (mediaType === "tv") {
           const epUrl = yield findEpisodeUrl(
@@ -828,11 +842,17 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
             episodeNum,
             best.href === directSeriesUrl ? directSeriesHtml : null
           );
-          if (!epUrl) return [];
+          if (!epUrl) {
+            diag(`findEpisodeUrl returned null for ${best.href} (fast HTTP ${fastStatus})`);
+            return [];
+          }
           targetUrl = epUrl;
         }
       }
       const rawStreams = yield extractStreamsFromPage(targetUrl, targetHtml);
+      if (!rawStreams.length) {
+        diag(`0 raw streams extracted from ${targetUrl}`);
+      }
       const seen = /* @__PURE__ */ new Set();
       const candidates = [];
       for (const s of rawStreams) {
@@ -879,7 +899,8 @@ function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       });
       const expanded = yield Promise.all(final.map((s) => expandRavokStream(s)));
       return [].concat(...expanded);
-    } catch (e) {
+    } catch (err) {
+      diag(`exception: ${err && err.message ? err.message : String(err)}`);
       return [];
     }
   });

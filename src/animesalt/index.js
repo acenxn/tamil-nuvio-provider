@@ -67,7 +67,12 @@ function stripAccents(str) {
 }
 
 function cleanTitle(str) {
-  return stripAccents(str).toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return stripAccents(str)
+    .toLowerCase()
+    .replace(/[-_–—/:]+/g, " ")
+    .replace(/[^a-z0-9\s]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 // Words that sites add or drop freely ("Doraemon the Movie: ...").
@@ -1067,10 +1072,12 @@ async function expandRavokStream(stream, maxQualities = 1) {
  * }>>} Streams sorted by quality descending. Empty array on any failure.
  */
 async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
+  const isServer = typeof process !== "undefined" && process.env && (process.env.PORT || process.env.RENDER);
+  const diag = (msg) => { if (isServer) console.warn(`[animesalt] ${mediaType}/${tmdbId} S${seasonNum}E${episodeNum}: ${msg}`); };
   try {
     // ── 1. Resolve title/year from TMDB ──────────────────────────────────────
     const details = await fetchTmdbDetails(tmdbId, mediaType);
-    if (!details?.title) return [];
+    if (!details?.title) { diag("tmdb lookup returned no title"); return []; }
 
     // ── 2. Fast path: try the canonical episode/movie URL directly ───────────
     // Skips search + series page + season AJAX (3 sequential requests, ~1 s).
@@ -1082,12 +1089,14 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     let targetHtml = null;
     let directSeriesUrl = null;
     let directSeriesHtml = null;
+    let fastStatus = 0;
 
     if (slug) {
       const fastUrl = mediaType === "movie"
         ? `${MAIN_URL}/movies/${slug}/`
         : `${MAIN_URL}/episode/${slug}-${seasonNum}x${episodeNum}/`;
       const fastRes = await fetch(fastUrl, { headers: { ...HEADERS, "Referer": MAIN_URL } }).catch(() => null);
+      fastStatus = fastRes ? fastRes.status : 0;
       if (fastRes && fastRes.ok) {
         const html = await fastRes.text();
         const h1M = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
@@ -1130,10 +1139,12 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       // Search ranks spin-offs first and caps the result count, so an exact title
       // can be missing from it: try the page the site would use for that title
       // (already attempted above for movies).
+      let directStatus = 0;
       if (bestSim < 1 && mediaType === "tv" && slug) {
         const direct = `${MAIN_URL}${kind}${slug}/`;
         if (!best || best.href !== direct) {
           const res = await fetch(direct, { headers: HEADERS }).catch(() => null);
+          directStatus = res ? res.status : 0;
           if (res && res.ok) {
             best = { title: details.title, href: direct };
             bestSim = 1;
@@ -1145,7 +1156,10 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
       // No confident title match: return nothing rather than a different show
       // (0.6 keeps "Doraemon: Nobita's New Dinosaur" from standing in for
       // another Doraemon film, which shares half its words).
-      if (!best || bestSim < 0.6) return [];
+      if (!best || bestSim < 0.6) {
+        diag(`no title match for "${details.title}" (fast HTTP ${fastStatus}, direct HTTP ${directStatus}, bestSim=${bestSim.toFixed(2)})`);
+        return [];
+      }
 
       // ── 4. Navigate to the episode/movie page ──────────────────────────────
       targetUrl = best.href;
@@ -1158,13 +1172,19 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
         );
         // No episode page means no stream: the series page can carry a player for a
         // different episode, which would play the wrong thing.
-        if (!epUrl) return [];
+        if (!epUrl) {
+          diag(`findEpisodeUrl returned null for ${best.href} (fast HTTP ${fastStatus})`);
+          return [];
+        }
         targetUrl = epUrl;
       }
     }
 
     // ── 5. Extract all streams from the target page ──────────────────────────
     const rawStreams = await extractStreamsFromPage(targetUrl, targetHtml);
+    if (!rawStreams.length) {
+      diag(`0 raw streams extracted from ${targetUrl}`);
+    }
 
     // ── 6. Deduplicate and filter to genuine media URLs ───────────────────────
     const seen       = new Set();
@@ -1221,7 +1241,8 @@ async function getStreams(tmdbId, mediaType, seasonNum = 1, episodeNum = 1) {
     const expanded = await Promise.all(final.map((s) => expandRavokStream(s)));
     return [].concat(...expanded);
 
-  } catch {
+  } catch (err) {
+    diag(`exception: ${err && err.message ? err.message : String(err)}`);
     return [];
   }
 }
