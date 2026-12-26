@@ -167,6 +167,44 @@ function qualityLabel(w, h) {
   if (w > 0 || h > 0) return "360p";
   return "Auto";
 }
+function verifyHlsSegment(variantUrl, headers) {
+  return __async(this, null, function* () {
+    try {
+      const res = yield fetchT(variantUrl, { headers }, 6e3);
+      if (!res.ok) return false;
+      const text = yield res.text();
+      if (!/#EXTM3U/i.test(text)) return false;
+      const lines = text.split(/\r?\n/);
+      let segRef = "";
+      for (let i = 0; i < lines.length; i++) {
+        const l = lines[i].trim();
+        if (l && !l.startsWith("#")) {
+          segRef = l;
+          break;
+        }
+      }
+      if (!segRef) return false;
+      const segUrl = resolveUrl(res.url || variantUrl, segRef);
+      if (/tiktokcdn\.com/i.test(segUrl)) return false;
+      const segRes = yield fetchT(segUrl, {
+        headers: Object.assign({}, headers, { Range: "bytes=0-8191" })
+      }, 6e3);
+      if (segRes.status !== 200 && segRes.status !== 206) return false;
+      const ct = String(segRes.headers.get("content-type") || "").toLowerCase();
+      if (ct.includes("text/html") || ct.includes("application/json")) return false;
+      const ab = yield segRes.arrayBuffer();
+      const bytes = new Uint8Array(ab);
+      if (bytes.length < 377) return false;
+      const limit = Math.min(bytes.length - 189, 4096);
+      for (let p = 0; p <= limit; p++) {
+        if (bytes[p] === 71 && bytes[p + 188] === 71) return true;
+      }
+      return false;
+    } catch (e) {
+      return false;
+    }
+  });
+}
 function expandMaster(master, referer, host) {
   return __async(this, null, function* () {
     const headers = { Referer: referer, Origin: referer.replace(/\/$/, ""), "User-Agent": UA };
@@ -192,8 +230,10 @@ function expandMaster(master, referer, host) {
       if (!byQ[v.quality] || v.bw > byQ[v.quality].bw) byQ[v.quality] = v;
     }
     const uniq = Object.keys(byQ).map((q) => byQ[q]);
-    if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls" }];
     uniq.sort((a, b) => QUALITY_RANK[b.quality] - QUALITY_RANK[a.quality]);
+    const probeUrl = uniq.length ? uniq[0].url : master;
+    if (!(yield verifyHlsSegment(probeUrl, headers))) return [];
+    if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls" }];
     return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "hls" }));
   });
 }
@@ -208,7 +248,7 @@ function extractVidHide(embedUrl) {
     let m;
     while (m = lre.exec(src)) links[m[1]] = m[2];
     const masters = [];
-    for (const k of ["hls3", "hls4", "hls2"]) if (links[k] && /\.m3u8/.test(links[k])) masters.push(resolveUrl(url, links[k]));
+    for (const k of ["hls2", "hls3", "hls4"]) if (links[k] && /\.m3u8/.test(links[k])) masters.push(resolveUrl(url, links[k]));
     const f = src.match(/file\s*:\s*["']([^"']+\.m3u8[^"']*)["']/);
     if (f) masters.push(resolveUrl(url, f[1]));
     for (const master of masters) {

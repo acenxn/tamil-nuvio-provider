@@ -20,7 +20,7 @@ const CryptoJS = require("crypto-js");
 // provider until Nuvio kills it at 60 s (the stream list would just keep loading).
 function fetchT(url, options, ms) {
   return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 5000);
+    const timer = setTimeout(() => reject(new Error("timeout " + url)), ms || 8000);
     fetch(url, options).then((r) => { clearTimeout(timer); resolve(r); }, (e) => { clearTimeout(timer); reject(e); });
   });
 }
@@ -137,7 +137,7 @@ async function getPlayers(movieUrl) {
   while ((m = re.exec(html))) {
     const src = m[1].replace(/&amp;/g, "&");
     if (seen[src]) continue;
-    if (/spirituallifewell\.com\/embed\//i.test(src) || /play\.playallu\.xyz/i.test(src)) {
+    if (/spirituallifewell\.com\/(?:embed|videos)\//i.test(src) || /play\.playallu\.xyz/i.test(src)) {
       seen[src] = true;
       players.push({ index: players.length + 1, src });
     }
@@ -147,17 +147,35 @@ async function getPlayers(movieUrl) {
 
 async function resolveNextEmbed(playerUrl, movieUrl) {
   const html = await getText(playerUrl, { Referer: movieUrl });
-  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
-  if (!m) throw new Error("__NEXT_DATA__ not found");
-  const data = JSON.parse(m[1]);
-  const servers = (data && data.props && data.props.pageProps && data.props.pageProps.moviesRedis) || {};
   const out = [];
-  for (const k of Object.keys(servers)) {
-    const s = servers[k];
-    if (s && typeof s.urlStream === "string" && /^https?:/.test(s.urlStream)) {
-      out.push({ url: s.urlStream, label: s.name || "Server", main: !!s.isMainServer, type: s.type || "direct" });
+  const seen = {};
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (m) {
+    try {
+      const data = JSON.parse(m[1]);
+      const servers = (data && data.props && data.props.pageProps && data.props.pageProps.moviesRedis) || {};
+      for (const k of Object.keys(servers)) {
+        const s = servers[k];
+        if (s && typeof s.urlStream === "string" && /^https?:/.test(s.urlStream) && !seen[s.urlStream]) {
+          seen[s.urlStream] = true;
+          out.push({ url: s.urlStream, label: s.name || "Server", main: !!s.isMainServer, type: s.type || "direct" });
+        }
+      }
+    } catch (e) {}
+  }
+  // Fallback for Next.js App Router RSC pages (e.g. player4.spirituallifewell.com/videos/<uuid>)
+  if (!out.length) {
+    const normalized = html.replace(/\\\//g, "/").replace(/\\u0026/gi, "&").replace(/&amp;/g, "&");
+    const m3u8Re = /https?:\/\/[^"'\\\s<>]+\.m3u8(?:\?[^"'\\\s<>]*)?/gi;
+    let mm;
+    while ((mm = m3u8Re.exec(normalized))) {
+      const url = mm[0];
+      if (seen[url]) continue;
+      seen[url] = true;
+      out.push({ url, label: "Main Server", main: true, type: "direct" });
     }
   }
+  if (!out.length) throw new Error("no stream URL found in spirituallifewell player");
   out.sort((a, b) => (b.main ? 1 : 0) - (a.main ? 1 : 0));
   return out;
 }
@@ -326,7 +344,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       tasks.push((async () => {
         const headers = { "Referer": `${d.origin}/`, "Origin": d.origin, "User-Agent": UA };
         // Drop dead links (e.g. expired Vimeo externals) before handing them to the player.
-        const res = await fetchT(d.url, { headers });
+        const res = await fetchT(d.url, { headers }, 8000);
         if (!res.ok) return [];
         const text = await res.text();
         if (!/^\s*#EXTM3U/.test(text)) return [];
@@ -339,13 +357,16 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
         const headers = { "Referer": `${PLAYER_ORIGIN}/`, "Origin": PLAYER_ORIGIN, "User-Agent": UA };
         const name = `TamilGun Playallu${playallu.length > 1 ? " " + (i + 1) : ""}`;
         let text = "";
-        try { const r = await fetchT(m3u8, { headers }); if (r.ok) text = await r.text(); } catch (e) {}
+        try { const r = await fetchT(m3u8, { headers }, 8000); if (r.ok) text = await r.text(); } catch (e) {}
         return splitMaster(text, m3u8, headers, name);
       })().catch(() => []));
     });
 
     const resolved = [].concat.apply([], await Promise.all(tasks.map((t) =>
       t.then((g) => { (g || []).forEach((s) => partial.push(fmt(s))); return g || []; }))));
+    if (!resolved.length && typeof process !== "undefined" && process.env && (process.env.PORT || process.env.RENDER)) {
+      console.warn(`[tamilgun] movie/${tmdbId} ("${best.title}"): 0 streams (players=${players.length}, direct=${direct.length}, playallu=${playallu.length})`);
+    }
     resolved.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
     return resolved.map(fmt);
   } catch {

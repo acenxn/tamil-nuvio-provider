@@ -226,8 +226,12 @@ const CATALOG = [
 
 // ── Utilities ─────────────────────────────────────────────────────────────────
 
+function stripAccents(str) {
+  try { return String(str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); } catch (e) { return String(str || ""); }
+}
+
 function cleanTitle(str) {
-  return (str || "")
+  return stripAccents(str)
     .toLowerCase()
     .replace(/[-_–—/:]+/g, " ")
     .replace(/[^a-z0-9\s]/g, "")
@@ -336,8 +340,8 @@ function matchCatalog(title, year, seasonNum) {
     }
   }
 
-  // Accept match only above a reasonable threshold
-  return bestSim >= 0.5 ? best : null;
+  // Require strong title match (avoids "Dragon Ball" matching "Dragon Booster" at 0.5)
+  return bestSim >= 0.85 ? best : null;
 }
 
 // ── Episode navigation ────────────────────────────────────────────────────────

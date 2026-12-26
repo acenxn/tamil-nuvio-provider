@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "scrapers": [
     {
       "id": "animesalt",
@@ -40,7 +40,7 @@
       "id": "thengamoodi",
       "name": "ThengaMoodi",
       "description": "ThengaMoodi - Tamil-dubbed classic cartoons (Pokemon, Ben 10, Avatar, Power Rangers...)",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "tv"
@@ -100,7 +100,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -187,7 +187,7 @@
       "id": "tamilcrow",
       "name": "TamilCrow",
       "description": "TamilCrow (tamilcrow1.com) - Tamil movies in 480p/720p/1080p via OK.ru MP4, VidHide and VOE HLS",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -487,7 +487,7 @@
       "id": "moviesdrive",
       "name": "MoviesDrive",
       "description": "MoviesDrive - Indian & multi-audio movies and series with HubCloud and Google Drive extraction",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Chole Bhature",
       "supportedTypes": [
         "movie",

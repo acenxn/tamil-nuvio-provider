@@ -167,6 +167,44 @@ function qualityLabel(w, h) {
   return "Auto";
 }
 
+async function verifyHlsSegment(variantUrl, headers) {
+  try {
+    const res = await fetchT(variantUrl, { headers }, 6000);
+    if (!res.ok) return false;
+    const text = await res.text();
+    if (!/#EXTM3U/i.test(text)) return false;
+
+    const lines = text.split(/\r?\n/);
+    let segRef = "";
+    for (let i = 0; i < lines.length; i++) {
+      const l = lines[i].trim();
+      if (l && !l.startsWith("#")) { segRef = l; break; }
+    }
+    if (!segRef) return false;
+    const segUrl = resolveUrl(res.url || variantUrl, segRef);
+    // tiktokcdn.com VidHide hls4 segments serve dead 72-byte WebP decoys with no TS packets
+    if (/tiktokcdn\.com/i.test(segUrl)) return false;
+
+    const segRes = await fetchT(segUrl, {
+      headers: Object.assign({}, headers, { Range: "bytes=0-8191" }),
+    }, 6000);
+    if (segRes.status !== 200 && segRes.status !== 206) return false;
+    const ct = String(segRes.headers.get("content-type") || "").toLowerCase();
+    if (ct.includes("text/html") || ct.includes("application/json")) return false;
+
+    const ab = await segRes.arrayBuffer();
+    const bytes = new Uint8Array(ab);
+    if (bytes.length < 377) return false;
+    const limit = Math.min(bytes.length - 189, 4096);
+    for (let p = 0; p <= limit; p++) {
+      if (bytes[p] === 0x47 && bytes[p + 188] === 0x47) return true;
+    }
+    return false;
+  } catch (e) {
+    return false;
+  }
+}
+
 async function expandMaster(master, referer, host) {
   const headers = { Referer: referer, Origin: referer.replace(/\/$/, ""), "User-Agent": UA };
   const res = await fetchT(master, { headers });
@@ -186,8 +224,10 @@ async function expandMaster(master, referer, host) {
     if (!byQ[v.quality] || v.bw > byQ[v.quality].bw) byQ[v.quality] = v;
   }
   const uniq = Object.keys(byQ).map((q) => byQ[q]);
-  if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls" }];
   uniq.sort((a, b) => QUALITY_RANK[b.quality] - QUALITY_RANK[a.quality]);
+  const probeUrl = uniq.length ? uniq[0].url : master;
+  if (!(await verifyHlsSegment(probeUrl, headers))) return [];
+  if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls" }];
   return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "hls" }));
 }
 
@@ -200,9 +240,9 @@ async function extractVidHide(embedUrl) {
   const lre = /"(hls\d)"\s*:\s*"([^"]+)"/g;
   let m;
   while ((m = lre.exec(src))) links[m[1]] = m[2];
-  // hls2 can serve a valid playlist whose segments 403, so try hls3 / hls4 first.
+  // Prefer hls2 (real MPEG-TS on acek/dramiyos CDN); hls4 now often serves 72-byte tiktokcdn WebP decoys.
   const masters = [];
-  for (const k of ["hls3", "hls4", "hls2"]) if (links[k] && /\.m3u8/.test(links[k])) masters.push(resolveUrl(url, links[k]));
+  for (const k of ["hls2", "hls3", "hls4"]) if (links[k] && /\.m3u8/.test(links[k])) masters.push(resolveUrl(url, links[k]));
   const f = src.match(/file\s*:\s*["']([^"']+\.m3u8[^"']*)["']/);
   if (f) masters.push(resolveUrl(url, f[1]));
   for (const master of masters) {

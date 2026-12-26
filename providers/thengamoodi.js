@@ -200,8 +200,15 @@ const CATALOG = [
     lang: "Tamil"
   }
 ];
+function stripAccents(str) {
+  try {
+    return String(str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  } catch (e) {
+    return String(str || "");
+  }
+}
 function cleanTitle(str) {
-  return (str || "").toLowerCase().replace(/[-_–—/:]+/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  return stripAccents(str).toLowerCase().replace(/[-_–—/:]+/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
 }
 function titleSimilarity(a, b) {
   const ca = cleanTitle(a);
@@ -280,7 +287,7 @@ function matchCatalog(title, year, seasonNum) {
       }
     }
   }
-  return bestSim >= 0.5 ? best : null;
+  return bestSim >= 0.85 ? best : null;
 }
 function findEpisodeUrl($, season, episode, scheme) {
   const S = season;
