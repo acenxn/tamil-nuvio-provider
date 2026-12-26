@@ -382,7 +382,7 @@
       "id": "animesky",
       "name": "AnimeSky",
       "description": "AnimeSky - multi-language anime streaming (Hindi, Tamil, Telugu, Malayalam, English, Japanese)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Chole Bhature",
       "supportedTypes": [
         "movie",
