@@ -25,6 +25,22 @@
       "description": "Multiple narratives delve into contemporary relationships, portraying desire in its many forms while examining how vulnerability and unspoken tensions influence the ways people connect."
     },
     {
+      "id": "tt43727339",
+      "type": "movie",
+      "name": "Photographer",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43727339.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Veera, a troubled, obsessive photographer seeking validation, travels deep into Mathikettan Solai, a mysterious forest reserve, to photograph a rare, elusive phenomenon that could transform his life."
+    },
+    {
+      "id": "tt39108319",
+      "type": "movie",
+      "name": "Irumudi",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39108319.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows an alcohol-addicted father with a violent past who lives peacefully with his daughter beside a waterfall and decides to take Ayyappa Deeksha at her request."
+    },
+    {
       "id": "tt39368916",
       "type": "movie",
       "name": "Vengeance",
@@ -55,6 +71,14 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35836025.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living."
+    },
+    {
+      "id": "tt37563829",
+      "type": "movie",
+      "name": "Magudam",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37563829.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Love blooms against crashing waves, only to be destroyed by an act of treachery. What follows is a relentless quest for vengeance that threatens to consume everyone in its wake."
     },
     {
       "id": "tt37501035",
@@ -375,30 +399,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33737583.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "In a time of rising youth crime and fading values, society confronts hard questions about raising children and seeking justice, as a new generation struggles with the costs of ambition and moral choices."
-    },
-    {
-      "id": "tt43202886",
-      "type": "movie",
-      "name": "Ego Raman",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43202886.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows the toxic relationship between a prospective civil servant and a conceited school principal, which intensifies when a Yamaha motorbike enters the narrative."
-    },
-    {
-      "id": "tt39182439",
-      "type": "movie",
-      "name": "Con City",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39182439.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "Follows a struggling family whose lives change when a receipt printer starts generating money after a lightning strike, leading to public chaos when society discovers the money-making machine."
-    },
-    {
-      "id": "tt33333859",
-      "type": "movie",
-      "name": "Thiraivi",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33333859.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "What begins as a quiet conversation about a shared plan turns into a living nightmare when a woman discovers her partner intends to commit murder—and is brutally bound and gagged before she can stop him."
     }
   ]
 }

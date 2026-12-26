@@ -26,32 +26,33 @@
       "description": "Set against the rich cultural landscapes of South India, Chitukurinji follows a male research scholar from Cochin and a female doctor from Nellore, whose lives intertwine through extraordinary events that shape their destinies.As their journeys unfold, they discover profound connections, timeless love, and remarkable stories that bridge generations. Guided by nature and the power of destiny, their paths lead to an extraordinary revelation where love transcends time, hearts unite across generations, and nature illuminates the beautiful truth that connects them all."
     },
     {
-      "id": "tmdb:1538457",
+      "id": "tt43748976",
       "type": "movie",
-      "name": "Meesaya Murukku 2",
-      "poster": "https://image.tmdb.org/t/p/w500/r86ozGJdc85H0rWLnqhEBOqajsq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8iG6naruSFn4CuSWB01F0JuImCc.jpg",
+      "name": "Makkal Kaavalan",
+      "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.1",
+      "imdbRating": "7.4",
       "genres": [
-        "Comedy",
-        "Romance",
-        "Drama"
+        "Drama",
+        "Action",
+        "Crime"
       ],
-      "description": "After heartbreak and turmoil, Jeeva uncovers his father's quiet sacrifices, inspiring him to chase his musical dreams and make his family proud."
+      "description": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people."
     },
     {
-      "id": "tmdb:1596658",
+      "id": "tt35063806",
       "type": "movie",
-      "name": "Hello Kadhal",
-      "poster": "https://image.tmdb.org/t/p/w500/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
+      "name": "Mr. Bhaarath",
+      "poster": "https://image.tmdb.org/t/p/w500/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/45Q19WqB1yRtOjKiyNibPDbRQKT.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "7.0",
       "genres": [
         "Romance",
-        "Comedy",
-        "Drama"
+        "Comedy"
       ],
-      "description": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together."
+      "description": "Two siblings share a unique bond where, according to their zodiac signs, any good fortune experienced by one is believed to be reflected in the other's life. Believing in this connection, they decide to get married at the same time. However, their plans take an unexpected turn when one sibling's childish behavior creates a series of complications, leading to emotional and family conflicts that put both weddings at risk."
     },
     {
       "id": "tt28666886",
@@ -62,36 +63,7 @@
       "description": "A treasure hunter, an archaeologist, and a history student decode ancient cave carvings to unravel a prophecy linked to royal lineage and an impending apocalypse while confronting destiny and evil."
     },
     {
-      "id": "tt34515768",
-      "type": "movie",
-      "name": "O.M: Operation Mole",
-      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Crime",
-        "Action",
-        "Thriller"
-      ],
-      "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within."
-    },
-    {
-      "id": "tmdb:1317872",
-      "type": "movie",
-      "name": "Sardar 2",
-      "poster": "https://image.tmdb.org/t/p/w500/muGsRtsNrG1gnlF2fPYrBa4TGlr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i39M5xz57fEkPLtuiAXqWwMNMyN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "When the mysterious Black Dagger threatens national security, Inspector Vijay embarks on his most dangerous mission yet. As the battle unfolds, the extraordinary origin of legendary spy Sardar is finally revealed, uncovering the sacrifices that forged a legend and the secrets that could shape the future."
-    },
-    {
-      "id": "tt7852926",
+      "id": "tmdb:499371",
       "type": "movie",
       "name": "Titanic",
       "poster": "https://image.tmdb.org/t/p/w500/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
@@ -103,88 +75,31 @@
       ]
     },
     {
-      "id": "tt38123579",
+      "id": "tmdb:1596658",
       "type": "movie",
-      "name": "Sathyavan Savithiri",
-      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "description": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown."
-    },
-    {
-      "id": "tt49856518",
-      "type": "movie",
-      "name": "Singgaramm",
-      "poster": "https://image.tmdb.org/t/p/w500/kToV4pTGJKn14mYEdzCkVZ9GYGK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/puBiVZrDkQdMhl5DWRqn2hEOLhw.jpg",
+      "name": "Hello Kadhal",
+      "poster": "https://image.tmdb.org/t/p/w500/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
       "releaseInfo": "2026",
       "genres": [
+        "Romance",
+        "Comedy",
         "Drama"
       ],
-      "description": "An ordinary man finds himself cornered by a world that demands his surrender. Refusing to bow down, he summons the courage to stand his ground and sets out on a path that will rewrite his destiny."
+      "description": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together."
     },
     {
-      "id": "tmdb:1506833",
+      "id": "tmdb:1675315",
       "type": "movie",
-      "name": "Magudam",
-      "poster": "https://image.tmdb.org/t/p/w500/oM0daQezJfdK8ADtwi1SMCy1BJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p5LmNUM4T9xLqbeu7nBY47VUh3W.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.0",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "Peaceful medical representative and shipping harbor worker Linga's life changes because of betrayal and conflict in a coastal community."
-    },
-    {
-      "id": "tt41075537",
-      "type": "movie",
-      "name": "Bachelor Party D'eux",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41075537.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "When urban chaos erupts around them, a band of honor-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path."
-    },
-    {
-      "id": "tmdb:1728047",
-      "type": "movie",
-      "name": "Delivery Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/simwM18UKG0DSZXvzdKYM6ihUch.jpg",
+      "name": "Love Bite",
+      "poster": "https://image.tmdb.org/t/p/w500/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Drama"
+        "Horror",
+        "Comedy"
       ],
-      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever."
-    },
-    {
-      "id": "tmdb:1740942",
-      "type": "movie",
-      "name": "Photographer",
-      "poster": "https://image.tmdb.org/t/p/w500/2viJLcdWykkcagEfHpGZupbZiq4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g9I0qwd2dDPzs4yqilzb9IQy7UH.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "2.0",
-      "genres": [
-        "Fantasy",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Photographer follows Veera, a troubled and obsessive photographer determined to prove his worth in a world that has long dismissed him. Driven by ambition and haunted by a painful past, he ventures deep into Mathikettan Solai, a mysterious reserve forest, to capture a rare and elusive natural phenomenon that could change his life forever."
-    },
-    {
-      "id": "tt32915949",
-      "type": "movie",
-      "name": "Udumbanchola Vision",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32915949.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A young man assumes control of a small-town cable channel and finds himself at odds with established media conglomerates, criminal networks, and influential business figures."
+      "description": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival."
     },
     {
       "id": "tmdb:1593350",
@@ -202,54 +117,12 @@
       "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive."
     },
     {
-      "id": "tmdb:1209511",
+      "id": "tt39139918",
       "type": "movie",
-      "name": "Love Insurance Kompany",
-      "poster": "https://image.tmdb.org/t/p/w500/pOWlTPQtU7sBHaNyQtQS4pwLGuf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
+      "name": "Cosmic Samson",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39139918.jpg?fallback=true",
       "releaseInfo": "2026",
-      "imdbRating": "4.3",
-      "genres": [
-        "Romance",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "description": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen."
-    },
-    {
-      "id": "tt11732018",
-      "type": "movie",
-      "name": "Angelina",
-      "poster": "https://image.tmdb.org/t/p/w500/eEluGkC5pWjIzBxriZFSA5VYYWn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4dfSfgQTOfSrZp5lrcZ9VGlTmSE.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Angelina is a spirited college girl who gives a charming local lad six months to win her over. Then she is found critically injured, the police have 24 hours to find out who did it, and everyone she trusts becomes a suspect."
-    },
-    {
-      "id": "tmdb:1556783",
-      "type": "movie",
-      "name": "TN 2026",
-      "poster": "https://image.tmdb.org/t/p/w500/mAX1ujOROXtKsOuIg5MbJbotOyD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hlTs5C7zQ7TrH7REWOkSXzi67p7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.0",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Set in Pollachi, the story follows a powerful landlord, Sivalingam Mandradiyar, who becomes obsessed with a rising actor, Kukanth Kumar, believing he is the next M.G.R. He pours his wealth into shaping the actor's career and political future. But as ambition and fame grow, so does the risk of downfall. Will it lead to power or ruin?"
-    },
-    {
-      "id": "tt27730178",
-      "type": "movie",
-      "name": "G.O.A.T",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27730178.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
+      "description": "A pizza delivery guy's ordinary day takes an extraordinary turn when strange forces pull him into a hidden fantasy realm, launching him on an epic adventure beyond anything he's ever imagined."
     },
     {
       "id": "tmdb:1710563",
@@ -263,6 +136,46 @@
         "Drama"
       ],
       "description": "NIZHAL follows twin sisters Ramya and Saranya. Saranya is a trainee doctor, and Ramya helps their vendor parents. Tragedy strikes when Saranya’s friend Lakshmi is brutally murdered in the hospital lab by Guna, the CEO's son, and his gang. Ramya witnesses the crime and narrowly survives a deadly attack by them. Driven by fury, Saranya seeks vengeance and puts the killers on their deathbeds. Ironically, her lover Raghu takes charge as the sub-inspector for this very case. When Raghu uncovers the truth, a gripping battle begins between law, love, and ultimate justice."
+    },
+    {
+      "id": "tt32378175",
+      "type": "movie",
+      "name": "Haiwaan",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32378175.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter."
+    },
+    {
+      "id": "tt32915949",
+      "type": "movie",
+      "name": "Udumbanchola Vision",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32915949.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A young man assumes control of a small-town cable channel and finds himself at odds with established media conglomerates, criminal networks, and influential business figures."
+    },
+    {
+      "id": "tt27730178",
+      "type": "movie",
+      "name": "G.O.A.T",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27730178.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected."
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44090225.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Madhu, an ordinary school bus driver in Kochi, is about to start a new life with Annie and her daughter Hanna. A past incident resurfaces, turning their lives upside down."
+    },
+    {
+      "id": "tt38123579",
+      "type": "movie",
+      "name": "Sathyavan Savithiri",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38123579.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice."
     },
     {
       "id": "tt47656914",
@@ -305,12 +218,28 @@
       "description": "Orijinal is a time-travel story that blends humour, fantasy, thriller, and emotion. At its heart is the unusual bond between two versions of the same person from different timelines."
     },
     {
+      "id": "tt35434009",
+      "type": "movie",
+      "name": "Delivery Boy",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35434009.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A delivery rider who dreams of becoming a police officer steals money to save his critically injured mother. Months later, he discovers the man he robbed has been falsely accused of murder and risks everything to save him."
+    },
+    {
       "id": "tt37501891",
       "type": "movie",
       "name": "ENE Repeat",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37501891.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again."
+    },
+    {
+      "id": "tt34515768",
+      "type": "movie",
+      "name": "O.M: Operation Mole",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34515768.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "An emotional drama set in a gritty world ruled by lawbreakers and law-enforcers in close proximity where Greed, Power and Poverty unleash cruelty, criminality, violence and bloodshed."
     },
     {
       "id": "tt40855841",
@@ -393,6 +322,22 @@
       "description": "The value of human hair is skyrocketing day by day. dark color, length, and strength of Indian women's hair are highly prized in the global market. Millions of dollars circulate in this industry, which is controlled by commercial mafias. It is a well-known fact that wherever there is money, bloodshed, rivalry, and envy inevitably follow."
     },
     {
+      "id": "tt43089752",
+      "type": "movie",
+      "name": "Summer Holidays",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43089752.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond"
+    },
+    {
+      "id": "tt39390582",
+      "type": "movie",
+      "name": "Hanuman Ansh",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39390582.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba."
+    },
+    {
       "id": "tt43681681",
       "type": "movie",
       "name": "Enemy of the Smuggler",
@@ -433,20 +378,20 @@
       "description": "A queen sacrifices herself to save her son, the prince, from invading enemies. Mookuthi Amman returns to save the child and confronts a mysterious woman who represents a new evil power."
     },
     {
+      "id": "tt39378361",
+      "type": "movie",
+      "name": "Mayookha",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39378361.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target."
+    },
+    {
       "id": "tt43723233",
       "type": "movie",
       "name": "Drones",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43723233.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a dollhouse holding trapped souls, and a love-cursed cop find their fates entwined in a surreal realm of mystery and the supernatural."
-    },
-    {
-      "id": "tt38984184",
-      "type": "movie",
-      "name": "418",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38984184.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "When medical students explore an abandoned college sealed for 15 years, they open Room 418 — unleashing a supernatural force that defies all logic."
     },
     {
       "id": "tt35682855",
@@ -471,14 +416,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27512908.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "Businessman Boban is murdered like drug dealer Justin. DYSP Christy brings in ex-cop and serial-killer expert Swamy. The probe leads to troubled teen Aditya, his odd father, hidden motives, and a race to stop a third killing."
-    },
-    {
-      "id": "tt36915004",
-      "type": "movie",
-      "name": "#Cult",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36915004.jpg?fallback=true",
-      "releaseInfo": "2026",
-      "description": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival."
     },
     {
       "id": "tt41740111",
@@ -753,6 +690,14 @@
       "description": "A stubborn, short-tempered woman named Aasha gets into an altercation with Jeemon over a road accident. She is resolved to pursue a case against him, while he threatens her with serious consequences."
     },
     {
+      "id": "tt38097205",
+      "type": "movie",
+      "name": "Meesaya Murukku 2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38097205.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "The continuation of Hiphop Tamizha Adhi's semi-biopic Meesaya Murukku (2017), which consists of the journey of starting his own band called \"Hip-Hop Tamizha.\""
+    },
+    {
       "id": "tt33095205",
       "type": "movie",
       "name": "Enna Vilai",
@@ -831,6 +776,14 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41971399.jpg?fallback=true",
       "releaseInfo": "2026",
       "description": "A young entrepreneur who launches a dating startup falls in love with a woman, and their relationship quickly spirals into chaos involving romance, humor, emotion and suspense."
+    },
+    {
+      "id": "tt28541577",
+      "type": "movie",
+      "name": "Sardar 2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28541577.jpg?fallback=true",
+      "releaseInfo": "2026",
+      "description": "Follows spy Sardar's origin story in flashback while his son Inspector Vijay confronts a villain known as Black Dagger in the present day."
     },
     {
       "id": "tt35323618",

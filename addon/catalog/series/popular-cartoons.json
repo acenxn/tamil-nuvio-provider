@@ -15,7 +15,7 @@
       "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general."
     },
     {
-      "id": "tt1942683",
+      "id": "tmdb:37606",
       "type": "series",
       "name": "The Amazing World of Gumball",
       "poster": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
@@ -45,7 +45,7 @@
       "description": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues."
     },
     {
-      "id": "tt0397306",
+      "id": "tmdb:1433",
       "type": "series",
       "name": "American Dad!",
       "poster": "https://image.tmdb.org/t/p/w500/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
@@ -73,7 +73,7 @@
       "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado."
     },
     {
-      "id": "tt3121722",
+      "id": "tmdb:57532",
       "type": "series",
       "name": "PAW Patrol",
       "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
@@ -104,7 +104,7 @@
       "description": "Robin, Starfire, Raven, Beast Boy and Cyborg return in all-new, comedic adventures. They may be super heroes who save the world every day ... but somebody still has to do the laundry!"
     },
     {
-      "id": "tt1561755",
+      "id": "tmdb:32726",
       "type": "series",
       "name": "Bob's Burgers",
       "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
@@ -134,7 +134,7 @@
       "description": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe."
     },
     {
-      "id": "tt0852863",
+      "id": "tmdb:1877",
       "type": "series",
       "name": "Phineas and Ferb",
       "poster": "https://image.tmdb.org/t/p/w500/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
@@ -194,7 +194,7 @@
       "description": "Peppa Pig is an energetic piggy who lives with Mummy, Daddy, and little brother George. She loves to jump in mud puddles and make loud snorting noises."
     },
     {
-      "id": "tt1710308",
+      "id": "tmdb:31132",
       "type": "series",
       "name": "Regular Show",
       "poster": "https://image.tmdb.org/t/p/w500/mS5SLxMYcKfUxA0utBSR5MOAWWr.jpg",
@@ -224,7 +224,7 @@
       "description": "Set in Texas, this animated series follows the life of propane salesman Hank Hill, who lives with his overly confident substitute Spanish teacher wife Peggy, wannabe comedian son Bobby, and naive niece Luanne. Hank has conservative views about God, family, and country, but his values and ethics are often challenged by the situations he, his family, and his beer-drinking neighbors/buddies find themselves in."
     },
     {
-      "id": "tt1871731",
+      "id": "tmdb:38693",
       "type": "series",
       "name": "Ninjago: Masters of Spinjitzu",
       "poster": "https://image.tmdb.org/t/p/w500/wz6ZqlyndVpdRayZi1gbYHWcqFi.jpg",
@@ -275,23 +275,6 @@
       "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists."
     },
     {
-      "id": "tt1865718",
-      "type": "series",
-      "name": "Gravity Falls",
-      "poster": "https://image.tmdb.org/t/p/w500/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Mystery",
-        "Family",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon."
-    },
-    {
       "id": "tmdb:4630",
       "type": "series",
       "name": "The Fairly OddParents",
@@ -340,7 +323,7 @@
       "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
     },
     {
-      "id": "tt0086815",
+      "id": "tmdb:2304",
       "type": "series",
       "name": "Thomas & Friends",
       "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
@@ -367,6 +350,23 @@
         "Kids"
       ],
       "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Gravity Falls",
+      "poster": "https://image.tmdb.org/t/p/w500/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Mystery",
+        "Family",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon."
     },
     {
       "id": "tmdb:82728",
@@ -476,7 +476,7 @@
       "description": "A series of pop-culture parodies using stop-motion animation of toys, action figures and dolls. The title character was an ordinary chicken until he was run down by a car and subsequently brought back to life in cyborg form by mad scientist Fritz Huhnmorder, who tortures Robot Chicken by forcing him to watch a random selection of TV shows, the sketches that make up the body of each episode."
     },
     {
-      "id": "tt0175058",
+      "id": "tmdb:607",
       "type": "series",
       "name": "The Powerpuff Girls",
       "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
@@ -493,7 +493,7 @@
       "description": "A series about Blossom, Bubbles, and Buttercup, three kindergarten-aged girls with superpowers, as well as their \"father\", the brainy scientist Professor Utonium, who all live in the fictional city of Townsville, USA. The girls are frequently called upon by the town's childlike and naive mayor to help fight nearby criminals using their powers."
     },
     {
-      "id": "tmdb:95557",
+      "id": "tt6741278",
       "type": "series",
       "name": "INVINCIBLE",
       "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
@@ -555,7 +555,7 @@
       "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner."
     },
     {
-      "id": "tmdb:37472",
+      "id": "tt1710177",
       "type": "series",
       "name": "Octonauts",
       "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
@@ -586,7 +586,7 @@
       "description": "A variety show, with the main feature being the serialized adventures of the two title characters, the anthropomorphic moose Bullwinkle and flying squirrel Rocky. The main adversaries in most of their adventures are the Russian-like spies Boris Badenov and Natasha Fatale. Supporting segments include Dudley Do-Right, Peabody's Improbable History, and Fractured Fairy Tales, among others."
     },
     {
-      "id": "tmdb:51817",
+      "id": "tt1877889",
       "type": "series",
       "name": "Teenage Mutant Ninja Turtles",
       "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
@@ -697,7 +697,7 @@
       "description": "A young African-American girl aspires to be a doctor like her mom."
     },
     {
-      "id": "tmdb:94605",
+      "id": "tt11126994",
       "type": "series",
       "name": "Arcane",
       "poster": "https://image.tmdb.org/t/p/w500/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
@@ -728,7 +728,7 @@
       "description": "The daily life of Arnold--a fourth-grader with a wild imagination, street smarts and a head shaped like a football."
     },
     {
-      "id": "tt4458594",
+      "id": "tmdb:64198",
       "type": "series",
       "name": "Blaze and the Monster Machines",
       "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
@@ -824,7 +824,7 @@
       "description": "Four turtles fall into the sewers and are befriended by Hamato Yoshi a Japanese man sent to New York who was forced to live in the sewers. One day he sees a strange green glow which transforms the four turtles into human-like creatures. Hamato (now Master Splinter) changes into a giant rat from the green glow and teaches the turtles the skills of the ninja as they team up with news reporter April O'Neil to battle against Yoshi's arch enemy Shredder and Krang, an alien warlord from Dimension X."
     },
     {
-      "id": "tt0892700",
+      "id": "tmdb:7869",
       "type": "series",
       "name": "The Penguins of Madagascar",
       "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
@@ -888,7 +888,7 @@
       "description": "Archaeologist Jackie Chan joins forces with his adventurous 11-year-old niece, Jade, to race around the world in search of twelve powerful magical talismans before they fall into the hands of the sinister Dark Hand crime syndicate. Along the way, they're aided by Uncle, Jackie's eccentric yet brilliant uncle, whose ancient knowledge and mystical expertise often prove to be the key to defeating dark forces."
     },
     {
-      "id": "tmdb:91363",
+      "id": "tt10168312",
       "type": "series",
       "name": "What If...?",
       "poster": "https://image.tmdb.org/t/p/w500/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
@@ -1042,7 +1042,7 @@
       "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
     },
     {
-      "id": "tt7165904",
+      "id": "tmdb:80587",
       "type": "series",
       "name": "Big City Greens",
       "poster": "https://image.tmdb.org/t/p/w500/buRk2Vrz8UhF5nZUOADSRZLEU1f.jpg",
@@ -1087,7 +1087,7 @@
       "description": "In the distant future, two groups of soldiers battle for control of the least desirable piece of real estate in the known universe: a box canyon in the middle of nowhere."
     },
     {
-      "id": "tt0118289",
+      "id": "tmdb:3611",
       "type": "series",
       "name": "Cow and Chicken",
       "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
@@ -1130,7 +1130,7 @@
       "description": "In a world of noise, Clarence is a jar of sunshine, pure and simple. He sees the world only in his favorite colors: goofy grape and neon green. Clarence values his friends Jeff and Sumo and his mother Mary more than gold. No matter what happens, good or bad, nothing brings Clarence down."
     },
     {
-      "id": "tt0169414",
+      "id": "tmdb:2153",
       "type": "series",
       "name": "Arthur",
       "poster": "https://image.tmdb.org/t/p/w500/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
@@ -1146,7 +1146,7 @@
       "description": "The show revolves around the lives of 8-year-old Arthur Read, an anthropomorphic aardvark, his friends and family, and their daily interactions with each other."
     },
     {
-      "id": "tt3042608",
+      "id": "tmdb:47035",
       "type": "series",
       "name": "Uncle Grandpa",
       "poster": "https://image.tmdb.org/t/p/w500/zLVOgigPMsd2hkwmcY5AqNhqgcn.jpg",
@@ -1162,7 +1162,7 @@
       "description": "The adventures of Uncle Grandpa who is out to help every child and adult in the world through the power of imagination. With his mystical R.V. and eternal optimism, Uncle Grandpa is always ready to greet the day - and everyone he meets - with his signature, \"Good Mornin'.\""
     },
     {
-      "id": "tt5531466",
+      "id": "tmdb:72350",
       "type": "series",
       "name": "DuckTales",
       "poster": "https://image.tmdb.org/t/p/w500/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg",
@@ -1177,7 +1177,7 @@
       "description": "The adventures of billionaire Scrooge McDuck and his nephews Huey, Dewey and Louie, their famous uncle Donald Duck, pilot extraordinaire Launchpad, Mrs. Beakly, Webby and Roboduck. Adventures and hidden treasures are everywhere, in their hometown Duckburg and all around the world."
     },
     {
-      "id": "tmdb:86831",
+      "id": "tt9561862",
       "type": "series",
       "name": "Love, Death & Robots",
       "poster": "https://image.tmdb.org/t/p/w500/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
@@ -1191,7 +1191,7 @@
       "description": "Terrifying creatures, wicked surprises and dark comedy converge in this NSFW anthology of animated stories presented by Tim Miller and David Fincher."
     },
     {
-      "id": "tt0320808",
+      "id": "tmdb:2129",
       "type": "series",
       "name": "The Adventures of Jimmy Neutron: Boy Genius",
       "poster": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
@@ -1208,7 +1208,7 @@
       "description": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures."
     },
     {
-      "id": "tt1660055",
+      "id": "tmdb:18123",
       "type": "series",
       "name": "Scooby-Doo! Mystery Incorporated",
       "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
@@ -1255,7 +1255,7 @@
       "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
     },
     {
-      "id": "tt0206512",
+      "id": "tmdb:387",
       "type": "series",
       "name": "SpongeBob SquarePants",
       "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
@@ -1370,10 +1370,10 @@
       "description": "The Boss Baby brings his big brother Tim to the office to teach him the art of business in this animated series sprung from the hit film."
     },
     {
-      "id": "tt0220880",
+      "id": "tmdb:2085",
       "type": "series",
       "name": "Courage the Cowardly Dog",
-      "poster": "https://image.tmdb.org/t/p/w500/uJQsBgzlrgZpjeB5fHBtJQA04nS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dzD8EWDvtg7rBCINu0RCH5EUejh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
       "releaseInfo": "1999",
       "imdbRating": "8.2",
