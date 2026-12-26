@@ -27,25 +27,25 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ## Providers (17)
 
-| Provider | Type | Languages |
-|---|---|---|
-| **India4Movies** | Movies | Tamil, Multi |
-| **MoviesHunt** | Movies, TV | Tamil, Multi |
-| **Moviesda** | Movies | Tamil |
-| **MovieRulz** | Movies | Tamil, Multi |
-| **TamilGun** | Movies | Tamil |
-| **TamilYogi** | Movies, TV | Tamil |
-| **TamilCrow** | Movies | Tamil |
-| **Einthusan** | Movies | Tamil, Indian |
-| **4KHDHub** | Movies, TV | Tamil, Multi |
-| **HDHub4u** | Movies, TV | Tamil, Multi |
-| **MoviesDrive** | Movies, TV | Multi-Audio |
-| **AnimeSalt** | Anime | Tamil, Multi |
-| **AnimeWorld** | Anime | Tamil, Multi |
-| **AnimeSky** | Anime | Tamil, Multi |
-| **PirateXPlay** | Anime | Tamil, Multi |
-| **Ls2allAnimes** | Anime | Tamil, Multi |
-| **ThengaMoodi** | Cartoons | Tamil |
+| Provider | Status | Type | Languages |
+|---|---|---|---|
+| **India4Movies** | ✅ Active | Movies | Tamil, Multi |
+| **MoviesHunt** | ✅ Active | Movies, TV | Tamil, Multi |
+| **Moviesda** | ✅ Active | Movies | Tamil |
+| **MovieRulz** | ✅ Active | Movies | Tamil, Multi |
+| **TamilGun** | ✅ Active | Movies | Tamil |
+| **TamilYogi** | ✅ Active | Movies, TV | Tamil |
+| **TamilCrow** | ✅ Active | Movies | Tamil |
+| **Einthusan** | ✅ Active | Movies | Tamil, Indian |
+| **4KHDHub** | ✅ Active | Movies, TV | Tamil, Multi |
+| **HDHub4u** | ✅ Active | Movies, TV | Tamil, Multi |
+| **MoviesDrive** | ✅ Active | Movies, TV | Multi-Audio |
+| **AnimeSalt** | ✅ Active | Anime | Tamil, Multi |
+| **AnimeWorld** | ✅ Active | Anime | Tamil, Multi |
+| **AnimeSky** | ✅ Active | Anime | Tamil, Multi |
+| **PirateXPlay** | ✅ Active | Anime | Tamil, Multi |
+| **Ls2allAnimes** | ✅ Active | Anime | Tamil, Multi |
+| **ThengaMoodi** | ✅ Active | Cartoons | Tamil |
 
 ---
 
