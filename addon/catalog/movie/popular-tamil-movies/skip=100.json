@@ -1,6 +1,150 @@
 {
   "metas": [
     {
+      "id": "tt6148156",
+      "type": "movie",
+      "name": "Vikram Vedha",
+      "poster": "https://image.tmdb.org/t/p/w500/se12m3uffluDlkTTZncOzsWKIkg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bm6sq3eunj3It6pqacFrpRQYoy.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime",
+        "Adventure"
+      ],
+      "description": "A notorious gangster Vedha surrenders himself to encounter specialist Vikram whom he challenges every step of the way by narrating his life events in the form of riddles that needs to be solved in order to capture him."
+    },
+    {
+      "id": "tt23628262",
+      "type": "movie",
+      "name": "The Elephant Whisperers",
+      "poster": "https://image.tmdb.org/t/p/w500/rRn0Uj2WXal7FkWWyKK0bleQlOy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qSuSc03Kz90CtrIvaYBdYuyMpkd.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
+    },
+    {
+      "id": "tt6485666",
+      "type": "movie",
+      "name": "Mersal",
+      "poster": "https://image.tmdb.org/t/p/w500/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7IJE6cNsbXYE2HzZSUQBj0RtUfv.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Crime"
+      ],
+      "description": "A few individuals in the medical profession are murdered or kidnapped, and the cop investigating the case suspects a doctor and arrests him. But is he the one who is behind these crimes? And why are they being committed?"
+    },
+    {
+      "id": "tt2187153",
+      "type": "movie",
+      "name": "Thuppakki",
+      "poster": "https://image.tmdb.org/t/p/w500/uTQNCqMnSDbZghFYNmzDvTVD413.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qpakrk2P4uyuxgxjTFqEE1S88zp.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "An army officer sets out to save the people of his country when he learns that an entire network of terrorists are operating in the city and are planning to carry out multiple terror attacks."
+    },
+    {
+      "id": "tt3801314",
+      "type": "movie",
+      "name": "Kaththi",
+      "poster": "https://image.tmdb.org/t/p/w500/y8hvai0Y96Fz1yqyvtAG0hnATuZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iOnnXN8XPMWrh7flteI1mCftYBZ.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "A case of mistaken identity embroils an escaped convict in a fight against a large corporation intent on seizing a village's land."
+    },
+    {
+      "id": "tt5959980",
+      "type": "movie",
+      "name": "Vada Chennai",
+      "poster": "https://image.tmdb.org/t/p/w500/tl3WcNY41um1OOsjr3z6eqK31yN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m6VG14fAMqrvsXBoRlMVS38AFhr.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
+    },
+    {
+      "id": "tt2199711",
+      "type": "movie",
+      "name": "Vishwaroopam",
+      "poster": "https://image.tmdb.org/t/p/w500/6j0ie6qImOH0ndS7uaZb4879PwC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hHc3IJQ1ESPpoaFsPVvMQ2tKAU7.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Vishwanathan, a Kathak dance teacher in New York, is happy in his marriage with Nirupama, a nuclear oncologist who married him to pursue higher studies in the USA. Deciding to cut ties with her husband, Nirupama hires a private detective to monitor his activities. To her utter shock, certain truths about her husband are subsequently revealed, setting off a chain of events that will change both of their lives irreversibly."
+    },
+    {
+      "id": "tt4987556",
+      "type": "movie",
+      "name": "Thani Oruvan",
+      "poster": "https://image.tmdb.org/t/p/w500/90ZpZw1qZlt0RUVByJATFVUEeEm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aRB5UvDflR0A4qDFxjOpiiLD7bf.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.5",
+      "genres": [
+        "Thriller",
+        "Action"
+      ],
+      "description": "An idealistic cop and an ambitious scientist-businessman indulge in a high-stake battle of wits."
+    },
+    {
+      "id": "tt6380520",
+      "type": "movie",
+      "name": "Dhuruvangal Pathinaaru",
+      "poster": "https://image.tmdb.org/t/p/w500/3Zye7j7eunhb7jLdL8mj8xvFw5G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oMrHc2JwH0Khh9khoFKch05ryJm.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "A former cop looks back on the case which left him disabled and forced him to quit the force."
+    },
+    {
+      "id": "tt8959820",
+      "type": "movie",
+      "name": "Petta",
+      "poster": "https://image.tmdb.org/t/p/w500/so1xwT4ln38FpcjKqENfXrhxnbb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/801qjbpZvN0nXpEDMqqtZLQurhW.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action"
+      ],
+      "description": "A hostel warden becomes the target of a dreaded politician and his gangster son, but little do they realise that it is they who should fear him."
+    },
+    {
       "id": "tt7715202",
       "type": "movie",
       "name": "Sarkar",
@@ -42,20 +186,6 @@
         "Drama"
       ],
       "description": "Two wily online scammers mend their fraudulent ways after meeting the girls of their dreams — until a deceitful discovery throws their world for a loop."
-    },
-    {
-      "id": "tt0112553",
-      "type": "movie",
-      "name": "Bombay",
-      "poster": "https://image.tmdb.org/t/p/w500/g1FXpdQogl84eztCsLI3h8Kmp69.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mxpBKB25cWU8YahkWyn1i5OJ04y.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "A Hindu man and a Muslim woman fall in love in a small village and move to Mumbai, where they have two children. However, growing religious tensions and erupting riots threaten to tear the family apart."
     },
     {
       "id": "tt4991384",
@@ -160,20 +290,6 @@
         "Drama"
       ],
       "description": "A law student from a lower caste begins a friendship with his classmate, a girl who belongs to a higher caste, and the men in her family start giving him trouble over this."
-    },
-    {
-      "id": "tt1180583",
-      "type": "movie",
-      "name": "Vaaranam Aayiram",
-      "poster": "https://image.tmdb.org/t/p/w500/3PxkiDTObsws7pzkdUiHCjOxVA4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f27VwvczS7VqAwDwVChQrQqprFX.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "A son deals with the death of his father and examines how their relationship influences him through growing up, romance, tragedy and adventure."
     },
     {
       "id": "tt3822396",
@@ -308,6 +424,20 @@
       "description": "Shakthi is the adopted son of Sivan, a powerful gangster based in Madurai. Although Shakthi bitterly hates the police, he is forced to become a policeman at his father's behest."
     },
     {
+      "id": "tt4271820",
+      "type": "movie",
+      "name": "O Kadhal Kanmani",
+      "poster": "https://image.tmdb.org/t/p/w500/dup1prHufHMpD3Z3MkCkbxCuFlI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uvzzMrSADS3FTBOt4xxfdyLXhXX.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "description": "Aadi and Tara fall in love but both hate the idea of marriage and plan to separate when their lives take them to different countries. However, as they grow closer, their emotions are not easily managed."
+    },
+    {
       "id": "tt2123129",
       "type": "movie",
       "name": "3",
@@ -350,6 +480,20 @@
         "Crime"
       ],
       "description": "Dass specialises in small time kidnapping and has his own set of rules. The primary and most important among them is not to get involved with influential people. Three jobless youngsters meet Dass and the four take up an assignment for a hefty sum that throws away this primary rule and end up being chased by a dreaded policeman."
+    },
+    {
+      "id": "tt22488728",
+      "type": "movie",
+      "name": "Love Today",
+      "poster": "https://image.tmdb.org/t/p/w500/iRfIti4RhDFZ11UyCmz5Mk5wtGI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLYTWKiSHoR0yVz8ScrQDa1Youu.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "A young couple is made to exchange their phones for a day. What follows is a hilarious and emotional sequence of events that puts their lives in misery."
     },
     {
       "id": "tt1451409",

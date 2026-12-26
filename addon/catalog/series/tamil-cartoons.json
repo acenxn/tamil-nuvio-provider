@@ -905,20 +905,6 @@
       "description": "A mysterious organization is interested in fledging duelist Shobu Kirifuda's ability to bring Duel Master creatures to life. With the support of his friends, Shobu duels with passion, discipline, and heart as he strives to be like his father and become the next Kaijudo master."
     },
     {
-      "id": "tt0426769",
-      "type": "series",
-      "name": "Peppa Pig",
-      "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Kids"
-      ],
-      "description": "Peppa Pig is an energetic piggy who lives with Mummy, Daddy, and little brother George. She loves to jump in mud puddles and make loud snorting noises."
-    },
-    {
       "id": "tt0103369",
       "type": "series",
       "name": "Sailor Moon",
@@ -948,6 +934,36 @@
         "Kids"
       ],
       "description": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!"
+    },
+    {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Peppa Pig is an energetic piggy who lives with Mummy, Daddy, and little brother George. She loves to jump in mud puddles and make loud snorting noises."
+    },
+    {
+      "id": "tt0101188",
+      "type": "series",
+      "name": "Rugrats",
+      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
+      "releaseInfo": "1991",
+      "imdbRating": "7.6",
+      "genres": [
+        "Family",
+        "Animation",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
     },
     {
       "id": "tt26692417",
@@ -984,20 +1000,71 @@
       "description": "When the fate of their world, Ninjago, is challenged by great threats, it's up to the ninja: Kai, Jay, Cole, Zane, Lloyd and Nya to save the world."
     },
     {
-      "id": "tt0101188",
+      "id": "tt0303503",
       "type": "series",
-      "name": "Rugrats",
-      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
-      "releaseInfo": "1991",
-      "imdbRating": "7.6",
+      "name": "Magical DoReMi",
+      "poster": "https://image.tmdb.org/t/p/w500/iCINo8JNXswWelsEycO1frahHS1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.4",
       "genres": [
-        "Family",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Ojamajo Doremi, known as Magical DoReMi internationally, is a magical girl anime television series created by Toei Animation in 1999. It focuses on elementary school students who become witch apprentices. Led by Doremi Harukaze, the girls must maintain their double lives in secret.\n\nOjamajo Doremi has been followed up by three direct sequels, lasting until its end in 2003. During the television series' runtime, two companion films were released in theaters. The English dub, produced by 4Kids Entertainment, released a preview episode in the US airing on August 13, 2005, and the first episode on September 10, 2005."
+    },
+    {
+      "id": "tt6348126",
+      "type": "series",
+      "name": "Beyblade Burst",
+      "poster": "https://image.tmdb.org/t/p/w500/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w7PYFLVjf19azUbkJmFxid0sIt3.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Family"
+      ],
+      "description": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader."
+    },
+    {
+      "id": "tt2398674",
+      "type": "series",
+      "name": "Aikatsu!",
+      "poster": "https://image.tmdb.org/t/p/w500/tRALkRAPfXlDsJ8XPx9Shz4mvsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7uFbgLPpWRSBlbC96EjNaaRHg2Y.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ichigo Hoshimiya is a regular, ordinary middle school girl. But when her best friend Aoi invites her to join the idol training academy, Starlight Academy, her whole world is turned upside down. As she encounters all kinds of rivals and learns what it takes to be an idol, she uses her Aikatsu Cards to challenge countless auditions."
+    },
+    {
+      "id": "tt1114855",
+      "type": "series",
+      "name": "Bakugan Battle Brawlers",
+      "poster": "https://image.tmdb.org/t/p/w500/tYSZCSW6wbHoS9aEijTv4xHgGbZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fI3m5UjTMyigglkFeQWkPJgFLSC.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action & Adventure",
         "Animation",
         "Kids",
-        "Comedy"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
+      "description": "Centers on the lives of creatures called Bakugan and the battle brawlers who possess them."
     },
     {
       "id": "tt0235918",
@@ -1016,50 +1083,19 @@
       "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
     },
     {
-      "id": "tt1751105",
+      "id": "tt0318895",
       "type": "series",
-      "name": "My Little Pony: Friendship Is Magic",
-      "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOyIKp7adMCzFrYjc5rxmt2PNhi.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.2",
+      "name": "Hamtaro",
+      "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stA5GUrX734b4pmYHay4Rd6hOxU.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
+        "Action & Adventure",
         "Kids"
       ],
-      "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
-    },
-    {
-      "id": "tt4859164",
-      "type": "series",
-      "name": "The Loud House",
-      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Kids"
-      ],
-      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
-    },
-    {
-      "id": "tt0086815",
-      "type": "series",
-      "name": "Thomas & Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Kids"
-      ],
-      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
+      "description": "The cute and cuddly pet of 10-year-old Laura, Hamtaro is a small hamster with a big sense of adventure! Join Hamtaro and the adorable rodent rascals who captured the hearts of millions of children the world over."
     },
     {
       "id": "tt0449545",
@@ -1077,37 +1113,20 @@
       "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
     },
     {
-      "id": "tt0303503",
+      "id": "tt1751105",
       "type": "series",
-      "name": "Magical DoReMi",
-      "poster": "https://image.tmdb.org/t/p/w500/iCINo8JNXswWelsEycO1frahHS1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.4",
+      "name": "My Little Pony: Friendship Is Magic",
+      "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOyIKp7adMCzFrYjc5rxmt2PNhi.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
         "Comedy",
         "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "description": "Ojamajo Doremi, known as Magical DoReMi internationally, is a magical girl anime television series created by Toei Animation in 1999. It focuses on elementary school students who become witch apprentices. Led by Doremi Harukaze, the girls must maintain their double lives in secret.\n\nOjamajo Doremi has been followed up by three direct sequels, lasting until its end in 2003. During the television series' runtime, two companion films were released in theaters. The English dub, produced by 4Kids Entertainment, released a preview episode in the US airing on August 13, 2005, and the first episode on September 10, 2005."
-    },
-    {
-      "id": "tt8677202",
-      "type": "series",
-      "name": "Pleasant Goat and Big Big Wolf",
-      "poster": "https://image.tmdb.org/t/p/w500/3TEX73koX9NroUA9lVwFDMTZtaC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4rqGhqQ3aHv5TN7z59OsnLFhD8t.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Action & Adventure",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Pleasant Goat and Big Big Wolf is a Chinese animated television series which was created by Huang Weiming, Lin Yuting and Luo Yinggeng, and produced by Creative Power Entertaining. The show is about a group of goats living on the Green Pasture, Qing Qing Grasslands/Plains, and the story revolving around a clumsy wolf who wants to eat them.  Toon Express Group owns the copyrights of the characters."
+      "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
     },
     {
       "id": "tt0105941",
@@ -1124,6 +1143,36 @@
         "Family"
       ],
       "description": "The two Warner Brothers Yakko and Wakko and their Warner sister Dot had been (supposedly) created in the 1930's, but their cartoons were too screwy for the general public to handle. The three Warners were locked up in the studio water tower until they escaped in the 90's. There, they run wild, causing chaos everywhere!"
+    },
+    {
+      "id": "tt0086815",
+      "type": "series",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
+    },
+    {
+      "id": "tt4859164",
+      "type": "series",
+      "name": "The Loud House",
+      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
     },
     {
       "id": "tt0122356",
@@ -1268,6 +1317,23 @@
         "Kids"
       ],
       "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
+    },
+    {
+      "id": "tt8677202",
+      "type": "series",
+      "name": "Pleasant Goat and Big Big Wolf",
+      "poster": "https://image.tmdb.org/t/p/w500/3TEX73koX9NroUA9lVwFDMTZtaC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4rqGhqQ3aHv5TN7z59OsnLFhD8t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Pleasant Goat and Big Big Wolf is a Chinese animated television series which was created by Huang Weiming, Lin Yuting and Luo Yinggeng, and produced by Creative Power Entertaining. The show is about a group of goats living on the Green Pasture, Qing Qing Grasslands/Plains, and the story revolving around a clumsy wolf who wants to eat them.  Toon Express Group owns the copyrights of the characters."
     },
     {
       "id": "tt1710177",
@@ -1524,73 +1590,6 @@
         "Action & Adventure"
       ],
       "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
-    },
-    {
-      "id": "tt0081933",
-      "type": "series",
-      "name": "The Smurfs",
-      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Comedy"
-      ],
-      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
-    },
-    {
-      "id": "tt7713450",
-      "type": "series",
-      "name": "Craig of the Creek",
-      "poster": "https://image.tmdb.org/t/p/w500/u4LaONJSBi0khRe2L8nqBk81dlc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c1CBVe8UzltKScrjnM3aBFd8SA1.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "Craig and his two friends, Kelsey and JP, embark on adventures in the untamed wilderness of the Creek, a place where children can run wild and free. The group of friends solve mysteries, fulfil quests and compete in battles against the other kids."
-    },
-    {
-      "id": "tt0784896",
-      "type": "series",
-      "name": "Mickey Mouse Clubhouse",
-      "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.8",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
-    },
-    {
-      "id": "tt1660055",
-      "type": "series",
-      "name": "Scooby-Doo! Mystery Incorporated",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
     }
   ]
 }
