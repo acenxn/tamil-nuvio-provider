@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:33:39.795Z",
+  "updatedAt": "2026-12-26T06:25:41.885Z",
   "catalogs": {
     "latest-tamil-releases": {
       "type": "movie",
@@ -22,13 +22,13 @@
     "tamil-dubbed": {
       "type": "movie",
       "name": "Tamil Dubbed",
-      "count": 84,
+      "count": 150,
       "usedFallback": false
     },
     "popular-anime": {
       "type": "series",
       "name": "Popular Anime",
-      "count": 98,
+      "count": 93,
       "usedFallback": false
     },
     "popular-cartoons": {
@@ -40,13 +40,13 @@
     "tamil-anime": {
       "type": "series",
       "name": "Tamil Anime",
-      "count": 88,
+      "count": 150,
       "usedFallback": false
     },
     "tamil-cartoons": {
       "type": "series",
       "name": "Tamil Cartoons",
-      "count": 36,
+      "count": 88,
       "usedFallback": false
     }
   },
@@ -96,16 +96,16 @@
       "error": null
     },
     "animesalt": {
-      "ok": false,
-      "error": "HTTP 403 for https://animesalt.cx/series/"
+      "ok": true,
+      "error": null
     },
     "animeworld": {
-      "ok": false,
-      "error": "HTTP 403 for https://watchanimeworld.one/series/"
+      "ok": true,
+      "error": null
     },
     "animesky": {
-      "ok": false,
-      "error": "HTTP 403 for https://animesky.app/sitemap_index.xml"
+      "ok": true,
+      "error": null
     },
     "piratexplay": {
       "ok": true,

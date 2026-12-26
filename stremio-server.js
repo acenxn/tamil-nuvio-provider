@@ -471,30 +471,60 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   if (!active.length) return { streams: [], cached: false };
 
   const waitMs = (opts.scope && opts.scope.timeoutMs) || PROVIDER_TIMEOUT_MS;
+  const earlyReturnMs = Math.min(3800, waitMs);
   let allCached = true;
-
-  const jobs = active.map((p) => {
-    const { promise, fromCache } = runProviderCached(p, tmdbMeta.id, mediaType, season, episode);
-    if (!fromCache) allCached = false;
-    // Wait up to waitMs for this response, while letting `promise` finish in the background into providerStreamCache.
-    return Promise.race([
-      promise,
-      new Promise((resolve) => setTimeout(() => resolve({ provider: p, list: [], timedOut: true }), waitMs)),
-    ]);
-  });
-
-  const results = await Promise.all(jobs);
 
   const seen = new Set();
   const collected = [];
-  for (const { provider, list } of results) {
-    for (const item of list) {
-      const mapped = toStremioStream(item, provider, opts.baseUrl);
-      if (!mapped || seen.has(mapped.url)) continue;
-      seen.add(mapped.url);
-      collected.push(mapped);
+
+  await new Promise((resolve) => {
+    let remaining = active.length;
+    let settled = false;
+    let earlyTimer = null;
+    let softTimer = null;
+
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(hardTimer);
+      if (earlyTimer) clearTimeout(earlyTimer);
+      if (softTimer) clearTimeout(softTimer);
+      resolve();
+    };
+
+    const hardTimer = setTimeout(finish, waitMs);
+
+    // If fast providers already returned streams, respond quickly while slow ones finish caching in background
+    if (!opts.scope || opts.scope.kind !== "provider") {
+      earlyTimer = setTimeout(() => {
+        if (collected.length >= 2) finish();
+      }, earlyReturnMs);
+      softTimer = setTimeout(() => {
+        if (collected.length >= 1) finish();
+      }, Math.min(5200, waitMs));
     }
-  }
+
+    for (const p of active) {
+      const { promise, fromCache } = runProviderCached(p, tmdbMeta.id, mediaType, season, episode);
+      if (!fromCache) allCached = false;
+      promise
+        .then(({ provider, list }) => {
+          if (!settled) {
+            for (const item of list) {
+              const mapped = toStremioStream(item, provider, opts.baseUrl);
+              if (!mapped || seen.has(mapped.url)) continue;
+              seen.add(mapped.url);
+              collected.push(mapped);
+            }
+          }
+        })
+        .catch(() => {})
+        .finally(() => {
+          remaining--;
+          if (remaining <= 0) finish();
+        });
+    }
+  });
 
   collected.sort((a, b) => (b.score - a.score) || (b.speed - a.speed));
   return { streams: collected.map((x) => x.stream), cached: allCached };

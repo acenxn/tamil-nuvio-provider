@@ -103,18 +103,56 @@ async function fetchJson(url, opts = {}) {
   return await res.json();
 }
 
-async function tmdbGet(pathAndQuery) {
-  for (const base of TMDB_HOSTS) {
-    try {
-      const sep = pathAndQuery.includes("?") ? "&" : "?";
-      const res = await fetch(`${base}${pathAndQuery}${sep}api_key=${TMDB_KEY}`, {
-        headers: { "User-Agent": UA, Accept: "application/json" },
-        signal: AbortSignal.timeout(10000),
-      });
-      if (res.ok) return await res.json();
-    } catch (_) {}
+// Global TMDB concurrency limiter (prevents 429 rate-limits during parallel catalog syncs)
+const MAX_TMDB_CONCURRENCY = 12;
+let tmdbInFlight = 0;
+const tmdbWaitQueue = [];
+
+function acquireTmdbSlot() {
+  if (tmdbInFlight < MAX_TMDB_CONCURRENCY) {
+    tmdbInFlight++;
+    return Promise.resolve();
   }
-  return null;
+  return new Promise((resolve) => tmdbWaitQueue.push(resolve));
+}
+
+function releaseTmdbSlot() {
+  if (tmdbWaitQueue.length) {
+    const next = tmdbWaitQueue.shift();
+    next();
+  } else {
+    tmdbInFlight = Math.max(0, tmdbInFlight - 1);
+  }
+}
+
+async function tmdbGet(pathAndQuery) {
+  await acquireTmdbSlot();
+  try {
+    const sep = pathAndQuery.includes("?") ? "&" : "?";
+    for (let attempt = 0; attempt < 3; attempt++) {
+      for (const base of TMDB_HOSTS) {
+        try {
+          const res = await fetch(`${base}${pathAndQuery}${sep}api_key=${TMDB_KEY}`, {
+            headers: { "User-Agent": UA, Accept: "application/json" },
+            signal: AbortSignal.timeout(10000),
+          });
+          if (res.ok) return await res.json();
+          if (res.status === 429) {
+            const ra = Number(res.headers.get("retry-after")) || (attempt + 1);
+            await new Promise((r) => setTimeout(r, Math.min(ra, 3) * 1000));
+            continue;
+          }
+          if (res.status === 404) return null;
+        } catch (_) {}
+      }
+      if (attempt < 2) {
+        await new Promise((r) => setTimeout(r, 400 * (attempt + 1)));
+      }
+    }
+    return null;
+  } finally {
+    releaseTmdbSlot();
+  }
 }
 
 // In-memory caches for a single sync run
@@ -131,7 +169,7 @@ async function getTmdbById(tmdbId, mediaType) {
   if (tmdbDetailsCache.has(key)) return tmdbDetailsCache.get(key);
 
   const data = await tmdbGet(`/${ep}/${tmdbId}?append_to_response=external_ids`);
-  tmdbDetailsCache.set(key, data || null);
+  if (data) tmdbDetailsCache.set(key, data);
   return data || null;
 }
 
