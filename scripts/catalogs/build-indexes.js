@@ -7,6 +7,7 @@
  *   - tamilcrow  (sitemap_index.xml -> post-sitemap*.xml, movies only)
  *   - animesalt  (sitemap_index.xml -> movies-sitemap*.xml + series-sitemap*.xml)
  *   - animeworld (sitemap_index.xml -> movies-sitemap*.xml + series-sitemap*.xml)
+ *   - animesky   (sitemap_index.xml -> movies-sitemap*.xml + series-sitemap*.xml)
  *
  * Saved to addon/indexes/<provider>.json as compact tuples:
  *   [cleanTitle, url, yearOrNull, type]  (type = "movie" | "tv")
@@ -235,6 +236,7 @@ async function buildAllIndexes() {
     buildTamilCrowIndex(),
     buildAnimeSiteIndex("animesalt", "https://animesalt.cx"),
     buildAnimeSiteIndex("animeworld", "https://watchanimeworld.one"),
+    buildAnimeSiteIndex("animesky", "https://animesky.app"),
   ]);
   console.log(`[INDEX] Done in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 }
