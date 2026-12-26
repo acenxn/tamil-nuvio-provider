@@ -67,9 +67,9 @@ function tmdbFetch(pathAndQuery) {
     return null;
   });
 }
-function getText(url, headers) {
+function getText(url, headers, ms) {
   return __async(this, null, function* () {
-    const res = yield fetchT(url, { headers: Object.assign({}, HEADERS, headers || {}) });
+    const res = yield fetchT(url, { headers: Object.assign({}, HEADERS, headers || {}) }, ms);
     if (!res.ok) throw new Error("HTTP " + res.status);
     return { text: yield res.text(), url: res.url || url };
   });
@@ -295,31 +295,66 @@ function pickBestEdition(folders) {
   };
   return folders.slice().sort((a, b) => rankEdition(b) - rankEdition(a))[0];
 }
+function isPlayableMediaUrl(url, contentType) {
+  const u = String(url || "");
+  if (!/^https?:\/\//i.test(u)) return false;
+  const hostM = u.match(/^https?:\/\/([^/?#:]+)/i);
+  const host = hostM ? hostM[1].toLowerCase() : "";
+  const pathQ = u.replace(/^https?:\/\/[^/?#]+/i, "").toLowerCase();
+  const ct = String(contentType || "").toLowerCase();
+  if (host === "fastly.com" || host === "www.fastly.com") return false;
+  if (ct.includes("text/html") || ct.includes("application/json") || ct.includes("text/plain")) return false;
+  if (ct.includes("video/") || ct.includes("audio/") || ct.includes("application/octet-stream") || ct.includes("binary/octet-stream") || ct.includes("application/vnd.apple.mpegurl")) {
+    return true;
+  }
+  if (/\.(mp4|m3u8|mkv|webm|mov|avi|ts)(\?|$)/i.test(pathQ)) return true;
+  if (/\b(southbytes|mvbytes|fastbytes|downloadpage|moviespage|onestream|streamcdn)\b/i.test(host) && /\/files?\//i.test(pathQ)) {
+    return true;
+  }
+  return false;
+}
 function resolveFinalMediaUrl(url, referer) {
   return __async(this, null, function* () {
-    const r = yield fetchT(url, {
-      headers: Object.assign({}, HEADERS, { Referer: referer, Range: "bytes=0-1" }),
-      redirect: "manual"
-    });
-    const loc = r.headers.get("location");
-    if (loc && /^https?:\/\//i.test(loc)) return loc;
-    if (r.ok || r.status === 206) {
+    try {
+      const r = yield fetchT(url, {
+        headers: Object.assign({}, HEADERS, { Referer: referer, Range: "bytes=0-0" }),
+        redirect: "follow"
+      }, 8e3);
+      const finalUrl = r.url || url;
       const ct = r.headers.get("content-type") || "";
-      if (/video\//i.test(ct) || /\.(mp4|mkv|m3u8)(\?|$)/i.test(r.url || url)) return r.url || url;
+      if ((r.status === 200 || r.status === 206) && isPlayableMediaUrl(finalUrl, ct)) {
+        return finalUrl;
+      }
+      return null;
+    } catch (e) {
+      return null;
     }
-    return null;
   });
 }
 function resolveOnestream(fileId, referer) {
   return __async(this, null, function* () {
     try {
       const osUrl = `https://play.onestream.today/stream/page/${fileId}`;
-      const p = yield getText(osUrl, { Referer: referer });
-      const srcM = p.text.match(/<source[^>]+src=["']([^"']+)["']/i) || p.text.match(/<video[^>]+src=["']([^"']+)["']/i);
-      if (!srcM) return null;
-      const raw = resolveUrl(p.url, decodeEntities(srcM[1]));
-      const finalUrl = yield resolveFinalMediaUrl(raw, p.url);
-      return finalUrl || raw;
+      const p = yield getText(osUrl, { Referer: referer }, 8e3);
+      const candidates = [];
+      const seen = {};
+      const addSrc = (raw) => {
+        const abs = resolveUrl(p.url, decodeEntities(raw).trim());
+        if (abs && !seen[abs]) {
+          seen[abs] = true;
+          candidates.push(abs);
+        }
+      };
+      let m;
+      const srcRe = /<source[^>]+src=["']([^"']+)["']/gi;
+      while (m = srcRe.exec(p.text)) addSrc(m[1]);
+      const vidRe = /<video[^>]+src=["']([^"']+)["']/gi;
+      while (m = vidRe.exec(p.text)) addSrc(m[1]);
+      for (const raw of candidates) {
+        const verified = yield resolveFinalMediaUrl(raw, p.url);
+        if (verified) return verified;
+      }
+      return null;
     } catch (e) {
       return null;
     }
@@ -327,45 +362,52 @@ function resolveOnestream(fileId, referer) {
 }
 function resolveDownloadPage(dlUrl, referer, qualityHint, labelHint) {
   return __async(this, null, function* () {
-    const dlPage = yield getText(dlUrl, { Referer: referer });
+    const dlPage = yield getText(dlUrl, { Referer: referer }, 8e3);
     const fileLinks = extractLinks(dlPage.text, dlPage.url).filter((x) => /download\/file\/\d+/i.test(x.url));
     if (!fileLinks.length) return null;
     const idM = fileLinks[0].url.match(/\/file\/(\d+)/i);
     const size = extractSize(labelHint);
+    const quality = extractQuality(qualityHint + " " + labelHint);
     if (idM) {
       const osFinal = yield resolveOnestream(idM[1], fileLinks[0].url);
       if (osFinal) {
-        return { url: osFinal, quality: extractQuality(qualityHint + " " + labelHint), size, label: labelHint };
+        return { url: osFinal, quality, size, label: labelHint };
       }
     }
     let serverHtml = "";
     let serverUrl = "";
     if (idM) {
       try {
-        const p = yield getText(`https://movies.downloadpage.xyz/download/page/${idM[1]}`, { Referer: fileLinks[0].url });
+        const p = yield getText(`https://movies.downloadpage.xyz/download/page/${idM[1]}`, { Referer: fileLinks[0].url }, 8e3);
         serverHtml = p.text;
         serverUrl = p.url;
       } catch (e) {
       }
     }
     if (!serverHtml) {
-      const mid = yield getText(fileLinks[0].url, { Referer: dlPage.url });
+      const mid = yield getText(fileLinks[0].url, { Referer: dlPage.url }, 8e3);
       const next = extractLinks(mid.text, mid.url).find((x) => /download\/page\/\d+/i.test(x.url));
       if (!next) return null;
-      const p = yield getText(next.url, { Referer: mid.url });
+      const p = yield getText(next.url, { Referer: mid.url }, 8e3);
       serverHtml = p.text;
       serverUrl = p.url;
     }
-    const fastLink = extractLinks(serverHtml, serverUrl).find((x) => /download\.php\?dl=/i.test(x.url));
-    if (!fastLink) return null;
-    const finalUrl = yield resolveFinalMediaUrl(fastLink.url, serverUrl);
-    if (!finalUrl) return null;
-    return {
-      url: finalUrl,
-      quality: extractQuality(qualityHint + " " + labelHint),
-      size,
-      label: labelHint
-    };
+    const mirrorLinks = extractLinks(serverHtml, serverUrl).filter(
+      (x) => /(?:download|open)\.php\?(?:[^"']*&)?(?:dl|stream)=/i.test(x.url) || /(?:southbytes|mvbytes|fastbytes)\.[a-z]+\/(?:open|download)\.php/i.test(x.url)
+    );
+    if (!mirrorLinks.length) return null;
+    for (const link of mirrorLinks.slice(0, 4)) {
+      const finalUrl = yield resolveFinalMediaUrl(link.url, serverUrl);
+      if (finalUrl) {
+        return {
+          url: finalUrl,
+          quality,
+          size,
+          label: labelHint
+        };
+      }
+    }
+    return null;
   });
 }
 function resolveQualityPage(qItem, referer) {
