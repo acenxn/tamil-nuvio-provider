@@ -56,6 +56,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 - **PlavioHD** — https://hd.plavio.site/configure
 - **HdHub** — https://hdhub.thevolecitor.qzz.io/
 - **Penguplay** — https://pengu.uk/
+- **Moviesda** — https://moviesda-stremio-addon.onrender.com/
 
 ---
 
