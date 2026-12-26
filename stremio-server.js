@@ -760,20 +760,20 @@ const server = http.createServer(async (req, res) => {
 
   if (innerPath === "/manifest.json") {
     const manifest = scope ? buildScopedManifest(scope) : ADDON_MANIFEST;
-    return sendJson(res, 200, manifest, "public, max-age=3600");
+    return sendJson(res, 200, manifest, "no-cache, must-revalidate");
   }
 
   const catMatch = innerPath.match(/^\/catalog\/(movie|series)\/([^/]+?)(?:\/([^/]+))?\.json$/);
   if (catMatch) {
     const data = readCatalogFile(catMatch[1], catMatch[2], catMatch[3]);
     if (!data) return sendJson(res, 404, { metas: [] });
-    return sendJson(res, 200, data, "public, max-age=1800");
+    return sendJson(res, 200, data, "public, max-age=300, must-revalidate");
   }
 
   const streamMatch = innerPath.match(/^\/stream\/(movie|series)\/(.+)\.json$/);
   if (streamMatch) {
     if (scope && scope.kind === "catalogs") {
-      return sendJson(res, 200, { streams: [] }, "public, max-age=300");
+      return sendJson(res, 200, { streams: [] }, "public, max-age=60");
     }
     const t0 = Date.now();
     const label = scope ? `${scope.kind}:${scope.key}` : "all";
@@ -783,7 +783,7 @@ const server = http.createServer(async (req, res) => {
         scope,
       });
       console.log(`[stream:${label}] ${streamMatch[1]}/${streamMatch[2]} -> ${streams.length} stream(s) in ${Date.now() - t0}ms${cached ? " (cache)" : ""}`);
-      return sendJson(res, 200, { streams }, "public, max-age=300");
+      return sendJson(res, 200, { streams }, "public, max-age=60");
     } catch (err) {
       console.error(`[stream:${label}] ${streamMatch[1]}/${streamMatch[2]} error:`, err.message);
       return sendJson(res, 200, { streams: [] });

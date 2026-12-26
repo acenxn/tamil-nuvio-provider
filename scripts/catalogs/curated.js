@@ -270,7 +270,6 @@ async function enrichCuratedList(entries, stremioType, concurrency = 8) {
  */
 async function buildAllCuratedCatalogs() {
   const today = new Date().toISOString().slice(0, 10);
-  const currentYear = new Date().getUTCFullYear();
 
   console.log("[1/2] Fetching pure TMDB discover feeds & curated lists in parallel...");
 
@@ -295,12 +294,12 @@ async function buildAllCuratedCatalogs() {
   ] = await Promise.all([
     discoverTmdbMetas(
       "movie",
-      `with_original_language=ta&primary_release_date.lte=${today}&primary_release_date.gte=${currentYear - 1}-01-01&sort_by=primary_release_date.desc&vote_count.gte=3`,
-      5
+      `with_original_language=ta&region=IN&with_release_type=2|3|4&release_date.lte=${today}&sort_by=release_date.desc`,
+      8
     ),
     discoverTmdbMetas(
       "movie",
-      `with_original_language=ta&primary_release_date.lte=${today}&sort_by=primary_release_date.desc&vote_count.gte=1`,
+      `with_original_language=ta&primary_release_date.lte=${today}&sort_by=primary_release_date.desc`,
       5
     ),
     discoverTmdbMetas(
