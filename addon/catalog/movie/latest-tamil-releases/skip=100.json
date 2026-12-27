@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt38267486",
-      "type": "movie",
-      "name": "Nooru Sami",
-      "poster": "https://image.tmdb.org/t/p/w500/r9mX5R4jsrospJlWrOE8WqzktnH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bRhPcbtPfnrfJPllQtYY7SWoLbu.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Drama",
-        "Family"
-      ],
-      "description": "Selvi, a widowed mother, devotes her life to raising her two sons in a conservative village. Years later, unfulfilled life comes back into focus, challenging deep-rooted traditions. As family and society strongly oppose change, Selvi must choose between societal expectations and her own happiness."
-    },
-    {
       "id": "tt28259290",
       "type": "movie",
       "name": "Moondram Kan",
@@ -134,6 +120,18 @@
       "description": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence."
     },
     {
+      "id": "tt41943990",
+      "type": "movie",
+      "name": "Karaa",
+      "poster": "https://image.tmdb.org/t/p/w500/toWMJcEqHIt7Tqk5UoMGElbDSNI.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "A series of bizarre, comical crimes spirals into chaos, taking a dark turn when characters become trapped in crocodile-infested floodwaters, leading to a deadly encounter with the predators."
+    },
+    {
       "id": "tt51288953",
       "type": "movie",
       "name": "Rajakkal",
@@ -157,20 +155,6 @@
         "Drama"
       ],
       "description": "Villagers who lived without electricity for 35 days because a sparrow built a nest in the EB box in the village."
-    },
-    {
-      "id": "tt38123579",
-      "type": "movie",
-      "name": "Sathyavan Savithiri",
-      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "description": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown."
     },
     {
       "id": "tt50590492",

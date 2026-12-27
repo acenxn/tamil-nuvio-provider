@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T12:39:29.378Z",
+  "updatedAt": "2026-12-27T21:52:56.915Z",
   "catalogs": {
     "latest-tamil-releases": {
       "type": "movie",
       "name": "Latest Tamil Releases",
-      "count": 119,
+      "count": 118,
       "usedFallback": false
     },
     "popular-tamil-movies": {
       "type": "movie",
       "name": "Popular Tamil Movies",
-      "count": 136,
+      "count": 132,
       "usedFallback": false
     },
     "popular-tamil-series": {
@@ -28,13 +28,13 @@
     "popular-anime": {
       "type": "series",
       "name": "Popular Anime",
-      "count": 125,
+      "count": 136,
       "usedFallback": false
     },
     "popular-cartoons": {
       "type": "series",
       "name": "Popular Cartoons",
-      "count": 118,
+      "count": 120,
       "usedFallback": false
     },
     "tamil-anime": {
@@ -46,7 +46,7 @@
     "tamil-cartoons": {
       "type": "series",
       "name": "Tamil Cartoons",
-      "count": 113,
+      "count": 120,
       "usedFallback": false
     }
   },

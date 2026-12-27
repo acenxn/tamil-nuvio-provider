@@ -30,35 +30,6 @@
       "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
     },
     {
-      "id": "tt6485666",
-      "type": "movie",
-      "name": "Mersal",
-      "poster": "https://image.tmdb.org/t/p/w500/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7IJE6cNsbXYE2HzZSUQBj0RtUfv.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Action",
-        "Crime"
-      ],
-      "description": "A few individuals in the medical profession are murdered or kidnapped, and the cop investigating the case suspects a doctor and arrests him. But is he the one who is behind these crimes? And why are they being committed?"
-    },
-    {
-      "id": "tt2187153",
-      "type": "movie",
-      "name": "Thuppakki",
-      "poster": "https://image.tmdb.org/t/p/w500/uTQNCqMnSDbZghFYNmzDvTVD413.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qpakrk2P4uyuxgxjTFqEE1S88zp.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "An army officer sets out to save the people of his country when he learns that an entire network of terrorists are operating in the city and are planning to carry out multiple terror attacks."
-    },
-    {
       "id": "tt3801314",
       "type": "movie",
       "name": "Kaththi",
@@ -71,35 +42,6 @@
         "Drama"
       ],
       "description": "A case of mistaken identity embroils an escaped convict in a fight against a large corporation intent on seizing a village's land."
-    },
-    {
-      "id": "tt5959980",
-      "type": "movie",
-      "name": "Vada Chennai",
-      "poster": "https://image.tmdb.org/t/p/w500/tl3WcNY41um1OOsjr3z6eqK31yN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m6VG14fAMqrvsXBoRlMVS38AFhr.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
-    },
-    {
-      "id": "tt2199711",
-      "type": "movie",
-      "name": "Vishwaroopam",
-      "poster": "https://image.tmdb.org/t/p/w500/6j0ie6qImOH0ndS7uaZb4879PwC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hHc3IJQ1ESPpoaFsPVvMQ2tKAU7.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.5",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "Vishwanathan, a Kathak dance teacher in New York, is happy in his marriage with Nirupama, a nuclear oncologist who married him to pursue higher studies in the USA. Deciding to cut ties with her husband, Nirupama hires a private detective to monitor his activities. To her utter shock, certain truths about her husband are subsequently revealed, setting off a chain of events that will change both of their lives irreversibly."
     },
     {
       "id": "tt4987556",
@@ -159,20 +101,6 @@
       "description": "NRI corporate Sundar Ramasamy comes to India to vote, only to learn that his vote has already been cast. While he reclaims his right legally, it also sets in motion a chain of events that eventually lead to him entering the political fray, trying to change the system."
     },
     {
-      "id": "tt0367495",
-      "type": "movie",
-      "name": "Anbe Sivam",
-      "poster": "https://image.tmdb.org/t/p/w500/nT556HbikCCLABe8xQ4zQ2QIb0O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9QaebfA43SkffIy6sDFje5q0jdk.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.7",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Anbarasu, an arrogant advertisement director, and Nallasivam, a physically deformed social activist, meet while waiting for a flight in Bhubaneswar. Both men are desperate to reach Chennai: the former has to attend his upcoming wedding, and the latter has to deliver a ₹32 lakh compensation to a group of union workers. Heavy rainfall causes total flight cancellations and floods the city, leaving Anbarasu with no choice but to share a hotel room with Sivam for the night, and soon, the pair find themselves embarking on a journey to Chennai together."
-    },
-    {
       "id": "tt8042292",
       "type": "movie",
       "name": "Kannum Kannum Kollaiyadithaal",
@@ -219,37 +147,6 @@
       "description": "Michael, a pizza delivery boy, lives with Anu, an aspiring horror fiction writer. One day, on a delivery run, he goes to a bungalow, where mysterious events begin to unfold."
     },
     {
-      "id": "tt9260636",
-      "type": "movie",
-      "name": "Bigil",
-      "poster": "https://image.tmdb.org/t/p/w500/bk6x3PHpTC3zpVHedGFfygHxbll.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cc14e095w0ri6ppoLxSEl7iUqHs.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.3",
-      "genres": [
-        "Drama",
-        "Action",
-        "Family"
-      ],
-      "description": "A do-gooder don wants his footballer son to uplift the life of his people by becoming a champion, but fate draws the youngster into a life of violence. Will he be able to fulfill his father’s dream when an opportunity comes his way seven years later?"
-    },
-    {
-      "id": "tt8914492",
-      "type": "movie",
-      "name": "Game Over",
-      "poster": "https://image.tmdb.org/t/p/w500/sqXxW8iHcPbqL1k51mygNC0xqcv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rszz1WxJ4XhptSJmcsDbRVKNIH1.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.2",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Drama",
-        "Horror"
-      ],
-      "description": "Swapna, a nyctophobic game designer on a turbulent road to recovery from an incident that scarred her deeply, has to fight her inner demons to stay alive in the game called life."
-    },
-    {
       "id": "tt7060460",
       "type": "movie",
       "name": "Theeran Adhigaaram Ondru",
@@ -292,6 +189,21 @@
       "description": "A law student from a lower caste begins a friendship with his classmate, a girl who belongs to a higher caste, and the men in her family start giving him trouble over this."
     },
     {
+      "id": "tt3569782",
+      "type": "movie",
+      "name": "Jigarthanda",
+      "poster": "https://image.tmdb.org/t/p/w500/oDcQE70RYc78iBYgHRknl64QKTu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ydXxKE3km4qsoqunO6g5SpbKhD4.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.5",
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A budding director endeavors to research a merciless gangster for making a film on gangsterism. But his secret attempts to conduct the research fail when he gets caught for snooping."
+    },
+    {
       "id": "tt3822396",
       "type": "movie",
       "name": "Velaiyilla Pattathari",
@@ -322,6 +234,20 @@
       "description": "A guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?"
     },
     {
+      "id": "tt1705772",
+      "type": "movie",
+      "name": "Mankatha",
+      "poster": "https://image.tmdb.org/t/p/w500/tZnDKJyUYfZKKPfBgVheU9vKlUo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7ww65iiS05l5qc1dGi0Q2Jswnrg.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Vinayak, a suspended cop, helps a group of four men rob cricket betting money amounting to 500 crores INR. When it comes to splitting the amount, betrayal hits the team hard and a chase ensues."
+    },
+    {
       "id": "tt9263550",
       "type": "movie",
       "name": "Rocketry: The Nambi Effect",
@@ -334,21 +260,6 @@
         "History"
       ],
       "description": "The story of the great Indian rocket scientist, Shri Nambi Narayanan's life, a true patriot, who was turned into a villain in the blink of an eye after being falsely accused of treason."
-    },
-    {
-      "id": "tt6929642",
-      "type": "movie",
-      "name": "Kaala",
-      "poster": "https://image.tmdb.org/t/p/w500/xVAZZN4Av3e6YxwLgUWTYDNtta1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3fwoJ2KvqWHpdVW6HC6x0DpDEpJ.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "description": "Karikaalan consistently fights to keep the people of Dharavi, a slum in Mumbai, safe from the clutches of mighty politicians and the land mafia don, Hari Dhadha."
     },
     {
       "id": "tt6186910",
@@ -395,6 +306,21 @@
         "Thriller"
       ],
       "description": "A genetic engineering student tries to bring back the skills of a legend of the past and use his skills to save India from a deadly virus attack by China."
+    },
+    {
+      "id": "tt0105271",
+      "type": "movie",
+      "name": "Roja",
+      "poster": "https://image.tmdb.org/t/p/w500/4vsfaW8actUgPRK79zgGlgpSSeB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pWgrBvyUwyMu4VaFVCvnZTO7aeD.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Action",
+        "Romance"
+      ],
+      "description": "Roja, a simple girl from a village in Tamil Nadu, makes desperate efforts to find her husband, Rishi, after he is kidnapped by militants during a secret undercover mission in Kashmir."
     },
     {
       "id": "tt11581174",
@@ -450,6 +376,20 @@
         "Romance"
       ],
       "description": "Ram and Janani are high school sweethearts who eventually get married. However, Janani is mystified when Ram commits suicide all of a sudden and she tries to find out the truth behind his death."
+    },
+    {
+      "id": "tt2180477",
+      "type": "movie",
+      "name": "Nanban",
+      "poster": "https://image.tmdb.org/t/p/w500/dmhPnvYQVtx4xS1dkA9trCpQXvY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gTK2lEyMSFxKsA52uEYLQlmpAWu.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Two friends and their rival set out to find a third friend from engineering college, who taught them how to be more than just victims of circumstances. During the journey, they recall their college memories."
     },
     {
       "id": "tt4020624",
