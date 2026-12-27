@@ -1,6 +1,25 @@
 {
   "metas": [
     {
+      "id": "tt4415288",
+      "type": "series",
+      "name": "Mermaid Melody: Pichi Pichi Pitch",
+      "poster": "https://image.tmdb.org/t/p/w500/5oBVsHvSjYGULRI68yuTkUQpQOm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mMdQssCoupVTmOWz7thJeSURimh.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Family",
+        "Action & Adventure"
+      ],
+      "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
+    },
+    {
       "id": "tt0081933",
       "type": "series",
       "name": "The Smurfs",
@@ -315,23 +334,6 @@
         "Comedy"
       ],
       "description": "Yugi Muto, a shy boy who loves all kinds of games, one day solves an ancient puzzle known as the Millennium Puzzle, causing his body to host the spirit of an ancient pharaoh."
-    },
-    {
-      "id": "tt3213642",
-      "type": "series",
-      "name": "Gundam Build Fighters",
-      "poster": "https://image.tmdb.org/t/p/w500/dzvm78n4yOmeO2FdtD2aAbjDTuG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9TCkLTsVeMLVy9vSpe6qHKLwIBK.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Family"
-      ],
-      "description": "Sei Iori is a Gunpla builder whose family runs a hobby shop in a small town. He aspires to be a Gunpla Battle champion like his father, but despite his exceptional building skills, he lacks the combat abilities to compete with other contestants. Then one day, he meets a mysterious boy named Reiji, who helps him improve his confidence in participating in Gunpla Battles. Together, Sei and Reiji battle their way to the 7th Gunpla Battle World Tournament."
     }
   ]
 }

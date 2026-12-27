@@ -1477,6 +1477,21 @@
       "description": "A variety show, with the main feature being the serialized adventures of the two title characters, the anthropomorphic moose Bullwinkle and flying squirrel Rocky. The main adversaries in most of their adventures are the Russian-like spies Boris Badenov and Natasha Fatale. Supporting segments include Dudley Do-Right, Peabody's Improbable History, and Fractured Fairy Tales, among others."
     },
     {
+      "id": "tt27502465",
+      "type": "series",
+      "name": "LEGO Ninjago: Dragons Rising",
+      "poster": "https://image.tmdb.org/t/p/w500/5q3tfPVAcL9AlFcb8HXsOdHEtJR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4vubgrPvqDKNFP1kNvHpd3do9hd.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Kids"
+      ],
+      "description": "A phenomenon known as the Merge has caused many legendary realms to suddenly combine into one, but their union is unstable. A Spinjitzu Ninja Master must train a new generation of heroes to help find Elemental Dragons who can save the planet before the forces of evil use the same dragon energy to destroy this new world."
+    },
+    {
       "id": "tt23858980",
       "type": "series",
       "name": "Rubble & Crew",
@@ -1571,25 +1586,6 @@
         "Kids"
       ],
       "description": "Set in the near future, Medabots revolves around the super charged battling adventures of a group of kids and their pet robots. Fueled with artificial intelligence and a specialized arsenal of high powered weapons, Medabots compete against each other in exciting Robattles, with the winners acquiring Medaparts from the defeated Medabot.\n\nWith over 370 unique robots ready to Robattle, Medabots is filled with explosive adventures in a world where kids have the ultimate power. But more than anything else, these challenges are about courage and mind power, where the soul of the Medafighter and Medabot combine to emerge victorious."
-    },
-    {
-      "id": "tt4415288",
-      "type": "series",
-      "name": "Mermaid Melody: Pichi Pichi Pitch",
-      "poster": "https://image.tmdb.org/t/p/w500/5oBVsHvSjYGULRI68yuTkUQpQOm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mMdQssCoupVTmOWz7thJeSURimh.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Family",
-        "Action & Adventure"
-      ],
-      "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
     }
   ]
 }

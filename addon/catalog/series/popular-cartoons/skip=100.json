@@ -129,6 +129,22 @@
       "description": "A caveman forms a bond with a dinosaur as they struggle to survive in a hostile world."
     },
     {
+      "id": "tt0103584",
+      "type": "series",
+      "name": "X-Men",
+      "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
+      "genres": [
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
+    },
+    {
       "id": "tt8610082",
       "type": "series",
       "name": "Monsters at Work",

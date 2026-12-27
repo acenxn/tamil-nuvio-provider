@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:23:19.446Z",
+  "updatedAt": "2026-12-27T04:16:30.453Z",
   "catalogs": {
     "latest-tamil-releases": {
       "type": "movie",
@@ -34,7 +34,7 @@
     "popular-cartoons": {
       "type": "series",
       "name": "Popular Cartoons",
-      "count": 119,
+      "count": 120,
       "usedFallback": false
     },
     "tamil-anime": {
