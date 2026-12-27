@@ -319,20 +319,6 @@
       ]
     },
     {
-      "id": "tt38123579",
-      "type": "movie",
-      "name": "Sathyavan Savithiri",
-      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "description": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown."
-    },
-    {
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
@@ -671,7 +657,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "genres": [
         "Drama",
         "Romance",
@@ -857,7 +843,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/muGsRtsNrG1gnlF2fPYrBa4TGlr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/i39M5xz57fEkPLtuiAXqWwMNMyN.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.8",
+      "imdbRating": "5.2",
       "genres": [
         "Action",
         "Thriller"
@@ -1354,6 +1340,19 @@
         "Drama"
       ],
       "description": "Fate tosses a couple into an unexpected situation with an ex-girlfriend in the mix."
+    },
+    {
+      "id": "tt42803237",
+      "type": "movie",
+      "name": "Dark Giant",
+      "poster": "https://image.tmdb.org/t/p/w500/jKeyjIdRacMd3iDvSVhdRtF4GJY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6iJo5yTh2lEqOWL8TZkpKvH8ZSO.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Dark Giant is a Supernatural Horror and Psychological Family Drama. It Explores How Greed, Guilt, and Generational Trauma Can Manifest as a Literal Curse, Destroying a Family From the Inside Out"
     }
   ]
 }

@@ -632,7 +632,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/nfKenwmfmdtoXGhaYiDIftrBchw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iRbNLYmqlxbqkfCuAmHaFwZ9ocY.jpg",
       "releaseInfo": "1999",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
         "Comedy",
@@ -833,7 +833,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/nx2OyMPYJZlgvK29mjovqy4WYnJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tR18tzwZQfj1KlM0kZnlCnsF02B.jpg",
       "releaseInfo": "2009",
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "genres": [
         "Animation"
       ],
@@ -1073,7 +1073,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
       "releaseInfo": "2001",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "genres": [
         "Animation",
         "Comedy",
@@ -1113,22 +1113,6 @@
       "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
     },
     {
-      "id": "tt1751105",
-      "type": "series",
-      "name": "My Little Pony: Friendship Is Magic",
-      "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOyIKp7adMCzFrYjc5rxmt2PNhi.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
-    },
-    {
       "id": "tt0105941",
       "type": "series",
       "name": "Animaniacs",
@@ -1159,22 +1143,6 @@
       "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
     },
     {
-      "id": "tt4859164",
-      "type": "series",
-      "name": "The Loud House",
-      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Kids"
-      ],
-      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
-    },
-    {
       "id": "tt0122356",
       "type": "series",
       "name": "The Mysterious Cities of Gold",
@@ -1191,98 +1159,20 @@
       "description": "The adventures of a young Spanish boy named Esteban who joins a voyage to the New World in search of the lost Cities of Gold and his father."
     },
     {
-      "id": "tt1877889",
+      "id": "tt4859164",
       "type": "series",
-      "name": "Teenage Mutant Ninja Turtles",
-      "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r2OD0vzsClTl3RD8H1zYjI0QqJ3.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Comedy"
-      ],
-      "description": "The Teenage Mutant Ninja Turtles are back in an all-new animated series on Nickelodeon! Surfacing topside for the first time on their fifteenth birthday, the titular turtles, Leonardo, Michelangelo, Raphael and Donatello, find that life out of the sewers isn't exactly what they thought it would be. Now the turtles must work together as a team to take on new enemies that arise to take over New York City."
-    },
-    {
-      "id": "tt0853174",
-      "type": "series",
-      "name": "Kikoriki",
-      "poster": "https://image.tmdb.org/t/p/w500/cR5Jzs1JpfIkVZGAGJPkLm85pKC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/trRaDnVmmzCxjO1nLUH8Jr8bruk.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Family"
-      ],
-      "description": "The Smeshariki are stylized rounded animals. Each of the nine characters has a unique personality and a range of interests with no negative characters among them. Plots are built not on the battle of opposing forces but on the unexpected situations the animated characters stumble upon in their interactions deemed similar to the ones that children may encounter in their everyday lives. Many of the topics foreground the guidance that friendship and community provide to the individual making his or her way in the world. Complex themes and specific cultural references place this cartoon firmly within the Russian tradition of animation. Much attention was devoted to the humor in the series, some of which has attracted adults as well."
-    },
-    {
-      "id": "tt0270761",
-      "type": "series",
-      "name": "Candy Candy",
-      "poster": "https://image.tmdb.org/t/p/w500/uO9V1FkqLTJdAodHn9Sdg3Nwy1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
-      "releaseInfo": "1976",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Kids"
-      ],
-      "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage.\n\nShe was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
-    },
-    {
-      "id": "tt4558858",
-      "type": "series",
-      "name": "New Looney Tunes",
-      "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.1",
+      "name": "The Loud House",
+      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
         "Comedy",
         "Family",
         "Kids"
       ],
-      "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
-    },
-    {
-      "id": "tt0056739",
-      "type": "series",
-      "name": "Astro Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/imCrEQ7DXqM83SKgvk0l8atUaUO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pAEOrnk8VLf4aDv2fFowdUPN4Ii.jpg",
-      "releaseInfo": "1963",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "In the year 2000, Dr. Boyton creates a super-robot in his deceased son's image. He calls the robot Astro Boy. Astro Boy can swim oceans, leap over mountains, even fly into space on his own power. However, Astro Boy can't replace his son. Dr. Boyton becomes dissatisfied with the boy robot and disowns him.\n\nAstro Boy is befriended by Dr. Packadermus J. Elefun of the Institute of Science, who guides him through his adventures. Endowed with super strength, rocket-powered flight, a selfless heart and a kind demeanor, Astro Boy fights a never-ending crusade against the forces of evil!"
-    },
-    {
-      "id": "tt0455295",
-      "type": "series",
-      "name": "Zatch Bell!",
-      "poster": "https://image.tmdb.org/t/p/w500/cBcHLTG8UgtKi1i1iN0XVcRAB78.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n4MfPSRk5PzHeVrm43NHam8oH5d.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "Takamine Kiyomaro, a depressed don't-care-about-the-world guy, was suddenly given a little demon named Zatch Bell to take care of. Little does he know that Zatch is embroiled in an intense fight to see who is the ruler of the demon world."
+      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
     },
     {
       "id": "tt1133480",
@@ -1303,37 +1193,51 @@
       "description": "Shugo Chara! centers on elementary school girl Amu Hinamori, whose popular exterior, referred to as \"cool and spicy\" by her classmates, contrasts with her introverted personality. When Amu wishes for the courage to be reborn as her would-be self, she is surprised to find three colorful eggs the next morning, which hatch into three Guardian Characters: Ran, Miki, and Su."
     },
     {
-      "id": "tt3559124",
+      "id": "tt4558858",
       "type": "series",
-      "name": "The Tom and Jerry Show",
-      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
+      "name": "New Looney Tunes",
+      "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1",
       "genres": [
-        "Family",
         "Animation",
         "Comedy",
+        "Family",
         "Kids"
       ],
-      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
+      "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
     },
     {
-      "id": "tt8677202",
+      "id": "tt0853174",
       "type": "series",
-      "name": "Pleasant Goat and Big Big Wolf",
-      "poster": "https://image.tmdb.org/t/p/w500/3TEX73koX9NroUA9lVwFDMTZtaC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4rqGhqQ3aHv5TN7z59OsnLFhD8t.jpg",
-      "releaseInfo": "2005",
+      "name": "Kikoriki",
+      "poster": "https://image.tmdb.org/t/p/w500/cR5Jzs1JpfIkVZGAGJPkLm85pKC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/trRaDnVmmzCxjO1nLUH8Jr8bruk.jpg",
+      "releaseInfo": "2004",
       "imdbRating": "7.5",
       "genres": [
-        "Animation",
         "Kids",
-        "Action & Adventure",
-        "Comedy",
-        "Sci-Fi & Fantasy"
+        "Animation",
+        "Family"
       ],
-      "description": "Pleasant Goat and Big Big Wolf is a Chinese animated television series which was created by Huang Weiming, Lin Yuting and Luo Yinggeng, and produced by Creative Power Entertaining. The show is about a group of goats living on the Green Pasture, Qing Qing Grasslands/Plains, and the story revolving around a clumsy wolf who wants to eat them.  Toon Express Group owns the copyrights of the characters."
+      "description": "The Smeshariki are stylized rounded animals. Each of the nine characters has a unique personality and a range of interests with no negative characters among them. Plots are built not on the battle of opposing forces but on the unexpected situations the animated characters stumble upon in their interactions deemed similar to the ones that children may encounter in their everyday lives. Many of the topics foreground the guidance that friendship and community provide to the individual making his or her way in the world. Complex themes and specific cultural references place this cartoon firmly within the Russian tradition of animation. Much attention was devoted to the humor in the series, some of which has attracted adults as well."
+    },
+    {
+      "id": "tt0210418",
+      "type": "series",
+      "name": "Digimon: Digital Monsters",
+      "poster": "https://image.tmdb.org/t/p/w500/vFJAiBNUlzEVa54mXgHGumr1z1s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/naP3oYVX0vSxpx0HjUkdeKbkfiA.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces."
     },
     {
       "id": "tt1710177",
@@ -1351,20 +1255,67 @@
       "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
     },
     {
-      "id": "tt0210418",
+      "id": "tt0056739",
       "type": "series",
-      "name": "Digimon: Digital Monsters",
-      "poster": "https://image.tmdb.org/t/p/w500/vFJAiBNUlzEVa54mXgHGumr1z1s.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/naP3oYVX0vSxpx0HjUkdeKbkfiA.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
+      "name": "Astro Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/imCrEQ7DXqM83SKgvk0l8atUaUO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pAEOrnk8VLf4aDv2fFowdUPN4Ii.jpg",
+      "releaseInfo": "1963",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
-        "Action & Adventure",
+        "Mystery",
         "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces."
+      "description": "In the year 2000, Dr. Boyton creates a super-robot in his deceased son's image. He calls the robot Astro Boy. Astro Boy can swim oceans, leap over mountains, even fly into space on his own power. However, Astro Boy can't replace his son. Dr. Boyton becomes dissatisfied with the boy robot and disowns him.\n\nAstro Boy is befriended by Dr. Packadermus J. Elefun of the Institute of Science, who guides him through his adventures. Endowed with super strength, rocket-powered flight, a selfless heart and a kind demeanor, Astro Boy fights a never-ending crusade against the forces of evil!"
+    },
+    {
+      "id": "tt0270761",
+      "type": "series",
+      "name": "Candy Candy",
+      "poster": "https://image.tmdb.org/t/p/w500/uO9V1FkqLTJdAodHn9Sdg3Nwy1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
+      "releaseInfo": "1976",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Kids"
+      ],
+      "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage.\n\nShe was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
+    },
+    {
+      "id": "tt0455295",
+      "type": "series",
+      "name": "Zatch Bell!",
+      "poster": "https://image.tmdb.org/t/p/w500/cBcHLTG8UgtKi1i1iN0XVcRAB78.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n4MfPSRk5PzHeVrm43NHam8oH5d.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Takamine Kiyomaro, a depressed don't-care-about-the-world guy, was suddenly given a little demon named Zatch Bell to take care of. Little does he know that Zatch is embroiled in an intense fight to see who is the ruler of the demon world."
+    },
+    {
+      "id": "tt8677202",
+      "type": "series",
+      "name": "Pleasant Goat and Big Big Wolf",
+      "poster": "https://image.tmdb.org/t/p/w500/3TEX73koX9NroUA9lVwFDMTZtaC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4rqGhqQ3aHv5TN7z59OsnLFhD8t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Pleasant Goat and Big Big Wolf is a Chinese animated television series which was created by Huang Weiming, Lin Yuting and Luo Yinggeng, and produced by Creative Power Entertaining. The show is about a group of goats living on the Green Pasture, Qing Qing Grasslands/Plains, and the story revolving around a clumsy wolf who wants to eat them.  Toon Express Group owns the copyrights of the characters."
     },
     {
       "id": "tt0198254",
@@ -1586,6 +1537,58 @@
         "Kids"
       ],
       "description": "Set in the near future, Medabots revolves around the super charged battling adventures of a group of kids and their pet robots. Fueled with artificial intelligence and a specialized arsenal of high powered weapons, Medabots compete against each other in exciting Robattles, with the winners acquiring Medaparts from the defeated Medabot.\n\nWith over 370 unique robots ready to Robattle, Medabots is filled with explosive adventures in a world where kids have the ultimate power. But more than anything else, these challenges are about courage and mind power, where the soul of the Medafighter and Medabot combine to emerge victorious."
+    },
+    {
+      "id": "tt4415288",
+      "type": "series",
+      "name": "Mermaid Melody: Pichi Pichi Pitch",
+      "poster": "https://image.tmdb.org/t/p/w500/5oBVsHvSjYGULRI68yuTkUQpQOm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mMdQssCoupVTmOWz7thJeSURimh.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Family",
+        "Action & Adventure"
+      ],
+      "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
+    },
+    {
+      "id": "tt0081933",
+      "type": "series",
+      "name": "The Smurfs",
+      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
+    },
+    {
+      "id": "tt0169414",
+      "type": "series",
+      "name": "Arthur",
+      "poster": "https://image.tmdb.org/t/p/w500/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5k3JpB88vubqYVSHHiAhk2T8z17.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Family"
+      ],
+      "description": "The show revolves around the lives of 8-year-old Arthur Read, an anthropomorphic aardvark, his friends and family, and their daily interactions with each other."
     }
   ]
 }

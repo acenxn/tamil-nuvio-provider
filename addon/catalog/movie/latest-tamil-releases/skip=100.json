@@ -1,19 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt42803237",
-      "type": "movie",
-      "name": "Dark Giant",
-      "poster": "https://image.tmdb.org/t/p/w500/jKeyjIdRacMd3iDvSVhdRtF4GJY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6iJo5yTh2lEqOWL8TZkpKvH8ZSO.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Dark Giant is a Supernatural Horror and Psychological Family Drama. It Explores How Greed, Guilt, and Generational Trauma Can Manifest as a Literal Curse, Destroying a Family From the Inside Out"
-    },
-    {
       "id": "tt38267486",
       "type": "movie",
       "name": "Nooru Sami",
@@ -170,6 +157,20 @@
         "Drama"
       ],
       "description": "Villagers who lived without electricity for 35 days because a sparrow built a nest in the EB box in the village."
+    },
+    {
+      "id": "tt38123579",
+      "type": "movie",
+      "name": "Sathyavan Savithiri",
+      "poster": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "description": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown."
     },
     {
       "id": "tt50590492",

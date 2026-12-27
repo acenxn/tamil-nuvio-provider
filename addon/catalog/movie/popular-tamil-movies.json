@@ -585,21 +585,6 @@
       "description": "Karthik and Shakthi marry against the wishes of their families and start their new life. However, they soon realize that marriage is not the bed of roses they had imagined it would be."
     },
     {
-      "id": "tt7060344",
-      "type": "movie",
-      "name": "Ratsasan",
-      "poster": "https://image.tmdb.org/t/p/w500/mRObdeazn263na5zXzZSRJTBvi7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iBwoVCyQ4fCRAtwGcHfwmI85Smc.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
-    },
-    {
       "id": "tt23398540",
       "type": "movie",
       "name": "Thug Life",
@@ -627,6 +612,21 @@
         "Thriller"
       ],
       "description": "Ashwin is a photographer, covering the upcoming elections for a newspaper. His life gets entangled with politics when one of his published photographs upsets a corrupt political party."
+    },
+    {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://image.tmdb.org/t/p/w500/hOF9CgPsy9aLr5GJEBESC8MEXFy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/seTFDq1iKyJ6YHr7HePbC20DMsy.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
     },
     {
       "id": "tt0112553",
@@ -929,19 +929,19 @@
       "description": "A family from the underprivileged class is on the run after the teenaged son kills a rich man from the upper caste. Can the pacifist father be able to save his hot-blooded son?"
     },
     {
-      "id": "tt9900782",
+      "id": "tt7060344",
       "type": "movie",
-      "name": "Kaithi",
-      "poster": "https://image.tmdb.org/t/p/w500/hOF9CgPsy9aLr5GJEBESC8MEXFy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/seTFDq1iKyJ6YHr7HePbC20DMsy.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
+      "name": "Ratsasan",
+      "poster": "https://image.tmdb.org/t/p/w500/mRObdeazn263na5zXzZSRJTBvi7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iBwoVCyQ4fCRAtwGcHfwmI85Smc.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
       "genres": [
-        "Action",
         "Thriller",
-        "Crime"
+        "Crime",
+        "Mystery"
       ],
-      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
+      "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
     },
     {
       "id": "tt0096827",

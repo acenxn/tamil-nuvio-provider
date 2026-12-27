@@ -166,19 +166,19 @@
       "description": "Kimihiro Watanuki is a high school student plagued by ayakashi spirits, both of which are invisible to everyone else but him. The series begins when Watanuki stumbles, seemingly by chance, into a shop that grants wishes. The shop is owned by Yūko Ichihara, a mysterious witch of many names and esoteric renown. For a price, she offers to grant Watanuki's wish to be rid of the spirits. The price, according to Yūko, must be of equal value; so, as payment, he must become Yūko's temporary, part-time cook and housekeeper."
     },
     {
-      "id": "tt11418324",
+      "id": "tt6660498",
       "type": "series",
-      "name": "Plunderer",
-      "poster": "https://image.tmdb.org/t/p/w500/A0XboGeodpGlj33QUtjPMMwrMkN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7BP3aJUCk8Iv20YFAqHcbXpTMwR.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.2",
+      "name": "Devilman Crybaby",
+      "poster": "https://image.tmdb.org/t/p/w500/2pQ9xfgDa3L3QpoXfkNhISby2R4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nrhHIQB8tmPi6UWtAipzfbAvbnQ.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.7",
       "genres": [
+        "Animation",
         "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Animation"
+        "Sci-Fi & Fantasy"
       ],
-      "description": "In a post-apocalyptic world dominated by the so-called \"Numbers,\" each human will have their identity branded with their own \"Count,\" which could define any number related to their life. May it be one's walked distance or amount of compliments given to them by others, this Count could lead them to the abyss when it has dropped to zero. In the year 305 of the Alcian calendar, Hina has inherited a mission from her Mother, whose Count has depreciated to zero, to search for the Legendary Red Baron. In her adventure, she meets a half-masked swordsman named Licht who tries to hide his identity, as he is known as a degenerate for having an incredibly low Count."
+      "description": "With demons reawakened and humanity in turmoil, a sensitive demon-boy is led into a brutal, degenerate war against evil by his mysterious friend, Ryo."
     }
   ]
 }

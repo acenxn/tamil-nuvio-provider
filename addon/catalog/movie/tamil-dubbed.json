@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Ramayana: Rise of a Legend",
       "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "genres": [
@@ -250,19 +250,19 @@
       "description": "Dangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers."
     },
     {
-      "id": "tt4154756",
+      "id": "tt12042730",
       "type": "movie",
-      "name": "Avengers: Infinity War",
-      "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.2",
+      "name": "Project Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
       "genres": [
+        "Science Fiction",
         "Adventure",
-        "Action",
-        "Science Fiction"
+        "Comedy"
       ],
-      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
+      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
     },
     {
       "id": "tt0248126",
@@ -279,19 +279,19 @@
       "description": "Years after his father disowns his adopted brother for marrying a woman of lower social standing, a young man goes on a mission to reunite his family."
     },
     {
-      "id": "tt0104431",
+      "id": "tt4154756",
       "type": "movie",
-      "name": "Home Alone 2: Lost in New York",
-      "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "6.8",
+      "name": "Avengers: Infinity War",
+      "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
       "genres": [
-        "Comedy",
-        "Family",
-        "Adventure"
+        "Adventure",
+        "Action",
+        "Science Fiction"
       ],
-      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve."
+      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
     },
     {
       "id": "tt0986264",
@@ -307,19 +307,19 @@
       "description": "Ishaan Awasthi is an eight-year-old whose world is filled with wonders that no one else seems to appreciate. Colours, fish, dogs, and kites don't seem important to the adults, who are much more interested in things like homework, marks, and neatness. Ishaan cannot seem to get anything right in class; he is then sent to boarding school, where his life changes forever."
     },
     {
-      "id": "tt12042730",
+      "id": "tt0104431",
       "type": "movie",
-      "name": "Project Hail Mary",
-      "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "name": "Home Alone 2: Lost in New York",
+      "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "6.8",
       "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Comedy"
+        "Comedy",
+        "Family",
+        "Adventure"
       ],
-      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve."
     },
     {
       "id": "tt22297828",
@@ -379,19 +379,20 @@
       "description": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage."
     },
     {
-      "id": "tt15501640",
+      "id": "tt6843812",
       "type": "movie",
-      "name": "Drishyam 2",
-      "poster": "https://image.tmdb.org/t/p/w500/sACyr4aoAiOr97HvevgcxDmOYVL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x7iT9Xf1Qkz9LTN4TGazdX7fuhX.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
+      "name": "Baaghi 2",
+      "poster": "https://image.tmdb.org/t/p/w500/nkjkHg9yCpPDM7COGCXfDtUJa2X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vwBVoaqBeiHRw5qvGuhAA2gk7y5.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "5.7",
       "genres": [
-        "Thriller",
-        "Drama",
-        "Mystery"
+        "Action",
+        "Crime",
+        "Mystery",
+        "Thriller"
       ],
-      "description": "7 years after the case related to Vijay Salgaonkar and his family was closed, a series of unexpected events bring truth to light that threatens to change everything for the Salgaonkars. Can Vijay save his family this time?"
+      "description": "Ronny, a battle-hardened soldier, learns of the disappearance of the daughter of his former lover. His intense investigation leads him to uncover a web of crimes and a secret from the past."
     },
     {
       "id": "tt34890576",
@@ -409,20 +410,19 @@
       "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge."
     },
     {
-      "id": "tt6843812",
+      "id": "tt15501640",
       "type": "movie",
-      "name": "Baaghi 2",
-      "poster": "https://image.tmdb.org/t/p/w500/nkjkHg9yCpPDM7COGCXfDtUJa2X.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vwBVoaqBeiHRw5qvGuhAA2gk7y5.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.7",
+      "name": "Drishyam 2",
+      "poster": "https://image.tmdb.org/t/p/w500/sACyr4aoAiOr97HvevgcxDmOYVL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x7iT9Xf1Qkz9LTN4TGazdX7fuhX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
       "genres": [
-        "Action",
-        "Crime",
-        "Mystery",
-        "Thriller"
+        "Thriller",
+        "Drama",
+        "Mystery"
       ],
-      "description": "Ronny, a battle-hardened soldier, learns of the disappearance of the daughter of his former lover. His intense investigation leads him to uncover a web of crimes and a secret from the past."
+      "description": "7 years after the case related to Vijay Salgaonkar and his family was closed, a series of unexpected events bring truth to light that threatens to change everything for the Salgaonkars. Can Vijay save his family this time?"
     },
     {
       "id": "tt1375666",
@@ -523,7 +523,8 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure"
+        "Adventure",
+        "Family"
       ],
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
     },
@@ -897,19 +898,19 @@
       "description": "In Mumbai, Nurse Prabha's routine is troubled when she receives an unexpected gift from her estranged husband. Her younger roommate, Anu, tries in vain to find a spot in the city to be intimate with her boyfriend. A trip to a beach town allows them to find a space for their desires to manifest."
     },
     {
-      "id": "tt2395427",
+      "id": "tt6263850",
       "type": "movie",
-      "name": "Avengers: Age of Ultron",
-      "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.3",
+      "name": "Deadpool & Wolverine",
+      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
       "genres": [
         "Action",
-        "Adventure",
+        "Comedy",
         "Science Fiction"
       ],
-      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
+      "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
     },
     {
       "id": "tt1948150",
@@ -925,6 +926,36 @@
         "Crime"
       ],
       "description": "An honest and valiant cop, Bajirao Singham, fights against injustice. Destiny sets him up against a corrupt politician, Jaikant Shikre, who challenges his ethics and beliefs."
+    },
+    {
+      "id": "tt2395427",
+      "type": "movie",
+      "name": "Avengers: Age of Ultron",
+      "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
+    },
+    {
+      "id": "tt0169102",
+      "type": "movie",
+      "name": "Lagaan: Once Upon a Time in India",
+      "poster": "https://image.tmdb.org/t/p/w500/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/76VwduxQMkVXOUktps85dE0lLeP.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.3",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "History"
+      ],
+      "description": "The year is 1893 and India is under British occupation. In a small village, the tyrannical Captain Russell has imposed an unprecedented land tax on its citizens. Outraged, Bhuvan, a rebellious farmer, rallies the villagers to publicly oppose the tax. Russell offers a novel way to settle the dispute: he challenges Bhuvan and his men to a game of cricket, a sport completely foreign to India. If Bhuvan and his men can defeat Russell's team, the tax will be repealed."
     },
     {
       "id": "tt0338348",
@@ -943,19 +974,18 @@
       "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
     },
     {
-      "id": "tt0169102",
+      "id": "tt0213890",
       "type": "movie",
-      "name": "Lagaan: Once Upon a Time in India",
-      "poster": "https://image.tmdb.org/t/p/w500/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/76VwduxQMkVXOUktps85dE0lLeP.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.3",
+      "name": "Mohabbatein",
+      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.1",
       "genres": [
-        "Adventure",
         "Drama",
-        "History"
+        "Romance"
       ],
-      "description": "The year is 1893 and India is under British occupation. In a small village, the tyrannical Captain Russell has imposed an unprecedented land tax on its citizens. Outraged, Bhuvan, a rebellious farmer, rallies the villagers to publicly oppose the tax. Russell offers a novel way to settle the dispute: he challenges Bhuvan and his men to a game of cricket, a sport completely foreign to India. If Bhuvan and his men can defeat Russell's team, the tax will be repealed."
+      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
     },
     {
       "id": "tt20969586",
@@ -971,34 +1001,6 @@
         "Adventure"
       ],
       "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts."
-    },
-    {
-      "id": "tt0213890",
-      "type": "movie",
-      "name": "Mohabbatein",
-      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.1",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
-    },
-    {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Disclosure Day",
-      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding."
     },
     {
       "id": "tt0118751",
@@ -1017,18 +1019,18 @@
       "description": "Amidst the 1971 Indo-Pak war, a company of 120 Indian soldiers stationed at the border region of Longewala in Rajasthan must defend their post through the night against two thousand Pakistani troops armed with tanks. Based on the true events of the Battle of Longewala."
     },
     {
-      "id": "tt1856101",
+      "id": "tt15047880",
       "type": "movie",
-      "name": "Blade Runner 2049",
-      "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.6",
+      "name": "Disclosure Day",
+      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Thriller"
       ],
-      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
+      "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding."
     },
     {
       "id": "tt0420332",
@@ -1045,19 +1047,18 @@
       "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
     },
     {
-      "id": "tt6263850",
+      "id": "tt1856101",
       "type": "movie",
-      "name": "Deadpool & Wolverine",
-      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
-      "releaseInfo": "2024",
+      "name": "Blade Runner 2049",
+      "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+      "releaseInfo": "2017",
       "imdbRating": "7.6",
       "genres": [
-        "Action",
-        "Comedy",
-        "Science Fiction"
+        "Science Fiction",
+        "Drama"
       ],
-      "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
     },
     {
       "id": "tt0347304",
@@ -1105,19 +1106,19 @@
       "description": "In Singapore, Krishna is forced by circumstances to use his superpowers and become a masked superhero named Krrish, before getting drawn towards his lost legacy."
     },
     {
-      "id": "tt0167260",
+      "id": "tt31450459",
       "type": "movie",
-      "name": "The Lord of the Rings: The Return of the King",
-      "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.5",
+      "name": "Digger",
+      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
       "genres": [
-        "Adventure",
-        "Fantasy",
-        "Action"
+        "Comedy",
+        "Drama",
+        "Science Fiction"
       ],
-      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
     },
     {
       "id": "tt13927994",
@@ -1135,19 +1136,19 @@
       "description": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes."
     },
     {
-      "id": "tt31450459",
+      "id": "tt0167260",
       "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "name": "The Lord of the Rings: The Return of the King",
+      "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.5",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Science Fiction"
+        "Adventure",
+        "Fantasy",
+        "Action"
       ],
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
+      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
     },
     {
       "id": "tt13818368",
@@ -1195,18 +1196,19 @@
       "description": "Two artistic souls find harmony through music despite their contrasting worlds. As feelings deepen, age and circumstances challenge their undeniable bond."
     },
     {
-      "id": "tt27419420",
+      "id": "tt9419884",
       "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "name": "Doctor Strange in the Multiverse of Madness",
+      "poster": "https://image.tmdb.org/t/p/w500/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
       "genres": [
+        "Fantasy",
         "Action",
-        "Fantasy"
+        "Adventure"
       ],
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
+      "description": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
     },
     {
       "id": "tt0347473",
@@ -1222,19 +1224,18 @@
       "description": "An army major goes undercover as a college student. His mission is both professional and personal: to protect his general's daughter from a radical militant, and to find his estranged half-brother."
     },
     {
-      "id": "tt9419884",
+      "id": "tt27419420",
       "type": "movie",
-      "name": "Doctor Strange in the Multiverse of Madness",
-      "poster": "https://image.tmdb.org/t/p/w500/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2",
+      "name": "Street Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
       "genres": [
-        "Fantasy",
         "Action",
-        "Adventure"
+        "Fantasy"
       ],
-      "description": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
     },
     {
       "id": "tt0073707",
