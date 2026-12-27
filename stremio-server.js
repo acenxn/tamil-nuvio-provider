@@ -90,8 +90,8 @@ const ADDON_GROUPS = {
     name: "Tamil Nuvio · Movies",
     description: "Tamil, Indian & multi-audio movie/series streams with 4 curated catalogs.",
     providerIds: [
-      "india4movies", "movieshunt", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "einthusan",
-      "4khdhub", "hdhub4u", "moviesdrive",
+      "india4movies", "movieshunt", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "tamilbulb", "einthusan",
+      "4khdhub", "hdhub4u", "moviesdrive", "myflixbd",
     ],
     catalogIds: [
       "latest-tamil-releases",
@@ -231,7 +231,7 @@ function withTimeout(promise, ms) {
 }
 
 const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi"]);
-const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "moviesda", "einthusan"]);
+const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "tamilbulb", "moviesda", "einthusan"]);
 const PROVIDER_SPEED = {
   india4movies: 5,
   movieshunt: 5,
@@ -239,8 +239,10 @@ const PROVIDER_SPEED = {
   tamilgun: 5,
   hdhub4u: 5,
   "4khdhub": 5,
+  myflixbd: 5,
   moviesdrive: 4,
   tamilcrow: 4,
+  tamilbulb: 4,
   movierulz: 4,
   piratexplay: 4,
   animesalt: 4,

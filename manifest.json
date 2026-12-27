@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.52",
+  "version": "1.0.53",
   "scrapers": [
     {
       "id": "animesalt",
@@ -549,6 +549,67 @@
         "Movies",
         "Series",
         "Direct"
+      ]
+    },
+    {
+      "id": "tamilbulb",
+      "name": "TamilBulb",
+      "description": "TamilBulb (tamilbulb.cc) - Tamil & Tamil-dubbed movies, HLS streams",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/tamilbulb.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=tamilbulb.cc&sz=128",
+      "contentLanguage": [
+        "ta"
+      ],
+      "category": "tamil",
+      "maxResolution": "2160p",
+      "tags": [
+        "Tamil",
+        "Dubbed",
+        "Movies",
+        "M3U8"
+      ]
+    },
+    {
+      "id": "myflixbd",
+      "name": "MyFlixBD",
+      "description": "MyFlixBD (myflixbd.to) - Tamil-filtered multi-audio HLS movies & TV",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/myflixbd.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=myflixbd.to&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "1080p",
+      "tags": [
+        "Tamil",
+        "Multi-Audio",
+        "Movies",
+        "Series",
+        "M3U8"
       ]
     }
   ]

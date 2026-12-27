@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ---
 
-## Providers (17)
+## Providers (19)
 
 | Provider | Status | Type | Languages |
 |---|---|---|---|
@@ -36,10 +36,12 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | **TamilGun** | ✅ Active | Movies | Tamil |
 | **TamilYogi** | ✅ Active | Movies, TV | Tamil |
 | **TamilCrow** | ✅ Active | Movies | Tamil |
+| **TamilBulb** | ✅ Active | Movies | Tamil, Dubbed |
 | **Einthusan** | ✅ Active | Movies | Tamil, Indian |
 | **4KHDHub** | ✅ Active | Movies, TV | Tamil, Multi |
 | **HDHub4u** | ✅ Active | Movies, TV | Tamil, Multi |
 | **MoviesDrive** | ✅ Active | Movies, TV | Multi-Audio |
+| **MyFlixBD** | ✅ Active | Movies, TV | Tamil, Multi |
 | **AnimeSalt** | ✅ Active | Anime | Tamil, Multi |
 | **AnimeWorld** | ✅ Active | Anime | Tamil, Multi |
 | **AnimeSky** | ✅ Active | Anime | Tamil, Multi |
