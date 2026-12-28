@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.55",
+  "version": "1.0.56",
   "scrapers": [
     {
       "id": "animesalt",
@@ -785,6 +785,43 @@
         "Movies",
         "Series",
         "M3U8"
+      ]
+    },
+    {
+      "id": "movies4u",
+      "name": "Movies4u",
+      "description": "Movies4u (movies4u.fan) - Tamil & multi-audio 4K movies and web series via HubCloud and GDFlix",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movies4u.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=movies4u.fan&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Tamil",
+        "Multi-Audio",
+        "Movies",
+        "Series",
+        "MKV",
+        "Direct"
       ]
     }
   ]

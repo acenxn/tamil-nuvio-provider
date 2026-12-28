@@ -91,7 +91,7 @@ const ADDON_GROUPS = {
     description: "Tamil, Indian & multi-audio movie/series streams with 4 curated catalogs.",
     providerIds: [
       "india4movies", "movieshunt", "moviesda", "tamilgun", "movierulz", "tamilyogi", "tamilcrow", "tamilbulb", "einthusan",
-      "4khdhub", "hdhub4u", "moviesdrive", "myflixbd", "desiremovies", "ssrmovies", "bollymod", "fourmovie",
+      "4khdhub", "hdhub4u", "moviesdrive", "myflixbd", "desiremovies", "ssrmovies", "bollymod", "fourmovie", "movies4u",
     ],
     catalogIds: [
       "latest-tamil-releases",
@@ -243,6 +243,7 @@ const PROVIDER_SPEED = {
   myflixbd: 5,
   desiremovies: 5,
   ssrmovies: 5,
+  movies4u: 5,
   moviesdrive: 4,
   bollymod: 4,
   animedubhindi: 4,
