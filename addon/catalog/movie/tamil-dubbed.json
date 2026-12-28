@@ -152,7 +152,7 @@
       "id": "tt27530512",
       "type": "movie",
       "name": "Toxic",
-      "poster": "https://image.tmdb.org/t/p/w500/4i3ls1FFa7gCa16pXlhHUKjSXRF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/y9OcseYROoHrNUSleKfdJLTrksH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tBRSSfgqOAq7YlG8udcoJIBm2FG.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.3",
@@ -1172,13 +1172,12 @@
       "type": "movie",
       "name": "Digger",
       "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "genres": [
-        "Comedy",
         "Drama",
-        "Science Fiction"
+        "Comedy"
       ],
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
     },
@@ -1198,33 +1197,6 @@
       "description": "Three friends who were inseparable in childhood decide to go on a three-week-long bachelor road trip to Spain, in order to re-establish their bond and explore thrilling adventures, before one of them gets married. What will they learn of themselves and each other during the adventure?"
     },
     {
-      "id": "tt0295297",
-      "type": "movie",
-      "name": "Harry Potter and the Chamber of Secrets",
-      "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.7",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
-    },
-    {
-      "id": "tt0347473",
-      "type": "movie",
-      "name": "Main Hoon Na",
-      "poster": "https://image.tmdb.org/t/p/w500/e14wdurP8vKrajKWZO3fmC1sITq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v9WuP3V5eeJudaqoDE870HEuYSk.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.6",
-      "genres": [
-        "Drama"
-      ],
-      "description": "An army major goes undercover as a college student. His mission is both professional and personal: to protect his general's daughter from a radical militant, and to find his estranged half-brother."
-    },
-    {
       "id": "tt32338669",
       "type": "movie",
       "name": "Mutiny",
@@ -1239,18 +1211,17 @@
       "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
     },
     {
-      "id": "tt0432637",
+      "id": "tt0347473",
       "type": "movie",
-      "name": "Krrish",
-      "poster": "https://image.tmdb.org/t/p/w500/vVks1j3nYPEFb7SiZ1PnyzoBd0W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9MX00JWNffiowgi8OCdStq5ZhrP.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.5",
+      "name": "Main Hoon Na",
+      "poster": "https://image.tmdb.org/t/p/w500/e14wdurP8vKrajKWZO3fmC1sITq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v9WuP3V5eeJudaqoDE870HEuYSk.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.6",
       "genres": [
-        "Action",
-        "Science Fiction"
+        "Drama"
       ],
-      "description": "In Singapore, Krishna is forced by circumstances to use his superpowers and become a masked superhero named Krrish, before getting drawn towards his lost legacy."
+      "description": "An army major goes undercover as a college student. His mission is both professional and personal: to protect his general's daughter from a radical militant, and to find his estranged half-brother."
     },
     {
       "id": "tt0338348",
@@ -1269,18 +1240,18 @@
       "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
     },
     {
-      "id": "tt0213890",
+      "id": "tt0432637",
       "type": "movie",
-      "name": "Mohabbatein",
-      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.1",
+      "name": "Krrish",
+      "poster": "https://image.tmdb.org/t/p/w500/vVks1j3nYPEFb7SiZ1PnyzoBd0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9MX00JWNffiowgi8OCdStq5ZhrP.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.5",
       "genres": [
-        "Drama",
-        "Romance"
+        "Action",
+        "Science Fiction"
       ],
-      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
+      "description": "In Singapore, Krishna is forced by circumstances to use his superpowers and become a masked superhero named Krrish, before getting drawn towards his lost legacy."
     },
     {
       "id": "tt18259538",
@@ -1299,19 +1270,18 @@
       "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve."
     },
     {
-      "id": "tt6277462",
+      "id": "tt0213890",
       "type": "movie",
-      "name": "Brahmāstra Part One: Shiva",
-      "poster": "https://image.tmdb.org/t/p/w500/x61qdvHIsr9U53FwoLVDQqAGur0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9oAqll65ytlOBLzZwUwkmo5RwIK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.2",
+      "name": "Mohabbatein",
+      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.1",
       "genres": [
-        "Action",
-        "Romance",
-        "Fantasy"
+        "Drama",
+        "Romance"
       ],
-      "description": "The story of Shiva – a young man on the brink of an epic love, with a girl named Isha. But their world is turned upside down when Shiva learns that he has a mysterious connection to the Brahmāstra... and a great power within him that he doesn’t understand just yet - the power of Fire."
+      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
     },
     {
       "id": "tt9419884",
@@ -1329,18 +1299,19 @@
       "description": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
     },
     {
-      "id": "tt0420332",
+      "id": "tt6277462",
       "type": "movie",
-      "name": "Veer-Zaara",
-      "poster": "https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5",
+      "name": "Brahmāstra Part One: Shiva",
+      "poster": "https://image.tmdb.org/t/p/w500/x61qdvHIsr9U53FwoLVDQqAGur0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9oAqll65ytlOBLzZwUwkmo5RwIK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.2",
       "genres": [
-        "Drama",
-        "Romance"
+        "Action",
+        "Romance",
+        "Fantasy"
       ],
-      "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
+      "description": "The story of Shiva – a young man on the brink of an epic love, with a girl named Isha. But their world is turned upside down when Shiva learns that he has a mysterious connection to the Brahmāstra... and a great power within him that he doesn’t understand just yet - the power of Fire."
     },
     {
       "id": "tt26657236",
@@ -1356,6 +1327,35 @@
         "Science Fiction"
       ],
       "description": "A strange doorway appears in the basement of a furniture showroom."
+    },
+    {
+      "id": "tt0420332",
+      "type": "movie",
+      "name": "Veer-Zaara",
+      "poster": "https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "name": "The End of Oak Street",
+      "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
     },
     {
       "id": "tt0118751",
@@ -1374,19 +1374,18 @@
       "description": "Amidst the 1971 Indo-Pak war, a company of 120 Indian soldiers stationed at the border region of Longewala in Rajasthan must defend their post through the night against two thousand Pakistani troops armed with tanks. Based on the true events of the Battle of Longewala."
     },
     {
-      "id": "tt27165187",
+      "id": "tt0145487",
       "type": "movie",
-      "name": "The End of Oak Street",
-      "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "name": "Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
       "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
+        "Action",
+        "Science Fiction"
       ],
-      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
+      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
     },
     {
       "id": "tt1166100",
@@ -1402,34 +1401,6 @@
         "Thriller"
       ],
       "description": "A man suffering from anterograde amnesia as a result of a violent attack in the past sets out to avenge his girlfriend's death with the aid of photographs, notes and tattoos all over his body."
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Science Fiction"
-      ],
-      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
-    },
-    {
-      "id": "tt13818368",
-      "type": "movie",
-      "name": "Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcc6NDwsMwNrwHgVuI9lGdWJLB8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "As India faces a militant attack in Kashmir, the country’s best combat aviators join forces under a reckless yet brilliant squadron leader to form 'Air Dragons', faces mortal dangers and their inner demons."
     },
     {
       "id": "tt32333324",
@@ -1448,6 +1419,34 @@
       "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!"
     },
     {
+      "id": "tt13818368",
+      "type": "movie",
+      "name": "Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcc6NDwsMwNrwHgVuI9lGdWJLB8.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "As India faces a militant attack in Kashmir, the country’s best combat aviators join forces under a reckless yet brilliant squadron leader to form 'Air Dragons', faces mortal dangers and their inner demons."
+    },
+    {
+      "id": "tt0304141",
+      "type": "movie",
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
+    },
+    {
       "id": "tt34365591",
       "type": "movie",
       "name": "Mahavatar Narsimha",
@@ -1464,18 +1463,18 @@
       "description": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon."
     },
     {
-      "id": "tt0304141",
+      "id": "tt27419420",
       "type": "movie",
-      "name": "Harry Potter and the Prisoner of Azkaban",
-      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
+      "name": "Street Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
       "genres": [
-        "Adventure",
+        "Action",
         "Fantasy"
       ],
-      "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
     }
   ]
 }
