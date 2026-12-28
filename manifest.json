@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "scrapers": [
     {
       "id": "animesalt",
@@ -750,6 +750,41 @@
         "Hindi",
         "Telugu",
         "MKV"
+      ]
+    },
+    {
+      "id": "fourmovie",
+      "name": "4Movie",
+      "description": "4Movie (4movie.in) - Fast Tamil & Tamil-dubbed multi-audio HLS movies & TV",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fourmovie.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=4movie.in&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "1080p",
+      "tags": [
+        "Tamil",
+        "Dubbed",
+        "Multi-Audio",
+        "Movies",
+        "Series",
+        "M3U8"
       ]
     }
   ]

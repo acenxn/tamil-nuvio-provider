@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ---
 
-## Providers (23)
+## Providers (24)
 
 | Provider | Status | Type | Languages |
 |---|---|---|---|
@@ -45,6 +45,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | **DesireMovies** | ✅ Active | Movies | Tamil, Multi |
 | **SSRMovies** | ✅ Active | Movies | Tamil, Multi |
 | **BollyMod** | ✅ Active | Movies | Tamil, Multi |
+| **4Movie** | ✅ Active | Movies, TV | Tamil, Dubbed |
 | **AnimeSalt** | ✅ Active | Anime | Tamil, Multi |
 | **AnimeWorld** | ✅ Active | Anime | Tamil, Multi |
 | **AnimeSky** | ✅ Active | Anime | Tamil, Multi |
@@ -63,6 +64,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 - **HdHub** — https://hdhub.thevolecitor.qzz.io/
 - **Penguplay** — https://pengu.uk/
 - **Moviesda** — https://moviesda-stremio-addon.onrender.com/
+- **111477** — https://st.111477.xyz/configure
 
 ---
 
