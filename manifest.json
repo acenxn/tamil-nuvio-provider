@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.53",
+  "version": "1.0.54",
   "scrapers": [
     {
       "id": "animesalt",
@@ -610,6 +610,146 @@
         "Movies",
         "Series",
         "M3U8"
+      ]
+    },
+    {
+      "id": "desiremovies",
+      "name": "DesireMovies",
+      "description": "DesireMovies (1desiremovies.beer) - Tamil & dual-audio 4K MKV via HubCloud",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/desiremovies.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=1desiremovies.beer&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Tamil",
+        "Multi-Audio",
+        "Movies",
+        "MKV",
+        "Direct"
+      ]
+    },
+    {
+      "id": "ssrmovies",
+      "name": "SSRMovies",
+      "description": "SSRMovies (site9.ssrmovies.page) - Tamil & dual-audio 4K MKV via HubCloud",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/ssrmovies.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=site9.ssrmovies.page&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Tamil",
+        "Multi-Audio",
+        "Movies",
+        "MKV",
+        "Direct"
+      ]
+    },
+    {
+      "id": "bollymod",
+      "name": "BollyMod",
+      "description": "BollyMod (bollymod.beer) - Dual/multi-audio Tamil 4K MKV via HubCloud",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/bollymod.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=bollymod.beer&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "ml",
+        "kn",
+        "en"
+      ],
+      "category": "multi",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Tamil",
+        "Multi-Audio",
+        "Movies",
+        "MKV",
+        "Direct"
+      ]
+    },
+    {
+      "id": "animedubhindi",
+      "name": "AnimeDubHindi",
+      "description": "AnimeDubHindi - Tamil multi-audio anime movies & series via HubCloud MKV",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animedubhindi.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animedubhindi.one&sz=128",
+      "contentLanguage": [
+        "ta",
+        "hi",
+        "te",
+        "en",
+        "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Anime",
+        "Tamil",
+        "Multi-Audio",
+        "Hindi",
+        "Telugu",
+        "MKV"
       ]
     }
   ]

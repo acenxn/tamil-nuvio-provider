@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ---
 
-## Providers (19)
+## Providers (23)
 
 | Provider | Status | Type | Languages |
 |---|---|---|---|
@@ -42,11 +42,15 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | **HDHub4u** | ✅ Active | Movies, TV | Tamil, Multi |
 | **MoviesDrive** | ✅ Active | Movies, TV | Multi-Audio |
 | **MyFlixBD** | ✅ Active | Movies, TV | Tamil, Multi |
+| **DesireMovies** | ✅ Active | Movies | Tamil, Multi |
+| **SSRMovies** | ✅ Active | Movies | Tamil, Multi |
+| **BollyMod** | ✅ Active | Movies | Tamil, Multi |
 | **AnimeSalt** | ✅ Active | Anime | Tamil, Multi |
 | **AnimeWorld** | ✅ Active | Anime | Tamil, Multi |
 | **AnimeSky** | ✅ Active | Anime | Tamil, Multi |
 | **PirateXPlay** | ✅ Active | Anime | Tamil, Multi |
 | **Ls2allAnimes** | ✅ Active | Anime | Tamil, Multi |
+| **AnimeDubHindi** | ✅ Active | Anime | Tamil, Multi |
 | **ThengaMoodi** | ✅ Active | Cartoons | Tamil |
 
 ---
