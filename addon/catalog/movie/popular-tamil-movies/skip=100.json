@@ -44,6 +44,20 @@
       "description": "A case of mistaken identity embroils an escaped convict in a fight against a large corporation intent on seizing a village's land."
     },
     {
+      "id": "tt2199711",
+      "type": "movie",
+      "name": "Vishwaroopam",
+      "poster": "https://image.tmdb.org/t/p/w500/6j0ie6qImOH0ndS7uaZb4879PwC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hHc3IJQ1ESPpoaFsPVvMQ2tKAU7.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Vishwanathan, a Kathak dance teacher in New York, is happy in his marriage with Nirupama, a nuclear oncologist who married him to pursue higher studies in the USA. Deciding to cut ties with her husband, Nirupama hires a private detective to monitor his activities. To her utter shock, certain truths about her husband are subsequently revealed, setting off a chain of events that will change both of their lives irreversibly."
+    },
+    {
       "id": "tt4987556",
       "type": "movie",
       "name": "Thani Oruvan",
@@ -147,18 +161,35 @@
       "description": "Michael, a pizza delivery boy, lives with Anu, an aspiring horror fiction writer. One day, on a delivery run, he goes to a bungalow, where mysterious events begin to unfold."
     },
     {
-      "id": "tt7060460",
+      "id": "tt9260636",
       "type": "movie",
-      "name": "Theeran Adhigaaram Ondru",
-      "poster": "https://image.tmdb.org/t/p/w500/ocRAXgjqCO8n4sVNxjKLqr1waMy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kG55K0xufD2xGonmreT5TqnVYzc.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
+      "name": "Bigil",
+      "poster": "https://image.tmdb.org/t/p/w500/bk6x3PHpTC3zpVHedGFfygHxbll.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cc14e095w0ri6ppoLxSEl7iUqHs.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.3",
       "genres": [
+        "Drama",
         "Action",
-        "Thriller"
+        "Family"
       ],
-      "description": "A hardnosed cop goes after a gang of ruthless dacoits who have been terrorising residents along the highway for a decade."
+      "description": "A do-gooder don wants his footballer son to uplift the life of his people by becoming a champion, but fate draws the youngster into a life of violence. Will he be able to fulfill his father’s dream when an opportunity comes his way seven years later?"
+    },
+    {
+      "id": "tt8914492",
+      "type": "movie",
+      "name": "Game Over",
+      "poster": "https://image.tmdb.org/t/p/w500/sqXxW8iHcPbqL1k51mygNC0xqcv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rszz1WxJ4XhptSJmcsDbRVKNIH1.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.2",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama",
+        "Horror"
+      ],
+      "description": "Swapna, a nyctophobic game designer on a turbulent road to recovery from an incident that scarred her deeply, has to fight her inner demons to stay alive in the game called life."
     },
     {
       "id": "tt28539705",
@@ -219,6 +250,21 @@
       "description": "Raghuvaran, who is unemployed for years, gets his dream job but a powerful rival is keen to put him down. Can he take on his adversary?"
     },
     {
+      "id": "tt0449869",
+      "type": "movie",
+      "name": "Chandramukhi",
+      "poster": "https://image.tmdb.org/t/p/w500/ro3TcXw9v542zIaOyelysYj3Gi5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmn7qWSs4JqLAUzxNojS1Lq7ThB.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Drama"
+      ],
+      "description": "Creepy happenings in an abandoned mansion are attributed to the ghost of an ancient courtesan, back for revenge."
+    },
+    {
       "id": "tt11772746",
       "type": "movie",
       "name": "Thiruchitrambalam",
@@ -232,20 +278,6 @@
         "Romance"
       ],
       "description": "A guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?"
-    },
-    {
-      "id": "tt1705772",
-      "type": "movie",
-      "name": "Mankatha",
-      "poster": "https://image.tmdb.org/t/p/w500/tZnDKJyUYfZKKPfBgVheU9vKlUo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7ww65iiS05l5qc1dGi0Q2Jswnrg.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "Vinayak, a suspended cop, helps a group of four men rob cricket betting money amounting to 500 crores INR. When it comes to splitting the amount, betrayal hits the team hard and a chase ensues."
     },
     {
       "id": "tt9263550",
@@ -306,21 +338,6 @@
         "Thriller"
       ],
       "description": "A genetic engineering student tries to bring back the skills of a legend of the past and use his skills to save India from a deadly virus attack by China."
-    },
-    {
-      "id": "tt0105271",
-      "type": "movie",
-      "name": "Roja",
-      "poster": "https://image.tmdb.org/t/p/w500/4vsfaW8actUgPRK79zgGlgpSSeB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pWgrBvyUwyMu4VaFVCvnZTO7aeD.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.0",
-      "genres": [
-        "Drama",
-        "Action",
-        "Romance"
-      ],
-      "description": "Roja, a simple girl from a village in Tamil Nadu, makes desperate efforts to find her husband, Rishi, after he is kidnapped by militants during a secret undercover mission in Kashmir."
     },
     {
       "id": "tt11581174",
@@ -463,6 +480,19 @@
         "Drama"
       ],
       "description": "A gentle girl born and brought up amidst the ever growing eco-social-consumeristic environment finds it difficult to fit in the society. She decides to take it hard on the people."
+    },
+    {
+      "id": "tt5310090",
+      "type": "movie",
+      "name": "Irudhi Suttru",
+      "poster": "https://image.tmdb.org/t/p/w500/h2cjfz0oDywC9KPTwjWSqubKLob.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pNbAzCgME47riqUP0hgQDlv2ITf.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A grumpy boxing coach takes on a young, rebellious woman under his wings and starts training her for the world championship. But their biggest battle has to be fought outside the ring."
     }
   ]
 }

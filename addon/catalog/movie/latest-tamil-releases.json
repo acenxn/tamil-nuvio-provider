@@ -21,6 +21,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "10.0",
       "genres": [
         "Fantasy",
         "Romance",
@@ -898,7 +899,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/9wGj5f5AAOVZ8nHvEy5SaHlmogH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4akmXHqanJ2r7efr9tyJT08oFMm.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.5",
+      "imdbRating": "4.6",
       "genres": [
         "Romance",
         "Thriller",
@@ -1264,8 +1265,8 @@
       "id": "tt32644729",
       "type": "movie",
       "name": "Andharan",
-      "poster": "https://image.tmdb.org/t/p/w500/pwyKYojrmnFOYDjaJnfGu4Hiv9j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kaTGifoQW0qpR2ryK9Yy0iGoQgF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3cy5aVMPcIkEn99lDbgnH7j4QOj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c9eiGVLOgnZugDh7XUANz9ZwzT6.jpg",
       "releaseInfo": "2026",
       "genres": [
         "Thriller"
