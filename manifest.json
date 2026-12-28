@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.56",
+  "version": "1.0.57",
   "scrapers": [
     {
       "id": "animesalt",
@@ -820,6 +820,36 @@
         "Multi-Audio",
         "Movies",
         "Series",
+        "MKV",
+        "Direct"
+      ]
+    },
+    {
+      "id": "mallumv",
+      "name": "MalluMV",
+      "description": "MalluMV (mallumv.study) - Tamil & Tamil-dubbed 4K/1080p WEB-DL & HDRip MKV via HubCloud, GDFlix and DriveNext",
+      "version": "1.0.0",
+      "author": "acenxn",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/mallumv.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=mallumv.study&sz=128",
+      "contentLanguage": [
+        "ta"
+      ],
+      "category": "tamil",
+      "maxResolution": "2160p",
+      "tags": [
+        "4K",
+        "Tamil",
+        "Dubbed",
+        "Movies",
         "MKV",
         "Direct"
       ]

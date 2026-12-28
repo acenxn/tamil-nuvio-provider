@@ -25,12 +25,13 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 
 ---
 
-## Providers (25)
+## Providers (26)
 
 | Provider | Status | Type | Languages |
 |---|---|---|---|
 | **India4Movies** | ✅ Active | Movies | Tamil, Multi |
 | **MoviesHunt** | ✅ Active | Movies, TV | Tamil, Multi |
+| **MalluMV** | ✅ Active | Movies | Tamil, Dubbed |
 | **Moviesda** | ✅ Active | Movies | Tamil |
 | **MovieRulz** | ✅ Active | Movies | Tamil, Multi |
 | **TamilGun** | ✅ Active | Movies | Tamil |
