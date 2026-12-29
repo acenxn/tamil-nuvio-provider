@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.58",
+  "version": "1.0.59",
   "scrapers": [
     {
       "id": "animesalt",
@@ -791,7 +791,7 @@
       "id": "movies4u",
       "name": "Movies4u",
       "description": "Movies4u (movies4u.fan) - Tamil & multi-audio 4K movies and web series via HubCloud and GDFlix",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie",

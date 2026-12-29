@@ -243,10 +243,9 @@ function formatBytes(bytes) {
   if (n >= 1024 * 1024 * 1024) return (n / (1024 * 1024 * 1024)).toFixed(2) + " GB";
   return Math.round(n / (1024 * 1024)) + " MB";
 }
-function extractAudioInfo(title, contentHtml, origLang) {
-  const lines = stripTagsKeepLines(contentHtml);
-  const langLineM = lines.match(/\b(?:language|audio)s?\s*[:\-]+([^\n]{0,180})/i);
-  const t = String(title || "") + " " + (langLineM ? langLineM[1] : "");
+function scanAudioTokens(rawText) {
+  const raw = String(rawText || "");
+  const t = raw.replace(/[._\-+/|[\]()]+/g, " ");
   const langs = [];
   if (/\btamil\b|\btam\b/i.test(t)) langs.push("Tamil");
   if (/\bhindi\b|\bhin\b/i.test(t)) langs.push("Hindi");
@@ -255,8 +254,89 @@ function extractAudioInfo(title, contentHtml, origLang) {
   if (/\bkannada\b|\bkan\b/i.test(t)) langs.push("Kannada");
   if (/\benglish\b|\beng\b/i.test(t)) langs.push("English");
   if (/\bkorean\b|\bkor\b/i.test(t)) langs.push("Korean");
-  if (/\bjapanese\b|\bjpn\b/i.test(t)) langs.push("Japanese");
-  if (origLang === "ta" && langs.indexOf("Tamil") === -1) langs.unshift("Tamil");
+  if (/\bjapanese\b|\bjpn\b|\bjap\b/i.test(t)) langs.push("Japanese");
+  if (/\bbengali\b/i.test(t)) langs.push("Bengali");
+  if (/\bmarathi\b/i.test(t)) langs.push("Marathi");
+  if (/\bpunjabi\b/i.test(t)) langs.push("Punjabi");
+  if (/\bchinese\b|\bmandarin\b/i.test(t)) langs.push("Chinese");
+  if (/\bspanish\b/i.test(t)) langs.push("Spanish");
+  if (/\bfrench\b/i.test(t)) langs.push("French");
+  const hasMulti = /\b(?:multi|mutli)\s*audios?\b|\bmulti\s*lang(?:uage)?s?\b/i.test(t) || /\[[^\]]*\b(?:multi|mutli)\b[^\]]*\]/i.test(raw);
+  const hasDual = /\bdual\s*audios?\b/i.test(t);
+  return { langs, hasMulti, hasDual };
+}
+function mergeLangLists(primary, secondary) {
+  const seen = {};
+  const out = [];
+  const pushAll = (arr) => {
+    if (!Array.isArray(arr)) return;
+    for (let i = 0; i < arr.length; i++) {
+      const l = arr[i];
+      if (!l || seen[l]) continue;
+      seen[l] = true;
+      out.push(l);
+    }
+  };
+  pushAll(primary);
+  pushAll(secondary);
+  const taIdx = out.indexOf("Tamil");
+  if (taIdx > 0) {
+    out.splice(taIdx, 1);
+    out.unshift("Tamil");
+  }
+  return out;
+}
+function extractUrlFilename(url) {
+  const raw = String(url || "");
+  if (!raw) return "";
+  const dispM = raw.match(/filename\*?=(?:UTF-8'')?([^&]+)/i);
+  if (dispM && dispM[1]) {
+    try {
+      return decodeURIComponent(dispM[1].replace(/\+/g, " "));
+    } catch (e) {
+      return dispM[1];
+    }
+  }
+  const pathPart = raw.split("?")[0].split("#")[0];
+  const baseM = pathPart.match(/\/([^/]+\.(?:mkv|mp4|avi|ts))$/i);
+  if (baseM && baseM[1]) {
+    try {
+      return decodeURIComponent(baseM[1]);
+    } catch (e) {
+      return baseM[1];
+    }
+  }
+  return "";
+}
+function extractPostAudioContext(title, contentHtml) {
+  const lines = stripTagsKeepLines(contentHtml);
+  const langParts = [String(title || "")];
+  const langRe = /\b(?:language|audio)s?\s*[:\-]+([^\n]{0,180})/gi;
+  let m;
+  while (m = langRe.exec(lines)) {
+    if (m[1]) langParts.push(m[1]);
+  }
+  return scanAudioTokens(langParts.join(" "));
+}
+function resolveStreamAudio(entry, job, postAudioCtx, origLang) {
+  const fileInfo = scanAudioTokens([entry && entry.filename, extractUrlFilename(entry && entry.url)].filter(Boolean).join(" "));
+  const jobInfo = scanAudioTokens(job && (job.audioHint || job.label) || "");
+  const postInfo = postAudioCtx || { langs: [], hasMulti: false, hasDual: false };
+  let langs = fileInfo.langs.slice();
+  if (!langs.length || fileInfo.hasMulti || fileInfo.hasDual || langs.length === 1 && jobInfo.langs.length > 1) {
+    langs = mergeLangLists(langs, jobInfo.langs);
+  }
+  if (!langs.length || fileInfo.hasMulti || fileInfo.hasDual || jobInfo.hasMulti || jobInfo.hasDual) {
+    langs = mergeLangLists(langs, postInfo.langs);
+  }
+  const anyMulti = fileInfo.hasMulti || jobInfo.hasMulti || postInfo.hasMulti;
+  if ((origLang === "ta" || anyMulti) && langs.indexOf("Tamil") === -1) {
+    langs.unshift("Tamil");
+  }
+  langs = mergeLangLists(langs, []);
+  if (anyMulti && langs.length < 3) {
+    langs.push("Multi-Audio");
+  }
   if (langs.length) return langs.join(" + ");
   return origLang === "ta" ? "Tamil + Multi-Audio" : "Multi-Audio";
 }
@@ -428,8 +508,11 @@ function parsePostVaults(contentHtml, isSeries, season, postTitle) {
     const size = extractSize(currentHeading);
     const hevc = /\b(hevc|x265|h\.?265)\b/i.test(currentHeading);
     const isHuge = /\b(60\s*fps|remux)\b/i.test(currentHeading);
-    const hasTamilOrMulti = /\b(tamil|tam|multi[\s-]*audios?|mutli[\s-]*audios?|dual[\s-]*audios?)\b/i.test(currentHeading);
-    const isOtherLangOnly = !hasTamilOrMulti && /\b(hindi|telugu|malayalam|kannada|english)\b/i.test(currentHeading);
+    const hAudio = scanAudioTokens(currentHeading);
+    const hasTamilInHeading = hAudio.langs.indexOf("Tamil") !== -1;
+    const hasNonTamilInHeading = hAudio.langs.some((l) => l !== "Tamil");
+    const hasTamilOrMulti = hasTamilInHeading || hAudio.hasMulti || hAudio.hasDual && !hasNonTamilInHeading;
+    const isOtherLangOnly = !hasTamilOrMulti && hasNonTamilInHeading;
     items.push({
       url,
       mdiskId,
@@ -587,6 +670,7 @@ function parseVaultMirrors(vault, isSeries, season, episode) {
       size: parent.size,
       hevc: parent.hevc,
       label: parent.heading,
+      audioHint: parent.heading || "",
       referer: vault.url
     }];
   }
@@ -655,6 +739,7 @@ function parseVaultMirrors(vault, isSeries, season, episode) {
       size,
       hevc,
       label: labelSource.trim(),
+      audioHint: [currentHeading, vault.title, parent.heading].filter(Boolean).join(" "),
       referer: vault.url
     });
   }
@@ -919,13 +1004,14 @@ function qRankOf(q) {
   if (tok === "4K" || tok === "2160P") return QUALITY_RANK["2160p"];
   return QUALITY_RANK[String(q || "").toLowerCase()] || QUALITY_RANK[q] || 0;
 }
-function formatStream(entry, job, displayTitle, audioInfo) {
+function formatStream(entry, job, displayTitle, postAudioCtx, origLang) {
   const metaText = `${entry.filename || ""} ${job.label || ""}`;
   const quality = job.quality !== "HD" ? job.quality : extractQuality(entry.filename);
   const size = job.size || extractSize(entry.filename) || entry.detectedSize || "";
   const codec = /hevc|x265|h\.?265/i.test(metaText) ? "HEVC" : "x264";
   const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(entry.filename || "") ? "mp4" : "mkv";
   const qLabel = quality === "2160p" ? "4K" : quality;
+  const audioInfo = resolveStreamAudio(entry, job, postAudioCtx, origLang);
   return {
     name: `Movies4u [${entry.server}] (${qLabel})`,
     title: displayTitle,
@@ -989,7 +1075,7 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial, emitStream
           tierMap[qKey].jobs.push(j);
         }
         tierList.sort((a, b) => b.rank - a.rank);
-        const audioInfo = extractAudioInfo(cand.title, cand.content, info.origLang);
+        const postAudioCtx = extractPostAudioContext(cand.title, cand.content);
         const pickedTiers = tierList.slice(0, 3);
         yield Promise.all(
           pickedTiers.map((tier) => __async(null, null, function* () {
@@ -1012,7 +1098,7 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial, emitStream
               const entries = yield resolveMirrorJob(job);
               if (entries.length) {
                 for (const entry of entries) {
-                  emitStream(formatStream(entry, job, displayTitle, audioInfo));
+                  emitStream(formatStream(entry, job, displayTitle, postAudioCtx, info.origLang));
                 }
                 break;
               }
