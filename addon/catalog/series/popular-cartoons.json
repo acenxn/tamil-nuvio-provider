@@ -304,6 +304,21 @@
       "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
     },
     {
+      "id": "tt0449545",
+      "type": "series",
+      "name": "Curious George",
+      "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Family",
+        "Kids"
+      ],
+      "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
+    },
+    {
       "id": "tt1751105",
       "type": "series",
       "name": "My Little Pony: Friendship Is Magic",
@@ -318,21 +333,6 @@
         "Kids"
       ],
       "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
-    },
-    {
-      "id": "tt1641384",
-      "type": "series",
-      "name": "Young Justice",
-      "poster": "https://image.tmdb.org/t/p/w500/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pOKcw45cAMPu8DN7E3bN5FEvxM3.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
     },
     {
       "id": "tt1877889",
@@ -352,21 +352,19 @@
       "description": "The Teenage Mutant Ninja Turtles are back in an all-new animated series on Nickelodeon! Surfacing topside for the first time on their fifteenth birthday, the titular turtles, Leonardo, Michelangelo, Raphael and Donatello, find that life out of the sewers isn't exactly what they thought it would be. Now the turtles must work together as a team to take on new enemies that arise to take over New York City."
     },
     {
-      "id": "tt0458290",
+      "id": "tt1641384",
       "type": "series",
-      "name": "Star Wars: The Clone Wars",
-      "poster": "https://image.tmdb.org/t/p/w500/e1nWfnnCVqxS2LeTO3dwGyAsG2V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.5",
+      "name": "Young Justice",
+      "poster": "https://image.tmdb.org/t/p/w500/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pOKcw45cAMPu8DN7E3bN5FEvxM3.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.4",
       "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
         "Animation",
-        "Drama",
-        "War & Politics"
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists."
+      "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
     },
     {
       "id": "tt0105941",
@@ -399,18 +397,21 @@
       "description": "A series of pop-culture parodies using stop-motion animation of toys, action figures and dolls. The title character was an ordinary chicken until he was run down by a car and subsequently brought back to life in cyborg form by mad scientist Fritz Huhnmorder, who tortures Robot Chicken by forcing him to watch a random selection of TV shows, the sketches that make up the body of each episode."
     },
     {
-      "id": "tt0086815",
+      "id": "tt0458290",
       "type": "series",
-      "name": "Thomas & Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.8",
+      "name": "Star Wars: The Clone Wars",
+      "poster": "https://image.tmdb.org/t/p/w500/e1nWfnnCVqxS2LeTO3dwGyAsG2V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.5",
       "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
         "Animation",
-        "Kids"
+        "Drama",
+        "War & Politics"
       ],
-      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
+      "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists."
     },
     {
       "id": "tt1865718",
@@ -445,19 +446,18 @@
       "description": "Smart-mouthed superspy Sterling Archer and his dysfunctional team of secret agents turn dangerous missions into messy misadventures around the globe."
     },
     {
-      "id": "tt0115157",
+      "id": "tt0086815",
       "type": "series",
-      "name": "Dexter's Laboratory",
-      "poster": "https://image.tmdb.org/t/p/w500/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yqKI437ohJAF9EQYkPYH0PTBDEt.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.7",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.8",
       "genres": [
         "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy"
+        "Kids"
       ],
-      "description": "Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark."
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
     },
     {
       "id": "tt0175058",
@@ -477,6 +477,21 @@
       "description": "A series about Blossom, Bubbles, and Buttercup, three kindergarten-aged girls with superpowers, as well as their \"father\", the brainy scientist Professor Utonium, who all live in the fictional city of Townsville, USA. The girls are frequently called upon by the town's childlike and naive mayor to help fight nearby criminals using their powers."
     },
     {
+      "id": "tt0115157",
+      "type": "series",
+      "name": "Dexter's Laboratory",
+      "poster": "https://image.tmdb.org/t/p/w500/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yqKI437ohJAF9EQYkPYH0PTBDEt.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark."
+    },
+    {
       "id": "tt4859164",
       "type": "series",
       "name": "The Loud House",
@@ -493,51 +508,20 @@
       "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
     },
     {
-      "id": "tt0103359",
+      "id": "tt0115200",
       "type": "series",
-      "name": "Batman: The Animated Series",
-      "poster": "https://image.tmdb.org/t/p/w500/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jszr5nLTaK946h85MBl1K2dkvKN.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "8.6",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Vowing to avenge the murder of his parents, Bruce Wayne devotes his life to wiping out crime in Gotham City as the masked vigilante \"Batman\"."
-    },
-    {
-      "id": "tt10168312",
-      "type": "series",
-      "name": "What If...?",
-      "poster": "https://image.tmdb.org/t/p/w500/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
-      "releaseInfo": "2021",
+      "name": "Hey Arnold!",
+      "poster": "https://image.tmdb.org/t/p/w500/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6neiLkVRYIVbbRTLhlSLtt8o5di.jpg",
+      "releaseInfo": "1996",
       "imdbRating": "8.0",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments."
-    },
-    {
-      "id": "tt4558858",
-      "type": "series",
-      "name": "New Looney Tunes",
-      "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
         "Comedy",
-        "Family",
-        "Kids"
+        "Drama",
+        "Family"
       ],
-      "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
+      "description": "The daily life of Arnold--a fourth-grader with a wild imagination, street smarts and a head shaped like a football."
     },
     {
       "id": "tt0278866",
@@ -573,36 +557,67 @@
       "description": "A young boy takes his mother's place in a group of gemstone-based beings, and must learn to control his powers."
     },
     {
-      "id": "tt12590266",
+      "id": "tt10168312",
       "type": "series",
-      "name": "Cyberpunk: Edgerunners",
-      "poster": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Crime"
-      ],
-      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner."
-    },
-    {
-      "id": "tt0115200",
-      "type": "series",
-      "name": "Hey Arnold!",
-      "poster": "https://image.tmdb.org/t/p/w500/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6neiLkVRYIVbbRTLhlSLtt8o5di.jpg",
-      "releaseInfo": "1996",
+      "name": "What If...?",
+      "poster": "https://image.tmdb.org/t/p/w500/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
+      "releaseInfo": "2021",
       "imdbRating": "8.0",
       "genres": [
         "Animation",
-        "Comedy",
-        "Drama",
-        "Family"
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "The daily life of Arnold--a fourth-grader with a wild imagination, street smarts and a head shaped like a football."
+      "description": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments."
+    },
+    {
+      "id": "tt0366005",
+      "type": "series",
+      "name": "Danny Phantom",
+      "poster": "https://image.tmdb.org/t/p/w500/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lnHFty7PsAnizaNjb509Kps6qeP.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Danny Fenton was once your typical kid until he accidentally blew up his parents' laboratory and became ghost-hunting superhero Danny Phantom. Now half-ghost, Danny's picked up paranormal powers, but only his sister, Jazz, and best friends, Samantha and Tucker, know his secret. Danny's busy fighting ghosts, saving Casper High and hiding his new identity all while trying to graduate."
+    },
+    {
+      "id": "tt4558858",
+      "type": "series",
+      "name": "New Looney Tunes",
+      "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
+    },
+    {
+      "id": "tt7678620",
+      "type": "series",
+      "name": "Bluey",
+      "poster": "https://image.tmdb.org/t/p/w500/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tWdNZ3xuFBhJ2ZoQ9vShNGHTb85.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience."
     },
     {
       "id": "tt11126994",
@@ -618,6 +633,38 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
+    },
+    {
+      "id": "tt0103359",
+      "type": "series",
+      "name": "Batman: The Animated Series",
+      "poster": "https://image.tmdb.org/t/p/w500/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jszr5nLTaK946h85MBl1K2dkvKN.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Vowing to avenge the murder of his parents, Bruce Wayne devotes his life to wiping out crime in Gotham City as the masked vigilante \"Batman\"."
+    },
+    {
+      "id": "tt12590266",
+      "type": "series",
+      "name": "Cyberpunk: Edgerunners",
+      "poster": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Crime"
+      ],
+      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner."
     },
     {
       "id": "tt3559124",
@@ -1504,53 +1551,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-    },
-    {
-      "id": "tt8322592",
-      "type": "series",
-      "name": "Fast & Furious Spy Racers",
-      "poster": "https://image.tmdb.org/t/p/w500/cI7zYWuYTmKEdXITcUKPzjc2EW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9aWSpBqMrlrr8yaydSEgNJjIruG.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Kids",
-        "Family"
-      ],
-      "description": "A government agency recruits teen driver Tony Toretto and his thrill-seeking friends to infiltrate a criminal street racing circuit as undercover spies."
-    },
-    {
-      "id": "tt10436228",
-      "type": "series",
-      "name": "Jurassic World Camp Cretaceous",
-      "poster": "https://image.tmdb.org/t/p/w500/pwte1p4ZySI1qAVSVdSTRKjuIAa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4WIglfr4lDFVjCEcXzCeu6cJsOh.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Action & Adventure",
-        "Family"
-      ],
-      "description": "Six teens attending an adventure camp on the opposite side of Isla Nublar must band together to survive when dinosaurs wreak havoc on the island."
     }
   ]
 }

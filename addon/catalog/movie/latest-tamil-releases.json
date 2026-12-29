@@ -18,14 +18,14 @@
       "id": "tt26439541",
       "type": "movie",
       "name": "Irandu Vaanam",
-      "poster": "https://image.tmdb.org/t/p/w500/h1A9FuxDaeNtxQiPY5tYxkxo7Xn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
       "releaseInfo": "2026",
       "imdbRating": "10.0",
       "genres": [
-        "Fantasy",
         "Romance",
-        "Drama"
+        "Drama",
+        "Science Fiction"
       ],
       "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love."
     },
@@ -202,7 +202,7 @@
       "id": "tt43748976",
       "type": "movie",
       "name": "Makkal Kaavalan",
-      "poster": "https://image.tmdb.org/t/p/w500/ArXIMxGEwgsXcWGaXG7ny1cLJSU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/meuHmUXsbONk6gYulml62RU9r0C.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.4",
@@ -1265,7 +1265,7 @@
       "id": "tt32644729",
       "type": "movie",
       "name": "Andharan",
-      "poster": "https://image.tmdb.org/t/p/w500/3cy5aVMPcIkEn99lDbgnH7j4QOj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qoymK9SLmeAVt3g3qcR6sk2YVU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c9eiGVLOgnZugDh7XUANz9ZwzT6.jpg",
       "releaseInfo": "2026",
       "genres": [
