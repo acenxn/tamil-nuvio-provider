@@ -758,7 +758,7 @@ async function verifyVideoUrl(url, minBytes) {
     const r = await fetchT(url, {
       headers: Object.assign({}, HEADERS, { Range: "bytes=0-15" }),
       redirect: "follow",
-    }, 5000);
+    }, 4000);
     if (r.status !== 200 && r.status !== 206) return null;
     const ct = String(r.headers.get("content-type") || "").toLowerCase();
     if (BAD_CT_RE.test(ct)) return null;
@@ -785,7 +785,7 @@ async function verifyVideoUrl(url, minBytes) {
 async function resolveHubCloud(hcUrl, referer, isVCloud) {
   try {
     const startUrl = isVCloud ? normalizeVCloud(hcUrl) : normalizeHubCloud(hcUrl);
-    const hcPage = await getText(startUrl, { Referer: referer || MDRIVE_BASE + "/" }, 7500);
+    const hcPage = await getText(startUrl, { Referer: referer || MDRIVE_BASE + "/" }, 7000);
     const titleM = hcPage.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
     const headerM = hcPage.text.match(/class="[^"]*card-header[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
     const filename = stripTags((headerM && headerM[1]) || (titleM && titleM[1]) || "");
@@ -798,7 +798,7 @@ async function resolveHubCloud(hcUrl, referer, isVCloud) {
     if (!genM) return [];
 
     const genUrl = decodeEntities(genM[1]).trim();
-    const gPage = await getText(genUrl, { Referer: hcPage.url }, 7500);
+    const gPage = await getText(genUrl, { Referer: hcPage.url }, 7000);
 
     const candidates = [];
     const seen = {};
@@ -839,19 +839,19 @@ async function resolveHubCloud(hcUrl, referer, isVCloud) {
 
     candidates.sort((a, b) => b.rank - a.rank);
 
-    const out = [];
-    for (const c of candidates.slice(0, 2)) {
-      const ok = await verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
-      if (ok) {
-        out.push({
+    const checked = await Promise.all(
+      candidates.slice(0, 2).map(async (c) => {
+        const ok = await verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
+        if (!ok) return null;
+        return {
           url: ok.url,
           server: c.server,
           filename,
           detectedSize: ok.detectedSize,
-        });
-      }
-    }
-    return out;
+        };
+      })
+    );
+    return checked.filter(Boolean);
   } catch (e) {
     return [];
   }
@@ -859,7 +859,7 @@ async function resolveHubCloud(hcUrl, referer, isVCloud) {
 
 async function resolveGdFlix(gdUrl, referer) {
   try {
-    const page = await getText(gdUrl, { Referer: referer || MDRIVE_BASE + "/" }, 7000);
+    const page = await getText(gdUrl, { Referer: referer || MDRIVE_BASE + "/" }, 8000);
     const h5M = page.text.match(/<h5[^>]*>([\s\S]*?)<\/h5>/i);
     const titleM = page.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
     const filename = stripTags((h5M && h5M[1]) || (titleM && titleM[1]) || "")
@@ -869,55 +869,57 @@ async function resolveGdFlix(gdUrl, referer) {
     const verified = [];
     const seen = {};
 
-    // 1. Direct pub-*.r2.dev links on /file/ page
+    // 1. Check inline pub-*.r2.dev and PixelDrain on /file/ page in parallel
+    let r2Url = "";
     const r2Re = /https?:\/\/pub-[^"'\s<>]+\.r2\.dev\/[^"'\s<>]+/gi;
     let rm;
     while ((rm = r2Re.exec(page.text))) {
       const u = decodeEntities(rm[0]).trim();
       if (!u || seen[u] || SKIP_BTN_RE.test(u)) continue;
       seen[u] = true;
-      const ok = await verifyVideoUrl(u, MIN_VIDEO_BYTES);
-      if (ok) {
-        verified.push({
-          url: ok.url,
-          server: "GDFlix R2",
-          filename,
-          detectedSize: ok.detectedSize,
-        });
-        break;
-      }
+      r2Url = u;
+      break;
     }
 
-    // 2. Direct PixelDrain on /file/ page
-    let pdVerified = null;
+    let pdUrl = "";
     const pdM = page.text.match(/https?:\/\/pixeldrain\.(?:com|dev)\/u\/([A-Za-z0-9]{7,12})/i);
     if (pdM && pdM[1] !== "negn6f") {
-      const pdUrl = "https://pixeldrain.com/api/file/" + pdM[1];
-      if (!seen[pdUrl]) {
-        seen[pdUrl] = true;
-        const ok = await verifyVideoUrl(pdUrl, MIN_VIDEO_BYTES);
-        if (ok) {
-          pdVerified = {
-            url: ok.url,
-            server: "PixelDrain",
-            filename,
-            detectedSize: ok.detectedSize,
-          };
-        }
+      const candPd = "https://pixeldrain.com/api/file/" + pdM[1];
+      if (!seen[candPd]) {
+        seen[candPd] = true;
+        pdUrl = candPd;
       }
     }
 
-    if (verified.length) {
+    const [r2Ok, pdOk] = await Promise.all([
+      r2Url ? verifyVideoUrl(r2Url, MIN_VIDEO_BYTES) : Promise.resolve(null),
+      pdUrl ? verifyVideoUrl(pdUrl, MIN_VIDEO_BYTES) : Promise.resolve(null),
+    ]);
+
+    const pdVerified = pdOk ? {
+      url: pdOk.url,
+      server: "PixelDrain",
+      filename,
+      detectedSize: pdOk.detectedSize,
+    } : null;
+
+    if (r2Ok) {
+      verified.push({
+        url: r2Ok.url,
+        server: "GDFlix R2",
+        filename,
+        detectedSize: r2Ok.detectedSize,
+      });
       if (pdVerified) verified.push(pdVerified);
       return verified;
     }
 
-    // 3. Follow /cloud/ page only when no direct R2 link was verified on /file/
+    // 2. Follow /cloud/ page only when no direct R2 link was verified on /file/
     const cloudM = page.text.match(/href=["']((?:https?:\/\/[^"']*)?\/cloud\/[^"']+)["']/i);
     if (cloudM) {
       const cloudUrl = resolveAbs(page.url, decodeEntities(cloudM[1]).trim());
       try {
-        const cPage = await getText(cloudUrl, { Referer: page.url }, 7000);
+        const cPage = await getText(cloudUrl, { Referer: page.url }, 5500);
         const cloudCands = [];
         const aRe = /href=["'](https?:\/\/[^"']+)["']/gi;
         let am;
@@ -936,16 +938,20 @@ async function resolveGdFlix(gdUrl, referer) {
           }
         }
         cloudCands.sort((a, b) => b.rank - a.rank);
-        for (const c of cloudCands.slice(0, 2)) {
-          const ok = await verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
-          if (ok) {
-            verified.push({
+        const cloudChecked = await Promise.all(
+          cloudCands.slice(0, 2).map(async (c) => {
+            const ok = await verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
+            if (!ok) return null;
+            return {
               url: ok.url,
               server: c.server,
               filename,
               detectedSize: ok.detectedSize,
-            });
-          }
+            };
+          })
+        );
+        for (const item of cloudChecked) {
+          if (item) verified.push(item);
         }
       } catch (e) {}
     }
@@ -959,7 +965,7 @@ async function resolveGdFlix(gdUrl, referer) {
 
 async function resolveHubDrive(hdUrl, referer) {
   try {
-    const page = await getText(hdUrl, { Referer: referer || MDRIVE_BASE + "/" }, 7000);
+    const page = await getText(hdUrl, { Referer: referer || MDRIVE_BASE + "/" }, 5500);
     const re = /https?:\/\/[^"'\s<>]*hubcloud\.[^"'\s<>]+/gi;
     let m;
     while ((m = re.exec(page.text))) {
@@ -979,18 +985,18 @@ async function resolveOxxFile(oxxUrl, referer) {
     const codeM = String(oxxUrl || "").match(/\/s\/([A-Za-z0-9_-]+)/);
     if (!codeM) return [];
     const code = codeM[1];
-    const r0 = await fetchT(oxxUrl, { headers: Object.assign({}, HEADERS, { Referer: referer || MDRIVE_BASE + "/" }), redirect: "follow" }, 6500);
+    const r0 = await fetchT(oxxUrl, { headers: Object.assign({}, HEADERS, { Referer: referer || MDRIVE_BASE + "/" }), redirect: "follow" }, 5500);
     if (!r0.ok) return [];
     const origin = originOf(r0.url || oxxUrl);
     if (!origin) return [];
 
-    const meta = await getJson(`${origin}/api/s/${code}`, { Referer: r0.url || oxxUrl }, 6500);
+    const meta = await getJson(`${origin}/api/s/${code}`, { Referer: r0.url || oxxUrl }, 5500);
     if (!meta || !meta.hasHubcloud) return [];
 
     const rh = await fetchT(`${origin}/api/s/${code}/hubcloud/`, {
       headers: Object.assign({}, HEADERS, { Referer: r0.url || oxxUrl }),
       redirect: "manual",
-    }, 6500);
+    }, 5500);
     const loc = rh.headers.get("location") || "";
     const rawTarget = loc ? resolveAbs(origin + "/", loc) : (rh.url || "");
     if (!rawTarget || !/hubcloud\./i.test(rawTarget)) return [];
@@ -1002,7 +1008,7 @@ async function resolveOxxFile(oxxUrl, referer) {
 
 async function resolveFastDl(fdlUrl, referer) {
   try {
-    const page = await getText(fdlUrl, { Referer: referer || MDRIVE_BASE + "/" }, 6500);
+    const page = await getText(fdlUrl, { Referer: referer || MDRIVE_BASE + "/" }, 5500);
     const gucM = page.text.match(/https:\/\/video-downloads\.googleusercontent\.com\/[^"'\s<>]+/i);
     if (!gucM) return [];
     const u = decodeEntities(gucM[0]).trim();
@@ -1077,7 +1083,7 @@ function dedupeAndSort(list) {
   return out;
 }
 
-async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
+async function getStreamsInner(tmdbId, mediaType, season, episode, partial, emitStream) {
   const startedAt = Date.now();
   try {
     const isSeries = mediaType === "tv" || mediaType === "series";
@@ -1124,36 +1130,38 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       const audioInfo = extractAudioInfo(cand.title, cand.content, info.origLang);
       const pickedTiers = tierList.slice(0, 3);
 
-      for (const tier of pickedTiers) {
-        if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
+      await Promise.all(
+        pickedTiers.map(async (tier) => {
+          if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) return;
 
-        // Deduplicate mirror URLs within the tier & skip HubDrive if HubCloud is present
-        const hasHubCloud = tier.jobs.some((j) => j.host === "hubcloud");
-        const seenMirror = {};
-        const jobs = [];
-        for (const j of tier.jobs) {
-          if (hasHubCloud && j.host === "hubdrive") continue;
-          if (seenMirror[j.url]) continue;
-          seenMirror[j.url] = true;
-          jobs.push(j);
-        }
-        jobs.sort((a, b) => {
-          if (a.hevc !== b.hevc) return (a.hevc ? 1 : 0) - (b.hevc ? 1 : 0);
-          return b.rank - a.rank;
-        });
-
-        // Try mirrors sequentially within this quality tier; stop once a verified stream succeeds
-        for (const job of jobs) {
-          if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
-          const entries = await resolveMirrorJob(job);
-          if (entries.length) {
-            for (const entry of entries) {
-              partial.push(formatStream(entry, job, displayTitle, audioInfo));
-            }
-            break;
+          // Deduplicate mirror URLs within the tier & skip HubDrive if HubCloud is present
+          const hasHubCloud = tier.jobs.some((j) => j.host === "hubcloud");
+          const seenMirror = {};
+          const jobs = [];
+          for (const j of tier.jobs) {
+            if (hasHubCloud && j.host === "hubdrive") continue;
+            if (seenMirror[j.url]) continue;
+            seenMirror[j.url] = true;
+            jobs.push(j);
           }
-        }
-      }
+          jobs.sort((a, b) => {
+            if (a.hevc !== b.hevc) return (a.hevc ? 1 : 0) - (b.hevc ? 1 : 0);
+            return b.rank - a.rank;
+          });
+
+          // Try mirrors sequentially within this quality tier; stop once a verified stream succeeds
+          for (const job of jobs) {
+            if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
+            const entries = await resolveMirrorJob(job);
+            if (entries.length) {
+              for (const entry of entries) {
+                emitStream(formatStream(entry, job, displayTitle, audioInfo));
+              }
+              break;
+            }
+          }
+        })
+      );
 
       if (partial.length) {
         return dedupeAndSort(partial);
@@ -1166,13 +1174,20 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
   }
 }
 
-function getStreams(tmdbId, mediaType, season, episode) {
+function getStreams(tmdbId, mediaType, season, episode, onStream) {
   const partial = [];
+  const emitStream = (s) => {
+    if (!s) return;
+    partial.push(s);
+    if (typeof onStream === "function") {
+      try { onStream(s); } catch (e) {}
+    }
+  };
   return new Promise((resolve) => {
     const timer = setTimeout(() => {
       resolve(dedupeAndSort(partial));
     }, OVERALL_DEADLINE_MS);
-    getStreamsInner(tmdbId, mediaType, season, episode, partial).then(
+    getStreamsInner(tmdbId, mediaType, season, episode, partial, emitStream).then(
       (r) => { clearTimeout(timer); resolve(r || []); },
       () => { clearTimeout(timer); resolve(dedupeAndSort(partial)); }
     );

@@ -285,8 +285,20 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     }
   });
 }
-function getStreams(tmdbId, mediaType, season, episode) {
+function getStreams(tmdbId, mediaType, season, episode, onStream) {
   const partial = [];
+  if (typeof onStream === "function") {
+    const origPush = partial.push.bind(partial);
+    partial.push = function() {
+      for (let i = 0; i < arguments.length; i++) {
+        try {
+          onStream(arguments[i]);
+        } catch (e) {
+        }
+      }
+      return origPush.apply(partial, arguments);
+    };
+  }
   return new Promise((resolve) => {
     const timer = setTimeout(() => {
       resolve(partial.slice());

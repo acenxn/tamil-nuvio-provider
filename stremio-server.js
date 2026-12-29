@@ -9,7 +9,7 @@
  *
  * Environment variables (all optional):
  *   PORT                Server port (default: 7000; Render sets this automatically)
- *   PROVIDER_TIMEOUT_MS Per-provider timeout in ms (default: 12000)
+ *   PROVIDER_TIMEOUT_MS Per-provider timeout in ms (default: 15000, minimum: 15000)
  *   STREAM_CACHE_TTL_MS In-memory stream cache TTL in ms (default: 900000 = 15 min)
  *   DISABLED_PROVIDERS  Comma-separated provider IDs to skip (e.g. "animesalt,animeworld")
  */
@@ -25,7 +25,8 @@ const streamFormatter = require("./lib/stream-formatter");
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 7000;
-const PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 12000;
+const RAW_PROVIDER_TIMEOUT_MS = Number(process.env.PROVIDER_TIMEOUT_MS) || 15000;
+const PROVIDER_TIMEOUT_MS = Math.max(RAW_PROVIDER_TIMEOUT_MS, 15000);
 const STREAM_CACHE_TTL_MS = Number(process.env.STREAM_CACHE_TTL_MS) || 15 * 60 * 1000;
 const TMDB_CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 const MAX_CACHE_ENTRIES = 500;
@@ -64,6 +65,102 @@ if (fs.existsSync(indexDir)) {
   }
 }
 globalThis.__TAMIL_NUVIO_INDEXES__ = prebuiltIndexes;
+
+// ── Shared deduplicated fetch cache for TMDB & domains.json ──────────────────
+// Eliminates 20x duplicate TLS handshakes & requests at t=0ms on cold loads.
+
+const SHARED_FETCH_TTL_MS = 10 * 60 * 1000;
+const sharedFetchCache = new Map();
+const sharedFetchInFlight = new Map();
+const origGlobalFetch = typeof globalThis.fetch === "function" ? globalThis.fetch.bind(globalThis) : null;
+
+function sharedFetchKey(urlStr, opts) {
+  const method = String((opts && opts.method) || "GET").toUpperCase();
+  if (method !== "GET") return "";
+  const hdrs = opts && opts.headers;
+  if (hdrs) {
+    if (typeof hdrs.get === "function") {
+      if (hdrs.get("range")) return "";
+    } else if (typeof hdrs === "object") {
+      for (const k of Object.keys(hdrs)) {
+        if (k.toLowerCase() === "range") return "";
+      }
+    }
+  }
+  const tmdbM = urlStr.match(/^https:\/\/api\.(?:tmdb\.org|themoviedb\.org)(\/3\/.+)$/i);
+  if (tmdbM) return "tmdb:" + tmdbM[1];
+  if (urlStr === "https://cdn.jsdelivr.net/gh/phisher98/TVVVV@main/domains.json") return "domains:tvvvv";
+  return "";
+}
+
+function makeReplayResponse(snap) {
+  return {
+    ok: snap.ok,
+    status: snap.status,
+    statusText: snap.statusText,
+    url: snap.url,
+    headers: { get: (name) => snap.headers[String(name || "").toLowerCase()] || null },
+    text: () => Promise.resolve(snap.text),
+    json: () => {
+      try {
+        return Promise.resolve(JSON.parse(snap.text));
+      } catch (e) {
+        return Promise.reject(e);
+      }
+    },
+    arrayBuffer: () => Promise.resolve(snap.buf.buffer.slice(snap.buf.byteOffset, snap.buf.byteOffset + snap.buf.byteLength)),
+  };
+}
+
+if (origGlobalFetch) {
+  globalThis.fetch = function cachedSharedFetch(input, init) {
+    const urlStr = typeof input === "string" ? input : (input && input.url) || "";
+    const key = urlStr ? sharedFetchKey(urlStr, init) : "";
+    if (!key) return origGlobalFetch(input, init);
+
+    const hit = sharedFetchCache.get(key);
+    if (hit) {
+      if (Date.now() <= hit.expiresAt) {
+        return Promise.resolve(makeReplayResponse(hit.snap));
+      }
+      sharedFetchCache.delete(key);
+    }
+
+    let pending = sharedFetchInFlight.get(key);
+    if (!pending) {
+      pending = origGlobalFetch(input, init)
+        .then(async (res) => {
+          const ab = await res.arrayBuffer();
+          const buf = Buffer.from(ab);
+          const headers = {};
+          res.headers.forEach((v, k) => { headers[k.toLowerCase()] = v; });
+          const snap = {
+            ok: res.ok,
+            status: res.status,
+            statusText: res.statusText,
+            url: res.url || urlStr,
+            headers,
+            buf,
+            text: buf.toString("utf8"),
+          };
+          if (res.status === 200) {
+            if (sharedFetchCache.has(key)) sharedFetchCache.delete(key);
+            sharedFetchCache.set(key, { snap, expiresAt: Date.now() + SHARED_FETCH_TTL_MS });
+            while (sharedFetchCache.size > 1000) {
+              sharedFetchCache.delete(sharedFetchCache.keys().next().value);
+            }
+          }
+          return snap;
+        })
+        .finally(() => {
+          sharedFetchInFlight.delete(key);
+        });
+      sharedFetchInFlight.set(key, pending);
+    }
+
+    return pending.then((snap) => makeReplayResponse(snap));
+  };
+}
 
 const providers = [];
 for (const entry of rootManifest.scrapers || []) {
@@ -443,28 +540,40 @@ function runProviderCached(provider, tmdbId, mediaType, season, episode) {
   const key = `${provider.id}:${mediaType}:${tmdbId}:${season || 0}:${episode || 0}`;
   const cached = providerStreamCache.get(key);
   if (cached !== undefined) {
-    return { promise: Promise.resolve({ provider, list: cached }), fromCache: true };
+    return { promise: Promise.resolve({ provider, list: cached }), fromCache: true, entry: null };
   }
 
-  let job = providerInFlight.get(key);
-  if (!job) {
-    job = withTimeout(
-      Promise.resolve(provider.getStreams(tmdbId, mediaType, season, episode)),
+  let entry = providerInFlight.get(key);
+  if (!entry) {
+    entry = { provider, liveList: [], promise: null };
+    const onStream = (s) => {
+      if (s && typeof s.url === "string" && s.url.trim()) {
+        entry.liveList.push(s);
+      }
+    };
+    entry.promise = withTimeout(
+      Promise.resolve().then(() => provider.getStreams(tmdbId, mediaType, season, episode, onStream)),
       22000
     )
       .then((list) => {
-        const arr = Array.isArray(list) ? list : [];
+        const arr = Array.isArray(list) && list.length ? list : entry.liveList.slice();
         // Cache non-empty hits for full TTL (15m); cache empty results briefly (2m) to avoid hammering
         providerStreamCache.set(key, arr, arr.length ? STREAM_CACHE_TTL_MS : 2 * 60 * 1000);
         return { provider, list: arr };
       })
-      .catch(() => ({ provider, list: [] }))
+      .catch(() => {
+        const arr = entry.liveList.slice();
+        if (arr.length) {
+          providerStreamCache.set(key, arr, STREAM_CACHE_TTL_MS);
+        }
+        return { provider, list: arr };
+      })
       .finally(() => {
         providerInFlight.delete(key);
       });
-    providerInFlight.set(key, job);
+    providerInFlight.set(key, entry);
   }
-  return { promise: job, fromCache: false };
+  return { promise: entry.promise, fromCache: false, entry };
 }
 
 async function fetchAllStreams(stremioType, stremioId, opts = {}) {
@@ -486,16 +595,25 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   }
 
   const tmdbMeta = await resolveTmdbMeta(baseId, mediaType);
-  if (!tmdbMeta || !tmdbMeta.id) return { streams: [], cached: false };
+  if (!tmdbMeta || !tmdbMeta.id) return { streams: [], cached: false, complete: false };
 
   const active = selectProviders(mediaType, tmdbMeta, opts.scope);
-  if (!active.length) return { streams: [], cached: false };
+  if (!active.length) return { streams: [], cached: false, complete: true };
 
   const waitMs = (opts.scope && opts.scope.timeoutMs) || PROVIDER_TIMEOUT_MS;
   let allCached = true;
+  let isComplete = true;
 
   const seen = new Set();
   const collected = [];
+  const pendingEntries = new Map();
+
+  const pushStream = (item, provider) => {
+    const mapped = toStremioStream(item, provider, opts.baseUrl, { mediaType, season, episode, tmdbMeta });
+    if (!mapped || seen.has(mapped.url)) return;
+    seen.add(mapped.url);
+    collected.push(mapped);
+  };
 
   await new Promise((resolve) => {
     let remaining = active.length;
@@ -505,26 +623,35 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
       if (settled) return;
       settled = true;
       clearTimeout(hardTimer);
+      isComplete = remaining <= 0;
+      if (pendingEntries.size > 0) {
+        for (const entry of pendingEntries.values()) {
+          for (const item of entry.liveList) {
+            pushStream(item, entry.provider);
+          }
+        }
+      }
       resolve();
     };
 
     const hardTimer = setTimeout(finish, waitMs);
 
     for (const p of active) {
-      const { promise, fromCache } = runProviderCached(p, tmdbMeta.id, mediaType, season, episode);
+      const { promise, fromCache, entry } = runProviderCached(p, tmdbMeta.id, mediaType, season, episode);
       if (!fromCache) allCached = false;
+      if (entry) pendingEntries.set(p.id, entry);
       promise
         .then(({ provider, list }) => {
+          pendingEntries.delete(provider.id);
           if (!settled) {
             for (const item of list) {
-              const mapped = toStremioStream(item, provider, opts.baseUrl, { mediaType, season, episode, tmdbMeta });
-              if (!mapped || seen.has(mapped.url)) continue;
-              seen.add(mapped.url);
-              collected.push(mapped);
+              pushStream(item, provider);
             }
           }
         })
-        .catch(() => {})
+        .catch(() => {
+          pendingEntries.delete(p.id);
+        })
         .finally(() => {
           remaining--;
           if (remaining <= 0) finish();
@@ -533,7 +660,7 @@ async function fetchAllStreams(stremioType, stremioId, opts = {}) {
   });
 
   collected.sort((a, b) => (b.score - a.score) || (b.speed - a.speed));
-  return { streams: collected.map((x) => x.stream), cached: allCached };
+  return { streams: collected.map((x) => x.stream), cached: allCached, complete: isComplete };
 }
 
 // ── Catalog serving ──────────────────────────────────────────────────────────
@@ -778,12 +905,12 @@ const server = http.createServer(async (req, res) => {
     const t0 = Date.now();
     const label = scope ? `${scope.kind}:${scope.key}` : "all";
     try {
-      const { streams, cached } = await fetchAllStreams(streamMatch[1], streamMatch[2], {
+      const { streams, cached, complete } = await fetchAllStreams(streamMatch[1], streamMatch[2], {
         baseUrl: requestBaseUrl(req),
         scope,
       });
-      console.log(`[stream:${label}] ${streamMatch[1]}/${streamMatch[2]} -> ${streams.length} stream(s) in ${Date.now() - t0}ms${cached ? " (cache)" : ""}`);
-      return sendJson(res, 200, { streams }, "public, max-age=60");
+      console.log(`[stream:${label}] ${streamMatch[1]}/${streamMatch[2]} -> ${streams.length} stream(s) in ${Date.now() - t0}ms${cached ? " (cache)" : ""}${complete ? "" : " (partial)"}`);
+      return sendJson(res, 200, { streams }, complete ? "public, max-age=60" : "no-store");
     } catch (err) {
       console.error(`[stream:${label}] ${streamMatch[1]}/${streamMatch[2]} error:`, err.message);
       return sendJson(res, 200, { streams: [] });

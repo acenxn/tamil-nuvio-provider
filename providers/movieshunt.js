@@ -130,7 +130,7 @@ function searchMoviesHunt(info, mediaType, season) {
     const candidates = [];
     const responses = yield Promise.all(
       queries.slice(0, 2).map(
-        (q) => getJson(`${BASE_URL}/wp-json/wp/v2/posts?search=${encodeURIComponent(q)}&per_page=15&_fields=id,link,title`).catch(() => [])
+        (q) => getJson(`${BASE_URL}/wp-json/wp/v2/posts?search=${encodeURIComponent(q)}&per_page=15&_fields=id,link,title,content`).catch(() => [])
       )
     );
     for (const list of responses) {
@@ -171,6 +171,7 @@ function searchMoviesHunt(info, mediaType, season) {
         candidates.push({
           link: p.link,
           title: fullTitle,
+          content: p.content && p.content.rendered || "",
           score: bestSim + yearScore + langBonus
         });
       }
@@ -315,8 +316,9 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       if (!info.titles.length) return [];
       const post = yield searchMoviesHunt(info, mediaType, season);
       if (!post) return [];
-      const postPage = yield getText(post.link, { Referer: BASE_URL + "/" }, 8e3);
-      const abhiItems = parsePostAbhilinks(postPage.text);
+      const postHtml = post.content || (yield getText(post.link, { Referer: BASE_URL + "/" }, 8e3)).text;
+      const postUrl = post.link;
+      const abhiItems = parsePostAbhilinks(postHtml);
       if (!abhiItems.length) return [];
       const audioInfo = extractAudioInfo(post.title);
       const displayTitle = info.titles[0] + (info.year ? ` (${info.year})` : "") + (isSeries && season && episode ? ` S${String(season).padStart(2, "0")}E${String(episode).padStart(2, "0")}` : "");
@@ -325,7 +327,7 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       const seenHc = {};
       const abhiPages = yield Promise.all(
         abhiTargets.map(
-          (item) => getText(item.url, { Referer: postPage.url }, 8e3).then((p) => ({ item, html: p.text, url: p.url })).catch(() => null)
+          (item) => getText(item.url, { Referer: postUrl }, 8e3).then((p) => ({ item, html: p.text, url: p.url })).catch(() => null)
         )
       );
       for (const ap of abhiPages) {
@@ -421,8 +423,20 @@ function qRank(q) {
 function byQuality(list) {
   return list.slice().sort((a, b) => qRank(b.quality) - qRank(a.quality));
 }
-function getStreams(tmdbId, mediaType, season, episode) {
+function getStreams(tmdbId, mediaType, season, episode, onStream) {
   const partial = [];
+  if (typeof onStream === "function") {
+    const origPush = partial.push.bind(partial);
+    partial.push = function() {
+      for (let i = 0; i < arguments.length; i++) {
+        try {
+          onStream(arguments[i]);
+        } catch (e) {
+        }
+      }
+      return origPush.apply(partial, arguments);
+    };
+  }
   return new Promise((resolve) => {
     const timer = setTimeout(() => resolve(byQuality(partial)), OVERALL_DEADLINE_MS);
     getStreamsInner(tmdbId, mediaType, season, episode, partial).then(

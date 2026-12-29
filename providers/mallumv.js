@@ -238,7 +238,7 @@ function searchMalluMv(info) {
     const seenLinks = {};
     for (const q of queries.slice(0, 3)) {
       try {
-        const page = yield getText(`${BASE_URL}/search/${encodeURIComponent(q)}`, { Referer: BASE_URL + "/" }, 7500);
+        const page = yield getText(`${BASE_URL}/search/${encodeURIComponent(q)}`, { Referer: BASE_URL + "/" }, 9500);
         const hits = parseSearchCandidates(page.text, info, seenLinks);
         if (hits.length) {
           hits.sort((a, b) => b.score - a.score);
@@ -373,7 +373,7 @@ function verifyVideoUrl(url, minBytes) {
       const r = yield fetchT(url, {
         headers: Object.assign({}, HEADERS, { Range: "bytes=0-15" }),
         redirect: "follow"
-      }, 5e3);
+      }, 4e3);
       if (r.status !== 200 && r.status !== 206) return null;
       const ct = String(r.headers.get("content-type") || "").toLowerCase();
       if (BAD_CT_RE.test(ct)) return null;
@@ -413,47 +413,48 @@ function resolvePixelDrain(pdId) {
 function resolveGdFlix(gdUrl, referer) {
   return __async(this, null, function* () {
     try {
-      const page = yield getText(gdUrl, { Referer: referer || BASE_URL + "/" }, 7e3);
+      const page = yield getText(gdUrl, { Referer: referer || BASE_URL + "/" }, 7500);
       const h5M = page.text.match(/<h5[^>]*>([\s\S]*?)<\/h5>/i);
       const titleM = page.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
       const filename = stripTags(h5M && h5M[1] || titleM && titleM[1] || "").replace(/^\s*GDFlix\s*\|\s*/i, "").trim();
       const verified = [];
       const seen = {};
+      let r2Url = "";
       const r2Re = /https?:\/\/pub-[^"'\s<>]+\.r2\.dev\/[^"'\s<>]+/gi;
       let rm;
       while (rm = r2Re.exec(page.text)) {
         const u = decodeEntities(rm[0]).trim();
         if (!u || seen[u] || SKIP_BTN_RE.test(u)) continue;
         seen[u] = true;
-        const ok = yield verifyVideoUrl(u, MIN_VIDEO_BYTES);
-        if (ok) {
-          verified.push({
-            url: ok.url,
-            server: "GDFlix R2",
-            filename,
-            detectedSize: ok.detectedSize
-          });
-          break;
-        }
+        r2Url = u;
+        break;
       }
-      let pdVerified = null;
+      let pdUrl = "";
       const pdM = page.text.match(/https?:\/\/pixeldrain\.(?:com|dev)\/u\/([A-Za-z0-9]{7,12})/i);
       if (pdM && pdM[1] !== "negn6f") {
-        const pdUrl = "https://pixeldrain.com/api/file/" + pdM[1];
-        if (!seen[pdUrl]) {
-          seen[pdUrl] = true;
-          const ok = yield verifyVideoUrl(pdUrl, MIN_VIDEO_BYTES);
-          if (ok) {
-            pdVerified = {
-              url: ok.url,
-              server: "PixelDrain",
-              filename,
-              detectedSize: ok.detectedSize
-            };
-          }
+        const candPd = "https://pixeldrain.com/api/file/" + pdM[1];
+        if (!seen[candPd]) {
+          seen[candPd] = true;
+          pdUrl = candPd;
         }
       }
-      if (verified.length) {
+      const [r2Ok, pdOk] = yield Promise.all([
+        r2Url ? verifyVideoUrl(r2Url, MIN_VIDEO_BYTES) : Promise.resolve(null),
+        pdUrl ? verifyVideoUrl(pdUrl, MIN_VIDEO_BYTES) : Promise.resolve(null)
+      ]);
+      const pdVerified = pdOk ? {
+        url: pdOk.url,
+        server: "PixelDrain",
+        filename,
+        detectedSize: pdOk.detectedSize
+      } : null;
+      if (r2Ok) {
+        verified.push({
+          url: r2Ok.url,
+          server: "GDFlix R2",
+          filename,
+          detectedSize: r2Ok.detectedSize
+        });
         if (pdVerified) verified.push(pdVerified);
         return verified;
       }
@@ -461,7 +462,7 @@ function resolveGdFlix(gdUrl, referer) {
       if (cloudM) {
         const cloudUrl = resolveAbs(page.url, decodeEntities(cloudM[1]).trim());
         try {
-          const cPage = yield getText(cloudUrl, { Referer: page.url }, 7e3);
+          const cPage = yield getText(cloudUrl, { Referer: page.url }, 5500);
           const cloudCands = [];
           const aRe = /href=["'](https?:\/\/[^"']+)["']/gi;
           let am;
@@ -480,16 +481,20 @@ function resolveGdFlix(gdUrl, referer) {
             }
           }
           cloudCands.sort((a, b) => b.rank - a.rank);
-          for (const c of cloudCands.slice(0, 2)) {
-            const ok = yield verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
-            if (ok) {
-              verified.push({
+          const cloudChecked = yield Promise.all(
+            cloudCands.slice(0, 2).map((c) => __async(null, null, function* () {
+              const ok = yield verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
+              if (!ok) return null;
+              return {
                 url: ok.url,
                 server: c.server,
                 filename,
                 detectedSize: ok.detectedSize
-              });
-            }
+              };
+            }))
+          );
+          for (const item of cloudChecked) {
+            if (item) verified.push(item);
           }
         } catch (e) {
         }
@@ -505,14 +510,14 @@ function resolveHubCloud(hcUrl, referer) {
   return __async(this, null, function* () {
     try {
       const startUrl = normalizeHubCloud(hcUrl);
-      const hcPage = yield getText(startUrl, { Referer: referer || BASE_URL + "/" }, 7500);
+      const hcPage = yield getText(startUrl, { Referer: referer || BASE_URL + "/" }, 7e3);
       const titleM = hcPage.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
       const headerM = hcPage.text.match(/class="[^"]*card-header[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
       const filename = stripTags(headerM && headerM[1] || titleM && titleM[1] || "");
       const genM = hcPage.text.match(/["'](https?:\/\/[^"']*hubcloud\.php[^"']*)["']/i) || hcPage.text.match(/id="download"[^>]*href=["'](https?:\/\/[^"']+)["']/i) || hcPage.text.match(/href=["'](https?:\/\/[^"']*gamerxyt\.[^"']+)["']/i) || hcPage.text.match(/(https?:\/\/hubcloud\.[^"'\s<>]+\/box\/[^"'\s<>]+\?t=[^"'\s<>]+)/i);
       if (!genM) return [];
       const genUrl = decodeEntities(genM[1]).trim();
-      const gPage = yield getText(genUrl, { Referer: hcPage.url }, 7500);
+      const gPage = yield getText(genUrl, { Referer: hcPage.url }, 7e3);
       const candidates = [];
       const seen = {};
       const aRe = /<a\b[^>]+href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]{0,180}?)<\/a>/gi;
@@ -535,19 +540,19 @@ function resolveHubCloud(hcUrl, referer) {
         }
       }
       candidates.sort((a, b) => b.rank - a.rank);
-      const out = [];
-      for (const c of candidates.slice(0, 2)) {
-        const ok = yield verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
-        if (ok) {
-          out.push({
+      const checked = yield Promise.all(
+        candidates.slice(0, 2).map((c) => __async(null, null, function* () {
+          const ok = yield verifyVideoUrl(c.url, MIN_VIDEO_BYTES);
+          if (!ok) return null;
+          return {
             url: ok.url,
             server: c.server,
             filename,
             detectedSize: ok.detectedSize
-          });
-        }
-      }
-      return out;
+          };
+        }))
+      );
+      return checked.filter(Boolean);
     } catch (e) {
       return [];
     }
@@ -563,12 +568,12 @@ function resolveDriveNext(dnUrl) {
       const res = yield fetchT(
         `${origin}/dl/generate_link.php?token=${encodeURIComponent(token)}`,
         { method: "POST", headers: Object.assign({}, HEADERS, { Accept: "application/json", Referer: dnUrl }) },
-        7e3
+        5500
       );
       if (!res.ok) return [];
       const data = yield res.json();
       if (!data || !data.success || !data.url) return [];
-      const tokPage = yield getText(data.url, { Referer: dnUrl }, 7e3);
+      const tokPage = yield getText(data.url, { Referer: dnUrl }, 5500);
       const html = tokPage.text;
       const candidates = [];
       const seen = {};
@@ -661,7 +666,7 @@ function dedupeAndSort(list) {
   out.sort((a, b) => qRankOf(b.quality) - qRankOf(a.quality));
   return out;
 }
-function getStreamsInner(tmdbId, mediaType, partial) {
+function getStreamsInner(tmdbId, mediaType, partial, emitStream) {
   return __async(this, null, function* () {
     if (mediaType && mediaType !== "movie") return [];
     const startedAt = Date.now();
@@ -681,31 +686,33 @@ function getStreamsInner(tmdbId, mediaType, partial) {
         }
         const tiers = parseMovieInternals(moviePage.text, moviePage.url);
         if (!tiers.length) continue;
-        for (const tier of tiers) {
-          if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
-          let tierResolved = false;
-          for (const internalItem of tier.items) {
-            if (tierResolved || Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
-            let intPage;
-            try {
-              intPage = yield getText(internalItem.url, { Referer: moviePage.url }, 7e3);
-            } catch (e) {
-              continue;
-            }
-            const mirrors = parseInternalMirrors(intPage.text);
-            for (const mirror of mirrors) {
-              if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
-              const entries = yield resolveMirror(mirror, intPage.url);
-              if (entries.length) {
-                for (const entry of entries) {
-                  partial.push(formatStream(entry, internalItem, displayTitle));
+        yield Promise.all(
+          tiers.map((tier) => __async(null, null, function* () {
+            if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) return;
+            let tierResolved = false;
+            for (const internalItem of tier.items) {
+              if (tierResolved || Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
+              let intPage;
+              try {
+                intPage = yield getText(internalItem.url, { Referer: moviePage.url }, 7500);
+              } catch (e) {
+                continue;
+              }
+              const mirrors = parseInternalMirrors(intPage.text);
+              for (const mirror of mirrors) {
+                if (Date.now() - startedAt > OVERALL_DEADLINE_MS - 1500) break;
+                const entries = yield resolveMirror(mirror, intPage.url);
+                if (entries.length) {
+                  for (const entry of entries) {
+                    emitStream(formatStream(entry, internalItem, displayTitle));
+                  }
+                  tierResolved = true;
+                  break;
                 }
-                tierResolved = true;
-                break;
               }
             }
-          }
-        }
+          }))
+        );
         if (partial.length) {
           return dedupeAndSort(partial);
         }
@@ -716,13 +723,23 @@ function getStreamsInner(tmdbId, mediaType, partial) {
     }
   });
 }
-function getStreams(tmdbId, mediaType) {
+function getStreams(tmdbId, mediaType, season, episode, onStream) {
   const partial = [];
+  const emitStream = (s) => {
+    if (!s) return;
+    partial.push(s);
+    if (typeof onStream === "function") {
+      try {
+        onStream(s);
+      } catch (e) {
+      }
+    }
+  };
   return new Promise((resolve) => {
     const timer = setTimeout(() => {
       resolve(dedupeAndSort(partial));
     }, OVERALL_DEADLINE_MS);
-    getStreamsInner(tmdbId, mediaType, partial).then(
+    getStreamsInner(tmdbId, mediaType, partial, emitStream).then(
       (r) => {
         clearTimeout(timer);
         resolve(r || []);

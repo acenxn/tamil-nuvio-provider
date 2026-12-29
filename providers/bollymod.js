@@ -158,7 +158,7 @@ function searchPosts(info) {
     const responses = yield Promise.all(
       queries.slice(0, 2).map(
         (q) => getJson(
-          `${BASE_URL}/wp-json/wp/v2/posts?search=${encodeURIComponent(q)}&search_columns=post_title&per_page=25&_fields=id,link,title`,
+          `${BASE_URL}/wp-json/wp/v2/posts?search=${encodeURIComponent(q)}&search_columns=post_title&per_page=25&_fields=id,link,title,content`,
           { Referer: BASE_URL + "/" }
         ).catch(() => [])
       )
@@ -203,6 +203,7 @@ function searchPosts(info) {
           id: p.id,
           link: p.link,
           title: fullTitle,
+          content: p.content && p.content.rendered || "",
           hasTamilTitle,
           score: bestSim + yearScore + bonus
         });
@@ -322,16 +323,34 @@ function resolveGdflixPixelDrain(gdUrl, referer) {
       const h5M = page.text.match(/<h5[^>]*>([\s\S]*?)<\/h5>/i);
       const titleM = page.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
       const filename = decodeEntities((h5M && h5M[1] || titleM && titleM[1] || "").replace(/<[^>]+>/g, " ")).replace(/^\s*GDFlix\s*\|\s*/i, "").replace(/\s+/g, " ").trim();
+      let r2Url = "";
+      const r2M = page.text.match(/https?:\/\/pub-[^"'\s<>]+\.r2\.dev\/[^"'\s<>]+/i);
+      if (r2M) r2Url = decodeEntities(r2M[0]).trim();
       const pdM = page.text.match(/https?:\/\/pixeldrain\.(?:com|dev)\/u\/([A-Za-z0-9]{7,12})/i);
-      if (!pdM || pdM[1] === "negn6f") return [];
-      const ok = yield verifyVideoUrl("https://pixeldrain.com/api/file/" + pdM[1], MIN_VIDEO_BYTES);
-      if (!ok) return [];
-      return [{
-        url: ok.url,
-        server: "PixelDrain",
-        filename,
-        detectedSize: ok.detectedSize
-      }];
+      const pdUrl = pdM && pdM[1] !== "negn6f" ? "https://pixeldrain.com/api/file/" + pdM[1] : "";
+      if (!r2Url && !pdUrl) return [];
+      const [r2Ok, pdOk] = yield Promise.all([
+        r2Url ? verifyVideoUrl(r2Url, MIN_VIDEO_BYTES) : Promise.resolve(null),
+        pdUrl ? verifyVideoUrl(pdUrl, MIN_VIDEO_BYTES) : Promise.resolve(null)
+      ]);
+      const out = [];
+      if (r2Ok) {
+        out.push({
+          url: r2Ok.url,
+          server: "GDFlix R2",
+          filename,
+          detectedSize: r2Ok.detectedSize
+        });
+      }
+      if (pdOk) {
+        out.push({
+          url: pdOk.url,
+          server: "PixelDrain",
+          filename,
+          detectedSize: pdOk.detectedSize
+        });
+      }
+      return out;
     } catch (e) {
       return [];
     }
@@ -400,19 +419,34 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
       if (!candidates.length) return [];
       const displayTitle = info.titles[0] + (info.year ? ` (${info.year})` : "");
       for (const cand of candidates) {
-        let postPage;
-        try {
-          postPage = yield getText(cand.link, { Referer: BASE_URL + "/" }, 8e3);
-        } catch (e) {
-          continue;
+        let postHtml = cand.content || "";
+        let postUrl = cand.link;
+        if (!postHtml) {
+          try {
+            const postPage = yield getText(cand.link, { Referer: BASE_URL + "/" }, 8e3);
+            postHtml = postPage.text;
+            postUrl = postPage.url;
+          } catch (e) {
+            continue;
+          }
         }
-        if (!cand.hasTamilTitle && !hasTamilBodyMeta(postPage.text)) continue;
-        const links = parseWebnixyLinks(postPage.text);
+        if (!cand.hasTamilTitle && !hasTamilBodyMeta(postHtml)) continue;
+        let links = parseWebnixyLinks(postHtml);
+        if (!links.length && cand.content) {
+          try {
+            const postPage = yield getText(cand.link, { Referer: BASE_URL + "/" }, 8e3);
+            postHtml = postPage.text;
+            postUrl = postPage.url;
+            if (!cand.hasTamilTitle && !hasTamilBodyMeta(postHtml)) continue;
+            links = parseWebnixyLinks(postHtml);
+          } catch (e) {
+          }
+        }
         if (!links.length) continue;
-        const audioInfo = extractAudioInfo(cand.title, postPage.text);
+        const audioInfo = extractAudioInfo(cand.title, postHtml);
         const resolvedLists = yield Promise.all(
           links.map(
-            (item) => resolveVault(item, postPage.url).then(
+            (item) => resolveVault(item, postUrl).then(
               (list) => list.map((entry) => {
                 const s = formatStream(entry, displayTitle, audioInfo);
                 partial.push(s);
@@ -441,8 +475,20 @@ function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     }
   });
 }
-function getStreams(tmdbId, mediaType, season, episode) {
+function getStreams(tmdbId, mediaType, season, episode, onStream) {
   const partial = [];
+  if (typeof onStream === "function") {
+    const origPush = partial.push.bind(partial);
+    partial.push = function() {
+      for (let i = 0; i < arguments.length; i++) {
+        try {
+          onStream(arguments[i]);
+        } catch (e) {
+        }
+      }
+      return origPush.apply(partial, arguments);
+    };
+  }
   return new Promise((resolve) => {
     const timer = setTimeout(() => {
       resolve(partial.slice().sort((a, b) => (QUALITY_RANK[b.quality === "4K" ? "2160p" : b.quality] || 0) - (QUALITY_RANK[a.quality === "4K" ? "2160p" : a.quality] || 0)));

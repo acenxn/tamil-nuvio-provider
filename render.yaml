@@ -11,6 +11,6 @@ services:
       - key: NODE_ENV
         value: production
       - key: PROVIDER_TIMEOUT_MS
-        value: "8000"
+        value: "15000"
       - key: STREAM_CACHE_TTL_MS
         value: "900000"
