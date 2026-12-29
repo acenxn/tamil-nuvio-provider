@@ -58,7 +58,8 @@ async function buildProvider(id, options = {}) {
   }
 
   const jsFiles = fs.readdirSync(providerDir).filter((f) => f.endsWith(".js"));
-  const multiFile = jsFiles.length > 1;
+  const entryCode = fs.readFileSync(entryPoint, "utf8");
+  const multiFile = jsFiles.length > 1 || /require\s*\(\s*["']\.\.?\//.test(entryCode);
 
   try {
     await esbuild.build({

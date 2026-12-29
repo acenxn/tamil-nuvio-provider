@@ -9,6 +9,7 @@
  *       -> live #EXTM3U verification -> direct CDN HLS streams.
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const API_BASE = "https://4movie-api.pages.dev";
@@ -200,27 +201,31 @@ function buildAudioInfo(rawUrl, allStreams) {
 async function verifyM3u8(url) {
   try {
     const r = await fetchT(url, { headers: HEADERS, redirect: "follow" }, 5000);
-    if (!r.ok) return false;
+    if (!r.ok) return null;
     const text = await r.text();
-    return text.slice(0, 200).indexOf("#EXTM3U") !== -1;
+    if (text.slice(0, 200).indexOf("#EXTM3U") === -1) return null;
+    return { ok: true, hlsSpecs: extractHlsMasterSpecs(text) };
   } catch (e) {
-    return false;
+    return null;
   }
 }
 
 function formatStream(cand, displayTitle) {
   const qLabel = cand.quality;
+  const specs = parseMediaSpecs(cand.hlsSpecs || "", { container: "HLS", quality: qLabel });
   return {
     name: `4Movie [Castle] (${qLabel})`,
     title: displayTitle,
     description: [
       displayTitle,
-      `${qLabel} • HLS • M3U8`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       "Source: 4Movie • Castle",
       `🎧 Audio: ${cand.audioInfo}`,
-    ].join("\n"),
+    ].filter(Boolean).join("\n"),
     url: cand.rawUrl,
     quality: qLabel,
+    releaseMeta: cand.hlsSpecs || undefined,
     headers: {},
     subtitles: cand.subtitles,
     provider: "fourmovie",
@@ -287,9 +292,9 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
 
     const verified = await Promise.all(
       candidates.slice(0, 3).map(async (c) => {
-        const ok = await verifyM3u8(c.rawUrl);
-        if (!ok) return null;
-        const stream = formatStream(c, displayTitle);
+        const resV = await verifyM3u8(c.rawUrl);
+        if (!resV || !resV.ok) return null;
+        const stream = formatStream(Object.assign({}, c, { hlsSpecs: resV.hlsSpecs }), displayTitle);
         partial.push(stream);
         return stream;
       })

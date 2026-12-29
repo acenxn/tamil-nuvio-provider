@@ -14,6 +14,8 @@
 
 "use strict";
 
+const { extractUrlFilename, parseMediaSpecs } = require("../_shared/media-specs");
+
 const BASE_URL = "https://mallumv.study";
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
@@ -720,18 +722,20 @@ function qRankOf(q) {
 }
 
 function formatStream(entry, internalItem, displayTitle) {
-  const metaText = `${entry.filename || ""} ${internalItem.label || ""}`;
-  const size = internalItem.size || entry.detectedSize || "";
-  const codec = /hevc|x265|h\.?265/i.test(metaText) ? "HEVC" : "x264";
-  const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(entry.filename || "") ? "mp4" : "mkv";
+  const resolvedFn = entry.filename || extractUrlFilename(entry.url) || "";
+  const releaseMeta = [resolvedFn, internalItem.label].filter(Boolean).join(" ");
+  const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(resolvedFn) ? "mp4" : "mkv";
   const qLabel = internalItem.quality === "2160p" ? "4K" : internalItem.quality;
+  const size = internalItem.size || entry.detectedSize || "";
+  const specs = parseMediaSpecs(releaseMeta, { container: fmt.toUpperCase(), quality: qLabel });
 
   return {
     name: `MalluMV [${entry.server}] (${qLabel})`,
     title: displayTitle,
     description: [
       displayTitle,
-      `${qLabel} • ${codec} • ${fmt.toUpperCase()}`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       `Source: MalluMV • ${entry.server}`,
       size ? `💾 ${size}` : "",
       `🎧 Audio: ${internalItem.audio}`,
@@ -739,6 +743,8 @@ function formatStream(entry, internalItem, displayTitle) {
     url: entry.url,
     quality: qLabel,
     size: size || undefined,
+    filename: resolvedFn || undefined,
+    releaseMeta: releaseMeta || undefined,
     headers: {},
     subtitles: [],
     provider: "mallumv",

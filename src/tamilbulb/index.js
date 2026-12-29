@@ -13,6 +13,7 @@
  *       -> master.m3u8 (keep intact for separate audio tracks).
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const BASE_URL = "https://tamilbulb.cc";
@@ -360,18 +361,22 @@ async function extractCdntamil(embedUrl, displayTitle, audioLabel) {
   if (!/#EXTM3U/i.test(mRes.text)) return null;
   const resLabel = maxResolutionFromMaster(mRes.text);
   const audioStr = parseMasterAudio(mRes.text, audioLabel);
+  const hlsSpecs = extractHlsMasterSpecs(mRes.text);
+  const specs = parseMediaSpecs(hlsSpecs, { container: "HLS", quality: resLabel });
 
   return {
     name: `TamilBulb [CDN] (${resLabel})`,
     title: displayTitle,
     description: [
       displayTitle,
-      `${resLabel} • HLS`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       "Source: TamilBulb • CDN",
       `🎧 Audio: ${audioStr}`,
-    ].join("\n"),
+    ].filter(Boolean).join("\n"),
     url: masterUrl,
     quality: resLabel,
+    releaseMeta: hlsSpecs || undefined,
     headers: reqHeaders,
     subtitles: [],
     provider: "tamilbulb",
@@ -416,6 +421,8 @@ async function extractPackedFallback(embedUrl, displayTitle, audioLabel) {
         if (!/#EXTM3U/i.test(mRes.text)) continue;
         const resLabel = maxResolutionFromMaster(mRes.text);
         const audioStr = parseMasterAudio(mRes.text, audioLabel);
+        const hlsSpecs = extractHlsMasterSpecs(mRes.text);
+        const specs = parseMediaSpecs(hlsSpecs, { container: "HLS", quality: resLabel });
         const serverTag = origin.replace(/^https?:\/\/(?:www\.)?/i, "").split(".")[0];
         const serverName = serverTag ? serverTag.charAt(0).toUpperCase() + serverTag.slice(1) : "Mirror";
         return {
@@ -423,12 +430,14 @@ async function extractPackedFallback(embedUrl, displayTitle, audioLabel) {
           title: displayTitle,
           description: [
             displayTitle,
-            `${resLabel} • HLS`,
+            `🎞️ ${specs.video.join(" • ")}`,
+            specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
             `Source: TamilBulb • ${serverName}`,
             `🎧 Audio: ${audioStr}`,
-          ].join("\n"),
+          ].filter(Boolean).join("\n"),
           url: masterUrl,
           quality: resLabel,
+          releaseMeta: hlsSpecs || undefined,
           headers: reqHeaders,
           subtitles: [],
           provider: "tamilbulb",

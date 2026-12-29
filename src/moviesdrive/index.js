@@ -16,6 +16,8 @@
 
 "use strict";
 
+const { extractUrlFilename, parseMediaSpecs } = require("../_shared/media-specs");
+
 const cheerio = require("cheerio-without-node-native");
 
 const DOMAINS_URL = "https://cdn.jsdelivr.net/gh/phisher98/TVVVV@main/domains.json";
@@ -466,13 +468,17 @@ function formatStream(s, info, postTitle, mediaType, seasonNum, episodeNum) {
   const label = info.titles[0] + (info.year ? ` (${info.year})` : "") +
     (isSeries ? ` - S${String(seasonNum).padStart(2, "0")}E${String(episodeNum).padStart(2, "0")}` : "");
   const q = s.quality || "1080p";
-  const fn = s.realFilename || postTitle || label;
+  const resolvedFn = s.realFilename || extractUrlFilename(s.url) || "";
+  const fn = resolvedFn || postTitle || label;
+  const releaseMeta = [resolvedFn, postTitle, label].filter(Boolean).join(" ");
   const audio = extractAudioInfo(`${fn} ${postTitle || ""}`);
   const type = /\.mkv(?:$|[?#])/i.test(s.url) ? "mkv" : "mp4";
   const fmt = type.toUpperCase();
+  const specs = parseMediaSpecs(releaseMeta, { container: fmt, quality: q });
   const desc = [
     `🎬 ${label}`,
-    `🎞️ ${q} • ${fmt}`,
+    `🎞️ ${specs.video.join(" • ")}`,
+    specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
     s.size ? `📦 ${s.size}` : "",
     audio ? `🎧 Audio: ${audio}` : "",
     `⚡ Source: MoviesDrive • ${s.name}`,
@@ -485,6 +491,8 @@ function formatStream(s, info, postTitle, mediaType, seasonNum, episodeNum) {
     url: s.url,
     quality: q,
     size: s.size || "",
+    filename: resolvedFn || undefined,
+    releaseMeta: releaseMeta || undefined,
     provider: "moviesdrive",
     type,
   };

@@ -464,7 +464,7 @@ function qualityScore(s, providerId) {
 function toStremioStream(raw, provider, baseUrl, ctx) {
   if (!raw || typeof raw.url !== "string" || !raw.url.trim()) return null;
   const providerName = provider.name;
-  const { name, description } = streamFormatter.formatStremioStream(raw, provider, ctx);
+  const { name, description, filename } = streamFormatter.formatStremioStream(raw, provider, ctx);
 
   const reqHeaders = raw.headers && Object.keys(raw.headers).length ? raw.headers : null;
   const isDataHls = Boolean(baseUrl && hlsProxy.isDataPlaylist(raw.url));
@@ -490,6 +490,10 @@ function toStremioStream(raw, provider, baseUrl, ctx) {
       notWebReady: true,
       proxyHeaders: { request: reqHeaders },
     };
+  }
+
+  if (filename) {
+    stream.behaviorHints = Object.assign({}, stream.behaviorHints, { filename });
   }
 
   if (Array.isArray(raw.subtitles) && raw.subtitles.length) {

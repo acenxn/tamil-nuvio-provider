@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | **TamilYogi** | ✅ Active | Movies, TV | Tamil |
 | **TamilCrow** | ✅ Active | Movies | Tamil |
 | **TamilBulb** | ✅ Active | Movies | Tamil, Dubbed |
-| **Einthusan** | ✅ Active | Movies | Tamil, Indian |
+| **Einthusan** | ✅ Active | Movies | Tamil |
 | **4KHDHub** | ✅ Active | Movies, TV | Tamil, Multi |
 | **HDHub4u** | ✅ Active | Movies, TV | Tamil, Multi |
 | **MoviesDrive** | ✅ Active | Movies, TV | Multi-Audio |

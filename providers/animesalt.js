@@ -38,20 +38,18 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-const cheerio = require("cheerio-without-node-native");
-const CryptoJS = require("crypto-js");
+
+// src/animesalt/index.js
+var cheerio = require("cheerio-without-node-native");
+var CryptoJS = require("crypto-js");
 function originOf(u) {
   const m = String(u).match(/^(https?:[/][/][^/?#]+)/i);
   return m ? m[1] : "";
 }
-function queryParam(u, k) {
-  const m = String(u).match(new RegExp("[?&]" + k + "=([^&#]*)"));
-  return m ? decodeURIComponent(m[1]) : null;
-}
-const MAIN_URL = "https://animesalt.cx";
-const AJAX_URL = `${MAIN_URL}/wp-admin/admin-ajax.php`;
-const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
-const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+var MAIN_URL = "https://animesalt.cx";
+var AJAX_URL = `${MAIN_URL}/wp-admin/admin-ajax.php`;
+var TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
+var TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 function tmdbFetch(pathAndQuery, options) {
   return __async(this, null, function* () {
     for (const base of TMDB_HOSTS) {
@@ -64,8 +62,8 @@ function tmdbFetch(pathAndQuery, options) {
     return { ok: false, status: 0, json: () => Promise.resolve(null), text: () => Promise.resolve("") };
   });
 }
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
-const HEADERS = {
+var UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+var HEADERS = {
   "User-Agent": UA,
   "Accept": "*/*",
   "Accept-Language": "en-US,en;q=0.5"
@@ -80,7 +78,7 @@ function stripAccents(str) {
 function cleanTitle(str) {
   return stripAccents(str).toLowerCase().replace(/[-_–—/:]+/g, " ").replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
 }
-const FILLER_WORDS = /* @__PURE__ */ new Set(["the", "movie", "a", "an", "of", "and"]);
+var FILLER_WORDS = /* @__PURE__ */ new Set(["the", "movie", "a", "an", "of", "and"]);
 function titleMatchScore(a, b) {
   const strip = (s) => cleanTitle(s).split(" ").filter((w) => w && !FILLER_WORDS.has(w)).join(" ");
   return Math.max(titleSimilarity(a, b), titleSimilarity(strip(a), strip(b)));
@@ -192,69 +190,6 @@ function searchAnimeSalt(query) {
         if (title && href) results.push({ title, href });
       });
       return results;
-    } catch (e) {
-      return [];
-    }
-  });
-}
-function extractMultiLang(dataParam, serverName = "Abyss") {
-  return __async(this, null, function* () {
-    try {
-      const decoded = typeof atob === "function" ? atob(dataParam) : Buffer.from(dataParam, "base64").toString("utf-8");
-      const list = JSON.parse(decoded);
-      if (!Array.isArray(list)) return [];
-      const all = yield Promise.all(
-        list.map((item) => {
-          const lang = item.language || "Default";
-          const link = item.link;
-          if (!link) return Promise.resolve([]);
-          return extractAbyss(link, lang, serverName);
-        })
-      );
-      return all.flat();
-    } catch (e) {
-      return [];
-    }
-  });
-}
-function extractAbyss(url, langName = "Default", serverName = "Abyss") {
-  return __async(this, null, function* () {
-    var _a;
-    try {
-      const cleanUrl = url.replace("https://short.icu", "https://abyssplayer.com");
-      const reqHeaders = {
-        "User-Agent": UA,
-        "Origin": "https://playhydrax.com",
-        "Referer": "https://playhydrax.com/"
-      };
-      const pageRes = yield fetch(cleanUrl, { headers: reqHeaders });
-      if (!pageRes.ok) return [];
-      const html = yield pageRes.text();
-      const match = html.match(/const\s+datas\s*=\s*"([^"]*)"/);
-      if (!(match == null ? void 0 : match[1])) return [];
-      const decRes = yield fetch("https://enc-dec.app/api/dec-abyss", {
-        method: "POST",
-        headers: __spreadProps(__spreadValues({}, reqHeaders), { "Content-Type": "application/json" }),
-        body: JSON.stringify({ text: match[1] })
-      });
-      if (!decRes.ok) return [];
-      const decData = yield decRes.json();
-      const sources = ((_a = decData == null ? void 0 : decData.result) == null ? void 0 : _a.sources) || [];
-      return sources.filter((s) => (s == null ? void 0 : s.url) && s.status).map((s) => {
-        const codec = (s.codec || "MP4").toUpperCase();
-        const quality = s.type || "720p";
-        return {
-          name: `AnimeSalt [${serverName} \xB7 ${langName}] (${codec} ${quality})`,
-          url: s.url,
-          quality,
-          headers: {
-            "Referer": "https://playhydrax.com/",
-            "Origin": "https://playhydrax.com",
-            "User-Agent": UA
-          },
-          type: s.url.includes(".m3u8") ? "m3u8" : "mp4"
-        };
-      });
     } catch (e) {
       return [];
     }
@@ -564,9 +499,9 @@ function findEpisodeUrl(seriesUrl, seasonNum, episodeNum, preloadedHtml = null) 
     return targetUrl;
   });
 }
-const RAVOK_MASTER_RE = /^https?:\/\/(?:ravok\.buzz|[^/]*zephyrix[^/]*)\/cdn\/hls\/.+\.m3u8/i;
-const SEGMENT_HOST_RE = /^https?:\/\/([^/?#]+)/i;
-const RAVOK_AVOID_HOSTS = ["as-cdn28.top"];
+var RAVOK_MASTER_RE = /^https?:\/\/(?:ravok\.buzz|[^/]*zephyrix[^/]*)\/cdn\/hls\/.+\.m3u8/i;
+var SEGMENT_HOST_RE = /^https?:\/\/([^/?#]+)/i;
+var RAVOK_AVOID_HOSTS = ["as-cdn28.top"];
 function ravokTimeout(promise, ms, fallback) {
   return new Promise((resolve) => {
     const timer = setTimeout(() => resolve(fallback), ms);
@@ -600,7 +535,7 @@ function ravokResolve(base, ref) {
   if (ref.startsWith("/")) return originOf(base) + ref;
   return base.replace(/[?#].*$/, "").replace(/[^/]*$/, "") + ref;
 }
-const B64_ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+var B64_ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
 function ravokBase64(text) {
   const bytes = [];
   for (let i = 0; i < text.length; i++) {

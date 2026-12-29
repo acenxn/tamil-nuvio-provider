@@ -10,6 +10,7 @@
 // (one TMDB id can have several entries, e.g. a fan dub) -> /api/id/<tmdb>?doc_id=
 // -> movie.telegram[] or seasons[s].episodes[e].telegram[].
 
+const { parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const API = "https://ls2allanimesource-ls2allanimes-api.hf.space";
@@ -136,9 +137,11 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
       const langs = (f.languages || []).map((l) => LANGS[l] || l).join(", ");
       const extra = /fan ?dub/i.test(d.title || "") ? " [Fan Dub]" : "";
       const cleanName = name.replace(/^\[[^\]]*\]\s*/, "");
+      const specs = parseMediaSpecs(name, { container: "MKV", quality });
       const desc = [
         `🎬 ${cleanName}`,
-        `🎞️ ${quality} • MKV`,
+        `🎞️ ${specs.video.join(" • ")}`,
+        specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
         f.size ? `📦 ${f.size}` : "",
         `⚡ Source: Ls2allAnimes${extra}`,
         langs ? `🎧 Audio: ${langs}` : "",
@@ -151,6 +154,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode) {
         url: `${API}/stream/${f.id}/${encodeURIComponent(name)}`,
         quality: displayQuality,
         size: f.size || undefined,
+        filename: name,
         headers: { "User-Agent": UA },
         subtitles: [],
         provider: "ls2allanimes",

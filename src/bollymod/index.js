@@ -10,6 +10,7 @@
  *       (with ungated GDFlix /file/ PixelDrain fallback) -> verified MKV/MP4/AVI/TS streams.
  */
 
+const { extractUrlFilename, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const BASE_URL = "https://bollymod.beer";
@@ -416,20 +417,22 @@ async function resolveVault(item, postUrl) {
 function formatStream(entry, displayTitle, audioInfo) {
   const item = entry.item;
   // Prefer HubCloud/GDFlix filename metadata when BollyMod button text is generic ("Download Links")
-  const fnQuality = extractQuality(entry.filename);
+  const resolvedFn = entry.filename || extractUrlFilename(entry.url) || "";
+  const releaseMeta = [resolvedFn, item.label].filter(Boolean).join(" ");
+  const fnQuality = extractQuality(resolvedFn);
   const quality = fnQuality !== "HD" ? fnQuality : item.quality;
-  const size = extractSize(entry.filename) || entry.detectedSize || item.size || "";
-  const metaText = `${entry.filename || ""} ${item.label || ""}`;
-  const codec = /hevc|x265|h\.?265/i.test(metaText) ? "HEVC" : "x264";
-  const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(entry.filename || "") ? "mp4" : "mkv";
+  const size = extractSize(resolvedFn) || entry.detectedSize || item.size || "";
+  const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(resolvedFn) ? "mp4" : "mkv";
   const qLabel = quality === "2160p" ? "4K" : quality;
+  const specs = parseMediaSpecs(releaseMeta, { container: fmt.toUpperCase(), quality: qLabel });
 
   return {
     name: `BollyMod [${entry.server}] (${qLabel})`,
     title: displayTitle,
     description: [
       displayTitle,
-      `${qLabel} • ${codec} • ${fmt.toUpperCase()}`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       `Source: BollyMod • ${entry.server}`,
       size ? `💾 ${size}` : "",
       `🎧 Audio: ${audioInfo}`,
@@ -437,6 +440,8 @@ function formatStream(entry, displayTitle, audioInfo) {
     url: entry.url,
     quality: qLabel,
     size: size || undefined,
+    filename: resolvedFn || undefined,
+    releaseMeta: releaseMeta || undefined,
     headers: {},
     subtitles: [],
     provider: "bollymod",

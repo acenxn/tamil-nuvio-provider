@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.59",
+  "version": "1.0.60",
   "scrapers": [
     {
       "id": "animesalt",
@@ -100,7 +100,7 @@
       "id": "tamilgun",
       "name": "TamilGun",
       "description": "TamilGun (tamilgun.now) - Tamil movies, HLS via spirituallifewell and playallu players",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -126,7 +126,7 @@
       "id": "tamilyogi",
       "name": "TamilYogi",
       "description": "TamilYogi (1tamilyogi.ro) - Tamil & Tamil-dubbed movies and web series, HLS in 480p/720p/1080p (Main Server, Vidara, Vidmoly, VidHide, Uqload)",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -154,7 +154,7 @@
       "id": "movierulz",
       "name": "MovieRulz",
       "description": "MovieRulz (5movierulz.equipment) - Tamil, Telugu, Malayalam, Hindi & Hollywood movies; HLS via StreamVin (multi-audio), Streamlare and Filelions",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -187,7 +187,7 @@
       "id": "tamilcrow",
       "name": "TamilCrow",
       "description": "TamilCrow (tamilcrow1.com) - Tamil movies in 480p/720p/1080p via OK.ru MP4, VidHide and VOE HLS",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -215,7 +215,7 @@
       "id": "india4movies",
       "name": "India4Movies",
       "description": "India4Movies (go.india4movies.cloud) - Tamil, Hindi, Telugu, Malayalam & Multi-Audio movies in 480p/720p/1080p/4K MKV via Cloudflare R2 and HubCloud",
-      "version": "1.0.29",
+      "version": "1.0.30",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -277,7 +277,7 @@
       "id": "ls2allanimes",
       "name": "Ls2allAnimes",
       "description": "Ls2allAnimes (ls2allanimes.fun) - anime movies and series in Tamil/Telugu/Hindi/English and more; direct MKV in 480p/720p/1080p (up to 4K)",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie",
@@ -311,8 +311,8 @@
     {
       "id": "einthusan",
       "name": "Einthusan",
-      "description": "Einthusan (einthusan.tv) - Tamil/Hindi/Telugu/Malayalam/Kannada/Bengali movies, direct MP4 up to 1080p (via the EinthusanTV addon)",
-      "version": "1.0.22",
+      "description": "Einthusan (einthusan.tv) - Tamil & Tamil-dubbed movies, direct MP4 up to 1080p (via the EinthusanTV addon)",
+      "version": "1.0.23",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -324,23 +324,14 @@
       ],
       "logo": "https://www.google.com/s2/favicons?domain=einthusan.tv&sz=128",
       "contentLanguage": [
-        "ta",
-        "hi",
-        "te",
-        "ml",
-        "kn",
-        "bn",
-        "mr",
-        "pa"
+        "ta"
       ],
-      "category": "indian",
+      "category": "tamil",
       "maxResolution": "1080p",
       "tags": [
-        "Indian Cinema",
         "Tamil",
-        "Hindi",
-        "Telugu",
-        "Malayalam",
+        "Dubbed",
+        "Movies",
         "MP4"
       ]
     },
@@ -487,7 +478,7 @@
       "id": "moviesdrive",
       "name": "MoviesDrive",
       "description": "MoviesDrive - Indian & multi-audio movies and series with HubCloud and Google Drive extraction",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "Chole Bhature",
       "supportedTypes": [
         "movie",
@@ -519,7 +510,7 @@
       "id": "movieshunt",
       "name": "MoviesHunt",
       "description": "MoviesHunt (movieshunt.cam) - Tamil, Indian & Multi-Audio 4K movies and series via HubCloud FSL R2",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie",
@@ -555,7 +546,7 @@
       "id": "tamilbulb",
       "name": "TamilBulb",
       "description": "TamilBulb (tamilbulb.cc) - Tamil & Tamil-dubbed movies, HLS streams",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie"
@@ -582,7 +573,7 @@
       "id": "myflixbd",
       "name": "MyFlixBD",
       "description": "MyFlixBD (myflixbd.to) - Tamil-filtered multi-audio HLS movies & TV",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie",
@@ -616,7 +607,7 @@
       "id": "desiremovies",
       "name": "DesireMovies",
       "description": "DesireMovies (1desiremovies.beer) - Tamil & dual-audio 4K MKV via HubCloud",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie"
@@ -651,7 +642,7 @@
       "id": "ssrmovies",
       "name": "SSRMovies",
       "description": "SSRMovies (site9.ssrmovies.page) - Tamil & dual-audio 4K MKV via HubCloud",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie"
@@ -686,7 +677,7 @@
       "id": "bollymod",
       "name": "BollyMod",
       "description": "BollyMod (bollymod.beer) - Dual/multi-audio Tamil 4K MKV via HubCloud",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie"
@@ -721,7 +712,7 @@
       "id": "animedubhindi",
       "name": "AnimeDubHindi",
       "description": "AnimeDubHindi - Tamil multi-audio anime movies & series via HubCloud MKV",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie",
@@ -756,7 +747,7 @@
       "id": "fourmovie",
       "name": "4Movie",
       "description": "4Movie (4movie.in) - Fast Tamil & Tamil-dubbed multi-audio HLS movies & TV",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie",
@@ -791,7 +782,7 @@
       "id": "movies4u",
       "name": "Movies4u",
       "description": "Movies4u (movies4u.fan) - Tamil & multi-audio 4K movies and web series via HubCloud and GDFlix",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "acenxn",
       "supportedTypes": [
         "movie",
@@ -828,7 +819,7 @@
       "id": "mallumv",
       "name": "MalluMV",
       "description": "MalluMV (mallumv.study) - Tamil & Tamil-dubbed 4K/1080p WEB-DL & HDRip MKV via HubCloud, GDFlix and DriveNext",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "acenxn",
       "supportedTypes": [
         "movie"

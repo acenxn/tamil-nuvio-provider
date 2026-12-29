@@ -35,9 +35,11 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-const cheerio = require("cheerio-without-node-native");
-const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
-const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
+
+// src/thengamoodi/index.js
+var cheerio = require("cheerio-without-node-native");
+var TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
+var TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 function tmdbFetch(pathAndQuery, options) {
   return __async(this, null, function* () {
     for (const base of TMDB_HOSTS) {
@@ -50,13 +52,13 @@ function tmdbFetch(pathAndQuery, options) {
     return { ok: false, status: 0, json: () => Promise.resolve(null), text: () => Promise.resolve("") };
   });
 }
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
-const HEADERS = {
+var UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+var HEADERS = {
   "User-Agent": UA,
   "Accept": "text/html,application/xhtml+xml,*/*;q=0.9",
   "Accept-Language": "en-US,en;q=0.5"
 };
-const CATALOG = [
+var CATALOG = [
   // ── Pokémon ──────────────────────────────────────────────────────────────
   // Episode sub-blog: thengamoodipse.blogspot.com
   // Episode URL: .../S{S}E{E}.html
@@ -351,7 +353,7 @@ function episodePart(name) {
   const m = (name || "").toLowerCase().match(/(?:\(|\bpart\s*)(\d+)\)?/);
   return m ? Number(m[1]) : null;
 }
-const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+var NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
 function squashTitle(name) {
   return (name || "").toLowerCase().replace(/\(\d+\)|\bpart\s*\d+/g, "").replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/g, (w) => String(NUMBER_WORDS[w])).replace(/\b(the|a|an|and|of)\b/g, "").replace(/[^a-z0-9]/g, "");
 }
@@ -374,7 +376,7 @@ function bigramSimilarity(a, b) {
   }
   return 2 * common / (a.length - 1 + b.length - 1);
 }
-const TITLE_MATCH = 0.8;
+var TITLE_MATCH = 0.8;
 function episodeTitleScore(tmdbName, linkText) {
   if (episodePart(tmdbName) !== episodePart(linkText)) return 0;
   return bigramSimilarity(squashTitle(tmdbName), squashTitle(linkText));

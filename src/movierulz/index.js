@@ -16,6 +16,7 @@
  *   minochinos.com/f/<id>        VidHide/Filelions packed eval(p,a,c,k,e,d) -> HLS master
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 // api.themoviedb.org is blocked by some ISPs (e.g. Jio in India); api.tmdb.org is the official alternate host.
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
@@ -264,6 +265,7 @@ async function expandMaster(master, referer, host) {
   if (!res.ok) return [];
   const body = await res.text();
   if (!/#EXTM3U/.test(body)) return [];
+  const hlsSpecs = extractHlsMasterSpecs(body);
   const byQ = {};
   const lines = body.split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
@@ -277,9 +279,9 @@ async function expandMaster(master, referer, host) {
     if (!byQ[v.quality] || v.bw > byQ[v.quality].bw) byQ[v.quality] = v;
   }
   const uniq = Object.keys(byQ).map((q) => byQ[q]);
-  if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "m3u8" }];
+  if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "m3u8", hlsSpecs }];
   uniq.sort((a, b) => (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0));
-  return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "m3u8" }));
+  return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "m3u8", hlsSpecs }));
 }
 
 // StreamVin (FirePlayer): cookie-less POST first, GET+cookie fallback.
@@ -402,22 +404,28 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     const embeds = extractEmbedUrls(pageHtml);
     if (!embeds.length) return [];
 
-    const fmt = (s) => ({
-      name: `MovieRulz [${s.host}] (${s.quality})`,
-      title: post.title,
-      description: [
-        `🎬 ${post.title}`,
-        `🎞️ ${s.quality} • HLS`,
-        `⚡ Source: MovieRulz • ${s.host}`,
-        s.audio ? `🎧 Audio: ${s.audio}` : "",
-      ].filter(Boolean).join("\n"),
-      url: s.url,
-      quality: s.audio ? `${s.quality} • HLS • ${s.host}\n🎧 ${s.audio}` : `${s.quality} • HLS • ${s.host}`,
-      headers: s.headers,
-      subtitles: [],
-      provider: "movierulz",
-      type: s.kind || "m3u8",
-    });
+    const fmt = (s) => {
+      const releaseMeta = [s.hlsSpecs, post.title].filter(Boolean).join(" ");
+      const specs = parseMediaSpecs(releaseMeta, { container: "HLS", quality: s.quality });
+      return {
+        name: `MovieRulz [${s.host}] (${s.quality})`,
+        title: post.title,
+        description: [
+          `🎬 ${post.title}`,
+          `🎞️ ${specs.video.join(" • ")}`,
+          specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
+          `⚡ Source: MovieRulz • ${s.host}`,
+          s.audio ? `🎧 Audio: ${s.audio}` : "",
+        ].filter(Boolean).join("\n"),
+        url: s.url,
+        quality: s.audio ? `${s.quality} • HLS • ${s.host}\n🎧 ${s.audio}` : `${s.quality} • HLS • ${s.host}`,
+        releaseMeta: releaseMeta || undefined,
+        headers: s.headers,
+        subtitles: [],
+        provider: "movierulz",
+        type: s.kind || "m3u8",
+      };
+    };
 
     const groups = await Promise.all(
       embeds.map((src) =>

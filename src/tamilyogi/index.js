@@ -17,6 +17,7 @@
  * Not handled: abyssplayer (only plays inside Abyss's own player), player4me, dintezuvio.
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 // api.themoviedb.org is blocked by some ISPs (e.g. Jio in India); api.tmdb.org is the official alternate host.
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
@@ -231,6 +232,7 @@ async function expandMaster(r) {
   if (!res.ok) return [];
   const body = await res.text();
   if (!/#EXTM3U/.test(body)) return [];
+  const hlsSpecs = extractHlsMasterSpecs(body);
   const variants = [];
   const lines = body.split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
@@ -251,11 +253,11 @@ async function expandMaster(r) {
   for (const v of variants) if (!byQ[v.quality] || v.bw > byQ[v.quality].bw) byQ[v.quality] = v;
   const uniq = Object.keys(byQ).map((q) => byQ[q]);
   if (uniq.length <= 1) {
-    return [{ url: r.master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host: r.host }];
+    return [{ url: r.master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host: r.host, hlsSpecs }];
   }
   const rank = { "2160p": 5, "1080p": 4, "720p": 3, "480p": 2, "360p": 1, Auto: 0 };
   uniq.sort((a, b) => (rank[b.quality] || 0) - (rank[a.quality] || 0));
-  return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host: r.host }));
+  return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host: r.host, hlsSpecs }));
 }
 
 // ── Entry point ──────────────────────────────────────────────────────────────
@@ -332,22 +334,28 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     if (!post) return [];
 
     const embeds = await getEmbeds(post.url);
-    const fmt = (s) => ({
-      name: `TamilYogi ${s.host} ${s.quality}`,
-      title: post.title,
-      description: [
-        `🎬 ${post.title}`,
-        `🎞️ ${s.quality} • HLS`,
-        `⚡ Source: TamilYogi • ${s.host}`,
-        "🎧 Audio: Tamil",
-      ].join("\n"),
-      url: s.url,
-      quality: `${s.quality} • HLS • ${s.host}\n🎧 Tamil`,
-      headers: s.headers,
-      subtitles: [],
-      provider: "tamilyogi",
-      type: "hls",
-    });
+    const fmt = (s) => {
+      const releaseMeta = [s.hlsSpecs, post.title].filter(Boolean).join(" ");
+      const specs = parseMediaSpecs(releaseMeta, { container: "HLS", quality: s.quality });
+      return {
+        name: `TamilYogi ${s.host} ${s.quality}`,
+        title: post.title,
+        description: [
+          `🎬 ${post.title}`,
+          `🎞️ ${specs.video.join(" • ")}`,
+          specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
+          `⚡ Source: TamilYogi • ${s.host}`,
+          "🎧 Audio: Tamil",
+        ].filter(Boolean).join("\n"),
+        url: s.url,
+        quality: `${s.quality} • HLS • ${s.host}\n🎧 Tamil`,
+        releaseMeta: releaseMeta || undefined,
+        headers: s.headers,
+        subtitles: [],
+        provider: "tamilyogi",
+        type: "hls",
+      };
+    };
     const groups = await Promise.all(embeds.map((src) =>
       resolveEmbed(src, post.url).then(async (r) => {
         if (!r) return [];

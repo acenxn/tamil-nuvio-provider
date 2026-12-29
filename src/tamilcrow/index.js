@@ -14,6 +14,7 @@
  *   voe.sx/e/<id>              redirects to a mirror; decode its JSON config blob -> HLS master
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 // api.themoviedb.org is blocked by some ISPs (e.g. Jio in India); api.tmdb.org is the official alternate host.
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
@@ -211,6 +212,7 @@ async function expandMaster(master, referer, host) {
   if (!res.ok) return [];
   const body = await res.text();
   if (!/#EXTM3U/.test(body)) return [];
+  const hlsSpecs = extractHlsMasterSpecs(body);
   const byQ = {};
   const lines = body.split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
@@ -227,8 +229,8 @@ async function expandMaster(master, referer, host) {
   uniq.sort((a, b) => QUALITY_RANK[b.quality] - QUALITY_RANK[a.quality]);
   const probeUrl = uniq.length ? uniq[0].url : master;
   if (!(await verifyHlsSegment(probeUrl, headers))) return [];
-  if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls" }];
-  return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "hls" }));
+  if (uniq.length <= 1) return [{ url: master, quality: uniq.length ? uniq[0].quality : "Auto", headers, host, kind: "hls", hlsSpecs }];
+  return uniq.map((v) => ({ url: v.url, quality: v.quality, headers, host, kind: "hls", hlsSpecs }));
 }
 
 async function extractVidHide(embedUrl) {
@@ -360,17 +362,21 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     const embeds = await getEmbeds(post.url);
     const fmt = (s) => {
       const fmtLabel = s.kind === "mp4" ? "MP4" : "HLS";
+      const releaseMeta = [s.hlsSpecs, post.title].filter(Boolean).join(" ");
+      const specs = parseMediaSpecs(releaseMeta, { container: fmtLabel, quality: s.quality });
       return {
         name: `TamilCrow ${s.host} ${s.quality}`,
         title: post.title,
         description: [
           `🎬 ${post.title}`,
-          `🎞️ ${s.quality} • ${fmtLabel}`,
+          `🎞️ ${specs.video.join(" • ")}`,
+          specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
           `⚡ Source: TamilCrow • ${s.host}`,
           "🎧 Audio: Tamil",
-        ].join("\n"),
+        ].filter(Boolean).join("\n"),
         url: s.url,
         quality: `${s.quality} • ${fmtLabel} • ${s.host}\n🎧 Tamil`,
+        releaseMeta: releaseMeta || undefined,
         headers: s.headers,
         subtitles: [],
         provider: "tamilcrow",

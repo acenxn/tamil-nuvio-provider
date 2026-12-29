@@ -14,6 +14,8 @@
 
 "use strict";
 
+const { extractUrlFilename, parseMediaSpecs } = require("../_shared/media-specs");
+
 const PRIMARY_BASE = "https://movies4u.fan";
 const DOMAINS_URL = "https://cdn.jsdelivr.net/gh/phisher98/TVVVV@main/domains.json";
 const MDRIVE_BASE = "https://mdrive.mom";
@@ -315,29 +317,6 @@ function mergeLangLists(primary, secondary) {
     out.unshift("Tamil");
   }
   return out;
-}
-
-function extractUrlFilename(url) {
-  const raw = String(url || "");
-  if (!raw) return "";
-  const dispM = raw.match(/filename\*?=(?:UTF-8'')?([^&]+)/i);
-  if (dispM && dispM[1]) {
-    try {
-      return decodeURIComponent(dispM[1].replace(/\+/g, " "));
-    } catch (e) {
-      return dispM[1];
-    }
-  }
-  const pathPart = raw.split("?")[0].split("#")[0];
-  const baseM = pathPart.match(/\/([^/]+\.(?:mkv|mp4|avi|ts))$/i);
-  if (baseM && baseM[1]) {
-    try {
-      return decodeURIComponent(baseM[1]);
-    } catch (e) {
-      return baseM[1];
-    }
-  }
-  return "";
 }
 
 function extractPostAudioContext(title, contentHtml) {
@@ -1137,20 +1116,22 @@ function qRankOf(q) {
 }
 
 function formatStream(entry, job, displayTitle, postAudioCtx, origLang) {
-  const metaText = `${entry.filename || ""} ${job.label || ""}`;
-  const quality = job.quality !== "HD" ? job.quality : extractQuality(entry.filename);
-  const size = job.size || extractSize(entry.filename) || entry.detectedSize || "";
-  const codec = /hevc|x265|h\.?265/i.test(metaText) ? "HEVC" : "x264";
-  const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(entry.filename || "") ? "mp4" : "mkv";
+  const resolvedFn = entry.filename || extractUrlFilename(entry.url) || "";
+  const releaseMeta = [resolvedFn, job.label, job.audioHint].filter(Boolean).join(" ");
+  const quality = job.quality !== "HD" ? job.quality : extractQuality(resolvedFn);
+  const size = job.size || extractSize(resolvedFn) || entry.detectedSize || "";
+  const fmt = /\.mp4(\?|$)/i.test(entry.url) || /\.mp4$/i.test(resolvedFn) ? "mp4" : "mkv";
   const qLabel = quality === "2160p" ? "4K" : quality;
   const audioInfo = resolveStreamAudio(entry, job, postAudioCtx, origLang);
+  const specs = parseMediaSpecs(releaseMeta, { container: fmt.toUpperCase(), quality: qLabel });
 
   return {
     name: `Movies4u [${entry.server}] (${qLabel})`,
     title: displayTitle,
     description: [
       displayTitle,
-      `${qLabel} • ${codec} • ${fmt.toUpperCase()}`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       `Source: Movies4u • ${entry.server}`,
       size ? `💾 ${size}` : "",
       `🎧 Audio: ${audioInfo}`,
@@ -1158,6 +1139,8 @@ function formatStream(entry, job, displayTitle, postAudioCtx, origLang) {
     url: entry.url,
     quality: qLabel,
     size: size || undefined,
+    filename: resolvedFn || undefined,
+    releaseMeta: releaseMeta || undefined,
     headers: {},
     subtitles: [],
     provider: "movies4u",

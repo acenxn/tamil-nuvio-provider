@@ -9,6 +9,7 @@
  *   - full4drive.online/file/<id>   -> hubcloud/drive/<id> -> hubcloud.php -> direct MKV/MP4
  */
 
+const { extractUrlFilename, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const BASE_URL = "https://go.india4movies.cloud";
@@ -197,6 +198,7 @@ async function resolveMultiCloud(item) {
     size: item.size,
     host: "Cloudflare R2",
     kind: "mkv",
+    label: item.label,
   }];
 }
 
@@ -205,6 +207,9 @@ async function resolveFull4Drive(item) {
   const hcM = text.match(/https?:\/\/[^"'\s<>]*hubcloud\.[a-z]+\/drive\/[^"'\s<>]+/i);
   if (!hcM) return [];
   const hcRes = await getText(decodeEntities(hcM[0]), { Referer: originOf(item.url) + "/" });
+  const titleM = hcRes.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+  const headerM = hcRes.text.match(/class="[^"]*card-header[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+  const filename = decodeEntities(((headerM && headerM[1]) || (titleM && titleM[1]) || "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
   const nextM = hcRes.text.match(/href="(https?:\/\/[^"]*hubcloud\.php[^"]*)"/i)
     || hcRes.text.match(/var\s+url\s*=\s*['"](https?:\/\/[^'"]+)['"]/i);
   if (!nextM) return [];
@@ -230,7 +235,7 @@ async function resolveFull4Drive(item) {
     try {
       const check = await fetchT(c.url, { headers: { "User-Agent": UA, Range: "bytes=0-1" } }, 4000);
       if (check.ok || check.status === 206) {
-        return [{ url: c.url, quality: item.quality, size: item.size, host: c.host, kind: "mkv" }];
+        return [{ url: c.url, quality: item.quality, size: item.size, host: c.host, kind: "mkv", filename, label: item.label }];
       }
     } catch (e) {}
   }
@@ -291,23 +296,32 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     if (!links.length) return [];
 
     const audio = extractAudioLabel(post.title);
-    const fmt = (s) => ({
-      name: `India4Movies [${s.host}] (${s.quality})`,
-      title: post.title,
-      description: [
-        `🎬 ${post.title}`,
-        `🎞️ ${s.quality} • MKV${s.size ? ` • ${s.size}` : ""}`,
-        `⚡ Source: India4Movies • ${s.host}`,
-        `🎧 Audio: ${audio}`,
-      ].join("\n"),
-      url: s.url,
-      quality: `${s.quality} • MKV • ${s.host}\n${s.size ? `📦 ${s.size} • ` : ""}🎧 ${audio}`,
-      size: s.size || undefined,
-      headers: {},
-      subtitles: [],
-      provider: "india4movies",
-      type: s.kind || "mkv",
-    });
+    const fmt = (s) => {
+      const resolvedFn = s.filename || extractUrlFilename(s.url) || "";
+      const releaseMeta = [resolvedFn, s.label, post.title].filter(Boolean).join(" ");
+      const container = (s.kind || "mkv").toUpperCase();
+      const specs = parseMediaSpecs(releaseMeta, { container, quality: s.quality });
+      return {
+        name: `India4Movies [${s.host}] (${s.quality})`,
+        title: post.title,
+        description: [
+          `🎬 ${post.title}`,
+          `🎞️ ${specs.video.join(" • ")}${s.size ? ` • ${s.size}` : ""}`,
+          specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
+          `⚡ Source: India4Movies • ${s.host}`,
+          `🎧 Audio: ${audio}`,
+        ].filter(Boolean).join("\n"),
+        url: s.url,
+        quality: `${s.quality} • ${container} • ${s.host}\n${s.size ? `📦 ${s.size} • ` : ""}🎧 ${audio}`,
+        size: s.size || undefined,
+        filename: resolvedFn || undefined,
+        releaseMeta: releaseMeta || undefined,
+        headers: {},
+        subtitles: [],
+        provider: "india4movies",
+        type: s.kind || "mkv",
+      };
+    };
 
     const groups = await Promise.all(
       links.map((item) =>

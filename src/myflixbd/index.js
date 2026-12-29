@@ -16,6 +16,7 @@
  * language is "ta" (and matched post title is not Hindi/Bangla-only dub).
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const BASE_URL = "https://myflixbd.to";
@@ -330,6 +331,8 @@ async function resolveWatchCdn(info, isSeries, season, episode, displayTitle) {
 
   const resLabel = maxResolutionFromMaster(masterRes.text);
   const audioStr = audio.langs.length ? audio.langs.join(" + ") : "Tamil";
+  const releaseMeta = [extractHlsMasterSpecs(masterRes.text), matchedPostTitle].filter(Boolean).join(" ");
+  const specs = parseMediaSpecs(releaseMeta, { container: "HLS", quality: resLabel });
 
   const subs = [];
   if (Array.isArray(payload.subs)) {
@@ -346,12 +349,14 @@ async function resolveWatchCdn(info, isSeries, season, episode, displayTitle) {
     title: displayTitle,
     description: [
       displayTitle,
-      `${resLabel} • HLS`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       "Source: MyFlixBD • WatchCDN",
       `🎧 Audio: ${audioStr}`,
-    ].join("\n"),
+    ].filter(Boolean).join("\n"),
     url: payload.src,
     quality: resLabel,
+    releaseMeta: releaseMeta || undefined,
     headers: reqHeaders,
     subtitles: subs,
     provider: "myflixbd",
@@ -384,18 +389,22 @@ async function resolveUltraShow(tmdbId, displayTitle) {
 
   const resLabel = maxResolutionFromMaster(masterRes.text);
   const audioStr = audio.langs.join(" + ");
+  const hlsSpecs = extractHlsMasterSpecs(masterRes.text);
+  const specs = parseMediaSpecs(hlsSpecs, { container: "HLS", quality: resLabel });
 
   return {
     name: `MyFlixBD [UltraShow] (${resLabel})`,
     title: displayTitle,
     description: [
       displayTitle,
-      `${resLabel} • HLS`,
+      `🎞️ ${specs.video.join(" • ")}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       "Source: MyFlixBD • UltraShow",
       `🎧 Audio: ${audioStr}`,
-    ].join("\n"),
+    ].filter(Boolean).join("\n"),
     url: masterUrl,
     quality: resLabel,
+    releaseMeta: hlsSpecs || undefined,
     headers: reqHeaders,
     subtitles: [],
     provider: "myflixbd",

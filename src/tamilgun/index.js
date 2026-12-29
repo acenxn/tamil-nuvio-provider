@@ -11,6 +11,7 @@
  *     playiframe API -> decrypt M3U8.
  */
 
+const { extractHlsMasterSpecs, parseMediaSpecs } = require("../_shared/media-specs");
 const cheerio  = require("cheerio-without-node-native");
 const CryptoJS = require("crypto-js");
 
@@ -240,6 +241,7 @@ function resolveRel(base, rel) {
 // A master with several renditions becomes one stream per quality (best first);
 // a single-rendition master or a media playlist stays one stream, labelled when possible.
 function splitMaster(text, url, headers, name) {
+  const hlsSpecs = extractHlsMasterSpecs(text);
   const byQ = {};
   const lines = String(text || "").split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
@@ -254,9 +256,9 @@ function splitMaster(text, url, headers, name) {
     if (!byQ[q] || b > byQ[q].bw) byQ[q] = { url: resolveRel(url, uri), bw: b };
   }
   const qs = Object.keys(byQ);
-  if (qs.length <= 1) return [{ name: `${name} ${qs[0] || "HD"}`, url, headers, quality: qs[0] || "HD" }];
+  if (qs.length <= 1) return [{ name: `${name} ${qs[0] || "HD"}`, url, headers, quality: qs[0] || "HD", hlsSpecs }];
   qs.sort((a, b) => QUALITY_RANK[b] - QUALITY_RANK[a]);
-  return qs.map((q) => ({ name: `${name} ${q}`, url: byQ[q].url, headers, quality: q }));
+  return qs.map((q) => ({ name: `${name} ${q}`, url: byQ[q].url, headers, quality: q, hlsSpecs }));
 }
 
 // ── Entry point ──────────────────────────────────────────────────────────────
@@ -322,17 +324,21 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     const fmt = (s) => {
       const q = s.quality || best.quality || "HD";
       const srv = String(s.name || "TamilGun").replace(/^TamilGun\s*/i, "").replace(/\s+(?:\d{3,4}p|4K|HD|Auto)$/i, "").trim();
+      const releaseMeta = [s.hlsSpecs, best.title].filter(Boolean).join(" ");
+      const specs = parseMediaSpecs(releaseMeta, { container: "HLS", quality: q });
       return {
         name: s.name,
         title: best.title,
         description: [
           `🎬 ${best.title}`,
-          `🎞️ ${q} • HLS`,
+          `🎞️ ${specs.video.join(" • ")}`,
+          specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
           `⚡ Source: TamilGun${srv ? ` • ${srv}` : ""}`,
           "🎧 Audio: Tamil",
-        ].join("\n"),
+        ].filter(Boolean).join("\n"),
         url: s.url,
         quality: `${q} • HLS${srv ? ` • ${srv}` : ""}\n🎧 Tamil`,
+        releaseMeta: releaseMeta || undefined,
         headers: s.headers,
         subtitles: [],
         provider: "tamilgun",

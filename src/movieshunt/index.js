@@ -9,6 +9,7 @@
  *       -> direct FSL / Cloudflare R2 / direct CDN MKV/MP4 streams.
  */
 
+const { extractUrlFilename, parseMediaSpecs } = require("../_shared/media-specs");
 const TMDB_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 const TMDB_HOSTS = ["https://api.tmdb.org/3", "https://api.themoviedb.org/3"];
 const BASE_URL = "https://movieshunt.cam";
@@ -275,6 +276,9 @@ function parseAbhilinksEntries(html, isSeries, episode) {
 async function resolveHubCloud(hcUrl, referer) {
   try {
     const hcPage = await getText(hcUrl, { Referer: referer || "https://abhilinks.site/" }, 8000);
+    const titleM = hcPage.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    const headerM = hcPage.text.match(/class="[^"]*card-header[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+    const filename = decodeEntities(((headerM && headerM[1]) || (titleM && titleM[1]) || "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
     const genM =
       hcPage.text.match(/["'](https?:\/\/[^"']*hubcloud\.php[^"']*)["']/i) ||
       hcPage.text.match(/id="download"[^>]*href="(https?:\/\/[^"]+)"/i) ||
@@ -317,7 +321,7 @@ async function resolveHubCloud(hcUrl, referer) {
           if (r.status !== 200 && r.status !== 206) return null;
           const ct = (r.headers.get("content-type") || "").toLowerCase();
           if (/text\/html|application\/json|text\/plain/.test(ct)) return null;
-          return { url: r.url || c.url, server: c.server };
+          return { url: r.url || c.url, server: c.server, filename };
         } catch (e) {
           return null;
         }
@@ -417,7 +421,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
         resolveHubCloud(job.hubcloudUrl, job.referer)
           .then((links) =>
             links.map((l) => {
-              const stream = formatStream(l, job, displayTitle, audioInfo);
+              const stream = formatStream(l, job, displayTitle, audioInfo, post.title);
               partial.push(stream);
               return stream;
             })
@@ -443,22 +447,29 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
   }
 }
 
-function formatStream(link, job, displayTitle, audioInfo) {
-  const codec = /hevc|x265|h265/i.test(job.label) ? "HEVC" : "x264";
-  const fmt = /\.mp4(\?|$)/i.test(link.url) ? "mp4" : "mkv";
+function formatStream(link, job, displayTitle, audioInfo, postTitle) {
+  const resolvedFn = link.filename || extractUrlFilename(link.url) || "";
+  const releaseMeta = [resolvedFn, job.label, postTitle].filter(Boolean).join(" ");
+  const fmt = /\.mp4(\?|$)/i.test(link.url) || /\.mp4$/i.test(resolvedFn) ? "mp4" : "mkv";
   const qLabel = job.quality === "2160p" ? "4K" : job.quality;
+  const specs = parseMediaSpecs(releaseMeta, { container: fmt.toUpperCase(), quality: qLabel });
+  const codecTag = specs.video.find((v) => /^(?:AV1|HEVC|x264|H\.264|VP9)$/i.test(v)) || "";
+  const qLine = [qLabel, codecTag, fmt.toUpperCase()].filter(Boolean).join(" • ");
   return {
     name: `MoviesHunt [${link.server}] (${qLabel})`,
     title: displayTitle,
     description: [
       `🎬 ${displayTitle}`,
-      `🎞️ ${qLabel} • ${codec} • ${fmt.toUpperCase()}${job.size ? ` • ${job.size}` : ""}`,
+      `🎞️ ${specs.video.join(" • ")}${job.size ? ` • ${job.size}` : ""}`,
+      specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
       `⚡ Source: MoviesHunt (${link.server})`,
       `🎧 Audio: ${audioInfo}`,
-    ].join("\n"),
+    ].filter(Boolean).join("\n"),
     url: link.url,
-    quality: `${qLabel} • ${codec} • ${fmt.toUpperCase()}\n${job.size ? `📦 ${job.size} • ` : ""}🎧 ${audioInfo}`,
+    quality: `${qLine}\n${job.size ? `📦 ${job.size} • ` : ""}🎧 ${audioInfo}`,
     size: job.size || undefined,
+    filename: resolvedFn || undefined,
+    releaseMeta: releaseMeta || undefined,
     headers: {},
     subtitles: [],
     provider: "movieshunt",
