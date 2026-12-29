@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt6148156",
-      "type": "movie",
-      "name": "Vikram Vedha",
-      "poster": "https://image.tmdb.org/t/p/w500/se12m3uffluDlkTTZncOzsWKIkg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bm6sq3eunj3It6pqacFrpRQYoy.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Crime",
-        "Adventure"
-      ],
-      "description": "A notorious gangster Vedha surrenders himself to encounter specialist Vikram whom he challenges every step of the way by narrating his life events in the form of riddles that needs to be solved in order to capture him."
-    },
-    {
       "id": "tt23628262",
       "type": "movie",
       "name": "The Elephant Whisperers",
@@ -28,6 +12,21 @@
         "Documentary"
       ],
       "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
+    },
+    {
+      "id": "tt6485666",
+      "type": "movie",
+      "name": "Mersal",
+      "poster": "https://image.tmdb.org/t/p/w500/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7IJE6cNsbXYE2HzZSUQBj0RtUfv.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Crime"
+      ],
+      "description": "A few individuals in the medical profession are murdered or kidnapped, and the cop investigating the case suspects a doctor and arrests him. But is he the one who is behind these crimes? And why are they being committed?"
     },
     {
       "id": "tt3801314",
@@ -88,19 +87,6 @@
       "description": "A former cop looks back on the case which left him disabled and forced him to quit the force."
     },
     {
-      "id": "tt8959820",
-      "type": "movie",
-      "name": "Petta",
-      "poster": "https://image.tmdb.org/t/p/w500/so1xwT4ln38FpcjKqENfXrhxnbb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/801qjbpZvN0nXpEDMqqtZLQurhW.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action"
-      ],
-      "description": "A hostel warden becomes the target of a dreaded politician and his gangster son, but little do they realise that it is they who should fear him."
-    },
-    {
       "id": "tt7715202",
       "type": "movie",
       "name": "Sarkar",
@@ -113,6 +99,20 @@
         "Drama"
       ],
       "description": "NRI corporate Sundar Ramasamy comes to India to vote, only to learn that his vote has already been cast. While he reclaims his right legally, it also sets in motion a chain of events that eventually lead to him entering the political fray, trying to change the system."
+    },
+    {
+      "id": "tt0367495",
+      "type": "movie",
+      "name": "Anbe Sivam",
+      "poster": "https://image.tmdb.org/t/p/w500/nT556HbikCCLABe8xQ4zQ2QIb0O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9QaebfA43SkffIy6sDFje5q0jdk.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Anbarasu, an arrogant advertisement director, and Nallasivam, a physically deformed social activist, meet while waiting for a flight in Bhubaneswar. Both men are desperate to reach Chennai: the former has to attend his upcoming wedding, and the latter has to deliver a ₹32 lakh compensation to a group of union workers. Heavy rainfall causes total flight cancellations and floods the city, leaving Anbarasu with no choice but to share a hotel room with Sivam for the night, and soon, the pair find themselves embarking on a journey to Chennai together."
     },
     {
       "id": "tt8042292",
@@ -192,20 +192,6 @@
       "description": "Swapna, a nyctophobic game designer on a turbulent road to recovery from an incident that scarred her deeply, has to fight her inner demons to stay alive in the game called life."
     },
     {
-      "id": "tt28539705",
-      "type": "movie",
-      "name": "Star",
-      "poster": "https://image.tmdb.org/t/p/w500/c74qjGjs6XEKYDTYc1bxRzRkigT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nCRLG0OzsP4U5IddWCIZzDoAWLA.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "Follows a youngster Kalai and his aspirations of becoming a 'Star' in the Tamil Film Industry. Born in a lower-middle-class family, will Kalai overcome all his struggles to emerge as a Star?"
-    },
-    {
       "id": "tt8176054",
       "type": "movie",
       "name": "Pariyerum Perumal",
@@ -218,21 +204,6 @@
         "Drama"
       ],
       "description": "A law student from a lower caste begins a friendship with his classmate, a girl who belongs to a higher caste, and the men in her family start giving him trouble over this."
-    },
-    {
-      "id": "tt3569782",
-      "type": "movie",
-      "name": "Jigarthanda",
-      "poster": "https://image.tmdb.org/t/p/w500/oDcQE70RYc78iBYgHRknl64QKTu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ydXxKE3km4qsoqunO6g5SpbKhD4.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.5",
-      "genres": [
-        "Crime",
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "A budding director endeavors to research a merciless gangster for making a film on gangsterism. But his secret attempts to conduct the research fail when he gets caught for snooping."
     },
     {
       "id": "tt3822396",
@@ -280,6 +251,20 @@
       "description": "A guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?"
     },
     {
+      "id": "tt1705772",
+      "type": "movie",
+      "name": "Mankatha",
+      "poster": "https://image.tmdb.org/t/p/w500/tZnDKJyUYfZKKPfBgVheU9vKlUo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7ww65iiS05l5qc1dGi0Q2Jswnrg.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Vinayak, a suspended cop, helps a group of four men rob cricket betting money amounting to 500 crores INR. When it comes to splitting the amount, betrayal hits the team hard and a chase ensues."
+    },
+    {
       "id": "tt9263550",
       "type": "movie",
       "name": "Rocketry: The Nambi Effect",
@@ -292,6 +277,21 @@
         "History"
       ],
       "description": "The story of the great Indian rocket scientist, Shri Nambi Narayanan's life, a true patriot, who was turned into a villain in the blink of an eye after being falsely accused of treason."
+    },
+    {
+      "id": "tt6929642",
+      "type": "movie",
+      "name": "Kaala",
+      "poster": "https://image.tmdb.org/t/p/w500/xVAZZN4Av3e6YxwLgUWTYDNtta1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fwoJ2KvqWHpdVW6HC6x0DpDEpJ.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Karikaalan consistently fights to keep the people of Dharavi, a slum in Mumbai, safe from the clutches of mighty politicians and the land mafia don, Hari Dhadha."
     },
     {
       "id": "tt6186910",
@@ -340,6 +340,21 @@
       "description": "A genetic engineering student tries to bring back the skills of a legend of the past and use his skills to save India from a deadly virus attack by China."
     },
     {
+      "id": "tt0105271",
+      "type": "movie",
+      "name": "Roja",
+      "poster": "https://image.tmdb.org/t/p/w500/4vsfaW8actUgPRK79zgGlgpSSeB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pWgrBvyUwyMu4VaFVCvnZTO7aeD.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Action",
+        "Romance"
+      ],
+      "description": "Roja, a simple girl from a village in Tamil Nadu, makes desperate efforts to find her husband, Rishi, after he is kidnapped by militants during a secret undercover mission in Kashmir."
+    },
+    {
       "id": "tt11581174",
       "type": "movie",
       "name": "Karnan",
@@ -379,20 +394,6 @@
         "Drama"
       ],
       "description": "Aadi and Tara fall in love but both hate the idea of marriage and plan to separate when their lives take them to different countries. However, as they grow closer, their emotions are not easily managed."
-    },
-    {
-      "id": "tt2123129",
-      "type": "movie",
-      "name": "3",
-      "poster": "https://image.tmdb.org/t/p/w500/3JB3worSWdCp64oGxpncfotoAG0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7FR9Srj28AWUAojaUVjSYn1rcp8.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.7",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "Ram and Janani are high school sweethearts who eventually get married. However, Janani is mystified when Ram commits suicide all of a sudden and she tries to find out the truth behind his death."
     },
     {
       "id": "tt2180477",
