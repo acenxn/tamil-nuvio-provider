@@ -1,6 +1,55 @@
 {
   "metas": [
     {
+      "id": "tt11645760",
+      "type": "series",
+      "name": "Digimon Adventure:",
+      "poster": "https://image.tmdb.org/t/p/w500/7Qspx2eFX0uBSQLLlAKnYrjZgse.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xsEMAdrDprq3Ldre56Rm0zqbfCA.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!"
+    },
+    {
+      "id": "tt0784896",
+      "type": "series",
+      "name": "Mickey Mouse Clubhouse",
+      "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.8",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
+    },
+    {
+      "id": "tt2180201",
+      "type": "series",
+      "name": "Daa! Daa! Daa! UFO Baby",
+      "poster": "https://image.tmdb.org/t/p/w500/s9SmF9cEg8HATdjGv56ysy4PgIe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1lIwuFEKNiykZwxKbGjalCq8GSL.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Daa! Daa! Daa! UFO Baby is a Japanese children's animated television series produced by J.C.Staff, Directed by Hiroaki Sakurai, and was aired on NHK-BS2 from March 28, 2000 to February 26, 2002."
+    },
+    {
       "id": "tt23858980",
       "type": "series",
       "name": "Rubble & Crew",
@@ -276,24 +325,6 @@
         "Family"
       ],
       "description": "Wedding Peach is a Japanese magical girl anime series created by Kunihiko Yuyuma, and was aired on TV Tokyo from April 5, 1995 to March 27, 1996."
-    },
-    {
-      "id": "tt2230557",
-      "type": "series",
-      "name": "Glitter Force",
-      "poster": "https://image.tmdb.org/t/p/w500/tahqw8y3BEjeBMLhwF516diK5Ch.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sFTubrjweAZ0YyR8fOgNZ94Xtz.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Kids",
-        "Family",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Candy, a fairy from Märchenland follows the shining light that leads to the five legendary PreCure warriors in order to fight Bad End Kingdom villains who are trying to vanquish the entire world to the “Worst Ending."
     }
   ]
 }
