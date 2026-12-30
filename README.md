@@ -5,7 +5,7 @@
 <h1 align="center">Tamil Nuvio</h1>
 
 <p align="center">
-  Tamil, Indian &amp; multi-audio anime streams + 8 curated catalogs for Nuvio and Stremio.
+  Tamil, Indian &amp; multi-audio anime streams (4K · DV/HDR · Dolby Atmos specs) + 8 curated catalogs for Nuvio and Stremio.
 </p>
 
 ---
@@ -33,8 +33,8 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | **MoviesHunt** | ✅ Active | Movies, TV | Tamil, Multi |
 | **MalluMV** | ✅ Active | Movies | Tamil, Dubbed |
 | **Moviesda** | ✅ Active | Movies | Tamil |
-| **MovieRulz** | ✅ Active | Movies | Tamil |
 | **TamilGun** | ✅ Active | Movies | Tamil |
+| **MovieRulz** | ✅ Active | Movies | Tamil |
 | **TamilYogi** | ✅ Active | Movies, TV | Tamil |
 | **TamilCrow** | ✅ Active | Movies | Tamil |
 | **TamilBulb** | ✅ Active | Movies | Tamil, Dubbed |

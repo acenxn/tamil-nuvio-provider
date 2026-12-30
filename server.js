@@ -20,7 +20,7 @@ const PORT = Number(process.env.PORT) || 3000;
 const ROOT = __dirname;
 
 // Only these public paths are served; everything else (src/, scripts/, node_modules/...) is hidden.
-const PUBLIC = [/^\/manifest\.json$/, /^\/providers\/[^/]+\.js$/, /^\/addon\//, /^\/Assets\//];
+const PUBLIC = [/^\/manifest\.json$/, /^\/providers\/[^/]+\.js$/, /^\/addon\//, /^\/Assets\//, /^\/assets\//];
 
 const MIME = {
   ".json": "application/json; charset=utf-8",

@@ -6,27 +6,85 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
-## [Unreleased]
+## [1.0.62] - 2026-12-30
+
+### 🔧 Fixed
+* **`/configure` (`lib/config-page.js`)**: fixed TV-only providers (`ThengaMoodi`) displaying `Movies & Series` instead of `Series`.
+* **`server.js`**: added lowercase `/assets/` to the public static allowlist alongside `/Assets/`.
+
+### ✨ Changed
+* Aligned anime & cartoons provider ordering (`animedubhindi` before `thengamoodi`) across `lib/config-page.js`, `stremio-server.js`, and `README.md` (plus `TamilGun` before `MovieRulz`).
+* Updated `/configure` subtitle and `README.md` tagline to highlight 4K, DV/HDR & Dolby Atmos stream details, and added a GitHub link to the `/configure` footer.
+* Updated `CHANGELOG.md`, `DOCUMENTATION.md`, and `Assets/README.md` to reflect the 26 active providers and current HTTP addon architecture.
+
+---
+
+## [1.0.61] - 2026-12-30
+
+### 🔧 Fixed
+* **MovieRulz**: filtered strictly to Tamil audio streams only (Tamil categories, post filter, and playlist audio verification), and added `movierulz` to `INDIAN_MOVIE_PROVIDERS`.
+
+---
+
+## [1.0.60] - 2026-12-29
 
 ### ✨ Added
-* **MovieRulz** (`5movierulz.boutique`) movie provider (StreamVin multi-audio HLS, Streamlare `vcdnlare`, Filelions/VidHide) and catalog scraper.
+* Rich video, audio, and subtitle stream specifications (`DV`, `HDR10+`, `HDR`, `SDR`, `10-bit`, `HEVC`/`AVC`/`AV1`, `Dolby Atmos`, `DTS:X`, `TrueHD`, `DTS-HD MA`, `DDP 5.1`, `DD 5.1`, `AAC`, audio bitrate, `ESub`/`MSub`, and `behaviorHints.filename`) via shared ES2016-safe `src/_shared/media-specs.js` across `lib/stream-formatter.js`, `stremio-server.js`, and 17 providers.
 
-### 🗑️ Removed
-* **TamilCrow** (`1tamilcrow.net`) provider, catalog, and Python client (domain is unreachable/down).
+### 🔧 Fixed
+* **Einthusan**: filtered strictly to Tamil streams only (`/tamil/stream/movie/{imdbId}.json`).
+
+---
+
+## [1.0.59] - 2026-12-29
+
+### 🔧 Fixed
+* **Movies4u**: resolved per-stream Tamil & multi-audio tracks from filenames, URLs, job hints, and post `Language:` metadata.
+* **`lib/stream-formatter.js`**: preserved `Multi-Audio` (when `< 3` specific languages) and `Dual Audio` (when `< 2` specific languages) tags.
+
+---
+
+## [1.0.58] - 2026-12-29
+
+### 🔧 Fixed
+* Prevented cold first-load missing 4K & newly added streams: raised `PROVIDER_TIMEOUT_MS` floor to `15 s` (`render.yaml` & `stremio-server.js`), added deduplicated 10-min shared `fetch` caching for TMDB `/3/` and `domains.json`, added live `onStream` partial harvesting on timeout, returned `Cache-Control: no-store` for incomplete responses, and parallelized tier/mirror extraction.
+
+---
+
+## [1.0.57] - 2026-12-28
+
+### ✨ Added
+* **MalluMV** (`mallumv.study`) Tamil & Tamil-dubbed 4K/1080p movie provider via HubCloud, GDFlix, and DriveNext.
+
+---
+
+## [1.0.56] - 2026-12-28
+
+### ✨ Added
+* **Movies4u** (`movies4u.fan`) Tamil & multi-audio 4K movie and series provider via HubCloud and GDFlix.
+
+---
+
+## [1.0.53 – 1.0.55] - 2026-12-27 to 2026-12-28
+
+### ✨ Added
+* **4Movie** (`4movie.in`, `v1.0.55`) fast Tamil & Tamil-dubbed multi-audio HLS movie/series provider.
+* **DesireMovies**, **SSRMovies**, **BollyMod**, and **AnimeDubHindi** (`v1.0.54`) 4K/1080p MKV providers.
+* **TamilBulb** and **MyFlixBD** (`v1.0.53`) Tamil & Tamil-filtered multi-audio HLS providers.
+
+---
+
+## [1.0.20 – 1.0.52] - 2026-12-22 to 2026-12-26
+
+### ✨ Added
+* Stremio/Nuvio HTTP Addon server (`stremio-server.js`), interactive `/configure` UI (`lib/config-page.js`), signed HLS/MP4 proxy (`lib/hls-proxy.js`), CNCVerse-style stream formatter (`lib/stream-formatter.js`), pre-built sitemap indexes (`addon/indexes/`), and Render blueprint (`render.yaml`).
+* Providers: **India4Movies**, **Moviesda**, **MoviesHunt**, **4KHDHub**, **HDHub4u**, **MoviesDrive**, **AnimeSky**, **MovieRulz**, and restored **TamilCrow** (`tamilcrow1.com`).
+* `src/_template/` multi-file starter provider, `server.js` local static server, `DOCUMENTATION.md`, `CHANGELOG.md`, `LICENSE` (GPL-3.0), and `Assets/`.
 
 ### ⚡ Changed
-* **AnimeSalt** (`1.0.20`): cut serialized fetch time from **47.9 s → 5.3 s** (3.12 s parallel) by skipping slow/unplayable Abyss `enc-dec.app` calls, adding a direct episode/movie URL fast path with `<h1>` verification, cookie-less Ravok `POST` with fallback, dropping unused TMDB `external_ids`, and optimizing `expandRavokStream` (keeps CDN fix intact).
-* Restructured the repo to match the [cb-providers](https://github.com/SA7ANI/cb-providers) layout:
-  * Provider sources moved from `src/providers/<id>.js` to `src/<id>/index.js`.
-  * `build.js` moved to the repo root. It now builds `src/<id>/` folders, bundles multi-file providers, and supports `node build.js <id>` and `--minify`. The built `providers/*.js` output is unchanged.
-  * `scripts/build/validate-manifest.js` moved to `scripts/validate-manifest.js`.
-* Added `category`, `maxResolution`, and `tags` to every `manifest.json` entry (the `scrapers` key is unchanged, so existing installs keep working).
-* New npm scripts: `build:watch`, `build:provider`, and `start`.
-
-### ✨ Added
-* `src/_template/`: a multi-file starter provider (`index.js`, `extractor.js`, `http.js`).
-* `server.js`: a local static server for testing `manifest.json` and the catalog addon on a phone over LAN.
-* `DOCUMENTATION.md`, `CHANGELOG.md`, `LICENSE` (GPL-3.0), and `Assets/`.
+* **AnimeSalt**: cut serialized fetch time from **47.9 s → 5.3 s** (3.12 s parallel) by skipping slow/unplayable Abyss `enc-dec.app` calls, adding a direct episode/movie URL fast path with `<h1>` verification, cookie-less Ravok `POST` with fallback, dropping unused TMDB `external_ids`, and optimizing `expandRavokStream`.
+* Restructured the repo to match the [cb-providers](https://github.com/SA7ANI/cb-providers) layout: provider sources under `src/<id>/index.js`, root `build.js` with bundling & `--minify`, `scripts/validate-manifest.js`, and `category`/`maxResolution`/`tags` fields in `manifest.json`.
+* Added npm scripts: `build:watch`, `build:provider`, `start`, and `start:addon`.
 
 ---
 

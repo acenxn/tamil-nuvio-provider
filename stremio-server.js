@@ -202,7 +202,7 @@ const ADDON_GROUPS = {
   anime: {
     name: "Tamil Nuvio · Anime & Cartoons",
     description: "Multi-audio Tamil & Indian anime/cartoon streams with 4 curated catalogs.",
-    providerIds: ["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi", "animedubhindi"],
+    providerIds: ["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "animedubhindi", "thengamoodi"],
     catalogIds: [
       "popular-anime",
       "popular-cartoons",
@@ -327,7 +327,7 @@ function withTimeout(promise, ms) {
   });
 }
 
-const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "thengamoodi", "animedubhindi"]);
+const ANIME_PROVIDERS = new Set(["animesalt", "animeworld", "animesky", "piratexplay", "ls2allanimes", "animedubhindi", "thengamoodi"]);
 const INDIAN_MOVIE_PROVIDERS = new Set(["tamilgun", "tamilcrow", "tamilbulb", "moviesda", "einthusan", "mallumv", "movierulz"]);
 const PROVIDER_SPEED = {
   fourmovie: 6,

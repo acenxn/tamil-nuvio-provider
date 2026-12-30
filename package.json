@@ -1,6 +1,6 @@
 {
   "name": "tamil-nuvio-provider",
-  "version": "1.0.22",
+  "version": "1.0.62",
   "description": "Tamil, Indian and multi-audio anime providers for Nuvio Streaming",
   "private": true,
   "scripts": {
