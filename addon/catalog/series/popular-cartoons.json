@@ -279,7 +279,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
       "releaseInfo": "2001",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Animation",
         "Comedy",
@@ -446,20 +446,6 @@
       "description": "Smart-mouthed superspy Sterling Archer and his dysfunctional team of secret agents turn dangerous missions into messy misadventures around the globe."
     },
     {
-      "id": "tt0086815",
-      "type": "series",
-      "name": "Thomas & Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Kids"
-      ],
-      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
-    },
-    {
       "id": "tt0175058",
       "type": "series",
       "name": "The Powerpuff Girls",
@@ -586,6 +572,20 @@
         "Action & Adventure"
       ],
       "description": "Danny Fenton was once your typical kid until he accidentally blew up his parents' laboratory and became ghost-hunting superhero Danny Phantom. Now half-ghost, Danny's picked up paranormal powers, but only his sister, Jazz, and best friends, Samantha and Tucker, know his secret. Danny's busy fighting ghosts, saving Casper High and hiding his new identity all while trying to graduate."
+    },
+    {
+      "id": "tt0086815",
+      "type": "series",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
     },
     {
       "id": "tt4558858",

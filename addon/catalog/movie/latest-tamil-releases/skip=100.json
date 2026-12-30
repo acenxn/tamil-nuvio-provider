@@ -120,6 +120,115 @@
       "description": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence."
     },
     {
+      "id": "tt41943990",
+      "type": "movie",
+      "name": "Karaa",
+      "poster": "https://image.tmdb.org/t/p/w500/toWMJcEqHIt7Tqk5UoMGElbDSNI.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "A series of bizarre, comical crimes spirals into chaos, taking a dark turn when characters become trapped in crocodile-infested floodwaters, leading to a deadly encounter with the predators."
+    },
+    {
+      "id": "tt40601101",
+      "type": "movie",
+      "name": "Sattendru Maarudhu Vaanilai",
+      "poster": "https://image.tmdb.org/t/p/w500/tTgiNXkrg9LS6Qjvrnksev7ztIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wWxrb1dsjSXj0LfwWCHdzljtK7J.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "When a carefree orphan and a runaway minister's daughter marry on impulse, their love is tested by financial struggles and powerful enemies — from corrupt politicians to jealous rivals. Together, they uncover hidden truths and prove that love can survive even the darkest threats."
+    },
+    {
+      "id": "tt33988385",
+      "type": "movie",
+      "name": "Karuppu",
+      "poster": "https://image.tmdb.org/t/p/w500/4KZXlZ5tTT6ghbW77gS4hSLkCd7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1eAuwNBy34kkM3xkl202z4f1NiI.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "description": "In a world where justice falters, guardian deity Vettai Karuppu takes the guise of a lawyer to battle a corrupt legal system preying on the powerless."
+    },
+    {
+      "id": "tt42382067",
+      "type": "movie",
+      "name": "டே 11",
+      "poster": "https://image.tmdb.org/t/p/w500/qSlg9ai7x0LFjtfPvIGxfvIsHJD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/99YfgvvUI38Z04vHPOP3g1wzltM.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Five youngsters become addicted to a mysterious fantasy game that grants every wish instantly. As reality begins to blur, one girl suddenly disappears and is presumed dead. Realizing the game holds the truth, the others re-enter it to uncover its hidden rules.  They discover every wish comes at a cost and must make a painful sacrifice to bring her back forever changed by the consequences of their desires."
+    },
+    {
+      "id": "tt37737315",
+      "type": "movie",
+      "name": "29",
+      "poster": "https://image.tmdb.org/t/p/w500/aQZ4OxzaYTN7cRN7fALi9BhPucp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gzOamXAMuBpWFcCitMdEoAVAjCf.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A quirky 29-year-old named Sathya embarks on an unexpected journey of laughter, unlikely friendships, and self-discovery. Through hilarious misadventures and chance encounters, he slowly sees life's bigger picture - its surprises, joys, and second chances."
+    },
+    {
+      "id": "tt38349827",
+      "type": "movie",
+      "name": "Bromance Kadhal",
+      "poster": "https://image.tmdb.org/t/p/w500/gm8XaKWxu7LKJRrqyQrdABaBJCl.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "In a swipe-right generation, an unromantic boy dares to love the old-school way and proves that staying real is the boldest move of all."
+    },
+    {
+      "id": "tt37458112",
+      "type": "movie",
+      "name": "Kara",
+      "poster": "https://image.tmdb.org/t/p/w500/uIrFdMWlJFdc1jPBP9bxeaISCDj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e5IdZ1OEWMYxTeu51tI67gXvfpn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Action"
+      ],
+      "description": "A thief tries to go straight, but when predatory banks trap his father in debt, he returns to crime — with a determined cop closing in on his trail."
+    },
+    {
+      "id": "tt42952112",
+      "type": "movie",
+      "name": "Dark Face",
+      "poster": "https://image.tmdb.org/t/p/w500/yDC9z6tquPS0Nc4JZaHNjSpGon.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lZVAQNOYCGyr3YfD3LmulMjaIdf.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "When a man is sentenced to death for rape and hailed as justice served, the world moves on satisfied. But on the eve of his execution, a final meeting with his lawyer shatters that certainty. He may be innocent.  Refusing to let the truth die with him, the lawyer reopens the case and what begins as a single thread quickly unravels into something far darker. Behind the crime, the conviction, and a suspicious suicide lies a carefully concealed conspiracy. The deeper the investigation goes, the more dangerous the question becomes: Who is really guilty?"
+    },
+    {
       "id": "tt51288953",
       "type": "movie",
       "name": "Rajakkal",
