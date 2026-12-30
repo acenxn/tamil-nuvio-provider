@@ -18,10 +18,10 @@
       "id": "tt26439541",
       "type": "movie",
       "name": "Irandu Vaanam",
-      "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
+      "imdbRating": "9.8",
       "genres": [
         "Romance",
         "Drama",
@@ -203,7 +203,7 @@
       "type": "movie",
       "name": "Makkal Kaavalan",
       "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/meuHmUXsbONk6gYulml62RU9r0C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vmD0vaQOQ5nrphhrleB2s2KBppz.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "genres": [
@@ -1145,20 +1145,6 @@
       "description": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge."
     },
     {
-      "id": "tt40242037",
-      "type": "movie",
-      "name": "Sweet Rogue Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/4GO0hCv3AowTaSXlBDyzxlThmez.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Crime",
-        "Comedy",
-        "Mystery"
-      ],
-      "description": "After destroying the Forelli empire, SRK discovers that the last surviving Forelli bloodline is secretly rebuilding its power through corruption and political influence. As a dangerous conspiracy threatens the township once again, SRK launches a final mission to expose the truth, eliminate the heir, and end the Forelli legacy forever."
-    },
-    {
       "id": "tt40706424",
       "type": "movie",
       "name": "Arulvaan",
@@ -1354,6 +1340,20 @@
         "Family"
       ],
       "description": "Selvi, a widowed mother, devotes her life to raising her two sons in a conservative village. Years later, unfulfilled life comes back into focus, challenging deep-rooted traditions. As family and society strongly oppose change, Selvi must choose between societal expectations and her own happiness."
+    },
+    {
+      "id": "tt28259290",
+      "type": "movie",
+      "name": "Moondram Kan",
+      "poster": "https://image.tmdb.org/t/p/w500/zScF00DoAaZoTxysoxTQk7aUge4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i24a2DQNM12AAZczm4Ju04Wesdn.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "description": "Follows the investigation of a factory general manager's murder, where four workers—a mechanic, assistant manager, owner, and new recruit—become the primary suspects."
     }
   ]
 }

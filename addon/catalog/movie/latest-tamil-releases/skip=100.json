@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt28259290",
-      "type": "movie",
-      "name": "Moondram Kan",
-      "poster": "https://image.tmdb.org/t/p/w500/zScF00DoAaZoTxysoxTQk7aUge4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i24a2DQNM12AAZczm4Ju04Wesdn.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Crime"
-      ],
-      "description": "Follows the investigation of a factory general manager's murder, where four workers—a mechanic, assistant manager, owner, and new recruit—become the primary suspects."
-    },
-    {
       "id": "tt41101621",
       "type": "movie",
       "name": "Habeebi",
@@ -227,6 +213,19 @@
         "Thriller"
       ],
       "description": "When a man is sentenced to death for rape and hailed as justice served, the world moves on satisfied. But on the eve of his execution, a final meeting with his lawyer shatters that certainty. He may be innocent.  Refusing to let the truth die with him, the lawyer reopens the case and what begins as a single thread quickly unravels into something far darker. Behind the crime, the conviction, and a suspicious suicide lies a carefully concealed conspiracy. The deeper the investigation goes, the more dangerous the question becomes: Who is really guilty?"
+    },
+    {
+      "id": "tt41979642",
+      "type": "movie",
+      "name": "Commandovin Love Story",
+      "poster": "https://image.tmdb.org/t/p/w500/cSMgWqXRVK4Q1q9xDqUpa8fLlgL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n62ybuJje0XZJuqP1WNHZ0CLskW.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A commando returns home as a Republic Day chief guest and forms a quiet bond with a Ph.D. student during his journey. As duty calls him away, he leaves behind an unsent letter, raising questions of love, fate, and whether their unfinished story finds closure."
     },
     {
       "id": "tt51288953",

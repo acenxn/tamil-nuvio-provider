@@ -152,20 +152,6 @@
       "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason."
     },
     {
-      "id": "tt0488477",
-      "type": "series",
-      "name": "xxxHOLiC",
-      "poster": "https://image.tmdb.org/t/p/w500/5yY74hwLcG5rQSe6cEUW3HjO3J9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/93Zwr1UckwikK8ZAcL9KmxKhszu.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Kimihiro Watanuki is a high school student plagued by ayakashi spirits, both of which are invisible to everyone else but him. The series begins when Watanuki stumbles, seemingly by chance, into a shop that grants wishes. The shop is owned by Yūko Ichihara, a mysterious witch of many names and esoteric renown. For a price, she offers to grant Watanuki's wish to be rid of the spirits. The price, according to Yūko, must be of equal value; so, as payment, he must become Yūko's temporary, part-time cook and housekeeper."
-    },
-    {
       "id": "tt6660498",
       "type": "series",
       "name": "Devilman Crybaby",
@@ -179,6 +165,20 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "With demons reawakened and humanity in turmoil, a sensitive demon-boy is led into a brutal, degenerate war against evil by his mysterious friend, Ryo."
+    },
+    {
+      "id": "tt0488477",
+      "type": "series",
+      "name": "xxxHOLiC",
+      "poster": "https://image.tmdb.org/t/p/w500/5yY74hwLcG5rQSe6cEUW3HjO3J9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/93Zwr1UckwikK8ZAcL9KmxKhszu.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Kimihiro Watanuki is a high school student plagued by ayakashi spirits, both of which are invisible to everyone else but him. The series begins when Watanuki stumbles, seemingly by chance, into a shop that grants wishes. The shop is owned by Yūko Ichihara, a mysterious witch of many names and esoteric renown. For a price, she offers to grant Watanuki's wish to be rid of the spirits. The price, according to Yūko, must be of equal value; so, as payment, he must become Yūko's temporary, part-time cook and housekeeper."
     }
   ]
 }

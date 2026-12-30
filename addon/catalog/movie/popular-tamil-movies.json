@@ -295,21 +295,6 @@
       "description": "Raghavan transforms from a school topper into a “bad boy” to score girls in college, but ends up a heartbroken dropout. He then cons his way into a successful finance career, but the lies keep building and maintaining the facade proves tricky."
     },
     {
-      "id": "tt27540217",
-      "type": "movie",
-      "name": "Good Bad Ugly",
-      "poster": "https://image.tmdb.org/t/p/w500/8DbYYluzdiGDAZzsaP7DWGbwfLd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/16tXEu1C3GCZZ0uPcA91DlWINbj.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.7",
-      "genres": [
-        "Action",
-        "Crime",
-        "Comedy"
-      ],
-      "description": "AK, a powerful gangster, surrenders to the police, in hopes that his wife and son will live a peaceful life. When he is released 17 years later, he learns that his son is falsely accused of serious crimes. To protect him, he is forced to go back to his old ways, facing enemies, both old and new."
-    },
-    {
       "id": "tt38693888",
       "type": "movie",
       "name": "Youth",
@@ -325,19 +310,20 @@
       "description": "Youth follows Praveen, a 15-year-old boy who enters adolescence determined to find true love before school ends. As he goes through multiple relationships and heartbreaks, he slowly begins to understand what love truly means. Along the way, the experiences shape his growth, maturity, and outlook on life."
     },
     {
-      "id": "tt7060344",
+      "id": "tt27118357",
       "type": "movie",
-      "name": "Ratsasan",
-      "poster": "https://image.tmdb.org/t/p/w500/mRObdeazn263na5zXzZSRJTBvi7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iBwoVCyQ4fCRAtwGcHfwmI85Smc.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
+      "name": "Amaran",
+      "poster": "https://image.tmdb.org/t/p/w500/kcspKUpofalIuPgAndZOMJz0hwg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7cNE2qydew1c8fqnlhWjkE3DHc2.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
-        "Thriller",
-        "Crime",
-        "Mystery"
+        "Action",
+        "Drama",
+        "Adventure",
+        "War"
       ],
-      "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
+      "description": "A heroic true story of Major Mukund Varadarajan, an Indian Army officer who displayed extraordinary bravery during a counterterrorism mission in Kashmir’s Shopian district. The film captures his courage in protecting his nation and the devotion of his wife Indhu Rebecaa Varghese."
     },
     {
       "id": "tt36388163",
@@ -369,35 +355,6 @@
         "Fantasy"
       ],
       "description": "A bounty hunter in present day, learns about his previous life as a legendary warrior, when fate unites him with a mutant kid."
-    },
-    {
-      "id": "tt27118357",
-      "type": "movie",
-      "name": "Amaran",
-      "poster": "https://image.tmdb.org/t/p/w500/kcspKUpofalIuPgAndZOMJz0hwg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7cNE2qydew1c8fqnlhWjkE3DHc2.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Drama",
-        "Adventure",
-        "War"
-      ],
-      "description": "A heroic true story of Major Mukund Varadarajan, an Indian Army officer who displayed extraordinary bravery during a counterterrorism mission in Kashmir’s Shopian district. The film captures his courage in protecting his nation and the devotion of his wife Indhu Rebecaa Varghese."
-    },
-    {
-      "id": "tt38674977",
-      "type": "movie",
-      "name": "Made in Korea",
-      "poster": "https://image.tmdb.org/t/p/w500/n6gCKjagOFsU4arFngUq2QqR1jv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5MaWBfAxdlbsqDpq8mjCBNVoLM3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A woman from a small town in Tamil Nadu moves to South Korea — a place she always dreamed of — but struggles to find her footing in a foreign land."
     },
     {
       "id": "tt27487934",
@@ -457,34 +414,6 @@
       "description": "A former RAW officer, who is among the hostages in a mall taken over by terrorists, has to foil their plans and prevent the government from releasing a dreaded terrorist, who he had helped put in prison at great personal cost."
     },
     {
-      "id": "tt26758372",
-      "type": "movie",
-      "name": "Meiyazhagan",
-      "poster": "https://image.tmdb.org/t/p/w500/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9v5Q5OOR9e83KBlK6SPQEcbm6Iw.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.2",
-      "genres": [
-        "Family",
-        "Drama"
-      ],
-      "description": "Twenty-two years after losing his home, Arulmozhi Varman returns to his native Thanjavur to attend his cousin's wedding. Amidst the celebrations, Arul is reintroduced to an upbeat man whom he cannot recall. With the help of the unknown man, Arul reconnects with his past."
-    },
-    {
-      "id": "tt10579952",
-      "type": "movie",
-      "name": "Master",
-      "poster": "https://image.tmdb.org/t/p/w500/wjbOlovDadOdPKkSAMohLCjbIsc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x1I63Mm5KU2DXjL4HdBy6JaGTms.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "An alcoholic professor is sent to a juvenile school, where he clashes with a gangster, who uses the children of the school for criminal activities."
-    },
-    {
       "id": "tt0119385",
       "type": "movie",
       "name": "Iruvar",
@@ -497,6 +426,19 @@
         "Drama"
       ],
       "description": "A fictionalized account of the lives of 1980s Tamil Nadu political icons M. G. Ramachandran and M. Karunanidhi, continuing the tryst between Tamil cinema and Dravidian politics."
+    },
+    {
+      "id": "tt38674977",
+      "type": "movie",
+      "name": "Made in Korea",
+      "poster": "https://image.tmdb.org/t/p/w500/n6gCKjagOFsU4arFngUq2QqR1jv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MaWBfAxdlbsqDpq8mjCBNVoLM3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A woman from a small town in Tamil Nadu moves to South Korea — a place she always dreamed of — but struggles to find her footing in a foreign land."
     },
     {
       "id": "tt2309600",
@@ -572,6 +514,20 @@
         "Crime"
       ],
       "description": "An unfaithful newly-wed wife, an estranged parent, a priest and an angry son suddenly find themselves in the most unexpected predicaments, each poised to experience their destiny, all on one fateful day."
+    },
+    {
+      "id": "tt26758372",
+      "type": "movie",
+      "name": "Meiyazhagan",
+      "poster": "https://image.tmdb.org/t/p/w500/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9v5Q5OOR9e83KBlK6SPQEcbm6Iw.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.2",
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "description": "Twenty-two years after losing his home, Arulmozhi Varman returns to his native Thanjavur to attend his cousin's wedding. Amidst the celebrations, Arul is reintroduced to an upbeat man whom he cannot recall. With the help of the unknown man, Arul reconnects with his past."
     },
     {
       "id": "tt28252563",
@@ -883,6 +839,20 @@
         "Crime"
       ],
       "description": "Velu Naicker, who witnesses the brutal murder of his father, kills a corrupt policeman and escapes to Mumbai, only to become a gangster."
+    },
+    {
+      "id": "tt10579952",
+      "type": "movie",
+      "name": "Master",
+      "poster": "https://image.tmdb.org/t/p/w500/wjbOlovDadOdPKkSAMohLCjbIsc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x1I63Mm5KU2DXjL4HdBy6JaGTms.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "An alcoholic professor is sent to a juvenile school, where he clashes with a gangster, who uses the children of the school for criminal activities."
     },
     {
       "id": "tt5440700",
@@ -1468,6 +1438,34 @@
         "Thriller"
       ],
       "description": "An army officer sets out to save the people of his country when he learns that an entire network of terrorists are operating in the city and are planning to carry out multiple terror attacks."
+    },
+    {
+      "id": "tt7060344",
+      "type": "movie",
+      "name": "Ratsasan",
+      "poster": "https://image.tmdb.org/t/p/w500/mRObdeazn263na5zXzZSRJTBvi7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iBwoVCyQ4fCRAtwGcHfwmI85Smc.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
+    },
+    {
+      "id": "tt23628262",
+      "type": "movie",
+      "name": "The Elephant Whisperers",
+      "poster": "https://image.tmdb.org/t/p/w500/rRn0Uj2WXal7FkWWyKK0bleQlOy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qSuSc03Kz90CtrIvaYBdYuyMpkd.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
     }
   ]
 }

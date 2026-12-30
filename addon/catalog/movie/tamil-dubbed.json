@@ -165,20 +165,18 @@
       "description": "As rivals close in, the mission spirals into a personal war, spurring a bloodbath in Lyari. Navigating maddening power, a long-kept cover is now at stake!"
     },
     {
-      "id": "tt18270542",
+      "id": "tt0241527",
       "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "releaseInfo": "2026",
+      "name": "Harry Potter and the Philosopher's Stone",
+      "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "releaseInfo": "2001",
       "imdbRating": "7.9",
       "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
+        "Adventure",
+        "Fantasy"
       ],
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame."
     },
     {
       "id": "tt0112870",
@@ -225,18 +223,20 @@
       "description": "Dangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers."
     },
     {
-      "id": "tt0241527",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Harry Potter and the Philosopher's Stone",
-      "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-      "releaseInfo": "2001",
+      "name": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
-        "Adventure",
-        "Fantasy"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
-      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame."
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
     },
     {
       "id": "tt28259207",
@@ -313,7 +313,7 @@
       "type": "movie",
       "name": "Project Hail Mary",
       "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
       "releaseInfo": "2026",
       "imdbRating": "8.6",
       "genres": [
@@ -455,19 +455,19 @@
       "description": "Spy couple Tiger and Zoya face a ruthless enemy with a personal vendetta."
     },
     {
-      "id": "tt0104431",
+      "id": "tt34890576",
       "type": "movie",
-      "name": "Home Alone 2: Lost in New York",
-      "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "6.8",
+      "name": "Clayface",
+      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
       "genres": [
-        "Comedy",
-        "Family",
-        "Adventure"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
-      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve."
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge."
     },
     {
       "id": "tt13751694",
@@ -485,19 +485,19 @@
       "description": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life."
     },
     {
-      "id": "tt34890576",
+      "id": "tt0104431",
       "type": "movie",
-      "name": "Clayface",
-      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "name": "Home Alone 2: Lost in New York",
+      "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "6.8",
       "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
+        "Comedy",
+        "Family",
+        "Adventure"
       ],
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge."
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve."
     },
     {
       "id": "tt15354916",
@@ -765,17 +765,19 @@
       "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
     },
     {
-      "id": "tt21383812",
+      "id": "tt28037987",
       "type": "movie",
-      "name": "Crew",
-      "poster": "https://image.tmdb.org/t/p/w500/8mnCtQngfhYt0W0BmkrCePutmvy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAMUZbFs9tDqOCzqaa7tTEoqQwG.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.6",
+      "name": "Saiyaara",
+      "poster": "https://image.tmdb.org/t/p/w500/hQBIsi3ZfBYEayMc3GhcEmJVkss.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mguy0nefEUY7NKruffpLO3Stj3d.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
       "genres": [
-        "Comedy"
+        "Romance",
+        "Drama",
+        "Music"
       ],
-      "description": "Three ordinary air hostesses from Mumbai embark on a journey to pursue their dreams but find themselves caught up in unexpected misfortunes."
+      "description": "Two artistic souls find harmony through music despite their contrasting worlds. As feelings deepen, age and circumstances challenge their undeniable bond."
     },
     {
       "id": "tt16995302",
@@ -794,19 +796,20 @@
       "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
     },
     {
-      "id": "tt28037987",
+      "id": "tt34365591",
       "type": "movie",
-      "name": "Saiyaara",
-      "poster": "https://image.tmdb.org/t/p/w500/hQBIsi3ZfBYEayMc3GhcEmJVkss.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mguy0nefEUY7NKruffpLO3Stj3d.jpg",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://image.tmdb.org/t/p/w500/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "6.3",
+      "imdbRating": "7.3",
       "genres": [
-        "Romance",
-        "Drama",
-        "Music"
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama"
       ],
-      "description": "Two artistic souls find harmony through music despite their contrasting worlds. As feelings deepen, age and circumstances challenge their undeniable bond."
+      "description": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon."
     },
     {
       "id": "tt29355505",
@@ -971,18 +974,18 @@
       "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
     },
     {
-      "id": "tt3863552",
+      "id": "tt4430212",
       "type": "movie",
-      "name": "Bajrangi Bhaijaan",
-      "poster": "https://image.tmdb.org/t/p/w500/gRGzbRdM2A1DlRuwFfVboqdUU1W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n9QCm8uagvmXH476u5qFQsW8HkU.jpg",
+      "name": "Drishyam",
+      "poster": "https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5jxesZtbjNtsDitSBvK1amtd7o2.jpg",
       "releaseInfo": "2015",
-      "imdbRating": "7.8",
+      "imdbRating": "7.6",
       "genres": [
-        "Music",
-        "Drama"
+        "Crime",
+        "Thriller"
       ],
-      "description": "A young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family."
+      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot."
     },
     {
       "id": "tt0295297",
@@ -999,20 +1002,18 @@
       "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
     },
     {
-      "id": "tt34365591",
+      "id": "tt7838252",
       "type": "movie",
-      "name": "Mahavatar Narsimha",
-      "poster": "https://image.tmdb.org/t/p/w500/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
+      "name": "K.G.F: Chapter 1",
+      "poster": "https://image.tmdb.org/t/p/w500/yTbs8g4S9PArro4XcIYfTuMbaVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/itGgI9EcHQIuGGcYzcSLADrfO8j.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
       "genres": [
-        "Animation",
         "Action",
-        "Fantasy",
-        "Drama"
+        "Thriller"
       ],
-      "description": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon."
+      "description": "A period drama set in the 1970s, KGF follows the story of a fierce rebel who rises against the brutal oppression in Kolar Gold Fields and becomes the symbol of hope to legions of downtrodden people."
     },
     {
       "id": "tt20969586",
@@ -1030,18 +1031,19 @@
       "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts."
     },
     {
-      "id": "tt4430212",
+      "id": "tt27425164",
       "type": "movie",
-      "name": "Drishyam",
-      "poster": "https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5jxesZtbjNtsDitSBvK1amtd7o2.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.6",
+      "name": "War 2",
+      "poster": "https://image.tmdb.org/t/p/w500/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pKIRUTnwY3YYU9urSdsuobdcliP.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.9",
       "genres": [
-        "Crime",
-        "Thriller"
+        "Action",
+        "Thriller",
+        "Adventure"
       ],
-      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot."
+      "description": "Years ago Agent Kabir went rogue, became India’s greatest villain ever.  As he descends further into the deepest shadows... India sends its deadliest, most lethal agent after him, Agent Vikram  A Special Units Officer who is more than Kabir’s equal and a relentless Terminator driven by his own demons, determined to put a bullet into Kabir’s skull."
     },
     {
       "id": "tt0167260",
@@ -1059,18 +1061,19 @@
       "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
     },
     {
-      "id": "tt7838252",
+      "id": "tt1948150",
       "type": "movie",
-      "name": "K.G.F: Chapter 1",
-      "poster": "https://image.tmdb.org/t/p/w500/yTbs8g4S9PArro4XcIYfTuMbaVu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/itGgI9EcHQIuGGcYzcSLADrfO8j.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
+      "name": "Singham",
+      "poster": "https://image.tmdb.org/t/p/w500/hvuq5vXM5Kt4hdLHk0hZyf7Ng4f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hEwPNUPLim6XxelWKkH4zGXdenx.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.5",
       "genres": [
+        "Drama",
         "Action",
-        "Thriller"
+        "Crime"
       ],
-      "description": "A period drama set in the 1970s, KGF follows the story of a fierce rebel who rises against the brutal oppression in Kolar Gold Fields and becomes the symbol of hope to legions of downtrodden people."
+      "description": "An honest and valiant cop, Bajirao Singham, fights against injustice. Destiny sets him up against a corrupt politician, Jaikant Shikre, who challenges his ethics and beliefs."
     },
     {
       "id": "tt1756855",
@@ -1089,19 +1092,18 @@
       "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
     },
     {
-      "id": "tt27425164",
+      "id": "tt0213890",
       "type": "movie",
-      "name": "War 2",
-      "poster": "https://image.tmdb.org/t/p/w500/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pKIRUTnwY3YYU9urSdsuobdcliP.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.9",
+      "name": "Mohabbatein",
+      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.1",
       "genres": [
-        "Action",
-        "Thriller",
-        "Adventure"
+        "Drama",
+        "Romance"
       ],
-      "description": "Years ago Agent Kabir went rogue, became India’s greatest villain ever.  As he descends further into the deepest shadows... India sends its deadliest, most lethal agent after him, Agent Vikram  A Special Units Officer who is more than Kabir’s equal and a relentless Terminator driven by his own demons, determined to put a bullet into Kabir’s skull."
+      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
     },
     {
       "id": "tt4633694",
@@ -1120,19 +1122,20 @@
       "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
     },
     {
-      "id": "tt1948150",
+      "id": "tt0172684",
       "type": "movie",
-      "name": "Singham",
-      "poster": "https://image.tmdb.org/t/p/w500/hvuq5vXM5Kt4hdLHk0hZyf7Ng4f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hEwPNUPLim6XxelWKkH4zGXdenx.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.5",
+      "name": "Kuch Kuch Hota Hai",
+      "poster": "https://image.tmdb.org/t/p/w500/5FmtHHDGPofW5Zjns1EM1D8503c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iQJZMLr5cdn7Al2Av4V1VEzPDoQ.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.5",
       "genres": [
+        "Romance",
         "Drama",
-        "Action",
-        "Crime"
+        "Comedy",
+        "Music"
       ],
-      "description": "An honest and valiant cop, Bajirao Singham, fights against injustice. Destiny sets him up against a corrupt politician, Jaikant Shikre, who challenges his ethics and beliefs."
+      "description": "Per her mother's last wish, an 8 year old girl sets out to reunite her father with his college best friend who was in love with him."
     },
     {
       "id": "tt26657236",
@@ -1150,18 +1153,19 @@
       "description": "A strange doorway appears in the basement of a furniture showroom."
     },
     {
-      "id": "tt0213890",
+      "id": "tt13927994",
       "type": "movie",
-      "name": "Mohabbatein",
-      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.1",
+      "name": "Salaar: Part 1 - Ceasefire",
+      "poster": "https://image.tmdb.org/t/p/w500/nlu9WbcetNFRGXXPWITr30ob7W6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/IZlTgDlz5vIvhY8BTH8f0a3O4W.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
       "genres": [
-        "Drama",
-        "Romance"
+        "Action",
+        "Crime",
+        "Drama"
       ],
-      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
+      "description": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes."
     },
     {
       "id": "tt0076759",
@@ -1179,20 +1183,19 @@
       "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire."
     },
     {
-      "id": "tt0172684",
+      "id": "tt12844910",
       "type": "movie",
-      "name": "Kuch Kuch Hota Hai",
-      "poster": "https://image.tmdb.org/t/p/w500/5FmtHHDGPofW5Zjns1EM1D8503c.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iQJZMLr5cdn7Al2Av4V1VEzPDoQ.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.5",
+      "name": "Pathaan",
+      "poster": "https://image.tmdb.org/t/p/w500/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o0nLkPesXPugGw0rB15hDhZd1DX.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3",
       "genres": [
-        "Romance",
-        "Drama",
-        "Comedy",
-        "Music"
+        "Action",
+        "Adventure",
+        "Thriller"
       ],
-      "description": "Per her mother's last wish, an 8 year old girl sets out to reunite her father with his college best friend who was in love with him."
+      "description": "A soldier caught by enemies and presumed dead comes back to complete his mission, accompanied by old companions and foes."
     },
     {
       "id": "tt0304141",
@@ -1209,19 +1212,18 @@
       "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
     },
     {
-      "id": "tt12844910",
+      "id": "tt31712434",
       "type": "movie",
-      "name": "Pathaan",
-      "poster": "https://image.tmdb.org/t/p/w500/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o0nLkPesXPugGw0rB15hDhZd1DX.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.3",
+      "name": "Sikandar",
+      "poster": "https://image.tmdb.org/t/p/w500/41s42CRXafa3OuRGvCtfYPEBmse.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4MNRH73XmwBK2ycv3qvLpa07O5F.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "4.8",
       "genres": [
         "Action",
-        "Adventure",
-        "Thriller"
+        "Drama"
       ],
-      "description": "A soldier caught by enemies and presumed dead comes back to complete his mission, accompanied by old companions and foes."
+      "description": "A tragic accident pushes the powerful Sikandar to protect the less fortunate by standing up to corruption and greed — using any means necessary."
     },
     {
       "id": "tt18259538",
@@ -1240,35 +1242,6 @@
       "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve."
     },
     {
-      "id": "tt31712434",
-      "type": "movie",
-      "name": "Sikandar",
-      "poster": "https://image.tmdb.org/t/p/w500/41s42CRXafa3OuRGvCtfYPEBmse.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4MNRH73XmwBK2ycv3qvLpa07O5F.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "4.8",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "A tragic accident pushes the powerful Sikandar to protect the less fortunate by standing up to corruption and greed — using any means necessary."
-    },
-    {
-      "id": "tt2395427",
-      "type": "movie",
-      "name": "Avengers: Age of Ultron",
-      "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
-    },
-    {
       "id": "tt15428134",
       "type": "movie",
       "name": "Dunki",
@@ -1284,20 +1257,19 @@
       "description": "Four friends from a sleepy little village in Punjab share a common dream: to go to England. Their problem is that they have neither the visa nor the ticket. A soldier alights from a train one day, and their lives change. He gives them a soldier's promise: He will take them to the land of their dreams. What follows is a hilarious and heartwarming tale of a perilous journey through the desert and the sea, but most crucially through the hinterlands of their mind."
     },
     {
-      "id": "tt9362722",
+      "id": "tt2395427",
       "type": "movie",
-      "name": "Spider-Man: Across the Spider-Verse",
-      "poster": "https://image.tmdb.org/t/p/w500/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
+      "name": "Avengers: Age of Ultron",
+      "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
       "genres": [
-        "Animation",
         "Action",
         "Adventure",
         "Science Fiction"
       ],
-      "description": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
     },
     {
       "id": "tt8108198",
@@ -1316,48 +1288,20 @@
       "description": "A series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him."
     },
     {
-      "id": "tt6263850",
+      "id": "tt9362722",
       "type": "movie",
-      "name": "Deadpool & Wolverine",
-      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
-    },
-    {
-      "id": "tt13927994",
-      "type": "movie",
-      "name": "Salaar: Part 1 - Ceasefire",
-      "poster": "https://image.tmdb.org/t/p/w500/nlu9WbcetNFRGXXPWITr30ob7W6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/IZlTgDlz5vIvhY8BTH8f0a3O4W.jpg",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "imdbRating": "8.3",
       "genres": [
+        "Animation",
         "Action",
-        "Crime",
-        "Drama"
-      ],
-      "description": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes."
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
+        "Adventure",
         "Science Fiction"
       ],
-      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
+      "description": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
       "id": "tt1839596",
@@ -1375,18 +1319,19 @@
       "description": "College student Janardhan is a simpleton who desperately seeks inspiration for the musician inside him. Although heartbreak helps him reach his goal, it also leads him to self-destruction."
     },
     {
-      "id": "tt32338669",
+      "id": "tt6263850",
       "type": "movie",
-      "name": "Mutiny",
-      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "name": "Deadpool & Wolverine",
+      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
       "genres": [
         "Action",
-        "Thriller"
+        "Comedy",
+        "Science Fiction"
       ],
-      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
+      "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
     },
     {
       "id": "tt1188996",
@@ -1403,19 +1348,18 @@
       "description": "Rizwan Khan, a Muslim from the Borivali section of Mumbai, has Asperger's syndrome. He marries a Hindu single mother, Mandira, in San Francisco. After 9/11, Rizwan is detained by authorities at LAX who treat him as a terrorist because of his condition and his race."
     },
     {
-      "id": "tt27165187",
+      "id": "tt0145487",
       "type": "movie",
-      "name": "The End of Oak Street",
-      "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "name": "Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
       "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
+        "Action",
+        "Science Fiction"
       ],
-      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
+      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
     },
     {
       "id": "tt0420332",
@@ -1430,6 +1374,36 @@
         "Romance"
       ],
       "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
+    },
+    {
+      "id": "tt32338669",
+      "type": "movie",
+      "name": "Mutiny",
+      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
+    },
+    {
+      "id": "tt0118751",
+      "type": "movie",
+      "name": "Border",
+      "poster": "https://image.tmdb.org/t/p/w500/qBfe7zVYWxeBm1SaOa2rPsQSi9A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zawV2nF32ajisU7GG0M0mINTXpY.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.7",
+      "genres": [
+        "History",
+        "Action",
+        "War",
+        "Drama"
+      ],
+      "description": "Amidst the 1971 Indo-Pak war, a company of 120 Indian soldiers stationed at the border region of Longewala in Rajasthan must defend their post through the night against two thousand Pakistani troops armed with tanks. Based on the true events of the Battle of Longewala."
     },
     {
       "id": "tt9419884",
@@ -1447,20 +1421,47 @@
       "description": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
     },
     {
-      "id": "tt0118751",
+      "id": "tt3863552",
       "type": "movie",
-      "name": "Border",
-      "poster": "https://image.tmdb.org/t/p/w500/qBfe7zVYWxeBm1SaOa2rPsQSi9A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zawV2nF32ajisU7GG0M0mINTXpY.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "6.7",
+      "name": "Bajrangi Bhaijaan",
+      "poster": "https://image.tmdb.org/t/p/w500/gRGzbRdM2A1DlRuwFfVboqdUU1W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n9QCm8uagvmXH476u5qFQsW8HkU.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.8",
       "genres": [
-        "History",
-        "Action",
-        "War",
+        "Music",
         "Drama"
       ],
-      "description": "Amidst the 1971 Indo-Pak war, a company of 120 Indian soldiers stationed at the border region of Longewala in Rajasthan must defend their post through the night against two thousand Pakistani troops armed with tanks. Based on the true events of the Battle of Longewala."
+      "description": "A young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family."
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "name": "The End of Oak Street",
+      "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
+    },
+    {
+      "id": "tt28007064",
+      "type": "movie",
+      "name": "Superboys of Malegaon",
+      "poster": "https://image.tmdb.org/t/p/w500/kLMLaZa0Mu4BqPhA2eYbduFjcD0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kQ35sVT8EBlsX9yilHi1zP4jd3l.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The residents of Malegaon look to Bollywood cinema for a much-needed escape from daily drudgery. Amateur filmmaker Nasir Shaikh gets inspired to make a film for the people of Malegaon, by the people of Malegaon. He bands together his ragtag group of friends to bring his vision to life, thereby bringing a fresh lease of life into the town."
     },
     {
       "id": "tt0167261",

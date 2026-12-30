@@ -1,19 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt23628262",
-      "type": "movie",
-      "name": "The Elephant Whisperers",
-      "poster": "https://image.tmdb.org/t/p/w500/rRn0Uj2WXal7FkWWyKK0bleQlOy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qSuSc03Kz90CtrIvaYBdYuyMpkd.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
-    },
-    {
       "id": "tt6485666",
       "type": "movie",
       "name": "Mersal",
