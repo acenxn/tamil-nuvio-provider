@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.0.63] - 2026-12-30
+
+### 🔧 Fixed
+* **Moviesda (`1.0.32`)**: updated `resolveDownloadPage` to support `view.kollyview.xyz/open/file/<id>` (and legacy `/download/file/<id>`), added `download.kollydown.xyz` ahead of `movies.downloadpage.xyz`, expanded `kollybytes`/`fileraja`/`skyvault`/`kollydown` host matching, added Roman-numeral direct-slug fast path and rejected `/movies.php` 404 redirects in `findMoviePage`, enriched streams with file size / filename / `src/_shared/media-specs.js` details, and wired the progressive `onStream` callback.
+
+---
+
 ## [1.0.62] - 2026-12-30
 
 ### 🔧 Fixed
