@@ -18,10 +18,10 @@
       "id": "tt26439541",
       "type": "movie",
       "name": "Irandu Vaanam",
-      "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "9.8",
+      "imdbRating": "9.7",
       "genres": [
         "Romance",
         "Drama",
@@ -46,6 +46,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/daViq4iPd00i9lkUAlBdXPysu2n.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "6.0",
       "genres": [
         "Action",
         "Drama",
@@ -396,7 +397,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "genres": [
         "Comedy",
         "Thriller"
@@ -630,7 +631,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "8.3",
       "genres": [
         "Drama",
         "Comedy"
@@ -899,7 +900,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/9wGj5f5AAOVZ8nHvEy5SaHlmogH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4akmXHqanJ2r7efr9tyJT08oFMm.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.6",
+      "imdbRating": "3.7",
       "genres": [
         "Romance",
         "Thriller",
@@ -1006,7 +1007,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aT8Uk5uQKBJ3Syt63SNdlPUwqI9.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "7.1",
       "genres": [
         "Comedy",
         "Drama",
@@ -1145,6 +1146,20 @@
       "description": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge."
     },
     {
+      "id": "tt40242037",
+      "type": "movie",
+      "name": "Sweet Rogue Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/4GO0hCv3AowTaSXlBDyzxlThmez.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Comedy",
+        "Mystery"
+      ],
+      "description": "After destroying the Forelli empire, SRK discovers that the last surviving Forelli bloodline is secretly rebuilding its power through corruption and political influence. As a dangerous conspiracy threatens the township once again, SRK launches a final mission to expose the truth, eliminate the heir, and end the Forelli legacy forever."
+    },
+    {
       "id": "tt40706424",
       "type": "movie",
       "name": "Arulvaan",
@@ -1212,7 +1227,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/iZzR7fYiJ3bGew8liRPxipPDEfj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5zlZIu96KoBBa9yCmgtgdi1Bf8j.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.9",
+      "imdbRating": "6.1",
       "genres": [
         "Romance",
         "Comedy",
@@ -1340,20 +1355,6 @@
         "Family"
       ],
       "description": "Selvi, a widowed mother, devotes her life to raising her two sons in a conservative village. Years later, unfulfilled life comes back into focus, challenging deep-rooted traditions. As family and society strongly oppose change, Selvi must choose between societal expectations and her own happiness."
-    },
-    {
-      "id": "tt28259290",
-      "type": "movie",
-      "name": "Moondram Kan",
-      "poster": "https://image.tmdb.org/t/p/w500/zScF00DoAaZoTxysoxTQk7aUge4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i24a2DQNM12AAZczm4Ju04Wesdn.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Crime"
-      ],
-      "description": "Follows the investigation of a factory general manager's murder, where four workers—a mechanic, assistant manager, owner, and new recruit—become the primary suspects."
     }
   ]
 }

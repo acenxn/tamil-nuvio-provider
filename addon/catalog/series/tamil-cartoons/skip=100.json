@@ -1,6 +1,41 @@
 {
   "metas": [
     {
+      "id": "tt3432210",
+      "type": "series",
+      "name": "Yo-kai Watch",
+      "poster": "https://image.tmdb.org/t/p/w500/k8EM9rl22UAGtR2YUHNHsnMWggn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wuhvEfQpyPC82NdGqGutWsHPDlO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "After elementary schooler Keita Amano (Nate Adams) frees a Yo-kai butler named Whisper, he is granted a special watch that allows him to see the Yo-kai causing trouble all around him."
+    },
+    {
+      "id": "tt0081933",
+      "type": "series",
+      "name": "The Smurfs",
+      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
+    },
+    {
       "id": "tt0784896",
       "type": "series",
       "name": "Mickey Mouse Clubhouse",
@@ -290,21 +325,6 @@
         "Action & Adventure"
       ],
       "description": "Connor, Greg and Amaya are normal kids by day, but at night they activate their bracelets, which link into their pajamas and give them fantastic super powers, turning them into their alternate identities: the PJ Masks! The team consists of Catboy (Connor), Gekko (Greg) and Owlette (Amaya). Together, they go on adventures, solve mysteries, and learn valuable lessons."
-    },
-    {
-      "id": "tt1171785",
-      "type": "series",
-      "name": "Cooking Master Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/WUngFmcOcGKMeyTSuhxr00sUbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eJCp4VKGP4bMpUqV9z2wsGUbusf.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Comedy"
-      ],
-      "description": "After the death of his mother, a young boy travels to China and become a master chef, in his attempt to become head chef of his late mother's restaurant"
     }
   ]
 }

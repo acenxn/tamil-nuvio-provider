@@ -120,7 +120,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/p7CW4U0UMYoFOVe1omvzqTlXseL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vcg6tKuLKfCT8olVDelQIbKMQYQ.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
+      "imdbRating": "6.0",
       "genres": [
         "Mystery",
         "Drama"
@@ -777,6 +777,20 @@
       "description": "What happens when the girl of your dreams turns out to be a vampire? Do you give up your love for your life or your life for the love of your life? We follow Om and Nila on a 13 episode rollercoaster of love, romance, action and a whole lot of vampires - as they try to convert each other into human and vampire."
     },
     {
+      "id": "tt50135636",
+      "type": "series",
+      "name": "Mr & Mrs Office",
+      "poster": "https://image.tmdb.org/t/p/w500/demMPIRzA47Px0NaNW0b1F9yxMq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eCNrAXKwvW4p0KHOUN6gL1f2ycG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Mr & Mrs Office explores the comedic and chaotic worlds of work-life balance, relationships, and corporate dynamics. The plot centers around a couple navigating the daily grind, combining relatable office tropes with domestic humor and romance."
+    },
+    {
       "id": "tt47743462",
       "type": "series",
       "name": "Love Always",
@@ -840,7 +854,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/k5zMt469A1giYBHqT4hPyNBJfs4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vHTeuhtrMvQYSf6iGcafWiNSpOi.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "8.0",
+      "imdbRating": "7.5",
       "genres": [
         "Drama"
       ],
@@ -1036,21 +1050,6 @@
         "Mystery"
       ],
       "description": "An anthology of five stories that follow characters who experience supernatural occurrences through material objects around them."
-    },
-    {
-      "id": "tt35890488",
-      "type": "series",
-      "name": "Ammuchi",
-      "poster": "https://image.tmdb.org/t/p/w500/hQJ0SNBL8lOzRIICubDW09FIj2f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dqu6ygkAErPZ10AtrxPfwKghlEL.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "10.0",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Drama"
-      ],
-      "description": "Whenever Arun Goes To Kodangipalayam, Problems Arise And Ammuchi Tends To Seamlessly Solve It In The End. So, What Problem Did He Create Now?"
     }
   ]
 }
