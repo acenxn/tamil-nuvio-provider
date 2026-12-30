@@ -1,17 +1,17 @@
 /**
  * movierulz.js
  *
- * Nuvio provider for 5movierulz.boutique (Tamil, Telugu, Malayalam, Hindi & Hollywood movies).
- * Exports: { getStreams }
+ * Nuvio provider for 5movierulz.equipment (Tamil & Tamil-dubbed movies only).
+ * Exports: { name, getStreams }
  *
  * Note: The site's search endpoint (/?s= and /search_movies?s=) is gated by a Cloudflare
- * challenge, so this provider discovers movies via the open, Cloudflare-cached category
- * listing pages (/category/<lang>-featured, /category/<lang>-movies-<year>) selected from
- * TMDB's original_language and release year.
+ * challenge, so this provider discovers movies via the open, Cloudflare-cached Tamil
+ * category listing pages (/category/tamil-featured, /category/tamil-movies-<year>)
+ * and strictly filters posts and StreamVin audio tracks to Tamil audio.
  *
  * Hosts extracted from each movie page (`var locations = [...]` + `a.stream-link-btn`):
  *   streamvin.com/video/<hash>   FirePlayer POST /player/index.php?data=<hash>&do=getVideo
- *                                -> multi-audio HLS master.m3u8 (Tamil/Hindi/Malayalam/Kannada)
+ *                                -> HLS master.m3u8 (verified to contain Tamil audio if tracks are listed)
  *   *.vcdnlare.com/v/<id>        plain HTML <video><source src="..."/> -> HLS playlist
  *   minochinos.com/f/<id>        VidHide/Filelions packed eval(p,a,c,k,e,d) -> HLS master
  */
@@ -105,38 +105,24 @@ function yearOf(s) { const m = String(s).match(/\b(19|20)\d{2}\b/); return m ? +
 
 // ── Category discovery (no Cloudflare-challenged search endpoint) ────────────
 
-const LANG_CATEGORIES = {
-  ta: { featured: "tamil-featured", yearly: "tamil-movies-" },
-  te: { featured: "telugu-featured", yearly: "telugu-movies-" },
-  ml: { featured: "malayalam-featured", yearly: "malayalam-movies-" },
-  hi: { featured: "bollywood-featured", yearly: "bollywood-movies-" },
-  en: { featured: "hollywood-featured", yearly: "hollywood-movies-" },
-};
-
 const LISTING_CACHE_TTL_MS = 15 * 60 * 1000;
 const listingCache = {};
 
+function isTamilPost(item) {
+  if (!item) return false;
+  return /\btamil\b/i.test(item.title || "") || /-tamil(?:-[a-z0-9-]+)?\.html$/i.test(item.url || "");
+}
+
 function categoryUrlsFor(info) {
-  const urls = [];
-  const add = (u) => { if (urls.indexOf(u) < 0) urls.push(u); };
-  const lang = LANG_CATEGORIES[info.lang];
-  if (lang) {
-    add(`${BASE_URL}/category/${lang.featured}`);
-    add(`${BASE_URL}/category/${lang.featured}/page/2`);
-    add(`${BASE_URL}/category/${lang.featured}/page/3`);
-    if (info.year) {
-      add(`${BASE_URL}/category/${lang.yearly}${info.year}`);
-      add(`${BASE_URL}/category/${lang.yearly}${info.year}/page/2`);
-    }
-    // Dubbed releases sometimes appear on Tamil featured even when original_language is Telugu/Hindi/Malayalam.
-    if (info.lang !== "ta") add(`${BASE_URL}/category/tamil-featured`);
-  } else {
-    add(`${BASE_URL}/category/tamil-featured`);
-    add(`${BASE_URL}/featured`);
-    add(`${BASE_URL}/category/telugu-featured`);
-    add(`${BASE_URL}/category/bollywood-featured`);
-    add(`${BASE_URL}/category/malayalam-featured`);
-    add(`${BASE_URL}/category/hollywood-featured`);
+  const urls = [
+    `${BASE_URL}/category/tamil-featured`,
+    `${BASE_URL}/category/tamil-featured/page/2`,
+    `${BASE_URL}/category/tamil-featured/page/3`,
+  ];
+  if (info && info.year) {
+    urls.push(`${BASE_URL}/category/tamil-movies-${info.year}`);
+    urls.push(`${BASE_URL}/category/tamil-movies-${info.year}/page/2`);
+    urls.push(`${BASE_URL}/category/tamil-movies-${info.year}/page/3`);
   }
   return urls;
 }
@@ -183,6 +169,7 @@ async function findPost(info) {
 
   for (const items of pages) {
     for (const r of items) {
+      if (!isTamilPost(r)) continue;
       const cleanedSite = siteTitle(r.title);
       for (const t of info.titles) {
         let score = titleSimilarity(t, cleanedSite);
@@ -324,6 +311,7 @@ async function extractStreamVin(embedUrl) {
   if (!check.ok) return [];
   const text = await check.text();
   if (!/#EXTM3U/.test(text)) return [];
+  const hlsSpecs = extractHlsMasterSpecs(text);
   let bestQ = "Auto";
   const rRe = /RESOLUTION=(\d+)x(\d+)/gi;
   let rm;
@@ -332,10 +320,37 @@ async function extractStreamVin(embedUrl) {
     if ((QUALITY_RANK[q] || 0) > (QUALITY_RANK[bestQ] || 0)) bestQ = q;
   }
   const audioNames = [];
-  const aRe = /#EXT-X-MEDIA:[^\r\n]*TYPE=AUDIO[^\r\n]*NAME="([^"]+)"/gi;
-  let am;
-  while ((am = aRe.exec(text))) if (audioNames.indexOf(am[1]) < 0) audioNames.push(am[1]);
-  return [{ url: master, quality: bestQ, headers, host: "StreamVin", kind: "m3u8", audio: audioNames.join(", ") }];
+  let audioCount = 0;
+  let hasTamil = false;
+  const lines = text.split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (!/^#EXT-X-MEDIA:/i.test(line) || !/\bTYPE=AUDIO\b/i.test(line)) continue;
+    audioCount++;
+    const nameM = line.match(/\bNAME="([^"]+)"/i);
+    const langM = line.match(/\bLANGUAGE="([^"]+)"/i);
+    const nameVal = nameM ? nameM[1].trim() : "";
+    const langVal = langM ? langM[1].trim() : "";
+    if (/\b(?:tamil|tam|ta)\b/i.test(`${nameVal} ${langVal}`)) hasTamil = true;
+    const display = nameVal || (/\b(?:tamil|tam|ta)\b/i.test(langVal) ? "Tamil" : langVal);
+    if (display && audioNames.indexOf(display) < 0) audioNames.push(display);
+  }
+  // Strict Tamil filter: reject any playlist that explicitly declares audio tracks without Tamil
+  if (audioCount > 0 && !hasTamil) return [];
+  const taIdx = audioNames.findIndex((n) => /\b(?:tamil|tam|ta)\b/i.test(n));
+  if (taIdx > 0) {
+    const taName = audioNames.splice(taIdx, 1)[0];
+    audioNames.unshift(taName);
+  }
+  return [{
+    url: master,
+    quality: bestQ,
+    headers,
+    host: "StreamVin",
+    kind: "m3u8",
+    audio: audioNames.length ? audioNames.join(", ") : "Tamil",
+    hlsSpecs,
+  }];
 }
 
 // Streamlare / vcdnlare: plain HTML <source src="https://hls2.vcdnx.com/hls/...">
@@ -407,6 +422,7 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
     const fmt = (s) => {
       const releaseMeta = [s.hlsSpecs, post.title].filter(Boolean).join(" ");
       const specs = parseMediaSpecs(releaseMeta, { container: "HLS", quality: s.quality });
+      const audioLabel = s.audio || "Tamil";
       return {
         name: `MovieRulz [${s.host}] (${s.quality})`,
         title: post.title,
@@ -415,10 +431,10 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
           `🎞️ ${specs.video.join(" • ")}`,
           specs.audio.length ? `🔊 ${specs.audio.join(" • ")}` : "",
           `⚡ Source: MovieRulz • ${s.host}`,
-          s.audio ? `🎧 Audio: ${s.audio}` : "",
+          `🎧 Audio: ${audioLabel}`,
         ].filter(Boolean).join("\n"),
         url: s.url,
-        quality: s.audio ? `${s.quality} • HLS • ${s.host}\n🎧 ${s.audio}` : `${s.quality} • HLS • ${s.host}`,
+        quality: `${s.quality} • HLS • ${s.host}\n🎧 ${audioLabel}`,
         releaseMeta: releaseMeta || undefined,
         headers: s.headers,
         subtitles: [],
@@ -455,8 +471,17 @@ async function getStreamsInner(tmdbId, mediaType, season, episode, partial) {
 const OVERALL_DEADLINE_MS = 25000;
 function qRank(q) { return QUALITY_RANK[(String(q || "").match(/\b(2160p|1440p|1080p|720p|480p|360p|240p)\b/i) || [])[1]] || 0; }
 function byQuality(list) { return list.slice().sort((a, b) => qRank(b.quality) - qRank(a.quality)); }
-function getStreams(tmdbId, mediaType, season, episode) {
+function getStreams(tmdbId, mediaType, season, episode, onStream) {
   const partial = [];
+  if (typeof onStream === "function") {
+    const origPush = partial.push.bind(partial);
+    partial.push = function () {
+      for (let i = 0; i < arguments.length; i++) {
+        try { onStream(arguments[i]); } catch (e) {}
+      }
+      return origPush.apply(partial, arguments);
+    };
+  }
   return new Promise((resolve) => {
     const timer = setTimeout(() => resolve(byQuality(partial)), OVERALL_DEADLINE_MS);
     getStreamsInner(tmdbId, mediaType, season, episode, partial).then(

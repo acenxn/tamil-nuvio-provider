@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/acenxn/tamil-nuvio-provider/refs/heads/main/ma
 | **MoviesHunt** | ✅ Active | Movies, TV | Tamil, Multi |
 | **MalluMV** | ✅ Active | Movies | Tamil, Dubbed |
 | **Moviesda** | ✅ Active | Movies | Tamil |
-| **MovieRulz** | ✅ Active | Movies | Tamil, Multi |
+| **MovieRulz** | ✅ Active | Movies | Tamil |
 | **TamilGun** | ✅ Active | Movies | Tamil |
 | **TamilYogi** | ✅ Active | Movies, TV | Tamil |
 | **TamilCrow** | ✅ Active | Movies | Tamil |

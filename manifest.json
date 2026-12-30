@@ -1,6 +1,6 @@
 {
   "name": "Tamil Nuvio Provider",
-  "version": "1.0.60",
+  "version": "1.0.61",
   "scrapers": [
     {
       "id": "animesalt",
@@ -153,8 +153,8 @@
     {
       "id": "movierulz",
       "name": "MovieRulz",
-      "description": "MovieRulz (5movierulz.equipment) - Tamil, Telugu, Malayalam, Hindi & Hollywood movies; HLS via StreamVin (multi-audio), Streamlare and Filelions",
-      "version": "1.0.25",
+      "description": "MovieRulz (5movierulz.equipment) - Tamil & Tamil-dubbed movies; HLS via StreamVin, Streamlare and Filelions",
+      "version": "1.0.26",
       "author": "Deepakraj1207",
       "supportedTypes": [
         "movie"
@@ -166,19 +166,13 @@
       ],
       "logo": "https://www.google.com/s2/favicons?domain=5movierulz.equipment&sz=128",
       "contentLanguage": [
-        "ta",
-        "te",
-        "ml",
-        "hi",
-        "en"
+        "ta"
       ],
       "category": "tamil",
       "maxResolution": "1080p",
       "tags": [
         "Tamil",
-        "Telugu",
-        "Malayalam",
-        "Hindi",
+        "Dubbed",
         "Movies",
         "M3U8"
       ]
