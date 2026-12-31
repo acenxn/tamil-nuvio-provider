@@ -229,7 +229,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "genres": [
         "Animation",
         "Science Fiction",
@@ -544,20 +544,19 @@
       "description": "An emotional journey of a prison warden, driven by a personal vendetta while keeping up to a promise made years ago, recruits inmates to commit outrageous crimes that shed light on corruption and injustice, in an attempt to get even with his past,  and that leads him to an unexpected reunion."
     },
     {
-      "id": "tt2056785",
+      "id": "tt4154796",
       "type": "movie",
-      "name": "Wildwood",
-      "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "releaseInfo": "2026",
+      "name": "Avengers: Endgame",
+      "poster": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "releaseInfo": "2019",
       "imdbRating": "8.2",
       "genres": [
-        "Animation",
-        "Fantasy",
         "Adventure",
-        "Family"
+        "Science Fiction",
+        "Action"
       ],
-      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
+      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
     },
     {
       "id": "tt29540862",
@@ -574,19 +573,20 @@
       "description": "A man inherits a palace in rural Mangalpur and plans his sister's wedding there, but strange supernatural events and panicked locals force him to investigate the property's mysterious past."
     },
     {
-      "id": "tt4154796",
+      "id": "tt2056785",
       "type": "movie",
-      "name": "Avengers: Endgame",
-      "poster": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "releaseInfo": "2019",
+      "name": "Wildwood",
+      "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "releaseInfo": "2026",
       "imdbRating": "8.2",
       "genres": [
+        "Animation",
+        "Fantasy",
         "Adventure",
-        "Science Fiction",
-        "Action"
+        "Family"
       ],
-      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
     },
     {
       "id": "tt2631186",
@@ -1414,18 +1414,18 @@
       "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named."
     },
     {
-      "id": "tt2178470",
+      "id": "tt2461132",
       "type": "movie",
-      "name": "Yeh Jawaani Hai Deewani",
-      "poster": "https://image.tmdb.org/t/p/w500/em39H81XLCDgXsI7V4IcBZseEO6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hvaSiRRM93aCSzTmKlY4sHERL0S.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.3",
+      "name": "Happy New Year",
+      "poster": "https://image.tmdb.org/t/p/w500/5kv0trpR00030JmZbLnLMBKIrtD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k3OfhFR2ej3RC4Ec5xOjVJz9Hta.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.1",
       "genres": [
-        "Romance",
+        "Crime",
         "Comedy"
       ],
-      "description": "On a trekking trip, an introverted Naina falls for a charming ex-classmate, whose thirst for adventure drives them apart. Years later, their paths cross again."
+      "description": "Six would-be thieves enter a prestigious dance competition as a cover for their larger goal of pulling off a major heist."
     },
     {
       "id": "tt18259538",
@@ -1444,19 +1444,18 @@
       "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve."
     },
     {
-      "id": "tt20850406",
+      "id": "tt2178470",
       "type": "movie",
-      "name": "Sita Ramam",
-      "poster": "https://image.tmdb.org/t/p/w500/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/28EqsZDeEAy4VMZfrYbiyJZznKn.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
+      "name": "Yeh Jawaani Hai Deewani",
+      "poster": "https://image.tmdb.org/t/p/w500/em39H81XLCDgXsI7V4IcBZseEO6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hvaSiRRM93aCSzTmKlY4sHERL0S.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3",
       "genres": [
-        "History",
         "Romance",
-        "Drama"
+        "Comedy"
       ],
-      "description": "Afreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter."
+      "description": "On a trekking trip, an introverted Naina falls for a charming ex-classmate, whose thirst for adventure drives them apart. Years later, their paths cross again."
     },
     {
       "id": "tt9419884",

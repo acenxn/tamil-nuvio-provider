@@ -176,6 +176,22 @@
       "description": "One day, Usagi Tsukino, clumsy 2nd-year middle school student, stumbles upon a talking cat named Luna. Luna tells her that she is destined to be Sailor Moon, \"champion of love and justice\", and she must search for the fabled Moon Princess. Usagi finds friends that turn out to be destined senshi as well, and together they fight to save the world from the certain doom brought upon by the Dark Kingdom."
     },
     {
+      "id": "tt1480925",
+      "type": "series",
+      "name": "Monogatari",
+      "poster": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure."
+    },
+    {
       "id": "tt12343534",
       "type": "series",
       "name": "JUJUTSU KAISEN",
@@ -204,22 +220,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Naruto Uzumaki, a mischievous adolescent ninja, struggles as he searches for recognition and dreams of becoming the Hokage, the village's leader and strongest ninja."
-    },
-    {
-      "id": "tt1480925",
-      "type": "series",
-      "name": "Monogatari",
-      "poster": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure."
     },
     {
       "id": "tt0988824",
@@ -800,21 +800,6 @@
         "Drama"
       ],
       "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
-    },
-    {
-      "id": "tt0068792",
-      "type": "series",
-      "name": "Science Ninja Team Gatchaman",
-      "poster": "https://image.tmdb.org/t/p/w500/9qPFWl6LUbA18kBkV6Hi19Pi0Tf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
-      "releaseInfo": "1972",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Science Ninja Team Gatchaman is a five-member superhero team that is composed of the main characters in several anime created by Tatsuo Yoshida and originally produced in Japan by Tatsunoko Productions and later adapted into several English-language versions. It is also known by the abbreviated name Gatchaman.\n\nThe original series, produced in 1972, was eponymously named Kagaku Ninja Tai Gatchaman and is most well known to the English-speaking world as the adaptation titled Battle of the Planets. The series received additional English adaptations with G-Force: Guardians of Space and ADV Films' uncut 2005 release. Tatsunoko also uses the official translation Science Commando Gatchaman, as shown in numerous related products and media. Because the English-language versions are notoriously inconsistent not only with one another but also with the original Japanese series, viewers most familiar with the English versions often experience some confusion upon re-examining the series after a long hiatus.\n\nThe original 1972 Kagaku Ninja Tai Gatchaman series was followed by an animated film, two sequel series, Gatchaman II, and Gatchaman Fighter. In the 90's, episodes from both series were dubbed into English by Saban as Eagle Riders. In 1994, the original series was remade as a condensed OVA series."
     },
     {
       "id": "tt7326322",
@@ -1536,6 +1521,21 @@
         "Action & Adventure"
       ],
       "description": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family."
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://image.tmdb.org/t/p/w500/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost."
     }
   ]
 }

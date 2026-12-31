@@ -19,7 +19,7 @@
       "type": "movie",
       "name": "Irandu Vaanam",
       "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
       "releaseInfo": "2026",
       "imdbRating": "9.7",
       "genres": [
@@ -192,6 +192,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "10.0",
       "genres": [
         "Romance",
         "Comedy",
@@ -690,7 +691,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/r86ozGJdc85H0rWLnqhEBOqajsq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8iG6naruSFn4CuSWB01F0JuImCc.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.1",
+      "imdbRating": "6.3",
       "genres": [
         "Comedy",
         "Romance",
