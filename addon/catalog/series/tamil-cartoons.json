@@ -1339,37 +1339,6 @@
       "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!"
     },
     {
-      "id": "tt2180201",
-      "type": "series",
-      "name": "Daa! Daa! Daa! UFO Baby",
-      "poster": "https://image.tmdb.org/t/p/w500/s9SmF9cEg8HATdjGv56ysy4PgIe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1lIwuFEKNiykZwxKbGjalCq8GSL.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Daa! Daa! Daa! UFO Baby is a Japanese children's animated television series produced by J.C.Staff, Directed by Hiroaki Sakurai, and was aired on NHK-BS2 from March 28, 2000 to February 26, 2002."
-    },
-    {
-      "id": "tt0853174",
-      "type": "series",
-      "name": "Kikoriki",
-      "poster": "https://image.tmdb.org/t/p/w500/cR5Jzs1JpfIkVZGAGJPkLm85pKC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/trRaDnVmmzCxjO1nLUH8Jr8bruk.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Family"
-      ],
-      "description": "The Smeshariki are stylized rounded animals. Each of the nine characters has a unique personality and a range of interests with no negative characters among them. Plots are built not on the battle of opposing forces but on the unexpected situations the animated characters stumble upon in their interactions deemed similar to the ones that children may encounter in their everyday lives. Many of the topics foreground the guidance that friendship and community provide to the individual making his or her way in the world. Complex themes and specific cultural references place this cartoon firmly within the Russian tradition of animation. Much attention was devoted to the humor in the series, some of which has attracted adults as well."
-    },
-    {
       "id": "tt2230557",
       "type": "series",
       "name": "Glitter Force",
@@ -1386,6 +1355,78 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Candy, a fairy from Märchenland follows the shining light that leads to the five legendary PreCure warriors in order to fight Bad End Kingdom villains who are trying to vanquish the entire world to the “Worst Ending."
+    },
+    {
+      "id": "tt3432210",
+      "type": "series",
+      "name": "Yo-kai Watch",
+      "poster": "https://image.tmdb.org/t/p/w500/k8EM9rl22UAGtR2YUHNHsnMWggn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wuhvEfQpyPC82NdGqGutWsHPDlO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "After elementary schooler Keita Amano (Nate Adams) frees a Yo-kai butler named Whisper, he is granted a special watch that allows him to see the Yo-kai causing trouble all around him."
+    },
+    {
+      "id": "tt0112221",
+      "type": "series",
+      "name": "Wedding Peach",
+      "poster": "https://image.tmdb.org/t/p/w500/e304jgLE7y3Z7CPsxJoJm2ZW40s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gzMbvJGbLlKYdByV73xaH1TUkZX.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Action & Adventure",
+        "Drama",
+        "Kids",
+        "Family"
+      ],
+      "description": "Wedding Peach is a Japanese magical girl anime series created by Kunihiko Yuyuma, and was aired on TV Tokyo from April 5, 1995 to March 27, 1996."
+    },
+    {
+      "id": "tt4621212",
+      "type": "series",
+      "name": "Glitter Force Doki Doki",
+      "poster": "https://image.tmdb.org/t/p/w500/zr54XYhlqo5yE9Ue3LiBAu4zl4i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tWmvSuFN5dIad2R1PRXagBberYY.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Family",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Thanks to Sharuru, a fairy from the Trump Kingdom, and the power of mysterious accessories called Cure Lovies, Mana transforms into Cure Heart! Mana, her close friend Rikka, her high-class childhood friend Alice, and the enigmatic, cool super idol singer Makoto all become legendary saviors. Together, they purify the Jikochu, who have forgotten about love!"
+    },
+    {
+      "id": "tt0293731",
+      "type": "series",
+      "name": "Medabots",
+      "poster": "https://image.tmdb.org/t/p/w500/x4bQto8Jsphbd0VxLKcvqDQS0Mj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wbrbdpdEBuNCtgiqL9xObpma1zu.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Set in the near future, Medabots revolves around the super charged battling adventures of a group of kids and their pet robots. Fueled with artificial intelligence and a specialized arsenal of high powered weapons, Medabots compete against each other in exciting Robattles, with the winners acquiring Medaparts from the defeated Medabot.\n\nWith over 370 unique robots ready to Robattle, Medabots is filled with explosive adventures in a world where kids have the ultimate power. But more than anything else, these challenges are about courage and mind power, where the soul of the Medafighter and Medabot combine to emerge victorious."
     },
     {
       "id": "tt3213642",
@@ -1405,23 +1446,20 @@
       "description": "Sei Iori is a Gunpla builder whose family runs a hobby shop in a small town. He aspires to be a Gunpla Battle champion like his father, but despite his exceptional building skills, he lacks the combat abilities to compete with other contestants. Then one day, he meets a mysterious boy named Reiji, who helps him improve his confidence in participating in Gunpla Battles. Together, Sei and Reiji battle their way to the 7th Gunpla Battle World Tournament."
     },
     {
-      "id": "tt4415288",
+      "id": "tt0122834",
       "type": "series",
-      "name": "Mermaid Melody: Pichi Pichi Pitch",
-      "poster": "https://image.tmdb.org/t/p/w500/5oBVsHvSjYGULRI68yuTkUQpQOm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mMdQssCoupVTmOWz7thJeSURimh.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
+      "name": "Samurai Pizza Cats",
+      "poster": "https://image.tmdb.org/t/p/w500/zQ4lohCOwaxb9T8VofAw2SkudxO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wZrUquHF7N20jzORTIpWwOm6B9z.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
-        "Kids",
-        "Drama",
-        "Sci-Fi & Fantasy",
         "Comedy",
-        "Family",
-        "Action & Adventure"
+        "Action & Adventure",
+        "Kids"
       ],
-      "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
+      "description": "The setting is a Japanese looking village named \"Little Tokyo\"  where the Pizza Cats run a pizza fast food business. Little Tokyo is  populated by all kinds of animals. The official governor of the town is  the Emperor, but since he has gone bananas a council takes care of the  well-being of the village. One of the members of this council is called  Seymour \"Big\" Cheese, who secretly wishes to take over control of the  village. The pizza take away restaurant is merely a cover for their true  job... Whenever evil is afoot, the Pizza Cats are launched towards the  danger from the gun-lookalike clock tower that emerges from the top of  their restaurant."
     },
     {
       "id": "tt0218775",
@@ -1456,54 +1494,53 @@
       "description": "A phenomenon known as the Merge has caused many legendary realms to suddenly combine into one, but their union is unstable. A Spinjitzu Ninja Master must train a new generation of heroes to help find Elemental Dragons who can save the planet before the forces of evil use the same dragon energy to destroy this new world."
     },
     {
-      "id": "tt4558858",
+      "id": "tt0469008",
       "type": "series",
-      "name": "New Looney Tunes",
-      "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.1",
+      "name": "Tokyo Mew Mew",
+      "poster": "https://image.tmdb.org/t/p/w500/vEBuze5ULPfMYfMX8BYuVa2moRs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ijLRv7VZzLhYiEt7UiBQowlVscr.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.6",
       "genres": [
         "Animation",
-        "Comedy",
-        "Family",
-        "Kids"
-      ],
-      "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
-    },
-    {
-      "id": "tt0112221",
-      "type": "series",
-      "name": "Wedding Peach",
-      "poster": "https://image.tmdb.org/t/p/w500/e304jgLE7y3Z7CPsxJoJm2ZW40s.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gzMbvJGbLlKYdByV73xaH1TUkZX.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Action & Adventure",
-        "Drama",
         "Kids",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Comedy",
         "Family"
       ],
-      "description": "Wedding Peach is a Japanese magical girl anime series created by Kunihiko Yuyuma, and was aired on TV Tokyo from April 5, 1995 to March 27, 1996."
+      "description": "On her first date with the cutest boy in school, Ichigo is zapped by a  mysterious ray that scrambles her DNA with that of the endangered Iriomote wildcat. The next day, Ichigo discovers that she has developed the agility (and occasionally the ears and tail) of a cat, as well as the power to transform into a pink-haired superheroine, Mew Ichigo. She and four other girls, each endowed with the genes of a different \"Red Data\" animal, have been selected for the top-secret Mew Project, which aims to protect the Earth from an alien menace known as Deep Blue."
     },
     {
-      "id": "tt1710177",
+      "id": "tt0094469",
       "type": "series",
-      "name": "Octonauts",
-      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.1",
+      "name": "Garfield and Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
       "genres": [
         "Animation",
-        "Kids",
-        "Action & Adventure"
+        "Comedy",
+        "Kids"
       ],
-      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
+      "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
+    },
+    {
+      "id": "tt0296386",
+      "type": "series",
+      "name": "The Wonderful Adventures of Nils",
+      "poster": "https://image.tmdb.org/t/p/w500/psIEYGliWH1quWZrKp92DJjtlvA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wreYhZYOxnTi3g2WYCHafdeggKo.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Nils Holgersson is a young boy on a farm who is cruel to the animals. But when he catches the farm's little goblin it becomes one prank too many. He is magically shrunk and suddenly the farm animals are out for revenge. He flees on the back of the goose Morten and they join up with a flock of wild geese. Together they travel all over Sweden, with Nils hoping to find a way to become big again."
     },
     {
       "id": "tt0892700",
@@ -1522,86 +1559,50 @@
       "description": "The adventures of four penguins—Skipper, Kowalski, Private, and Rico, who perform various commando-like missions to protect their home in the Central Park Zoo. The penguins often have to deal with problems caused, or made worse, by their zoo neighbors, King Julien XIII (a ring-tailed lemur), Maurice (an aye-aye), and Mort (a mouse lemur)."
     },
     {
-      "id": "tt0094469",
+      "id": "tt0283226",
       "type": "series",
-      "name": "Garfield and Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
-    },
-    {
-      "id": "tt4621212",
-      "type": "series",
-      "name": "Glitter Force Doki Doki",
-      "poster": "https://image.tmdb.org/t/p/w500/zr54XYhlqo5yE9Ue3LiBAu4zl4i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tWmvSuFN5dIad2R1PRXagBberYY.jpg",
-      "releaseInfo": "2013",
+      "name": "Totally Spies!",
+      "poster": "https://image.tmdb.org/t/p/w500/w4JZDCrWxDhO5wKUeTvVHSzaTDk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg",
+      "releaseInfo": "2002",
       "imdbRating": "7.4",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Family",
         "Kids",
-        "Sci-Fi & Fantasy"
+        "Comedy",
+        "Action & Adventure"
       ],
-      "description": "Thanks to Sharuru, a fairy from the Trump Kingdom, and the power of mysterious accessories called Cure Lovies, Mana transforms into Cure Heart! Mana, her close friend Rikka, her high-class childhood friend Alice, and the enigmatic, cool super idol singer Makoto all become legendary saviors. Together, they purify the Jikochu, who have forgotten about love!"
+      "description": "Totally Spies! depicts three girlfriends 'with an attitude' who have to cope with their daily lives at high school as well as the unpredictable pressures of international espionage. They confront the most intimidating - and demented - of villains, each with their own special agenda for demonic, global rude behavior."
     },
     {
-      "id": "tt0122834",
+      "id": "tt0388650",
       "type": "series",
-      "name": "Samurai Pizza Cats",
-      "poster": "https://image.tmdb.org/t/p/w500/zQ4lohCOwaxb9T8VofAw2SkudxO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wZrUquHF7N20jzORTIpWwOm6B9z.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "8.2",
+      "name": "Transformers: Energon",
+      "poster": "https://image.tmdb.org/t/p/w500/bNoznz2CDSWbarJ1NuT0m6zU2SP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hp8sSFPnh8n0BPkGRlRUzlsEUcb.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.8",
       "genres": [
-        "Animation",
-        "Comedy",
         "Action & Adventure",
+        "Animation",
         "Kids"
       ],
-      "description": "The setting is a Japanese looking village named \"Little Tokyo\"  where the Pizza Cats run a pizza fast food business. Little Tokyo is  populated by all kinds of animals. The official governor of the town is  the Emperor, but since he has gone bananas a council takes care of the  well-being of the village. One of the members of this council is called  Seymour \"Big\" Cheese, who secretly wishes to take over control of the  village. The pizza take away restaurant is merely a cover for their true  job... Whenever evil is afoot, the Pizza Cats are launched towards the  danger from the gun-lookalike clock tower that emerges from the top of  their restaurant."
+      "description": "Years after \"Transformers Armada\", the Autobots continue to battle the Decepticons to prevent the resurrection of Unicron."
     },
     {
-      "id": "tt0293731",
+      "id": "tt1710177",
       "type": "series",
-      "name": "Medabots",
-      "poster": "https://image.tmdb.org/t/p/w500/x4bQto8Jsphbd0VxLKcvqDQS0Mj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wbrbdpdEBuNCtgiqL9xObpma1zu.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.3",
+      "name": "Octonauts",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.1",
       "genres": [
-        "Sci-Fi & Fantasy",
         "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Kids"
+        "Kids",
+        "Action & Adventure"
       ],
-      "description": "Set in the near future, Medabots revolves around the super charged battling adventures of a group of kids and their pet robots. Fueled with artificial intelligence and a specialized arsenal of high powered weapons, Medabots compete against each other in exciting Robattles, with the winners acquiring Medaparts from the defeated Medabot.\n\nWith over 370 unique robots ready to Robattle, Medabots is filled with explosive adventures in a world where kids have the ultimate power. But more than anything else, these challenges are about courage and mind power, where the soul of the Medafighter and Medabot combine to emerge victorious."
-    },
-    {
-      "id": "tt3559124",
-      "type": "series",
-      "name": "The Tom and Jerry Show",
-      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
+      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
     }
   ]
 }

@@ -4,7 +4,7 @@
       "id": "tt38192494",
       "type": "movie",
       "name": "Scene",
-      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.9",
@@ -62,7 +62,7 @@
       "id": "tt44090278",
       "type": "movie",
       "name": "Baththa",
-      "poster": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/A1lp9gdy1kr3HtmNBUPGxSydiBJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
       "releaseInfo": "2026",
       "imdbRating": "8.3",
@@ -590,22 +590,6 @@
       "description": "A family from the underprivileged class is on the run after the teenaged son kills a rich man from the upper caste. Can the pacifist father be able to save his hot-blooded son?"
     },
     {
-      "id": "tt22444570",
-      "type": "movie",
-      "name": "Ponniyin Selvan: Part II",
-      "poster": "https://image.tmdb.org/t/p/w500/1fMM5yjLYJNfO3CSQBpfC1kqeIK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dWwcwqAOkS6e4GCRJ5fC9iSVx9O.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "History",
-        "Drama"
-      ],
-      "description": "968 AD. The Pandyan assassins gather once again to destroy the Chola dynasty. Now the mighty Chola princes must fight the Pandyas, the Rashtrakutas and other Chola enemies who have joined forces. Also, at play are the rumours of Ponniyin Selvan’s death at sea, the powerful Pazhuvettarayar’s betrayal, and the tragic destiny of Aditha Karikalan, whose heart was long lost to the vengeful Nandini."
-    },
-    {
       "id": "tt26936666",
       "type": "movie",
       "name": "Vettaiyan",
@@ -666,21 +650,6 @@
       "description": "A once decorated member of the Special Anti-Terrorism Squad (SATS) is called back into action by his former colleagues for an important mission, setting him on a dangerous collision course with his own past."
     },
     {
-      "id": "tt12472554",
-      "type": "movie",
-      "name": "Mahaan",
-      "poster": "https://image.tmdb.org/t/p/w500/rHcwUUy3gRVUEUepYOd7xkesiNf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oSyVAH0o7nv6sMHhZUgDqxhpFHX.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
-      "genres": [
-        "Crime",
-        "Action",
-        "Drama"
-      ],
-      "description": "A man's family leaves him when he strays from the path of ideological living in his search for personal freedom. However, as he realizes his ambitions, he also misses the presence of his son in his life. Having fulfilled his dream of becoming a billionaire, does life give him a second chance to be a father?"
-    },
-    {
       "id": "tt5440700",
       "type": "movie",
       "name": "Theri",
@@ -694,6 +663,20 @@
         "Thriller"
       ],
       "description": "When an honest cop, Vijay Kumar's family is ruthlessly slaughtered by a politician and his aides, he decides to change his identity and commits his life to bring his daughter up in a serene atmosphere. But some freak events end up compromising his identity and what he does to save his daughter and avenge the death of his family unfurls as Theri."
+    },
+    {
+      "id": "tt11998558",
+      "type": "movie",
+      "name": "Varisu",
+      "poster": "https://image.tmdb.org/t/p/w500/iMUIsV6u0pPqfv1j8tGxbJw40sw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fjd6RKx4Zh8UKQfjpSSkM53eJw6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.0",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "description": "Vijay, The prodigal son of business tycoon Rajendran agrees to take over the reins of the business, much to the chagrin of his brothers. But can Vijay prove himself to be a worthy varisu and also reunite his now-broken family?"
     },
     {
       "id": "tt8959820",
@@ -855,20 +838,6 @@
       "description": "A young politician finds himself in a position where he has to contest against his girlfriend, who is ambitious. Circumstances force his look-alike twin to also get involved in this political battle."
     },
     {
-      "id": "tt11998558",
-      "type": "movie",
-      "name": "Varisu",
-      "poster": "https://image.tmdb.org/t/p/w500/iMUIsV6u0pPqfv1j8tGxbJw40sw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fjd6RKx4Zh8UKQfjpSSkM53eJw6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.0",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "description": "Vijay, The prodigal son of business tycoon Rajendran agrees to take over the reins of the business, much to the chagrin of his brothers. But can Vijay prove himself to be a worthy varisu and also reunite his now-broken family?"
-    },
-    {
       "id": "tt0119385",
       "type": "movie",
       "name": "Iruvar",
@@ -896,23 +865,6 @@
         "Fantasy"
       ],
       "description": "An ornithologist who commits suicide returns as fifth force to wreack vengeance on mankind for harming birds with mobile phone radiation. The only thing that is standing in his way is 2.0, the upgraded version of Chitti, the robot."
-    },
-    {
-      "id": "tt18926098",
-      "type": "movie",
-      "name": "Vidaamuyarchi",
-      "poster": "https://image.tmdb.org/t/p/w500/yx7AYFLoupzBfdfEAlDFuOiei2A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k4cFld0vF83NSCWICwQpBKE0d34.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.1",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery",
-        "Thriller",
-        "Crime"
-      ],
-      "description": "While struggling with his broken marriage, Arjun is pulled into a desperate search for his wife, Kayal, when she goes missing during a road trip."
     },
     {
       "id": "tt9635540",
@@ -961,21 +913,6 @@
       "description": "A simple man's search for success leads him to rediscover his roots."
     },
     {
-      "id": "tt5959980",
-      "type": "movie",
-      "name": "Vada Chennai",
-      "poster": "https://image.tmdb.org/t/p/w500/tl3WcNY41um1OOsjr3z6eqK31yN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m6VG14fAMqrvsXBoRlMVS38AFhr.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
-    },
-    {
       "id": "tt0326746",
       "type": "movie",
       "name": "Baba",
@@ -1004,6 +941,23 @@
         "Action"
       ],
       "description": "Vasu falls in love with Keerthi, but when he expresses his feelings to her, she turns him down and says that her marriage has already been arranged. He later learns that she is set to marry his close friend Cheenu."
+    },
+    {
+      "id": "tt18926098",
+      "type": "movie",
+      "name": "Vidaamuyarchi",
+      "poster": "https://image.tmdb.org/t/p/w500/yx7AYFLoupzBfdfEAlDFuOiei2A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k4cFld0vF83NSCWICwQpBKE0d34.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "While struggling with his broken marriage, Arjun is pulled into a desperate search for his wife, Kayal, when she goes missing during a road trip."
     },
     {
       "id": "tt0093603",
@@ -1035,19 +989,19 @@
       "description": "Deva works for Arumugam, a smuggler, who has taken care of him for many years. However, when his best friend gets killed, Deva decides to help the police to nab a dangerous drug lord."
     },
     {
-      "id": "tt28508934",
+      "id": "tt12472554",
       "type": "movie",
-      "name": "Kaantha",
-      "poster": "https://image.tmdb.org/t/p/w500/a6A0CvOMUUbQNfgkRSPqf5JMpsU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l6ylNrKhLberlgaLQr4VQXXc6PU.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
+      "name": "Mahaan",
+      "poster": "https://image.tmdb.org/t/p/w500/rHcwUUy3gRVUEUepYOd7xkesiNf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oSyVAH0o7nv6sMHhZUgDqxhpFHX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
       "genres": [
-        "History",
         "Crime",
+        "Action",
         "Drama"
       ],
-      "description": "Set in the backdrop of a film set, in the 1950’s in post colonial Madras, the film is centred around the professional rivalry between a film-maker trying to make his seminal film and the top reigning actor who the director once introduced. The rivalry spirals around the leading actress, a debutante and as the relationship between the three."
+      "description": "A man's family leaves him when he strays from the path of ideological living in his search for personal freedom. However, as he realizes his ambitions, he also misses the presence of his son in his life. Having fulfilled his dream of becoming a billionaire, does life give him a second chance to be a father?"
     },
     {
       "id": "tt0368400",
@@ -1064,20 +1018,35 @@
       "description": "A man struggles to deny his attraction to his twin brother's new bride."
     },
     {
-      "id": "tt15163652",
+      "id": "tt22444570",
       "type": "movie",
-      "name": "Thunivu",
-      "poster": "https://image.tmdb.org/t/p/w500/5Cdi9MFxEGsfphvDxV4TyY4znP6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oeqw3D9a8qyrSNtkZIK1QaCxBMe.jpg",
+      "name": "Ponniyin Selvan: Part II",
+      "poster": "https://image.tmdb.org/t/p/w500/1fMM5yjLYJNfO3CSQBpfC1kqeIK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dWwcwqAOkS6e4GCRJ5fC9iSVx9O.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "5.8",
+      "imdbRating": "6.3",
       "genres": [
         "Action",
-        "Crime",
-        "Thriller",
-        "Comedy"
+        "Adventure",
+        "History",
+        "Drama"
       ],
-      "description": "A gang goes to rob a bank only to find that there's already a criminal mastermind holding it for ransom, but his identities and motives behind the heist remains mysterious. As they plan to collect the bounty and disappear without a trace, their crimes and their past slowly catches up with them."
+      "description": "968 AD. The Pandyan assassins gather once again to destroy the Chola dynasty. Now the mighty Chola princes must fight the Pandyas, the Rashtrakutas and other Chola enemies who have joined forces. Also, at play are the rumours of Ponniyin Selvan’s death at sea, the powerful Pazhuvettarayar’s betrayal, and the tragic destiny of Aditha Karikalan, whose heart was long lost to the vengeful Nandini."
+    },
+    {
+      "id": "tt5959980",
+      "type": "movie",
+      "name": "Vada Chennai",
+      "poster": "https://image.tmdb.org/t/p/w500/tl3WcNY41um1OOsjr3z6eqK31yN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m6VG14fAMqrvsXBoRlMVS38AFhr.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
     },
     {
       "id": "tt7060460",
@@ -1133,6 +1102,22 @@
         "Romance"
       ],
       "description": "A Hindu man and a Muslim woman fall in love in a small village and move to Mumbai, where they have two children. However, growing religious tensions and erupting riots threaten to tear the family apart."
+    },
+    {
+      "id": "tt15163652",
+      "type": "movie",
+      "name": "Thunivu",
+      "poster": "https://image.tmdb.org/t/p/w500/5Cdi9MFxEGsfphvDxV4TyY4znP6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oeqw3D9a8qyrSNtkZIK1QaCxBMe.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.8",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller",
+        "Comedy"
+      ],
+      "description": "A gang goes to rob a bank only to find that there's already a criminal mastermind holding it for ransom, but his identities and motives behind the heist remains mysterious. As they plan to collect the bounty and disappear without a trace, their crimes and their past slowly catches up with them."
     },
     {
       "id": "tt3569782",
@@ -1191,21 +1176,6 @@
         "Crime"
       ],
       "description": "After inspector Dev stirs the reign of Veeraiya, a tribal outlaw, the latter responds by kidnapping his wife, Ragini. While she tries to escape from him, Dev fights many resistances to find her."
-    },
-    {
-      "id": "tt6485666",
-      "type": "movie",
-      "name": "Mersal",
-      "poster": "https://image.tmdb.org/t/p/w500/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7IJE6cNsbXYE2HzZSUQBj0RtUfv.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Action",
-        "Crime"
-      ],
-      "description": "A few individuals in the medical profession are murdered or kidnapped, and the cop investigating the case suspects a doctor and arrests him. But is he the one who is behind these crimes? And why are they being committed?"
     },
     {
       "id": "tt6148156",
@@ -1281,6 +1251,21 @@
       "description": "Two young women with differing views on love find themselves with three suitors in this modern take on Jane Austen's 'Sense and Sensibility' set in Tamil Nadu."
     },
     {
+      "id": "tt28508934",
+      "type": "movie",
+      "name": "Kaantha",
+      "poster": "https://image.tmdb.org/t/p/w500/a6A0CvOMUUbQNfgkRSPqf5JMpsU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l6ylNrKhLberlgaLQr4VQXXc6PU.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "History",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Set in the backdrop of a film set, in the 1950’s in post colonial Madras, the film is centred around the professional rivalry between a film-maker trying to make his seminal film and the top reigning actor who the director once introduced. The rivalry spirals around the leading actress, a debutante and as the relationship between the three."
+    },
+    {
       "id": "tt0242256",
       "type": "movie",
       "name": "Alaipayuthey",
@@ -1351,21 +1336,6 @@
         "Drama"
       ],
       "description": "Based on the Buddhist tale of Angulimala, a dreaded serial killer, Psycho tells the story of a blind man who gets involved in a murder mystery. trying to save his lover from a psychopath who has kidnapped her."
-    },
-    {
-      "id": "tt24226474",
-      "type": "movie",
-      "name": "Jigarthanda DoubleX",
-      "poster": "https://image.tmdb.org/t/p/w500/rlPTdgLfgsSv8WiQXRZ2AVIDwAi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rVrflERUtklZ3xpCERzNogBwAMD.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Drama",
-        "Comedy"
-      ],
-      "description": "A notorious gangster is incited to transform into a film hero and opts for a filmmaker and their project descends into a scenario they had never anticipated."
     },
     {
       "id": "tt0101649",
@@ -1467,6 +1437,36 @@
         "Drama"
       ],
       "description": "The story, set in the backdrop of Nallore, a small town in Thoothukudi District, revolves around Sub-Inspector Durai Singam, a brave and just policeman who serves in his hometown primarily to fulfill his father’s wish. Durai Singam settles every dispute in his town patiently with his words of wisdom and resorts to force only when the situation demands it. Kavya, a city girl who comes on vacation to Nallore, falls in love with Durai Singam. Erimalai, Durai Singam's bumbling colleague and friend, often accompanies him."
+    },
+    {
+      "id": "tt24226474",
+      "type": "movie",
+      "name": "Jigarthanda DoubleX",
+      "poster": "https://image.tmdb.org/t/p/w500/rlPTdgLfgsSv8WiQXRZ2AVIDwAi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rVrflERUtklZ3xpCERzNogBwAMD.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Comedy"
+      ],
+      "description": "A notorious gangster is incited to transform into a film hero and opts for a filmmaker and their project descends into a scenario they had never anticipated."
+    },
+    {
+      "id": "tt11396310",
+      "type": "movie",
+      "name": "Viduthalai: Part I",
+      "poster": "https://image.tmdb.org/t/p/w500/oTxPji8PY3PL0SK9e4mkt2laJKg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iDSrcQC2zTvLikk0vsvkePZsWuh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Kumaresan, a police constable, gets recruited for an operation implanted to capture Perumal Vaathiyar, who leads a separatist group dedicated to fighting against the authorities for committing atrocities against innocent village women in the name of police interrogations."
     }
   ]
 }

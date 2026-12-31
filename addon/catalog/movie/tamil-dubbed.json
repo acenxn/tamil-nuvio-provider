@@ -691,19 +691,19 @@
       "description": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom."
     },
     {
-      "id": "tt10872600",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Spider-Man: No Way Home",
-      "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.9",
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.5",
       "genres": [
-        "Action",
         "Adventure",
-        "Science Fiction"
+        "Fantasy",
+        "Action"
       ],
-      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
+      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
     },
     {
       "id": "tt34365591",
@@ -722,19 +722,19 @@
       "description": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon."
     },
     {
-      "id": "tt0120737",
+      "id": "tt10872600",
       "type": "movie",
-      "name": "The Lord of the Rings: The Fellowship of the Ring",
-      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.5",
+      "name": "Spider-Man: No Way Home",
+      "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
       "genres": [
+        "Action",
         "Adventure",
-        "Fantasy",
-        "Action"
+        "Science Fiction"
       ],
-      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
+      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
     },
     {
       "id": "tt6843812",
@@ -841,20 +841,18 @@
       "description": "In the early 70s, aspiring actor Om Prakash Makhija, and a famous starlet Shantipriya, are murdered. Thirty years later, his reincarnation Om Kapoor sets out to discover the mystery of their demise."
     },
     {
-      "id": "tt16995302",
+      "id": "tt0295297",
       "type": "movie",
-      "name": "The Man with the Bag",
-      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.7",
       "genres": [
-        "Family",
-        "Comedy",
-        "Action",
+        "Adventure",
         "Fantasy"
       ],
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
+      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
     },
     {
       "id": "tt27540542",
@@ -872,18 +870,20 @@
       "description": "A middle-class bank clerk who longs to trade stability for adventure gets more than he bargained for when he unexpectedly becomes a wealthy man."
     },
     {
-      "id": "tt0295297",
+      "id": "tt16995302",
       "type": "movie",
-      "name": "Harry Potter and the Chamber of Secrets",
-      "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.7",
+      "name": "The Man with the Bag",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
       "genres": [
-        "Adventure",
+        "Family",
+        "Comedy",
+        "Action",
         "Fantasy"
       ],
-      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
     },
     {
       "id": "tt7838252",
@@ -900,19 +900,18 @@
       "description": "A period drama set in the 1970s, KGF follows the story of a fierce rebel who rises against the brutal oppression in Kolar Gold Fields and becomes the symbol of hope to legions of downtrodden people."
     },
     {
-      "id": "tt9376612",
+      "id": "tt0304141",
       "type": "movie",
-      "name": "Shang-Chi and the Legend of the Ten Rings",
-      "poster": "https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
       "genres": [
-        "Action",
         "Adventure",
         "Fantasy"
       ],
-      "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization."
+      "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
     },
     {
       "id": "tt12735488",
@@ -931,19 +930,19 @@
       "description": "In the year 2898 AD, around 6000 years after Kurukshetra war, Ashwatthama gears up for his final battle of redemption at the sign of hope in a dystopian world and Bhairava, a wisecracking and self-interested bounty hunter, tired of the perilous life becomes the hurdle in the process."
     },
     {
-      "id": "tt10676052",
+      "id": "tt9376612",
       "type": "movie",
-      "name": "The Fantastic 4: First Steps",
-      "poster": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
+      "name": "Shang-Chi and the Legend of the Ten Rings",
+      "poster": "https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
       "genres": [
-        "Science Fiction",
+        "Action",
         "Adventure",
-        "Action"
+        "Fantasy"
       ],
-      "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
+      "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization."
     },
     {
       "id": "tt13927994",
@@ -961,18 +960,19 @@
       "description": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes."
     },
     {
-      "id": "tt1856101",
+      "id": "tt10676052",
       "type": "movie",
-      "name": "Blade Runner 2049",
-      "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.6",
+      "name": "The Fantastic 4: First Steps",
+      "poster": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Adventure",
+        "Action"
       ],
-      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
+      "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
     },
     {
       "id": "tt27425164",
@@ -990,20 +990,18 @@
       "description": "Years ago Agent Kabir went rogue, became India’s greatest villain ever.  As he descends further into the deepest shadows... India sends its deadliest, most lethal agent after him, Agent Vikram  A Special Units Officer who is more than Kabir’s equal and a relentless Terminator driven by his own demons, determined to put a bullet into Kabir’s skull."
     },
     {
-      "id": "tt1756855",
+      "id": "tt1856101",
       "type": "movie",
-      "name": "Coyote vs. Acme",
-      "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "name": "Blade Runner 2049",
+      "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
       "genres": [
-        "Comedy",
-        "Adventure",
-        "Family",
-        "Animation"
+        "Science Fiction",
+        "Drama"
       ],
-      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
     },
     {
       "id": "tt8108198",
@@ -1022,18 +1020,20 @@
       "description": "A series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him."
     },
     {
-      "id": "tt0095016",
+      "id": "tt1756855",
       "type": "movie",
-      "name": "Die Hard",
-      "poster": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.8",
+      "name": "Coyote vs. Acme",
+      "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
       "genres": [
-        "Action",
-        "Thriller"
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
       ],
-      "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got."
+      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
     },
     {
       "id": "tt1562872",
@@ -1051,18 +1051,19 @@
       "description": "Three friends who were inseparable in childhood decide to go on a three-week-long bachelor road trip to Spain, in order to re-establish their bond and explore thrilling adventures, before one of them gets married. What will they learn of themselves and each other during the adventure?"
     },
     {
-      "id": "tt0304141",
+      "id": "tt0167260",
       "type": "movie",
-      "name": "Harry Potter and the Prisoner of Azkaban",
-      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
+      "name": "The Lord of the Rings: The Return of the King",
+      "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.5",
       "genres": [
         "Adventure",
-        "Fantasy"
+        "Fantasy",
+        "Action"
       ],
-      "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
+      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
     },
     {
       "id": "tt1188996",
@@ -1077,6 +1078,34 @@
         "Romance"
       ],
       "description": "Rizwan Khan, a Muslim from the Borivali section of Mumbai, has Asperger's syndrome. He marries a Hindu single mother, Mandira, in San Francisco. After 9/11, Rizwan is detained by authorities at LAX who treat him as a terrorist because of his condition and his race."
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Die Hard",
+      "poster": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got."
+    },
+    {
+      "id": "tt4430212",
+      "type": "movie",
+      "name": "Drishyam",
+      "poster": "https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5jxesZtbjNtsDitSBvK1amtd7o2.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot."
     },
     {
       "id": "tt27165187",
@@ -1094,35 +1123,6 @@
       "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
     },
     {
-      "id": "tt4430212",
-      "type": "movie",
-      "name": "Drishyam",
-      "poster": "https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5jxesZtbjNtsDitSBvK1amtd7o2.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.6",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot."
-    },
-    {
-      "id": "tt0167260",
-      "type": "movie",
-      "name": "The Lord of the Rings: The Return of the King",
-      "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.5",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Action"
-      ],
-      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
-    },
-    {
       "id": "tt2797242",
       "type": "movie",
       "name": "Bombay Talkies",
@@ -1135,6 +1135,34 @@
         "Romance"
       ],
       "description": "One hundred years of Hindi cinema is celebrated in four short stories showcasing the power of film."
+    },
+    {
+      "id": "tt0330373",
+      "type": "movie",
+      "name": "Harry Potter and the Goblet of Fire",
+      "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named."
+    },
+    {
+      "id": "tt3863552",
+      "type": "movie",
+      "name": "Bajrangi Bhaijaan",
+      "poster": "https://image.tmdb.org/t/p/w500/gRGzbRdM2A1DlRuwFfVboqdUU1W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n9QCm8uagvmXH476u5qFQsW8HkU.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.8",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "description": "A young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family."
     },
     {
       "id": "tt26657236",
@@ -1152,18 +1180,19 @@
       "description": "A strange doorway appears in the basement of a furniture showroom."
     },
     {
-      "id": "tt3863552",
+      "id": "tt12844910",
       "type": "movie",
-      "name": "Bajrangi Bhaijaan",
-      "poster": "https://image.tmdb.org/t/p/w500/gRGzbRdM2A1DlRuwFfVboqdUU1W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n9QCm8uagvmXH476u5qFQsW8HkU.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.8",
+      "name": "Pathaan",
+      "poster": "https://image.tmdb.org/t/p/w500/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o0nLkPesXPugGw0rB15hDhZd1DX.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3",
       "genres": [
-        "Music",
-        "Drama"
+        "Action",
+        "Adventure",
+        "Thriller"
       ],
-      "description": "A young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family."
+      "description": "A soldier caught by enemies and presumed dead comes back to complete his mission, accompanied by old companions and foes."
     },
     {
       "id": "tt9362722",
@@ -1182,37 +1211,6 @@
       "description": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
-      "id": "tt12844910",
-      "type": "movie",
-      "name": "Pathaan",
-      "poster": "https://image.tmdb.org/t/p/w500/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o0nLkPesXPugGw0rB15hDhZd1DX.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Thriller"
-      ],
-      "description": "A soldier caught by enemies and presumed dead comes back to complete his mission, accompanied by old companions and foes."
-    },
-    {
-      "id": "tt4633694",
-      "type": "movie",
-      "name": "Spider-Man: Into the Spider-Verse",
-      "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
-    },
-    {
       "id": "tt21383812",
       "type": "movie",
       "name": "Crew",
@@ -1226,19 +1224,19 @@
       "description": "Three ordinary air hostesses from Mumbai embark on a journey to pursue their dreams but find themselves caught up in unexpected misfortunes."
     },
     {
-      "id": "tt0076759",
+      "id": "tt2395427",
       "type": "movie",
-      "name": "Star Wars",
-      "poster": "https://image.tmdb.org/t/p/w500/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.2",
+      "name": "Avengers: Age of Ultron",
+      "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
       "genres": [
-        "Adventure",
         "Action",
+        "Adventure",
         "Science Fiction"
       ],
-      "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire."
+      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
     },
     {
       "id": "tt0172684",
@@ -1257,19 +1255,20 @@
       "description": "Per her mother's last wish, an 8 year old girl sets out to reunite her father with his college best friend who was in love with him."
     },
     {
-      "id": "tt20969586",
+      "id": "tt4633694",
       "type": "movie",
-      "name": "Thunderbolts*",
-      "poster": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
       "genres": [
+        "Animation",
         "Action",
-        "Science Fiction",
-        "Adventure"
+        "Adventure",
+        "Science Fiction"
       ],
-      "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts."
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
     },
     {
       "id": "tt5098128",
@@ -1285,18 +1284,19 @@
       "description": "Subramanyam, a businessman, is on his deathbed when he tells his sons about a cunning man who stole most of his wealth. Hearing this, Abhiram, the youngest son, lays out a plan to seek his revenge."
     },
     {
-      "id": "tt0145487",
+      "id": "tt0076759",
       "type": "movie",
-      "name": "Spider-Man",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
+      "name": "Star Wars",
+      "poster": "https://image.tmdb.org/t/p/w500/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.2",
       "genres": [
+        "Adventure",
         "Action",
         "Science Fiction"
       ],
-      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
+      "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire."
     },
     {
       "id": "tt31712434",
@@ -1313,19 +1313,18 @@
       "description": "A tragic accident pushes the powerful Sikandar to protect the less fortunate by standing up to corruption and greed — using any means necessary."
     },
     {
-      "id": "tt2395427",
+      "id": "tt0145487",
       "type": "movie",
-      "name": "Avengers: Age of Ultron",
-      "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.3",
+      "name": "Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
-        "Adventure",
         "Science Fiction"
       ],
-      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
+      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
     },
     {
       "id": "tt1839596",
@@ -1343,18 +1342,19 @@
       "description": "College student Janardhan is a simpleton who desperately seeks inspiration for the musician inside him. Although heartbreak helps him reach his goal, it also leads him to self-destruction."
     },
     {
-      "id": "tt32338669",
+      "id": "tt20969586",
       "type": "movie",
-      "name": "Mutiny",
-      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "name": "Thunderbolts*",
+      "poster": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
       "genres": [
         "Action",
-        "Thriller"
+        "Science Fiction",
+        "Adventure"
       ],
-      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
+      "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts."
     },
     {
       "id": "tt8239946",
@@ -1369,6 +1369,34 @@
         "Horror"
       ],
       "description": "India, 1918. On the outskirts of Tumbbad, a cursed village where it always rains, Vinayak, along with his mother and his brother, care of a mysterious old woman who keeps the secret of an ancestral treasure that Vinayak gets obsessed with."
+    },
+    {
+      "id": "tt32338669",
+      "type": "movie",
+      "name": "Mutiny",
+      "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy."
+    },
+    {
+      "id": "tt0420332",
+      "type": "movie",
+      "name": "Veer-Zaara",
+      "poster": "https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
     },
     {
       "id": "tt6263850",
@@ -1386,34 +1414,6 @@
       "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
     },
     {
-      "id": "tt0420332",
-      "type": "movie",
-      "name": "Veer-Zaara",
-      "poster": "https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
-    },
-    {
-      "id": "tt0330373",
-      "type": "movie",
-      "name": "Harry Potter and the Goblet of Fire",
-      "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.8",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named."
-    },
-    {
       "id": "tt2461132",
       "type": "movie",
       "name": "Happy New Year",
@@ -1423,6 +1423,7 @@
       "imdbRating": "6.1",
       "genres": [
         "Crime",
+        "Action",
         "Comedy"
       ],
       "description": "Six would-be thieves enter a prestigious dance competition as a cover for their larger goal of pulling off a major heist."

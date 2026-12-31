@@ -122,20 +122,6 @@
       "description": "Sakura Kinomoto, an elementary school student who discovers that she possesses magical powers after accidentally freeing a set of magical cards from the book they had been sealed in for years. She is then tasked with retrieving those cards in order to avoid an unknown catastrophe from befalling the world."
     },
     {
-      "id": "tt10479420",
-      "type": "series",
-      "name": "given",
-      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them."
-    },
-    {
       "id": "tt0131179",
       "type": "series",
       "name": "Detective Conan",
@@ -150,6 +136,20 @@
         "Comedy"
       ],
       "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason."
+    },
+    {
+      "id": "tt10479420",
+      "type": "series",
+      "name": "given",
+      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them."
     },
     {
       "id": "tt6660498",

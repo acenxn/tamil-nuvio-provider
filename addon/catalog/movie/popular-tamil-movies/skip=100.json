@@ -14,6 +14,21 @@
       "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
     },
     {
+      "id": "tt6485666",
+      "type": "movie",
+      "name": "Mersal",
+      "poster": "https://image.tmdb.org/t/p/w500/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7IJE6cNsbXYE2HzZSUQBj0RtUfv.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Crime"
+      ],
+      "description": "A few individuals in the medical profession are murdered or kidnapped, and the cop investigating the case suspects a doctor and arrests him. But is he the one who is behind these crimes? And why are they being committed?"
+    },
+    {
       "id": "tt3801314",
       "type": "movie",
       "name": "Kaththi",
