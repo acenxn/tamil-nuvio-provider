@@ -1,19 +1,223 @@
 {
   "metas": [
     {
-      "id": "tt20850406",
+      "id": "tt2461132",
       "type": "movie",
-      "name": "Sita Ramam",
-      "poster": "https://image.tmdb.org/t/p/w500/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/28EqsZDeEAy4VMZfrYbiyJZznKn.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
+      "name": "Happy New Year",
+      "poster": "https://image.tmdb.org/t/p/w500/5kv0trpR00030JmZbLnLMBKIrtD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k3OfhFR2ej3RC4Ec5xOjVJz9Hta.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.1",
       "genres": [
-        "History",
-        "Romance",
+        "Crime",
+        "Action",
+        "Comedy"
+      ],
+      "description": "Six would-be thieves enter a prestigious dance competition as a cover for their larger goal of pulling off a major heist."
+    },
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
+    },
+    {
+      "id": "tt8239946",
+      "type": "movie",
+      "name": "Tumbbad",
+      "poster": "https://image.tmdb.org/t/p/w500/z1xOCxw780WFJC5uCTMfCkQ4Agi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0YKBu3LaehIFzBNjseLjx7MbaN.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "India, 1918. On the outskirts of Tumbbad, a cursed village where it always rains, Vinayak, along with his mother and his brother, care of a mysterious old woman who keeps the secret of an ancestral treasure that Vinayak gets obsessed with."
+    },
+    {
+      "id": "tt1745960",
+      "type": "movie",
+      "name": "Top Gun: Maverick",
+      "poster": "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
         "Drama"
       ],
-      "description": "Afreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter."
+      "description": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen."
+    },
+    {
+      "id": "tt0420332",
+      "type": "movie",
+      "name": "Veer-Zaara",
+      "poster": "https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound."
+    },
+    {
+      "id": "tt1201607",
+      "type": "movie",
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "poster": "https://image.tmdb.org/t/p/w500/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills."
+    },
+    {
+      "id": "tt5098128",
+      "type": "movie",
+      "name": "Nannaku Prematho...",
+      "poster": "https://image.tmdb.org/t/p/w500/m367sg94fjndxIB9h3kQ6P9Fx72.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/spIq1qdOBUdx8wx8e2l6uS81SIZ.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action"
+      ],
+      "description": "Subramanyam, a businessman, is on his deathbed when he tells his sons about a cunning man who stole most of his wealth. Hearing this, Abhiram, the youngest son, lays out a plan to seek his revenge."
+    },
+    {
+      "id": "tt2948356",
+      "type": "movie",
+      "name": "Zootopia",
+      "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "description": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery."
+    },
+    {
+      "id": "tt0432637",
+      "type": "movie",
+      "name": "Krrish",
+      "poster": "https://image.tmdb.org/t/p/w500/vVks1j3nYPEFb7SiZ1PnyzoBd0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9MX00JWNffiowgi8OCdStq5ZhrP.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "In Singapore, Krishna is forced by circumstances to use his superpowers and become a masked superhero named Krrish, before getting drawn towards his lost legacy."
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Star Wars",
+      "poster": "https://image.tmdb.org/t/p/w500/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.2",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire."
+    },
+    {
+      "id": "tt0169102",
+      "type": "movie",
+      "name": "Lagaan: Once Upon a Time in India",
+      "poster": "https://image.tmdb.org/t/p/w500/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/76VwduxQMkVXOUktps85dE0lLeP.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.3",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "History"
+      ],
+      "description": "The year is 1893 and India is under British occupation. In a small village, the tyrannical Captain Russell has imposed an unprecedented land tax on its citizens. Outraged, Bhuvan, a rebellious farmer, rallies the villagers to publicly oppose the tax. Russell offers a novel way to settle the dispute: he challenges Bhuvan and his men to a game of cricket, a sport completely foreign to India. If Bhuvan and his men can defeat Russell's team, the tax will be repealed."
+    },
+    {
+      "id": "tt9419884",
+      "type": "movie",
+      "name": "Doctor Strange in the Multiverse of Madness",
+      "poster": "https://image.tmdb.org/t/p/w500/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "description": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
+    },
+    {
+      "id": "tt33372494",
+      "type": "movie",
+      "name": "Lokah Chapter 1: Chandra",
+      "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act."
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
+    },
+    {
+      "id": "tt13927994",
+      "type": "movie",
+      "name": "Salaar: Part 1 - Ceasefire",
+      "poster": "https://image.tmdb.org/t/p/w500/nlu9WbcetNFRGXXPWITr30ob7W6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/IZlTgDlz5vIvhY8BTH8f0a3O4W.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes."
     },
     {
       "id": "tt2250912",
@@ -31,193 +235,19 @@
       "description": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges."
     },
     {
-      "id": "tt1948150",
+      "id": "tt20850406",
       "type": "movie",
-      "name": "Singham",
-      "poster": "https://image.tmdb.org/t/p/w500/hvuq5vXM5Kt4hdLHk0hZyf7Ng4f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hEwPNUPLim6XxelWKkH4zGXdenx.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.5",
-      "genres": [
-        "Drama",
-        "Action",
-        "Crime"
-      ],
-      "description": "An honest and valiant cop, Bajirao Singham, fights against injustice. Destiny sets him up against a corrupt politician, Jaikant Shikre, who challenges his ethics and beliefs."
-    },
-    {
-      "id": "tt1201607",
-      "type": "movie",
-      "name": "Harry Potter and the Deathly Hallows: Part 2",
-      "poster": "https://image.tmdb.org/t/p/w500/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.1",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills."
-    },
-    {
-      "id": "tt27235410",
-      "type": "movie",
-      "name": "Sitaare Zameen Par",
-      "poster": "https://image.tmdb.org/t/p/w500/adYjCJGSNiL7CIaDW3g0Bcg7r2Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pdbML7ol4HvsI1xWX0s9LZpUGfL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A disgraced basketball coach is given the chance to coach a team of players who are intellectually disabled as part of community services. Gulshan has apprehensions at first and feels out of place but soon realizes they just might have what it takes to make it to the national championships."
-    },
-    {
-      "id": "tt0167261",
-      "type": "movie",
-      "name": "The Lord of the Rings: The Two Towers",
-      "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "8.4",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Action"
-      ],
-      "description": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
-    },
-    {
-      "id": "tt15428134",
-      "type": "movie",
-      "name": "Dunki",
-      "poster": "https://image.tmdb.org/t/p/w500/kPRb1mbVHGop0egQ7153y0lhzGL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uuw0PRR4sgGi1IV4CYYpEYtez9y.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.3",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Four friends from a sleepy little village in Punjab share a common dream: to go to England. Their problem is that they have neither the visa nor the ticket. A soldier alights from a train one day, and their lives change. He gives them a soldier's promise: He will take them to the land of their dreams. What follows is a hilarious and heartwarming tale of a perilous journey through the desert and the sea, but most crucially through the hinterlands of their mind."
-    },
-    {
-      "id": "tt27419420",
-      "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bNKtktq3pXiMiQ8Io0mFY0UG3uW.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
-    },
-    {
-      "id": "tt0432637",
-      "type": "movie",
-      "name": "Krrish",
-      "poster": "https://image.tmdb.org/t/p/w500/vVks1j3nYPEFb7SiZ1PnyzoBd0W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9MX00JWNffiowgi8OCdStq5ZhrP.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.5",
-      "genres": [
-        "Action",
-        "Science Fiction"
-      ],
-      "description": "In Singapore, Krishna is forced by circumstances to use his superpowers and become a masked superhero named Krrish, before getting drawn towards his lost legacy."
-    },
-    {
-      "id": "tt0373889",
-      "type": "movie",
-      "name": "Harry Potter and the Order of the Phoenix",
-      "poster": "https://image.tmdb.org/t/p/w500/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9svsJni0pNROt53QBEj9JqZMuEK.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.7",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Returning for his fifth year at Hogwarts, Harry is stunned to find that his warnings about the return of Lord Voldemort have been ignored. Left with no choice, Harry takes matters into his own hands, training a small group of motivated students to defend themselves against the Dark Arts."
-    },
-    {
-      "id": "tt0213890",
-      "type": "movie",
-      "name": "Mohabbatein",
-      "poster": "https://image.tmdb.org/t/p/w500/dDsYaBazrYKg9bv8qgsEohZQMat.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s3IfP462ibiQkfU767D4YcMbKTt.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.1",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "At a prestigious all-male university, three friends seek love outside of the school grounds; at the same time, a newly-hired music teacher seeks to befriend and loosen up the militantly strict headmaster."
-    },
-    {
-      "id": "tt1345836",
-      "type": "movie",
-      "name": "The Dark Knight Rises",
-      "poster": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
-      "releaseInfo": "2012",
+      "name": "Sita Ramam",
+      "poster": "https://image.tmdb.org/t/p/w500/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/28EqsZDeEAy4VMZfrYbiyJZznKn.jpg",
+      "releaseInfo": "2022",
       "imdbRating": "7.8",
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy."
-    },
-    {
-      "id": "tt13818368",
-      "type": "movie",
-      "name": "Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcc6NDwsMwNrwHgVuI9lGdWJLB8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
-      "genres": [
-        "Action",
+        "History",
+        "Romance",
         "Drama"
       ],
-      "description": "As India faces a militant attack in Kashmir, the country’s best combat aviators join forces under a reckless yet brilliant squadron leader to form 'Air Dragons', faces mortal dangers and their inner demons."
-    },
-    {
-      "id": "tt2380307",
-      "type": "movie",
-      "name": "Coco",
-      "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.2",
-      "genres": [
-        "Family",
-        "Animation",
-        "Music",
-        "Adventure"
-      ],
-      "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history."
-    },
-    {
-      "id": "tt12915716",
-      "type": "movie",
-      "name": "Adipurush",
-      "poster": "https://image.tmdb.org/t/p/w500/1H2xEZOixs0z0JKwyjANZiKNNVJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xjjHH1SxphgYtwCCdAlN5wmYGqR.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "4.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "7000 years ago, Ayodhya's Prince Raghava and Prince Sesh along with the Mighty Vanar Warriors travels to the island of Lanka with an aim to rescue Raghava's wife Janaki, who has been abducted by Lankesh, the king of Lanka."
+      "description": "Afreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter."
     },
     {
       "id": "tt3498820",
@@ -235,49 +265,133 @@
       "description": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies."
     },
     {
-      "id": "tt0347304",
+      "id": "tt0254481",
       "type": "movie",
-      "name": "Kal Ho Naa Ho",
-      "poster": "https://image.tmdb.org/t/p/w500/zhMI6I0kSLnewTMwE0A8Tz3Cj2f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VDStkDrSAdR4grFHBEzyBjJUhP.jpg",
+      "name": "Koi... Mil Gaya",
+      "poster": "https://image.tmdb.org/t/p/w500/2iJVauDYcYxRRGciTmAOSjiATf9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytQ9bT5TuDbSIXgmOC1wy49dkpM.jpg",
       "releaseInfo": "2003",
+      "imdbRating": "7.0",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "description": "A developmentally disabled boy's life changes after he encounters an extraterrestrial being."
+    },
+    {
+      "id": "tt0167261",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Two Towers",
+      "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "description": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
+    },
+    {
+      "id": "tt0238936",
+      "type": "movie",
+      "name": "Devdas",
+      "poster": "https://image.tmdb.org/t/p/w500/4IJObbE9c3rO0bZxMwMtt5n9g2n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqIOQ5UrEGgRTq35BNbwgy7MIU2.jpg",
+      "releaseInfo": "2002",
       "imdbRating": "7.5",
       "genres": [
-        "Comedy",
         "Drama",
         "Romance"
       ],
-      "description": "An uptight MBA student falls for the charismatic new neighbor who charms her troubled family – but he has a secret that forces him to push her away."
+      "description": "In 1900s India, Calcuttan zamindar Devdas Mukherjee — unable to marry his lover — takes up alcohol and the company of a courtesan to alleviate the pain."
     },
     {
-      "id": "tt0372784",
+      "id": "tt0926084",
       "type": "movie",
-      "name": "Batman Begins",
-      "poster": "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
-      "releaseInfo": "2005",
+      "name": "Harry Potter and the Deathly Hallows: Part 1",
+      "poster": "https://image.tmdb.org/t/p/w500/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+      "releaseInfo": "2010",
       "imdbRating": "7.7",
       "genres": [
-        "Drama",
-        "Crime",
-        "Action"
+        "Adventure",
+        "Fantasy"
       ],
-      "description": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman."
+      "description": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality. But with Harry's beloved Dumbledore dead and Voldemort's unscrupulous Death Eaters on the loose, the world is more dangerous than ever."
     },
     {
-      "id": "tt0488798",
+      "id": "tt2178470",
       "type": "movie",
-      "name": "Welcome",
-      "poster": "https://image.tmdb.org/t/p/w500/fudxnXlTTBIDCkpR7XhlIgkNaUY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hXqGVk7IGiybUxODz7o3OaD3Gid.jpg",
+      "name": "Yeh Jawaani Hai Deewani",
+      "poster": "https://image.tmdb.org/t/p/w500/em39H81XLCDgXsI7V4IcBZseEO6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hvaSiRRM93aCSzTmKlY4sHERL0S.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "On a trekking trip, an introverted Naina falls for a charming ex-classmate, whose thirst for adventure drives them apart. Years later, their paths cross again."
+    },
+    {
+      "id": "tt0373889",
+      "type": "movie",
+      "name": "Harry Potter and the Order of the Phoenix",
+      "poster": "https://image.tmdb.org/t/p/w500/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9svsJni0pNROt53QBEj9JqZMuEK.jpg",
       "releaseInfo": "2007",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Returning for his fifth year at Hogwarts, Harry is stunned to find that his warnings about the return of Lord Voldemort have been ignored. Left with no choice, Harry takes matters into his own hands, training a small group of motivated students to defend themselves against the Dark Arts."
+    },
+    {
+      "id": "tt0449994",
+      "type": "movie",
+      "name": "Jodhaa Akbar",
+      "poster": "https://image.tmdb.org/t/p/w500/gPjgeywFNTlh9IUuXWy85nn4h8J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dwdH8HykILUADCIupGsqjcq1ygv.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romance",
+        "History",
+        "Drama"
+      ],
+      "description": "A sixteenth century love story about a marriage of alliance that gave birth to true love between a Mughal emperor and a Rajput princess."
+    },
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "name": "Street Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bNKtktq3pXiMiQ8Io0mFY0UG3uW.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
+    },
+    {
+      "id": "tt27235410",
+      "type": "movie",
+      "name": "Sitaare Zameen Par",
+      "poster": "https://image.tmdb.org/t/p/w500/adYjCJGSNiL7CIaDW3g0Bcg7r2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pdbML7ol4HvsI1xWX0s9LZpUGfL.jpg",
+      "releaseInfo": "2025",
       "imdbRating": "6.9",
       "genres": [
         "Comedy",
-        "Crime",
-        "Family"
+        "Drama"
       ],
-      "description": "Two gangsters meet Rajiv, who belongs to a respectable family, and want to fix their sister's wedding with him. However, when Rajiv's uncle refuses to the match, a series of hilarious situations occur."
+      "description": "A disgraced basketball coach is given the chance to coach a team of players who are intellectually disabled as part of community services. Gulshan has apprehensions at first and feels out of place but soon realizes they just might have what it takes to make it to the national championships."
     },
     {
       "id": "tt32333324",
@@ -296,18 +410,20 @@
       "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!"
     },
     {
-      "id": "tt16539454",
+      "id": "tt0118751",
       "type": "movie",
-      "name": "Pushpa 2 - The Rule",
-      "poster": "https://image.tmdb.org/t/p/w500/1T21FblunT0y8fz7YaW8JMYgUKm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7jGItf7idJsBm9QTNoTNTU3KiGe.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
+      "name": "Border",
+      "poster": "https://image.tmdb.org/t/p/w500/qBfe7zVYWxeBm1SaOa2rPsQSi9A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zawV2nF32ajisU7GG0M0mINTXpY.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.7",
       "genres": [
-        "Drama",
-        "Action"
+        "History",
+        "Action",
+        "War",
+        "Drama"
       ],
-      "description": "As his smuggling empire grows, a brazen Pushpa longs for power and respect on his vengeful journey, while facing old rivals and new."
+      "description": "Amidst the 1971 Indo-Pak war, a company of 120 Indian soldiers stationed at the border region of Longewala in Rajasthan must defend their post through the night against two thousand Pakistani troops armed with tanks. Based on the true events of the Battle of Longewala."
     },
     {
       "id": "tt0088763",
@@ -385,46 +501,19 @@
       "description": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies."
     },
     {
-      "id": "tt2203308",
+      "id": "tt5935704",
       "type": "movie",
-      "name": "Aashiqui 2",
-      "poster": "https://image.tmdb.org/t/p/w500/z18DWXBRxn3kz00sIVhC7ZK39Qm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cpMszrx8BFVfmq3ZBrL6RVQvO2V.jpg",
-      "releaseInfo": "2013",
+      "name": "Padmaavat",
+      "poster": "https://image.tmdb.org/t/p/w500/1z7Joe8PtJXo2R9aVdiXXE7q2H8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/50reJgWrWTXK3fvGh8idw71gxAO.jpg",
+      "releaseInfo": "2018",
       "imdbRating": "6.9",
       "genres": [
         "Drama",
+        "History",
         "Romance"
       ],
-      "description": "A young woman meets a failing musician who launches her singing career, but their relationship is doomed when people assume he's with her for her fame and fortune."
-    },
-    {
-      "id": "tt0926084",
-      "type": "movie",
-      "name": "Harry Potter and the Deathly Hallows: Part 1",
-      "poster": "https://image.tmdb.org/t/p/w500/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.7",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality. But with Harry's beloved Dumbledore dead and Voldemort's unscrupulous Death Eaters on the loose, the world is more dangerous than ever."
-    },
-    {
-      "id": "tt10698680",
-      "type": "movie",
-      "name": "K.G.F: Chapter 2",
-      "poster": "https://image.tmdb.org/t/p/w500/khNVygolU0TxLIDWff5tQlAhZ23.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nsV5Mfi9FAV4w8eDsdr7uqVswOk.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "The blood-soaked land of Kolar Gold Fields (KGF) has a new overlord now - Rocky, whose name strikes fear in the heart of his foes. His allies look up to Rocky as their Savior, the government sees him as a threat to law and order; enemies are clamoring for revenge and conspiring for his downfall. Bloodier battles and darker days await as Rocky continues on his quest for unchallenged supremacy."
+      "description": "Rajputana, India, 13th century. The tyrannical usurper Alauddin Khilji, sultan of Delhi, becomes obsessed with Queen Padmavati, wife of King Ratan Singh of Mewar, and goes to great lengths to satisfy his greed for her."
     },
     {
       "id": "tt2294629",
@@ -443,78 +532,47 @@
       "description": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa’s coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter that has fallen over the kingdom. She's accompanied by ice delivery man Kristoff, his reindeer Sven, and snowman Olaf. On an adventure where she will find out what friendship, courage, family, and true love really means."
     },
     {
-      "id": "tt23804696",
+      "id": "tt28288786",
       "type": "movie",
-      "name": "HIT: The Third Case",
-      "poster": "https://image.tmdb.org/t/p/w500/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xzpXvyetmrdR3NSRN9uy0xO3lR1.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
+      "name": "Premalu",
+      "poster": "https://image.tmdb.org/t/p/w500/uPpmBjY3znUqGY8kYwI5xvOrSc0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gDyLcjvmdAhmYqjCMwZ9PndnAVm.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
       "genres": [
-        "Crime",
-        "Thriller",
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Sachin, a carefree graduate, crosses paths with Reenu, a spirited IT professional, in Hyderabad. As their friendship deepens, unspoken feelings, career ambitions and life choices challenge their bond."
+    },
+    {
+      "id": "tt6791350",
+      "type": "movie",
+      "name": "Guardians of the Galaxy Vol. 3",
+      "poster": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
         "Action"
       ],
-      "description": "The Homicide Intervention Team (HIT) sends ruthless police officer Arjun Sarkaar to find a group of killers and stop their grisly murder spree."
+      "description": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them."
     },
     {
-      "id": "tt1745960",
+      "id": "tt2203308",
       "type": "movie",
-      "name": "Top Gun: Maverick",
-      "poster": "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen."
-    },
-    {
-      "id": "tt27922706",
-      "type": "movie",
-      "name": "Chhaava",
-      "poster": "https://image.tmdb.org/t/p/w500/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s37s21YPqS7txyB0x0TRel24vgi.jpg",
-      "releaseInfo": "2025",
+      "name": "Aashiqui 2",
+      "poster": "https://image.tmdb.org/t/p/w500/z18DWXBRxn3kz00sIVhC7ZK39Qm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cpMszrx8BFVfmq3ZBrL6RVQvO2V.jpg",
+      "releaseInfo": "2013",
       "imdbRating": "6.9",
       "genres": [
-        "History",
-        "Action",
-        "Drama"
-      ],
-      "description": "Shivaji's death sparks the Maratha-Mughal conflict. His son Sambhaji leads resistance against Aurangzeb's forces. Amid battles and intrigue, both sides face challenges in a struggle for power."
-    },
-    {
-      "id": "tt2543164",
-      "type": "movie",
-      "name": "Arrival",
-      "poster": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.6",
-      "genres": [
         "Drama",
-        "Science Fiction",
-        "Mystery"
+        "Romance"
       ],
-      "description": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat."
-    },
-    {
-      "id": "tt33372494",
-      "type": "movie",
-      "name": "Lokah Chapter 1: Chandra",
-      "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act."
+      "description": "A young woman meets a failing musician who launches her singing career, but their relationship is doomed when people assume he's with her for her fame and fortune."
     },
     {
       "id": "tt0114709",
@@ -533,50 +591,48 @@
       "description": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences."
     },
     {
-      "id": "tt11976134",
+      "id": "tt13818368",
       "type": "movie",
-      "name": "Singham Again",
-      "poster": "https://image.tmdb.org/t/p/w500/2JbNkHg8m7LaBy61LyrnnlenaxY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yLKkuYMcibmNEvb97I4t6eDSSwk.jpg",
+      "name": "Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcc6NDwsMwNrwHgVuI9lGdWJLB8.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "4.8",
+      "imdbRating": "6.1",
       "genres": [
         "Action",
         "Drama"
       ],
-      "description": "Bajirao Singham and his allies from the police force unite when his wife Avni is abducted by the ruthless criminal Danger Lanka. Drawing parallels with the Ramayana, the team launches a high-stakes mission to rescue her and dismantle the enemy network."
+      "description": "As India faces a militant attack in Kashmir, the country’s best combat aviators join forces under a reckless yet brilliant squadron leader to form 'Air Dragons', faces mortal dangers and their inner demons."
     },
     {
-      "id": "tt2948356",
+      "id": "tt1392190",
       "type": "movie",
-      "name": "Zootopia",
-      "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
       "genres": [
-        "Animation",
+        "Action",
         "Adventure",
-        "Family",
-        "Comedy"
+        "Science Fiction"
       ],
-      "description": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery."
+      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order."
     },
     {
-      "id": "tt0405508",
+      "id": "tt1182937",
       "type": "movie",
-      "name": "Rang De Basanti",
-      "poster": "https://image.tmdb.org/t/p/w500/f1bF8CHzEu621bPSIg6XiUNAabh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fgRhyGbMAolDsQ65VRBRBtVQZNn.jpg",
-      "releaseInfo": "2006",
+      "name": "Rab Ne Bana Di Jodi",
+      "poster": "https://image.tmdb.org/t/p/w500/1LyWndEVC39y0mNWTq4heqe6tIW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AcLsfw3TVZGFFT8yRA5StPKk65y.jpg",
+      "releaseInfo": "2008",
       "imdbRating": "7.1",
       "genres": [
         "Comedy",
         "Drama",
-        "History",
         "Romance"
       ],
-      "description": "After a group of friends graduate from Delhi University, they listlessly haunt their old campus, until a British filmmaker casts them in a film she's making about freedom fighters under British rule. Although the group is largely apolitical, the tragic death of a friend owing to local government corruption awakens their patriotism. Inspired by the freedom fighters they represent in the film, the friends collectively decide to avenge the killing."
+      "description": "A boring, reserved husband secretly becomes a lively, confident stranger to woo his own unaware wife only to make her fall head over heels for his dashing alter ego."
     },
     {
       "id": "tt0910970",
@@ -594,19 +650,19 @@
       "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE."
     },
     {
-      "id": "tt1562871",
+      "id": "tt9104736",
       "type": "movie",
-      "name": "Ra.One",
-      "poster": "https://image.tmdb.org/t/p/w500/mXlS41qbd0bzhO44iPDtJqYtQt8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lXI2fhjeoah5d5pxoR9GMogb6Q3.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "5.7",
+      "name": "Housefull 5",
+      "poster": "https://image.tmdb.org/t/p/w500/iGvGkVOfsooO0ZBrhN5i6zXYUCy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8lNbxRsGKzWdtLk6hKdB1z11pjE.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.1",
       "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
+        "Comedy",
+        "Mystery",
+        "Thriller"
       ],
-      "description": "When the titular antagonist of an action game takes on physical form, it's up to the game's less powerful protagonist to save the world."
+      "description": "A father writes his will — his son \"Jolly\" is going to get it all. But who is Jolly? The comedy unfolds as different people pose as the \"real\" Jolly on a cruise celebrating the father's birthday — where a murder takes place."
     },
     {
       "id": "tt1757678",
@@ -624,19 +680,18 @@
       "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
     },
     {
-      "id": "tt1166100",
+      "id": "tt10698680",
       "type": "movie",
-      "name": "Ghajini",
-      "poster": "https://image.tmdb.org/t/p/w500/vBhm6UIfelgHzTNxecQFwzromYS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rwywuA4irKO1zoMLBhJJaiUHv3U.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.0",
+      "name": "K.G.F: Chapter 2",
+      "poster": "https://image.tmdb.org/t/p/w500/khNVygolU0TxLIDWff5tQlAhZ23.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nsV5Mfi9FAV4w8eDsdr7uqVswOk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
-        "Romance",
         "Thriller"
       ],
-      "description": "A man suffering from anterograde amnesia as a result of a violent attack in the past sets out to avenge his girlfriend's death with the aid of photographs, notes and tattoos all over his body."
+      "description": "The blood-soaked land of Kolar Gold Fields (KGF) has a new overlord now - Rocky, whose name strikes fear in the heart of his foes. His allies look up to Rocky as their Savior, the government sees him as a threat to law and order; enemies are clamoring for revenge and conspiring for his downfall. Bloodier battles and darker days await as Rocky continues on his quest for unchallenged supremacy."
     },
     {
       "id": "tt26443597",
@@ -656,94 +711,34 @@
       "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before."
     },
     {
-      "id": "tt1182937",
+      "id": "tt1093370",
       "type": "movie",
-      "name": "Rab Ne Bana Di Jodi",
-      "poster": "https://image.tmdb.org/t/p/w500/1LyWndEVC39y0mNWTq4heqe6tIW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AcLsfw3TVZGFFT8yRA5StPKk65y.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.1",
+      "name": "Jab We Met",
+      "poster": "https://image.tmdb.org/t/p/w500/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/WJtnxUbB5kOqD0AfS4viDuHxbC.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.3",
       "genres": [
-        "Comedy",
         "Drama",
+        "Comedy",
         "Romance"
       ],
-      "description": "A boring, reserved husband secretly becomes a lively, confident stranger to woo his own unaware wife only to make her fall head over heels for his dashing alter ego."
+      "description": "A depressed wealthy businessman and a spunky carefree young woman embark on an unexpected journey that changes their lives."
     },
     {
-      "id": "tt0499549",
+      "id": "tt1431045",
       "type": "movie",
-      "name": "Avatar",
-      "poster": "https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.6",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "description": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization."
-    },
-    {
-      "id": "tt0073707",
-      "type": "movie",
-      "name": "Sholay",
-      "poster": "https://image.tmdb.org/t/p/w500/ya9bwgqA4eNl5bQ9QqS0jcmRoBS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mUAvhPWY4r7O32txXa7VvzKMrhJ.jpg",
-      "releaseInfo": "1975",
-      "imdbRating": "7.1",
-      "genres": [
-        "Action"
-      ],
-      "description": "After his family is slain by notorious bandit Gabbar Singh, former Inspector Thakur Baldev Singh enlists low-level outlaws Jai and Veeru to capture Gabbar and seek revenge."
-    },
-    {
-      "id": "tt29623480",
-      "type": "movie",
-      "name": "The Wild Robot",
-      "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Family",
-        "Animation",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
-    },
-    {
-      "id": "tt3495000",
-      "type": "movie",
-      "name": "Mardaani",
-      "poster": "https://image.tmdb.org/t/p/w500/fD1zfYXgMbDkgIt9ZrHfte6mWHE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gFhOSjYtxrD1J76tI67RdKyyQXB.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "A Mumbai police officer's search for a missing teenage girl leads her to the depraved world of child trafficking. What follows is a cat-and-mouse game between the officer and a ruthless mafia kingpin."
-    },
-    {
-      "id": "tt1392190",
-      "type": "movie",
-      "name": "Mad Max: Fury Road",
-      "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
-      "releaseInfo": "2015",
+      "name": "Deadpool",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
       "imdbRating": "7.6",
       "genres": [
         "Action",
         "Adventure",
-        "Science Fiction"
+        "Comedy"
       ],
-      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order."
+      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life."
     }
   ]
 }

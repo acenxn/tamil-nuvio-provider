@@ -889,22 +889,6 @@
       "description": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!"
     },
     {
-      "id": "tt0404597",
-      "type": "series",
-      "name": "Duel Masters",
-      "poster": "https://image.tmdb.org/t/p/w500/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "6.2",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "A mysterious organization is interested in fledging duelist Shobu Kirifuda's ability to bring Duel Master creatures to life. With the support of his friends, Shobu duels with passion, discipline, and heart as he strives to be like his father and become the next Kaijudo master."
-    },
-    {
       "id": "tt6348126",
       "type": "series",
       "name": "Beyblade Burst",
@@ -921,6 +905,71 @@
         "Family"
       ],
       "description": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader."
+    },
+    {
+      "id": "tt0404597",
+      "type": "series",
+      "name": "Duel Masters",
+      "poster": "https://image.tmdb.org/t/p/w500/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "A mysterious organization is interested in fledging duelist Shobu Kirifuda's ability to bring Duel Master creatures to life. With the support of his friends, Shobu duels with passion, discipline, and heart as he strives to be like his father and become the next Kaijudo master."
+    },
+    {
+      "id": "tt1114855",
+      "type": "series",
+      "name": "Bakugan Battle Brawlers",
+      "poster": "https://image.tmdb.org/t/p/w500/tYSZCSW6wbHoS9aEijTv4xHgGbZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fI3m5UjTMyigglkFeQWkPJgFLSC.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Centers on the lives of creatures called Bakugan and the battle brawlers who possess them."
+    },
+    {
+      "id": "tt2398674",
+      "type": "series",
+      "name": "Aikatsu!",
+      "poster": "https://image.tmdb.org/t/p/w500/tRALkRAPfXlDsJ8XPx9Shz4mvsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7uFbgLPpWRSBlbC96EjNaaRHg2Y.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ichigo Hoshimiya is a regular, ordinary middle school girl. But when her best friend Aoi invites her to join the idol training academy, Starlight Academy, her whole world is turned upside down. As she encounters all kinds of rivals and learns what it takes to be an idol, she uses her Aikatsu Cards to challenge countless auditions."
+    },
+    {
+      "id": "tt0303503",
+      "type": "series",
+      "name": "Magical DoReMi",
+      "poster": "https://image.tmdb.org/t/p/w500/iCINo8JNXswWelsEycO1frahHS1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Ojamajo Doremi, known as Magical DoReMi internationally, is a magical girl anime television series created by Toei Animation in 1999. It focuses on elementary school students who become witch apprentices. Led by Doremi Harukaze, the girls must maintain their double lives in secret.\n\nOjamajo Doremi has been followed up by three direct sequels, lasting until its end in 2003. During the television series' runtime, two companion films were released in theaters. The English dub, produced by 4Kids Entertainment, released a preview episode in the US airing on August 13, 2005, and the first episode on September 10, 2005."
     },
     {
       "id": "tt0103369",
@@ -956,83 +1005,6 @@
       "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!"
     },
     {
-      "id": "tt1114855",
-      "type": "series",
-      "name": "Bakugan Battle Brawlers",
-      "poster": "https://image.tmdb.org/t/p/w500/tYSZCSW6wbHoS9aEijTv4xHgGbZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fI3m5UjTMyigglkFeQWkPJgFLSC.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Kids",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Centers on the lives of creatures called Bakugan and the battle brawlers who possess them."
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Kids"
-      ],
-      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small."
-    },
-    {
-      "id": "tt0303503",
-      "type": "series",
-      "name": "Magical DoReMi",
-      "poster": "https://image.tmdb.org/t/p/w500/iCINo8JNXswWelsEycO1frahHS1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "Ojamajo Doremi, known as Magical DoReMi internationally, is a magical girl anime television series created by Toei Animation in 1999. It focuses on elementary school students who become witch apprentices. Led by Doremi Harukaze, the girls must maintain their double lives in secret.\n\nOjamajo Doremi has been followed up by three direct sequels, lasting until its end in 2003. During the television series' runtime, two companion films were released in theaters. The English dub, produced by 4Kids Entertainment, released a preview episode in the US airing on August 13, 2005, and the first episode on September 10, 2005."
-    },
-    {
-      "id": "tt2398674",
-      "type": "series",
-      "name": "Aikatsu!",
-      "poster": "https://image.tmdb.org/t/p/w500/tRALkRAPfXlDsJ8XPx9Shz4mvsC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7uFbgLPpWRSBlbC96EjNaaRHg2Y.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama",
-        "Kids",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Ichigo Hoshimiya is a regular, ordinary middle school girl. But when her best friend Aoi invites her to join the idol training academy, Starlight Academy, her whole world is turned upside down. As she encounters all kinds of rivals and learns what it takes to be an idol, she uses her Aikatsu Cards to challenge countless auditions."
-    },
-    {
-      "id": "tt0426769",
-      "type": "series",
-      "name": "Peppa Pig",
-      "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Kids"
-      ],
-      "description": "Peppa Pig is an energetic piggy who lives with Mummy, Daddy, and little brother George. She loves to jump in mud puddles and make loud snorting noises."
-    },
-    {
       "id": "tt0122356",
       "type": "series",
       "name": "The Mysterious Cities of Gold",
@@ -1049,19 +1021,18 @@
       "description": "The adventures of a young Spanish boy named Esteban who joins a voyage to the New World in search of the lost Cities of Gold and his father."
     },
     {
-      "id": "tt0270761",
+      "id": "tt3121722",
       "type": "series",
-      "name": "Candy Candy",
-      "poster": "https://image.tmdb.org/t/p/w500/uO9V1FkqLTJdAodHn9Sdg3Nwy1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
-      "releaseInfo": "1976",
-      "imdbRating": "8.5",
+      "name": "PAW Patrol",
+      "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
-        "Drama",
         "Kids"
       ],
-      "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage.\n\nShe was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
+      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small."
     },
     {
       "id": "tt0455295",
@@ -1095,6 +1066,20 @@
       "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces."
     },
     {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Peppa Pig is an energetic piggy who lives with Mummy, Daddy, and little brother George. She loves to jump in mud puddles and make loud snorting noises."
+    },
+    {
       "id": "tt1133480",
       "type": "series",
       "name": "Shugo Chara!",
@@ -1113,35 +1098,21 @@
       "description": "Shugo Chara! centers on elementary school girl Amu Hinamori, whose popular exterior, referred to as \"cool and spicy\" by her classmates, contrasts with her introverted personality. When Amu wishes for the courage to be reborn as her would-be self, she is surprised to find three colorful eggs the next morning, which hatch into three Guardian Characters: Ran, Miki, and Su."
     },
     {
-      "id": "tt0101188",
+      "id": "tt0247117",
       "type": "series",
-      "name": "Rugrats",
-      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
-      "releaseInfo": "1991",
-      "imdbRating": "7.6",
+      "name": "Moomin",
+      "poster": "https://image.tmdb.org/t/p/w500/oNwa7eEqZpnPaNGkFrvvd3mSKeJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rhgQsL0c44uS3B6KSdEXZJ4gkXh.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.6",
       "genres": [
-        "Family",
         "Animation",
+        "Family",
         "Kids",
+        "Sci-Fi & Fantasy",
         "Comedy"
       ],
-      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
-    },
-    {
-      "id": "tt0449545",
-      "type": "series",
-      "name": "Curious George",
-      "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animation",
-        "Family",
-        "Kids"
-      ],
-      "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
+      "description": "In the remote and mysterious Moominvalley live the Moomins, gentle and peaceful creatures. Young Moomintroll and his family experience many strange adventures, both magical and mundane."
     },
     {
       "id": "tt1877889",
@@ -1161,19 +1132,36 @@
       "description": "The Teenage Mutant Ninja Turtles are back in an all-new animated series on Nickelodeon! Surfacing topside for the first time on their fifteenth birthday, the titular turtles, Leonardo, Michelangelo, Raphael and Donatello, find that life out of the sewers isn't exactly what they thought it would be. Now the turtles must work together as a team to take on new enemies that arise to take over New York City."
     },
     {
-      "id": "tt0318895",
+      "id": "tt0056739",
       "type": "series",
-      "name": "Hamtaro",
-      "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/stA5GUrX734b4pmYHay4Rd6hOxU.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.9",
+      "name": "Astro Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/imCrEQ7DXqM83SKgvk0l8atUaUO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pAEOrnk8VLf4aDv2fFowdUPN4Ii.jpg",
+      "releaseInfo": "1963",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
-        "Action & Adventure",
+        "Mystery",
+        "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "description": "The cute and cuddly pet of 10-year-old Laura, Hamtaro is a small hamster with a big sense of adventure! Join Hamtaro and the adorable rodent rascals who captured the hearts of millions of children the world over."
+      "description": "In the year 2000, Dr. Boyton creates a super-robot in his deceased son's image. He calls the robot Astro Boy. Astro Boy can swim oceans, leap over mountains, even fly into space on his own power. However, Astro Boy can't replace his son. Dr. Boyton becomes dissatisfied with the boy robot and disowns him.\n\nAstro Boy is befriended by Dr. Packadermus J. Elefun of the Institute of Science, who guides him through his adventures. Endowed with super strength, rocket-powered flight, a selfless heart and a kind demeanor, Astro Boy fights a never-ending crusade against the forces of evil!"
+    },
+    {
+      "id": "tt0101188",
+      "type": "series",
+      "name": "Rugrats",
+      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
+      "releaseInfo": "1991",
+      "imdbRating": "7.6",
+      "genres": [
+        "Family",
+        "Animation",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
     },
     {
       "id": "tt1751105",
@@ -1190,6 +1178,21 @@
         "Kids"
       ],
       "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
+    },
+    {
+      "id": "tt0449545",
+      "type": "series",
+      "name": "Curious George",
+      "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Family",
+        "Kids"
+      ],
+      "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
     },
     {
       "id": "tt1871731",
@@ -1210,37 +1213,19 @@
       "description": "When the fate of their world, Ninjago, is challenged by great threats, it's up to the ninja: Kai, Jay, Cole, Zane, Lloyd and Nya to save the world."
     },
     {
-      "id": "tt0056739",
+      "id": "tt0318895",
       "type": "series",
-      "name": "Astro Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/imCrEQ7DXqM83SKgvk0l8atUaUO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pAEOrnk8VLf4aDv2fFowdUPN4Ii.jpg",
-      "releaseInfo": "1963",
-      "imdbRating": "7.0",
+      "name": "Hamtaro",
+      "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stA5GUrX734b4pmYHay4Rd6hOxU.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
+        "Action & Adventure",
         "Kids"
       ],
-      "description": "In the year 2000, Dr. Boyton creates a super-robot in his deceased son's image. He calls the robot Astro Boy. Astro Boy can swim oceans, leap over mountains, even fly into space on his own power. However, Astro Boy can't replace his son. Dr. Boyton becomes dissatisfied with the boy robot and disowns him.\n\nAstro Boy is befriended by Dr. Packadermus J. Elefun of the Institute of Science, who guides him through his adventures. Endowed with super strength, rocket-powered flight, a selfless heart and a kind demeanor, Astro Boy fights a never-ending crusade against the forces of evil!"
-    },
-    {
-      "id": "tt0247117",
-      "type": "series",
-      "name": "Moomin",
-      "poster": "https://image.tmdb.org/t/p/w500/oNwa7eEqZpnPaNGkFrvvd3mSKeJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rhgQsL0c44uS3B6KSdEXZJ4gkXh.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Family",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Comedy"
-      ],
-      "description": "In the remote and mysterious Moominvalley live the Moomins, gentle and peaceful creatures. Young Moomintroll and his family experience many strange adventures, both magical and mundane."
+      "description": "The cute and cuddly pet of 10-year-old Laura, Hamtaro is a small hamster with a big sense of adventure! Join Hamtaro and the adorable rodent rascals who captured the hearts of millions of children the world over."
     },
     {
       "id": "tt0235918",
@@ -1257,22 +1242,6 @@
         "Kids"
       ],
       "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
-    },
-    {
-      "id": "tt0105941",
-      "type": "series",
-      "name": "Animaniacs",
-      "poster": "https://image.tmdb.org/t/p/w500/c1b2UtrhbMOdHKISB2ZvINo9eyc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8TThBwlIZnzCFkj21rv5Nv2lTNG.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Comedy",
-        "Family"
-      ],
-      "description": "The two Warner Brothers Yakko and Wakko and their Warner sister Dot had been (supposedly) created in the 1930's, but their cartoons were too screwy for the general public to handle. The three Warners were locked up in the studio water tower until they escaped in the 90's. There, they run wild, causing chaos everywhere!"
     },
     {
       "id": "tt1441577",
@@ -1293,36 +1262,6 @@
       "description": "Nagisa Misumi and Honoka Yukishiro couldn't be more different. Nagisa is sporty and Honoka bookish, and while they attend the same school, they have very little in common - until one day, a shower of shooting stars brings two very unlikely visitors into their lives: Mepple and Mipple, refugees from the Garden of Light, which has been conquered by Darkness. Endowed with new and startling powers, Nagisa and Honoka become Cure Black and Cure White, the legendary warriors of light - together, they are Pretty Cure."
     },
     {
-      "id": "tt0086815",
-      "type": "series",
-      "name": "Thomas & Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animation",
-        "Kids"
-      ],
-      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
-    },
-    {
-      "id": "tt4859164",
-      "type": "series",
-      "name": "The Loud House",
-      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Kids"
-      ],
-      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
-    },
-    {
       "id": "tt11645760",
       "type": "series",
       "name": "Digimon Adventure:",
@@ -1337,6 +1276,72 @@
         "Kids"
       ],
       "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!"
+    },
+    {
+      "id": "tt2180201",
+      "type": "series",
+      "name": "Daa! Daa! Daa! UFO Baby",
+      "poster": "https://image.tmdb.org/t/p/w500/s9SmF9cEg8HATdjGv56ysy4PgIe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1lIwuFEKNiykZwxKbGjalCq8GSL.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Daa! Daa! Daa! UFO Baby is a Japanese children's animated television series produced by J.C.Staff, Directed by Hiroaki Sakurai, and was aired on NHK-BS2 from March 28, 2000 to February 26, 2002."
+    },
+    {
+      "id": "tt0270761",
+      "type": "series",
+      "name": "Candy Candy",
+      "poster": "https://image.tmdb.org/t/p/w500/uO9V1FkqLTJdAodHn9Sdg3Nwy1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
+      "releaseInfo": "1976",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Kids"
+      ],
+      "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage.\n\nShe was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
+    },
+    {
+      "id": "tt0105941",
+      "type": "series",
+      "name": "Animaniacs",
+      "poster": "https://image.tmdb.org/t/p/w500/c1b2UtrhbMOdHKISB2ZvINo9eyc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8TThBwlIZnzCFkj21rv5Nv2lTNG.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Family"
+      ],
+      "description": "The two Warner Brothers Yakko and Wakko and their Warner sister Dot had been (supposedly) created in the 1930's, but their cartoons were too screwy for the general public to handle. The three Warners were locked up in the studio water tower until they escaped in the 90's. There, they run wild, causing chaos everywhere!"
+    },
+    {
+      "id": "tt4415288",
+      "type": "series",
+      "name": "Mermaid Melody: Pichi Pichi Pitch",
+      "poster": "https://image.tmdb.org/t/p/w500/5oBVsHvSjYGULRI68yuTkUQpQOm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mMdQssCoupVTmOWz7thJeSURimh.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Family",
+        "Action & Adventure"
+      ],
+      "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
     },
     {
       "id": "tt2230557",
@@ -1373,6 +1378,20 @@
         "Action & Adventure"
       ],
       "description": "After elementary schooler Keita Amano (Nate Adams) frees a Yo-kai butler named Whisper, he is granted a special watch that allows him to see the Yo-kai causing trouble all around him."
+    },
+    {
+      "id": "tt0086815",
+      "type": "series",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
     },
     {
       "id": "tt0112221",
@@ -1460,6 +1479,22 @@
         "Kids"
       ],
       "description": "The setting is a Japanese looking village named \"Little Tokyo\"  where the Pizza Cats run a pizza fast food business. Little Tokyo is  populated by all kinds of animals. The official governor of the town is  the Emperor, but since he has gone bananas a council takes care of the  well-being of the village. One of the members of this council is called  Seymour \"Big\" Cheese, who secretly wishes to take over control of the  village. The pizza take away restaurant is merely a cover for their true  job... Whenever evil is afoot, the Pizza Cats are launched towards the  danger from the gun-lookalike clock tower that emerges from the top of  their restaurant."
+    },
+    {
+      "id": "tt4859164",
+      "type": "series",
+      "name": "The Loud House",
+      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
     },
     {
       "id": "tt0218775",
@@ -1573,36 +1608,6 @@
         "Action & Adventure"
       ],
       "description": "Totally Spies! depicts three girlfriends 'with an attitude' who have to cope with their daily lives at high school as well as the unpredictable pressures of international espionage. They confront the most intimidating - and demented - of villains, each with their own special agenda for demonic, global rude behavior."
-    },
-    {
-      "id": "tt0388650",
-      "type": "series",
-      "name": "Transformers: Energon",
-      "poster": "https://image.tmdb.org/t/p/w500/bNoznz2CDSWbarJ1NuT0m6zU2SP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hp8sSFPnh8n0BPkGRlRUzlsEUcb.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Kids"
-      ],
-      "description": "Years after \"Transformers Armada\", the Autobots continue to battle the Decepticons to prevent the resurrection of Unicron."
-    },
-    {
-      "id": "tt1710177",
-      "type": "series",
-      "name": "Octonauts",
-      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Action & Adventure"
-      ],
-      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
     }
   ]
 }
