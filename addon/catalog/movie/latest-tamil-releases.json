@@ -66,10 +66,10 @@
       "id": "tt26439541",
       "type": "movie",
       "name": "Irandu Vaanam",
-      "poster": "https://image.tmdb.org/t/p/w500/fXf4b9SjouZN3g3IQB4D6teh8Z8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dYOUO3U0FceoustBSSWGEwT8P4w.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "9.5",
+      "imdbRating": "9.3",
       "genres": [
         "Romance",
         "Drama",
@@ -240,7 +240,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
+      "imdbRating": "7.5",
       "genres": [
         "Romance",
         "Comedy",
@@ -816,6 +816,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/uAxbv8F1m0J2sYUihklnRQpqge1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zHdeIe0REV8FdAalSR75HtWLDql.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "4.0",
       "genres": [
         "Comedy",
         "Drama"

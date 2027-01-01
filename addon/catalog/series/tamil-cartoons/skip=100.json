@@ -1,51 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0388650",
-      "type": "series",
-      "name": "Transformers: Energon",
-      "poster": "https://image.tmdb.org/t/p/w500/bNoznz2CDSWbarJ1NuT0m6zU2SP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hp8sSFPnh8n0BPkGRlRUzlsEUcb.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Kids"
-      ],
-      "description": "Years after \"Transformers Armada\", the Autobots continue to battle the Decepticons to prevent the resurrection of Unicron."
-    },
-    {
-      "id": "tt1710177",
-      "type": "series",
-      "name": "Octonauts",
-      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Action & Adventure"
-      ],
-      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
-    },
-    {
-      "id": "tt0853174",
-      "type": "series",
-      "name": "Kikoriki",
-      "poster": "https://image.tmdb.org/t/p/w500/cR5Jzs1JpfIkVZGAGJPkLm85pKC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/trRaDnVmmzCxjO1nLUH8Jr8bruk.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Family"
-      ],
-      "description": "The Smeshariki are stylized rounded animals. Each of the nine characters has a unique personality and a range of interests with no negative characters among them. Plots are built not on the battle of opposing forces but on the unexpected situations the animated characters stumble upon in their interactions deemed similar to the ones that children may encounter in their everyday lives. Many of the topics foreground the guidance that friendship and community provide to the individual making his or her way in the world. Complex themes and specific cultural references place this cartoon firmly within the Russian tradition of animation. Much attention was devoted to the humor in the series, some of which has attracted adults as well."
-    },
-    {
       "id": "tt0092486",
       "type": "series",
       "name": "The Wonderful Wizard of Oz",
@@ -317,6 +272,23 @@
         "Kids"
       ],
       "description": "Follow Rubble and his pup family as they use their awesome construction vehicles to build and repair whatever the town of Builder Cove needs in high-stakes adventures."
+    },
+    {
+      "id": "tt4148744",
+      "type": "series",
+      "name": "PJ Masks",
+      "poster": "https://image.tmdb.org/t/p/w500/sl4flhzM3uJAxfgQ9ibfEGbmn5I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kwxcf1Rxhd1jusTvIptSYEjl2NA.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Connor, Greg and Amaya are normal kids by day, but at night they activate their bracelets, which link into their pajamas and give them fantastic super powers, turning them into their alternate identities: the PJ Masks! The team consists of Catboy (Connor), Gekko (Greg) and Owlette (Amaya). Together, they go on adventures, solve mysteries, and learn valuable lessons."
     }
   ]
 }

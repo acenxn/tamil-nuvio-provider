@@ -1,53 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-    },
-    {
-      "id": "tt8322592",
-      "type": "series",
-      "name": "Fast & Furious Spy Racers",
-      "poster": "https://image.tmdb.org/t/p/w500/cI7zYWuYTmKEdXITcUKPzjc2EW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9aWSpBqMrlrr8yaydSEgNJjIruG.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Kids",
-        "Family"
-      ],
-      "description": "A government agency recruits teen driver Tony Toretto and his thrill-seeking friends to infiltrate a criminal street racing circuit as undercover spies."
-    },
-    {
-      "id": "tt10436228",
-      "type": "series",
-      "name": "Jurassic World Camp Cretaceous",
-      "poster": "https://image.tmdb.org/t/p/w500/pwte1p4ZySI1qAVSVdSTRKjuIAa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4WIglfr4lDFVjCEcXzCeu6cJsOh.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Action & Adventure",
-        "Family"
-      ],
-      "description": "Six teens attending an adventure camp on the opposite side of Isla Nublar must band together to survive when dinosaurs wreak havoc on the island."
-    },
-    {
       "id": "tt3718778",
       "type": "series",
       "name": "Over the Garden Wall",
@@ -80,39 +33,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "The Boss Baby brings his big brother Tim to the office to teach him the art of business in this animated series sprung from the hit film."
-    },
-    {
-      "id": "tt0220880",
-      "type": "series",
-      "name": "Courage the Cowardly Dog",
-      "poster": "https://image.tmdb.org/t/p/w500/dzD8EWDvtg7rBCINu0RCH5EUejh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
-    },
-    {
-      "id": "tt7216636",
-      "type": "series",
-      "name": "Hazbin Hotel",
-      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In attempt to find a non-violent alternative for reducing Hell's overpopulation, the daughter of Lucifer opens a rehabilitation hotel that offers a group of misfit demons a chance at redemption."
     },
     {
       "id": "tt6517102",

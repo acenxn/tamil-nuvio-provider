@@ -17,6 +17,19 @@
       "description": "A notorious gangster Vedha surrenders himself to encounter specialist Vikram whom he challenges every step of the way by narrating his life events in the form of riddles that needs to be solved in order to capture him."
     },
     {
+      "id": "tt7019842",
+      "type": "movie",
+      "name": "96",
+      "poster": "https://image.tmdb.org/t/p/w500/nrVloCa2hCFOztRF1DZU2jnWIiQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qzu94AvnZ1az30sTUuibx2bXpfs.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.7",
+      "genres": [
+        "Romance"
+      ],
+      "description": "Ram is a photographer and nature lover who travels all around India capturing moments. On a chance visit to his hometown Tanjavur, he goes into his school and begins to walk down memory lane to 1994 when he was a student harboring feelings for his classmate Janu."
+    },
+    {
       "id": "tt23628262",
       "type": "movie",
       "name": "The Elephant Whisperers",
@@ -30,19 +43,19 @@
       "description": "Bomman and Bellie, a couple in south India, devote their lives to caring for an orphaned baby elephant named Raghu, forging a family like no other."
     },
     {
-      "id": "tt6485666",
+      "id": "tt2302966",
       "type": "movie",
-      "name": "Mersal",
-      "poster": "https://image.tmdb.org/t/p/w500/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7IJE6cNsbXYE2HzZSUQBj0RtUfv.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
+      "name": "I",
+      "poster": "https://image.tmdb.org/t/p/w500/pZioBfNL0BHl8JZ6P9ddqBNnFuj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t5TR3aeVPeCFq8VqykuHm0gl2Rs.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
       "genres": [
         "Thriller",
         "Action",
-        "Crime"
+        "Romance"
       ],
-      "description": "A few individuals in the medical profession are murdered or kidnapped, and the cop investigating the case suspects a doctor and arrests him. But is he the one who is behind these crimes? And why are they being committed?"
+      "description": "A deformed hunchback kidnaps a bride and holds her hostage while his connection to her and his targets is revealed in a series of flashbacks that unfold as he starts seeking revenge."
     },
     {
       "id": "tt2187153",
@@ -71,21 +84,6 @@
         "Drama"
       ],
       "description": "A case of mistaken identity embroils an escaped convict in a fight against a large corporation intent on seizing a village's land."
-    },
-    {
-      "id": "tt0449951",
-      "type": "movie",
-      "name": "Ghajini",
-      "poster": "https://image.tmdb.org/t/p/w500/fWCiwGeABg5APrLGHV2IgxoP20N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b0Prc4rfqYHwYCPfgQnAj0AUAnC.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Romance",
-        "Thriller"
-      ],
-      "description": "After being hit by an iron rod, Sanjay Ramaswamy, a business tycoon, suffers from anterograde amnesia. He is unable to remember anything beyond fifteen minutes. Under such circumstances, he sets out on a quest to find the people who were responsible for his lover Kalpana's murder."
     },
     {
       "id": "tt2199711",
@@ -130,19 +128,6 @@
         "Mystery"
       ],
       "description": "A former cop looks back on the case which left him disabled and forced him to quit the force."
-    },
-    {
-      "id": "tt8959820",
-      "type": "movie",
-      "name": "Petta",
-      "poster": "https://image.tmdb.org/t/p/w500/so1xwT4ln38FpcjKqENfXrhxnbb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/801qjbpZvN0nXpEDMqqtZLQurhW.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action"
-      ],
-      "description": "A hostel warden becomes the target of a dreaded politician and his gangster son, but little do they realise that it is they who should fear him."
     },
     {
       "id": "tt7715202",
@@ -250,6 +235,20 @@
       "description": "Swapna, a nyctophobic game designer on a turbulent road to recovery from an incident that scarred her deeply, has to fight her inner demons to stay alive in the game called life."
     },
     {
+      "id": "tt28539705",
+      "type": "movie",
+      "name": "Star",
+      "poster": "https://image.tmdb.org/t/p/w500/c74qjGjs6XEKYDTYc1bxRzRkigT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nCRLG0OzsP4U5IddWCIZzDoAWLA.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Follows a youngster Kalai and his aspirations of becoming a 'Star' in the Tamil Film Industry. Born in a lower-middle-class family, will Kalai overcome all his struggles to emerge as a Star?"
+    },
+    {
       "id": "tt8176054",
       "type": "movie",
       "name": "Pariyerum Perumal",
@@ -307,20 +306,6 @@
         "Romance"
       ],
       "description": "A guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?"
-    },
-    {
-      "id": "tt1705772",
-      "type": "movie",
-      "name": "Mankatha",
-      "poster": "https://image.tmdb.org/t/p/w500/tZnDKJyUYfZKKPfBgVheU9vKlUo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7ww65iiS05l5qc1dGi0Q2Jswnrg.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "Vinayak, a suspended cop, helps a group of four men rob cricket betting money amounting to 500 crores INR. When it comes to splitting the amount, betrayal hits the team hard and a chase ensues."
     },
     {
       "id": "tt9263550",
@@ -454,6 +439,20 @@
       "description": "Aadi and Tara fall in love but both hate the idea of marriage and plan to separate when their lives take them to different countries. However, as they grow closer, their emotions are not easily managed."
     },
     {
+      "id": "tt2123129",
+      "type": "movie",
+      "name": "3",
+      "poster": "https://image.tmdb.org/t/p/w500/3JB3worSWdCp64oGxpncfotoAG0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7FR9Srj28AWUAojaUVjSYn1rcp8.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Ram and Janani are high school sweethearts who eventually get married. However, Janani is mystified when Ram commits suicide all of a sudden and she tries to find out the truth behind his death."
+    },
+    {
       "id": "tt2180477",
       "type": "movie",
       "name": "Nanban",
@@ -483,35 +482,18 @@
       "description": "After being turned down by the ruling Britons, the rightful heir to a famous dynasty inspires local villagers to build a dam themselves. A small-time thief reforms after learning about the role played by his grandfather in building a dam."
     },
     {
-      "id": "tt2877108",
+      "id": "tt22488728",
       "type": "movie",
-      "name": "Soodhu Kavvum",
-      "poster": "https://image.tmdb.org/t/p/w500/xItyli68pnToohrriXVhWlKe15B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mCprpDjgemFqjKvfbxDJUfR9JWy.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.1",
+      "name": "Love Today",
+      "poster": "https://image.tmdb.org/t/p/w500/iRfIti4RhDFZ11UyCmz5Mk5wtGI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLYTWKiSHoR0yVz8ScrQDa1Youu.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
       "genres": [
         "Comedy",
-        "Thriller",
-        "Crime"
+        "Romance"
       ],
-      "description": "Dass specialises in small time kidnapping and has his own set of rules. The primary and most important among them is not to get involved with influential people. Three jobless youngsters meet Dass and the four take up an assignment for a hefty sum that throws away this primary rule and end up being chased by a dreaded policeman."
-    },
-    {
-      "id": "tt1451409",
-      "type": "movie",
-      "name": "Pokkiri",
-      "poster": "https://image.tmdb.org/t/p/w500/uuLSscvrnDcxE9e0peMGRHbY2IW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bQK2y9E17dCeii0NmGUoUW1jPBg.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Crime",
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Tamizh, a hardened criminal who does dirty jobs for money, falls in love with Shruthi, a charming girl, who hates his violent nature. His true purpose and identity are revealed after a turn of events."
+      "description": "A young couple is made to exchange their phones for a day. What follows is a hilarious and emotional sequence of events that puts their lives in misery."
     },
     {
       "id": "tt5867800",
