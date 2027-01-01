@@ -1,6 +1,61 @@
 {
   "metas": [
     {
+      "id": "tt37174734",
+      "type": "movie",
+      "name": "Angikaaram",
+      "poster": "https://image.tmdb.org/t/p/w500/rRyz56Fubfwmre6F5QiYyIzKmnT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5EprlCldSQ5lPTHFmhvXAsb8VB.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "description": "Inspired by true events, this film follows the journey of a man who has had enough, fights for recognition against a system shaped strictly by politics and power."
+    },
+    {
+      "id": "tt35741123",
+      "type": "movie",
+      "name": "Heartin",
+      "poster": "https://image.tmdb.org/t/p/w500/7xvMocNLZov64aOU1X3BRWawjD7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ufVCGoqEHOCahpXwDguGIq8CxAP.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "description": "Fate tosses a couple into an unexpected situation with an ex-girlfriend in the mix."
+    },
+    {
+      "id": "tt42803237",
+      "type": "movie",
+      "name": "Dark Giant",
+      "poster": "https://image.tmdb.org/t/p/w500/jKeyjIdRacMd3iDvSVhdRtF4GJY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6iJo5yTh2lEqOWL8TZkpKvH8ZSO.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Dark Giant is a Supernatural Horror and Psychological Family Drama. It Explores How Greed, Guilt, and Generational Trauma Can Manifest as a Literal Curse, Destroying a Family From the Inside Out"
+    },
+    {
+      "id": "tt38267486",
+      "type": "movie",
+      "name": "Nooru Sami",
+      "poster": "https://image.tmdb.org/t/p/w500/szTDtEsNrH0fMOSEEPgRz6T1oX7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bRhPcbtPfnrfJPllQtYY7SWoLbu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "description": "Selvi, a widowed mother, devotes her life to raising her two sons in a conservative village. Years later, unfulfilled life comes back into focus, challenging deep-rooted traditions. As family and society strongly oppose change, Selvi must choose between societal expectations and her own happiness."
+    },
+    {
       "id": "tt28259290",
       "type": "movie",
       "name": "Moondram Kan",
@@ -172,61 +227,6 @@
         "Thriller"
       ],
       "description": "Five youngsters become addicted to a mysterious fantasy game that grants every wish instantly. As reality begins to blur, one girl suddenly disappears and is presumed dead. Realizing the game holds the truth, the others re-enter it to uncover its hidden rules.  They discover every wish comes at a cost and must make a painful sacrifice to bring her back forever changed by the consequences of their desires."
-    },
-    {
-      "id": "tt37737315",
-      "type": "movie",
-      "name": "29",
-      "poster": "https://image.tmdb.org/t/p/w500/aQZ4OxzaYTN7cRN7fALi9BhPucp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gzOamXAMuBpWFcCitMdEoAVAjCf.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A quirky 29-year-old named Sathya embarks on an unexpected journey of laughter, unlikely friendships, and self-discovery. Through hilarious misadventures and chance encounters, he slowly sees life's bigger picture - its surprises, joys, and second chances."
-    },
-    {
-      "id": "tt38349827",
-      "type": "movie",
-      "name": "Bromance Kadhal",
-      "poster": "https://image.tmdb.org/t/p/w500/gm8XaKWxu7LKJRrqyQrdABaBJCl.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "In a swipe-right generation, an unromantic boy dares to love the old-school way and proves that staying real is the boldest move of all."
-    },
-    {
-      "id": "tt37458112",
-      "type": "movie",
-      "name": "Kara",
-      "poster": "https://image.tmdb.org/t/p/w500/uIrFdMWlJFdc1jPBP9bxeaISCDj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e5IdZ1OEWMYxTeu51tI67gXvfpn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller",
-        "Action"
-      ],
-      "description": "A thief tries to go straight, but when predatory banks trap his father in debt, he returns to crime — with a determined cop closing in on his trail."
-    },
-    {
-      "id": "tt42952112",
-      "type": "movie",
-      "name": "Dark Face",
-      "poster": "https://image.tmdb.org/t/p/w500/yDC9z6tquPS0Nc4JZaHNjSpGon.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lZVAQNOYCGyr3YfD3LmulMjaIdf.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "When a man is sentenced to death for rape and hailed as justice served, the world moves on satisfied. But on the eve of his execution, a final meeting with his lawyer shatters that certainty. He may be innocent.  Refusing to let the truth die with him, the lawyer reopens the case and what begins as a single thread quickly unravels into something far darker. Behind the crime, the conviction, and a suspicious suicide lies a carefully concealed conspiracy. The deeper the investigation goes, the more dangerous the question becomes: Who is really guilty?"
     },
     {
       "id": "tt51288953",
