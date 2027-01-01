@@ -1,21 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt0092486",
+      "id": "tt1710177",
       "type": "series",
-      "name": "The Wonderful Wizard of Oz",
-      "poster": "https://image.tmdb.org/t/p/w500/gULxsk1pbbhqal80ghawS2ZZhaY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3J5Xj6JZq931GaoynjRy8H6Jwp1.jpg",
-      "releaseInfo": "1986",
-      "imdbRating": "8.5",
+      "name": "Octonauts",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.1",
       "genres": [
-        "Action & Adventure",
         "Animation",
-        "Family",
         "Kids",
-        "Sci-Fi & Fantasy"
+        "Action & Adventure"
       ],
-      "description": "A young girl named Dorothy has gone to live with her grandparents on their small farm. One day when Dorothy is left alone in the house a tornado appears. Dorothy fails to get to the basement in time, and the entire house is picked up and transported to a magical land, falling on and killing a wicked witch. There she is informed by a good witch that she must travel to the Capital of Emerald and meet a great magician who may be able to help her find a way home. Along the way she makes some incredible friends and sees many strange and fantastic things."
+      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
     },
     {
       "id": "tt4558858",
@@ -34,165 +32,119 @@
       "description": "Wabbit is an animated series starring Bugs Bunny. The series features many other Looney Tunes characters including Wile E. Coyote, Yosemite Sam, and the Tasmanian Devil."
     },
     {
-      "id": "tt3559124",
+      "id": "tt0103584",
       "type": "series",
-      "name": "The Tom and Jerry Show",
-      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
-    },
-    {
-      "id": "tt0784896",
-      "type": "series",
-      "name": "Mickey Mouse Clubhouse",
-      "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.8",
+      "name": "X-Men",
+      "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
       "genres": [
         "Kids",
-        "Animation",
-        "Comedy",
         "Sci-Fi & Fantasy",
+        "Animation",
         "Action & Adventure"
       ],
-      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
+      "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
     },
     {
-      "id": "tt1660055",
+      "id": "tt0122834",
       "type": "series",
-      "name": "Scooby-Doo! Mystery Incorporated",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
-      "releaseInfo": "2010",
+      "name": "Samurai Pizza Cats",
+      "poster": "https://image.tmdb.org/t/p/w500/zQ4lohCOwaxb9T8VofAw2SkudxO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wZrUquHF7N20jzORTIpWwOm6B9z.jpg",
+      "releaseInfo": "1990",
       "imdbRating": "8.2",
       "genres": [
         "Animation",
-        "Mystery",
+        "Comedy",
+        "Action & Adventure",
+        "Kids"
+      ],
+      "description": "The setting is a Japanese looking village named \"Little Tokyo\"  where the Pizza Cats run a pizza fast food business. Little Tokyo is  populated by all kinds of animals. The official governor of the town is  the Emperor, but since he has gone bananas a council takes care of the  well-being of the village. One of the members of this council is called  Seymour \"Big\" Cheese, who secretly wishes to take over control of the  village. The pizza take away restaurant is merely a cover for their true  job... Whenever evil is afoot, the Pizza Cats are launched towards the  danger from the gun-lookalike clock tower that emerges from the top of  their restaurant."
+    },
+    {
+      "id": "tt0293731",
+      "type": "series",
+      "name": "Medabots",
+      "poster": "https://image.tmdb.org/t/p/w500/x4bQto8Jsphbd0VxLKcvqDQS0Mj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wbrbdpdEBuNCtgiqL9xObpma1zu.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Set in the near future, Medabots revolves around the super charged battling adventures of a group of kids and their pet robots. Fueled with artificial intelligence and a specialized arsenal of high powered weapons, Medabots compete against each other in exciting Robattles, with the winners acquiring Medaparts from the defeated Medabot.\n\nWith over 370 unique robots ready to Robattle, Medabots is filled with explosive adventures in a world where kids have the ultimate power. But more than anything else, these challenges are about courage and mind power, where the soul of the Medafighter and Medabot combine to emerge victorious."
+    },
+    {
+      "id": "tt0218775",
+      "type": "series",
+      "name": "Monster Rancher",
+      "poster": "https://image.tmdb.org/t/p/w500/lzh49cRWKSjNm98Cov0bBDvBww7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ttuBTSrNq4GSZyN01aPOvXYoOR3.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
         "Family",
+        "Action & Adventure",
         "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
+      "description": "Genki is a boy who loves playing the Monster Rancher games and one day he's somehow transported into the world of the video game where he meets the girl Holly and the monsters Mochi, Suezo, Golem, Tiger and Hare. Together, they are searching for a way to revive the Phoenix, which is the only monster capable of stopping the evil Moo."
     },
     {
-      "id": "tt1171785",
+      "id": "tt23858980",
       "type": "series",
-      "name": "Cooking Master Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/WUngFmcOcGKMeyTSuhxr00sUbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eJCp4VKGP4bMpUqV9z2wsGUbusf.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Comedy"
-      ],
-      "description": "After the death of his mother, a young boy travels to China and become a master chef, in his attempt to become head chef of his late mother's restaurant"
-    },
-    {
-      "id": "tt0108966",
-      "type": "series",
-      "name": "Super Pig",
-      "poster": "https://image.tmdb.org/t/p/w500/2B3eqlNIULKwo0X7qmwHf7W3rXd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8QnYftbKVqVzocx6MZJ6CUFruIz.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "7.0",
-      "genres": [
-        "Comedy",
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Family"
-      ],
-      "description": "One fateful day, Karin, a junior-high student, found what she thought was an injured piglet. However, the piglet was just exhausted from hunger. After the piglet regained his health by eating Karin's apple, he revealed that he is a prince, Tonrariano III, from a planet called Booringo. Tonrariano wanted to reward Karin for helping him and so he transformed her into a pig with superpowers. Karin was not at all pleased with the gift because she wanted to become a pretty superheroine like \"Cutey Chao\" (a parody of Cutey Honey), not Super Pig. Reluctantly, she became more interested in her role as Super Pig when she found out that she can turn into someone like \"Cutey Chao\" if she can collect 108 pearls through doing good deeds for other people."
-    },
-    {
-      "id": "tt0198254",
-      "type": "series",
-      "name": "Tom & Jerry Kids Show",
-      "poster": "https://image.tmdb.org/t/p/w500/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vLCIWnDNPC9bWDN7cAEMvTdqe1j.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "6.4",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Tom and Jerry in their childhood days, playing cat-and-mouse games even then."
-    },
-    {
-      "id": "tt0118289",
-      "type": "series",
-      "name": "Cow and Chicken",
-      "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iohe4KtMpFKYzuA3QIBRrcbJIbz.jpg",
-      "releaseInfo": "1997",
+      "name": "Rubble & Crew",
+      "poster": "https://image.tmdb.org/t/p/w500/5MA1tqT0yI57IlPBy0KRN6G2mhN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5SWWe369D4Fjs2RDVhMagNJLlps.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "7.1",
       "genres": [
         "Animation",
-        "Comedy",
         "Kids"
       ],
-      "description": "Follows the surreal adventures of a cow, named Cow, and her chicken brother, named Chicken. They are often antagonized by \"The Red Guy\", who poses as various characters to scam them."
+      "description": "Follow Rubble and his pup family as they use their awesome construction vehicles to build and repair whatever the town of Builder Cove needs in high-stakes adventures."
     },
     {
-      "id": "tt0081933",
+      "id": "tt4621212",
       "type": "series",
-      "name": "The Smurfs",
-      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.0",
+      "name": "Glitter Force Doki Doki",
+      "poster": "https://image.tmdb.org/t/p/w500/zr54XYhlqo5yE9Ue3LiBAu4zl4i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tWmvSuFN5dIad2R1PRXagBberYY.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
       "genres": [
         "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Family",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Thanks to Sharuru, a fairy from the Trump Kingdom, and the power of mysterious accessories called Cure Lovies, Mana transforms into Cure Heart! Mana, her close friend Rikka, her high-class childhood friend Alice, and the enigmatic, cool super idol singer Makoto all become legendary saviors. Together, they purify the Jikochu, who have forgotten about love!"
+    },
+    {
+      "id": "tt4148744",
+      "type": "series",
+      "name": "PJ Masks",
+      "poster": "https://image.tmdb.org/t/p/w500/sl4flhzM3uJAxfgQ9ibfEGbmn5I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kwxcf1Rxhd1jusTvIptSYEjl2NA.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animation",
+        "Kids",
         "Family",
         "Sci-Fi & Fantasy",
-        "Kids",
-        "Comedy"
+        "Action & Adventure"
       ],
-      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
-    },
-    {
-      "id": "tt0260622",
-      "type": "series",
-      "name": "Flower Angel",
-      "poster": "https://image.tmdb.org/t/p/w500/5nISfuXfMTC0XTzUWdx5auLCipI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z8zsrSjpCuvQSxWSkLJsJUk51t6.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Kids"
-      ],
-      "description": "The King of the Flower Planet is dying, but his heir can't take up the throne until the legendary Seven Color Flower, symbol of the King's power, is found. The Angels Cateau and Noveau are sent to Earth to find the Flower Girl, a young female who descends from both humans and Flower Angels (who once inhabited Earth, long ago) - and they find Lunlun in France. They convince her to go in a long journey to find the Flower - she'll know the good and bad sides of humans and Flower Angels (incarnated in the ambitious Togenishia and her sidekick Boris), and will fall in love with Serge Flora, a man who holds a great secret."
-    },
-    {
-      "id": "tt4458594",
-      "type": "series",
-      "name": "Blaze and the Monster Machines",
-      "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5KrC0kondGLZ6cgZNrOazPYSXGb.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Family",
-        "Comedy"
-      ],
-      "description": "AJ is an 8-year-old techie who drives monster-truck Blaze, the top racer in Axle City. The two go on adventures that have them taking on problems involving science and math. Many predicaments they face are caused by Blaze's rival, Crusher, a tractor-trailer that will do anything to beat other vehicles to the finish line. The animated series is billed as the first TV show for preschoolers to comprehensively cover areas of science, technology, engineering and math. Each episode introduces different STEM concepts, including buoyancy and trajectory."
+      "description": "Connor, Greg and Amaya are normal kids by day, but at night they activate their bracelets, which link into their pajamas and give them fantastic super powers, turning them into their alternate identities: the PJ Masks! The team consists of Catboy (Connor), Gekko (Greg) and Owlette (Amaya). Together, they go on adventures, solve mysteries, and learn valuable lessons."
     },
     {
       "id": "tt0320808",
@@ -212,20 +164,38 @@
       "description": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures."
     },
     {
-      "id": "tt0103584",
+      "id": "tt4458594",
       "type": "series",
-      "name": "X-Men",
-      "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "8.2",
+      "name": "Blaze and the Monster Machines",
+      "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5KrC0kondGLZ6cgZNrOazPYSXGb.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.5",
       "genres": [
         "Kids",
-        "Sci-Fi & Fantasy",
         "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "description": "AJ is an 8-year-old techie who drives monster-truck Blaze, the top racer in Axle City. The two go on adventures that have them taking on problems involving science and math. Many predicaments they face are caused by Blaze's rival, Crusher, a tractor-trailer that will do anything to beat other vehicles to the finish line. The animated series is billed as the first TV show for preschoolers to comprehensively cover areas of science, technology, engineering and math. Each episode introduces different STEM concepts, including buoyancy and trajectory."
+    },
+    {
+      "id": "tt3432210",
+      "type": "series",
+      "name": "Yo-kai Watch",
+      "poster": "https://image.tmdb.org/t/p/w500/k8EM9rl22UAGtR2YUHNHsnMWggn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wuhvEfQpyPC82NdGqGutWsHPDlO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids",
+        "Mystery",
+        "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
+      "description": "After elementary schooler Keita Amano (Nate Adams) frees a Yo-kai butler named Whisper, he is granted a special watch that allows him to see the Yo-kai causing trouble all around him."
     },
     {
       "id": "tt0053502",
@@ -244,12 +214,78 @@
       "description": "The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles."
     },
     {
-      "id": "tt6966158",
+      "id": "tt0853174",
       "type": "series",
-      "name": "Larva",
-      "poster": "https://image.tmdb.org/t/p/w500/jDZ2rAmJ8mTojT929wTRMFKpv2L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1WCzuy60z4Caww11JSZgwOmz3RF.jpg",
-      "releaseInfo": "2011",
+      "name": "Kikoriki",
+      "poster": "https://image.tmdb.org/t/p/w500/cR5Jzs1JpfIkVZGAGJPkLm85pKC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/trRaDnVmmzCxjO1nLUH8Jr8bruk.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.5",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Family"
+      ],
+      "description": "The Smeshariki are stylized rounded animals. Each of the nine characters has a unique personality and a range of interests with no negative characters among them. Plots are built not on the battle of opposing forces but on the unexpected situations the animated characters stumble upon in their interactions deemed similar to the ones that children may encounter in their everyday lives. Many of the topics foreground the guidance that friendship and community provide to the individual making his or her way in the world. Complex themes and specific cultural references place this cartoon firmly within the Russian tradition of animation. Much attention was devoted to the humor in the series, some of which has attracted adults as well."
+    },
+    {
+      "id": "tt0469008",
+      "type": "series",
+      "name": "Tokyo Mew Mew",
+      "poster": "https://image.tmdb.org/t/p/w500/vEBuze5ULPfMYfMX8BYuVa2moRs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ijLRv7VZzLhYiEt7UiBQowlVscr.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "description": "On her first date with the cutest boy in school, Ichigo is zapped by a  mysterious ray that scrambles her DNA with that of the endangered Iriomote wildcat. The next day, Ichigo discovers that she has developed the agility (and occasionally the ears and tail) of a cat, as well as the power to transform into a pink-haired superheroine, Mew Ichigo. She and four other girls, each endowed with the genes of a different \"Red Data\" animal, have been selected for the top-secret Mew Project, which aims to protect the Earth from an alien menace known as Deep Blue."
+    },
+    {
+      "id": "tt0281474",
+      "type": "series",
+      "name": "The New Woody Woodpecker Show",
+      "poster": "https://image.tmdb.org/t/p/w500/oizXc3SnlSWDqPMmfe4koUj4RRo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vdcuZ7YHLemlTZ5NPfbctumWIg2.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The funny bird drives people crazy with his antics."
+    },
+    {
+      "id": "tt1307224",
+      "type": "series",
+      "name": "Kid vs. Kat",
+      "poster": "https://image.tmdb.org/t/p/w500/gZoKC6Ltlia89f5Nrj4Or5duXPy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sEOXPdfhXcZwxLAFEqkhuSIHquL.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Ten-year-old Coop Burtonburger's life takes a turn for the worse when his little sister, Millie, brings home a mysterious stray cat who, in reality, is an evil cybernetic alien in disguise. To make matters worse, neither his family nor anyone else believes him, except for his best friend, Dennis. Now, Coop risks his life every day as he attempts to foil the cat's diabolical schemes and prove to the world that the family pet is an evil mastermind."
+    },
+    {
+      "id": "tt0169414",
+      "type": "series",
+      "name": "Arthur",
+      "poster": "https://image.tmdb.org/t/p/w500/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5k3JpB88vubqYVSHHiAhk2T8z17.jpg",
+      "releaseInfo": "1996",
       "imdbRating": "7.0",
       "genres": [
         "Animation",
@@ -257,38 +293,38 @@
         "Kids",
         "Family"
       ],
-      "description": "Two curious worms spend their days investigating the otherworldly objects that fall through the grate into their subterranean world."
+      "description": "The show revolves around the lives of 8-year-old Arthur Read, an anthropomorphic aardvark, his friends and family, and their daily interactions with each other."
     },
     {
-      "id": "tt23858980",
+      "id": "tt0296386",
       "type": "series",
-      "name": "Rubble & Crew",
-      "poster": "https://image.tmdb.org/t/p/w500/5MA1tqT0yI57IlPBy0KRN6G2mhN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5SWWe369D4Fjs2RDVhMagNJLlps.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.1",
+      "name": "The Wonderful Adventures of Nils",
+      "poster": "https://image.tmdb.org/t/p/w500/psIEYGliWH1quWZrKp92DJjtlvA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wreYhZYOxnTi3g2WYCHafdeggKo.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "7.7",
       "genres": [
         "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "description": "Follow Rubble and his pup family as they use their awesome construction vehicles to build and repair whatever the town of Builder Cove needs in high-stakes adventures."
+      "description": "Nils Holgersson is a young boy on a farm who is cruel to the animals. But when he catches the farm's little goblin it becomes one prank too many. He is magically shrunk and suddenly the farm animals are out for revenge. He flees on the back of the goose Morten and they join up with a flock of wild geese. Together they travel all over Sweden, with Nils hoping to find a way to become big again."
     },
     {
-      "id": "tt4148744",
+      "id": "tt8741368",
       "type": "series",
-      "name": "PJ Masks",
-      "poster": "https://image.tmdb.org/t/p/w500/sl4flhzM3uJAxfgQ9ibfEGbmn5I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kwxcf1Rxhd1jusTvIptSYEjl2NA.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
+      "name": "Rugrats",
+      "poster": "https://image.tmdb.org/t/p/w500/bk5bqkQVYC32lozZO6Z0ZLw32jv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nAboNRbDqCHapI0Gn7eHMmtWH5h.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
-        "Kids",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Comedy",
+        "Kids"
       ],
-      "description": "Connor, Greg and Amaya are normal kids by day, but at night they activate their bracelets, which link into their pajamas and give them fantastic super powers, turning them into their alternate identities: the PJ Masks! The team consists of Catboy (Connor), Gekko (Greg) and Owlette (Amaya). Together, they go on adventures, solve mysteries, and learn valuable lessons."
+      "description": "A reinvention of the beloved 90s cartoon, Rugrats follows a group of adventurous babies as they discover the big world around them. Led by Tommy Pickles, this toddler crew explores the world from their pint-sized and wildly imaginative perspective."
     }
   ]
 }

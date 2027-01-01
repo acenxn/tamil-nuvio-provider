@@ -7,7 +7,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "genres": [
         "Action",
         "Adventure",
@@ -19,7 +19,7 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.5",
@@ -241,7 +241,7 @@
       "id": "tt5074352",
       "type": "movie",
       "name": "Dangal",
-      "poster": "https://image.tmdb.org/t/p/w500/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/afZ4oNAxV2LYql0pcH0sza3DVnj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
       "releaseInfo": "2016",
       "imdbRating": "7.9",
@@ -497,7 +497,8 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure"
+        "Adventure",
+        "Family"
       ],
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
     },
