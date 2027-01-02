@@ -690,19 +690,19 @@
       "description": "A disgraced basketball coach is given the chance to coach a team of players who are intellectually disabled as part of community services. Gulshan has apprehensions at first and feels out of place but soon realizes they just might have what it takes to make it to the national championships."
     },
     {
-      "id": "tt1431045",
+      "id": "tt0910970",
       "type": "movie",
-      "name": "Deadpool",
-      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.6",
+      "name": "WALL·E",
+      "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.1",
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Animation",
+        "Family",
+        "Science Fiction"
       ],
-      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life."
+      "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE."
     },
     {
       "id": "tt1182937",
@@ -720,18 +720,19 @@
       "description": "A boring, reserved husband secretly becomes a lively, confident stranger to woo his own unaware wife only to make her fall head over heels for his dashing alter ego."
     },
     {
-      "id": "tt27419420",
+      "id": "tt1431045",
       "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "name": "Deadpool",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
       "genres": [
         "Action",
-        "Fantasy"
+        "Adventure",
+        "Comedy"
       ],
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
+      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life."
     }
   ]
 }

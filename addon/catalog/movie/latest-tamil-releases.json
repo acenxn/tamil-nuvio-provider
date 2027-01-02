@@ -63,6 +63,18 @@
       "description": "Two divine warriors in Devaloka become rivals for Avira, the guardian of a secret universe protecting the gods' most powerful weapons. Unable to choose between them, Avira seeks Lord Shiva's judgment. He sends both warriors to Earth as ordinary humans, where they must prove their worth through courage, wisdom, and character. Their journey through mortal life forms the heart of this extraordinary divine quest."
     },
     {
+      "id": "tt54233760",
+      "type": "movie",
+      "name": "The Silk & Cigarettes",
+      "poster": "https://image.tmdb.org/t/p/w500/DaqhxMQnIcDXBqmPLw5WPoZ708.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Bp9iNuZIJklnUI2wqNOTq49nGp.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Left alone while the city rains, two bachelors welcome a new housemate into their home, only for a small incident over a single cigarette to turn the living space miserable. As tensions rise, one of the old housemates is pushed into emotional exhaustion and slowly begins to take on qualities of love and care, reflecting Azhagi’s nature. What unfolds is not a fight, but a quiet transformation shaped by ego, miscommunication, and emotional imbalance."
+    },
+    {
       "id": "tt26439541",
       "type": "movie",
       "name": "Irandu Vaanam",
@@ -237,8 +249,8 @@
       "id": "tt39164868",
       "type": "movie",
       "name": "Hello Kadhal",
-      "poster": "https://image.tmdb.org/t/p/w500/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/88EcWV4VI6BZVEwzdulq7NUbZdA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d8MsjGoq4DqVUPeuV82856AaNSB.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.5",
       "genres": [
@@ -707,7 +719,7 @@
       "type": "movie",
       "name": "Dorothy",
       "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9jAEEcLJNsDd6PM1dD5WFZJeunA.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
@@ -1335,21 +1347,6 @@
         "Drama"
       ],
       "description": "Mithran's quiet, unwavering devotion to Lakshmi survives family opposition and social pressure - and finally leads them to the altar. But marriage brings burdens neither anticipated. Unfulfilled promises and unspoken failures slowly erode their bond, until a single broken vow spirals into a chain of events neither can control. Consumed by guilt and the fear of losing everything he fought for, Mithran is pushed to a breaking point - and the promise that follows will change both their lives forever."
-    },
-    {
-      "id": "tt39182439",
-      "type": "movie",
-      "name": "Con City",
-      "poster": "https://image.tmdb.org/t/p/w500/pJ4UwvLpek1jK8d540Ho8xI08iL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jzDjIHDknKz9jhTvBF9aSeoax1V.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.3",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "description": "Saravana, Mithra, Jacky, and Janaki, are skilled con artists hiding out as an ordinary family in Mulki, Karnataka. Their quiet life shatters when a young boy in their care is kidnapped, forcing them to use their old hustles one last time."
     }
   ]
 }

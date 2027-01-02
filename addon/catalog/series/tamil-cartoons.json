@@ -1082,6 +1082,22 @@
       "description": "Journey to the enchanted land of Equestria, where unicorn Twilight Sparkle and her pals have adventures and learn valuable lessons about friendship."
     },
     {
+      "id": "tt0235918",
+      "type": "series",
+      "name": "The Fairly OddParents",
+      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
+    },
+    {
       "id": "tt1871731",
       "type": "series",
       "name": "Ninjago: Masters of Spinjitzu",
@@ -1098,22 +1114,6 @@
         "Kids"
       ],
       "description": "When the fate of their world, Ninjago, is challenged by great threats, it's up to the ninja: Kai, Jay, Cole, Zane, Lloyd and Nya to save the world."
-    },
-    {
-      "id": "tt0235918",
-      "type": "series",
-      "name": "The Fairly OddParents",
-      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
     },
     {
       "id": "tt0101188",
@@ -1163,19 +1163,21 @@
       "description": "Takamine Kiyomaro, a depressed don't-care-about-the-world guy, was suddenly given a little demon named Zatch Bell to take care of. Little does he know that Zatch is embroiled in an intense fight to see who is the ruler of the demon world."
     },
     {
-      "id": "tt0449545",
+      "id": "tt0247117",
       "type": "series",
-      "name": "Curious George",
-      "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.3",
+      "name": "Moomin",
+      "poster": "https://image.tmdb.org/t/p/w500/oNwa7eEqZpnPaNGkFrvvd3mSKeJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rhgQsL0c44uS3B6KSdEXZJ4gkXh.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.6",
       "genres": [
         "Animation",
         "Family",
-        "Kids"
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Comedy"
       ],
-      "description": "With the help of his friend “The Man in the Yellow Hat,” a curious little monkey named George sets out on adventures to learn about the world around him."
+      "description": "In the remote and mysterious Moominvalley live the Moomins, gentle and peaceful creatures. Young Moomintroll and his family experience many strange adventures, both magical and mundane."
     },
     {
       "id": "tt1133480",
@@ -1196,36 +1198,33 @@
       "description": "Shugo Chara! centers on elementary school girl Amu Hinamori, whose popular exterior, referred to as \"cool and spicy\" by her classmates, contrasts with her introverted personality. When Amu wishes for the courage to be reborn as her would-be self, she is surprised to find three colorful eggs the next morning, which hatch into three Guardian Characters: Ran, Miki, and Su."
     },
     {
-      "id": "tt0247117",
+      "id": "tt0086815",
       "type": "series",
-      "name": "Moomin",
-      "poster": "https://image.tmdb.org/t/p/w500/oNwa7eEqZpnPaNGkFrvvd3mSKeJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rhgQsL0c44uS3B6KSdEXZJ4gkXh.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "8.6",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.8",
       "genres": [
         "Animation",
-        "Family",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Comedy"
+        "Kids"
       ],
-      "description": "In the remote and mysterious Moominvalley live the Moomins, gentle and peaceful creatures. Young Moomintroll and his family experience many strange adventures, both magical and mundane."
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
     },
     {
-      "id": "tt0318895",
+      "id": "tt27502465",
       "type": "series",
-      "name": "Hamtaro",
-      "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/stA5GUrX734b4pmYHay4Rd6hOxU.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.9",
+      "name": "LEGO Ninjago: Dragons Rising",
+      "poster": "https://image.tmdb.org/t/p/w500/5q3tfPVAcL9AlFcb8HXsOdHEtJR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6DI5VPrWvka4f08EA2n6eUDs3Ph.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
       "genres": [
         "Animation",
         "Action & Adventure",
         "Kids"
       ],
-      "description": "The cute and cuddly pet of 10-year-old Laura, Hamtaro is a small hamster with a big sense of adventure! Join Hamtaro and the adorable rodent rascals who captured the hearts of millions of children the world over."
+      "description": "A phenomenon known as the Merge has caused many legendary realms to suddenly combine into one, but their union is unstable. A Spinjitzu Ninja Master must train a new generation of heroes to help find Elemental Dragons who can save the planet before the forces of evil use the same dragon energy to destroy this new world."
     },
     {
       "id": "tt0056739",
@@ -1244,18 +1243,101 @@
       "description": "In the year 2000, Dr. Boyton creates a super-robot in his deceased son's image. He calls the robot Astro Boy. Astro Boy can swim oceans, leap over mountains, even fly into space on his own power. However, Astro Boy can't replace his son. Dr. Boyton becomes dissatisfied with the boy robot and disowns him.\n\nAstro Boy is befriended by Dr. Packadermus J. Elefun of the Institute of Science, who guides him through his adventures. Endowed with super strength, rocket-powered flight, a selfless heart and a kind demeanor, Astro Boy fights a never-ending crusade against the forces of evil!"
     },
     {
-      "id": "tt0086815",
+      "id": "tt0318895",
       "type": "series",
-      "name": "Thomas & Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wIe1HL7oMNwyltsqqx2sCPwNl4w.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.8",
+      "name": "Hamtaro",
+      "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stA5GUrX734b4pmYHay4Rd6hOxU.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.9",
       "genres": [
         "Animation",
+        "Action & Adventure",
         "Kids"
       ],
-      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience."
+      "description": "The cute and cuddly pet of 10-year-old Laura, Hamtaro is a small hamster with a big sense of adventure! Join Hamtaro and the adorable rodent rascals who captured the hearts of millions of children the world over."
+    },
+    {
+      "id": "tt0094469",
+      "type": "series",
+      "name": "Garfield and Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
+    },
+    {
+      "id": "tt0784896",
+      "type": "series",
+      "name": "Mickey Mouse Clubhouse",
+      "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.8",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
+    },
+    {
+      "id": "tt4859164",
+      "type": "series",
+      "name": "The Loud House",
+      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids"
+      ],
+      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
+    },
+    {
+      "id": "tt11645760",
+      "type": "series",
+      "name": "Digimon Adventure:",
+      "poster": "https://image.tmdb.org/t/p/w500/7Qspx2eFX0uBSQLLlAKnYrjZgse.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xsEMAdrDprq3Ldre56Rm0zqbfCA.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!"
+    },
+    {
+      "id": "tt1441577",
+      "type": "series",
+      "name": "Pretty Cure",
+      "poster": "https://image.tmdb.org/t/p/w500/f98O7QVHpOlB8ySyN1vVq1ttHHe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/49KwlG377i8sBNBAZ8k3PZfkBOj.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Kids",
+        "Family",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Nagisa Misumi and Honoka Yukishiro couldn't be more different. Nagisa is sporty and Honoka bookish, and while they attend the same school, they have very little in common - until one day, a shower of shooting stars brings two very unlikely visitors into their lives: Mepple and Mipple, refugees from the Garden of Light, which has been conquered by Darkness. Endowed with new and startling powers, Nagisa and Honoka become Cure Black and Cure White, the legendary warriors of light - together, they are Pretty Cure."
     },
     {
       "id": "tt0105941",
@@ -1289,69 +1371,101 @@
       "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage.\n\nShe was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
     },
     {
-      "id": "tt27502465",
+      "id": "tt1660055",
       "type": "series",
-      "name": "LEGO Ninjago: Dragons Rising",
-      "poster": "https://image.tmdb.org/t/p/w500/5q3tfPVAcL9AlFcb8HXsOdHEtJR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6DI5VPrWvka4f08EA2n6eUDs3Ph.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
+      "name": "Scooby-Doo! Mystery Incorporated",
+      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Kids"
-      ],
-      "description": "A phenomenon known as the Merge has caused many legendary realms to suddenly combine into one, but their union is unstable. A Spinjitzu Ninja Master must train a new generation of heroes to help find Elemental Dragons who can save the planet before the forces of evil use the same dragon energy to destroy this new world."
-    },
-    {
-      "id": "tt1441577",
-      "type": "series",
-      "name": "Pretty Cure",
-      "poster": "https://image.tmdb.org/t/p/w500/f98O7QVHpOlB8ySyN1vVq1ttHHe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/49KwlG377i8sBNBAZ8k3PZfkBOj.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Kids",
+        "Mystery",
         "Family",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Nagisa Misumi and Honoka Yukishiro couldn't be more different. Nagisa is sporty and Honoka bookish, and while they attend the same school, they have very little in common - until one day, a shower of shooting stars brings two very unlikely visitors into their lives: Mepple and Mipple, refugees from the Garden of Light, which has been conquered by Darkness. Endowed with new and startling powers, Nagisa and Honoka become Cure Black and Cure White, the legendary warriors of light - together, they are Pretty Cure."
-    },
-    {
-      "id": "tt11645760",
-      "type": "series",
-      "name": "Digimon Adventure:",
-      "poster": "https://image.tmdb.org/t/p/w500/7Qspx2eFX0uBSQLLlAKnYrjZgse.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xsEMAdrDprq3Ldre56Rm0zqbfCA.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
         "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!"
+      "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
     },
     {
-      "id": "tt4859164",
+      "id": "tt0283226",
       "type": "series",
-      "name": "The Loud House",
-      "poster": "https://image.tmdb.org/t/p/w500/r0r4rkSSqStPm7wRWHbb7uQM3qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8",
+      "name": "Totally Spies!",
+      "poster": "https://image.tmdb.org/t/p/w500/w4JZDCrWxDhO5wKUeTvVHSzaTDk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Action & Adventure"
+      ],
+      "description": "Totally Spies! depicts three girlfriends 'with an attitude' who have to cope with their daily lives at high school as well as the unpredictable pressures of international espionage. They confront the most intimidating - and demented - of villains, each with their own special agenda for demonic, global rude behavior."
+    },
+    {
+      "id": "tt0892700",
+      "type": "series",
+      "name": "The Penguins of Madagascar",
+      "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tdDRR3qnwwicr2DJbaaF8CDW168.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.5",
       "genres": [
         "Animation",
         "Comedy",
         "Family",
         "Kids"
       ],
-      "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
+      "description": "The adventures of four penguins—Skipper, Kowalski, Private, and Rico, who perform various commando-like missions to protect their home in the Central Park Zoo. The penguins often have to deal with problems caused, or made worse, by their zoo neighbors, King Julien XIII (a ring-tailed lemur), Maurice (an aye-aye), and Mort (a mouse lemur)."
+    },
+    {
+      "id": "tt0081933",
+      "type": "series",
+      "name": "The Smurfs",
+      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Family",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
+    },
+    {
+      "id": "tt0118289",
+      "type": "series",
+      "name": "Cow and Chicken",
+      "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iohe4KtMpFKYzuA3QIBRrcbJIbz.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Follows the surreal adventures of a cow, named Cow, and her chicken brother, named Chicken. They are often antagonized by \"The Red Guy\", who poses as various characters to scam them."
+    },
+    {
+      "id": "tt3559124",
+      "type": "series",
+      "name": "The Tom and Jerry Show",
+      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
+      "genres": [
+        "Family",
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
     },
     {
       "id": "tt2180201",
@@ -1370,35 +1484,35 @@
       "description": "Daa! Daa! Daa! UFO Baby is a Japanese children's animated television series produced by J.C.Staff, Directed by Hiroaki Sakurai, and was aired on NHK-BS2 from March 28, 2000 to February 26, 2002."
     },
     {
-      "id": "tt0094469",
+      "id": "tt0103584",
       "type": "series",
-      "name": "Garfield and Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.3",
+      "name": "X-Men",
+      "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
       "genres": [
+        "Kids",
+        "Sci-Fi & Fantasy",
         "Animation",
-        "Comedy",
-        "Kids"
+        "Action & Adventure"
       ],
-      "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
+      "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
     },
     {
-      "id": "tt0892700",
+      "id": "tt0281474",
       "type": "series",
-      "name": "The Penguins of Madagascar",
-      "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tdDRR3qnwwicr2DJbaaF8CDW168.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.5",
+      "name": "The New Woody Woodpecker Show",
+      "poster": "https://image.tmdb.org/t/p/w500/oizXc3SnlSWDqPMmfe4koUj4RRo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vdcuZ7YHLemlTZ5NPfbctumWIg2.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.8",
       "genres": [
         "Animation",
         "Comedy",
-        "Family",
         "Kids"
       ],
-      "description": "The adventures of four penguins—Skipper, Kowalski, Private, and Rico, who perform various commando-like missions to protect their home in the Central Park Zoo. The penguins often have to deal with problems caused, or made worse, by their zoo neighbors, King Julien XIII (a ring-tailed lemur), Maurice (an aye-aye), and Mort (a mouse lemur)."
+      "description": "The funny bird drives people crazy with his antics."
     },
     {
       "id": "tt4415288",
@@ -1420,23 +1534,6 @@
       "description": "As one of the seven mermaid princesses, Lucia must travel to the human world to protect the mermaid kingdoms."
     },
     {
-      "id": "tt0784896",
-      "type": "series",
-      "name": "Mickey Mouse Clubhouse",
-      "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.8",
-      "genres": [
-        "Kids",
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures."
-    },
-    {
       "id": "tt0976192",
       "type": "series",
       "name": "The Spectacular Spider-Man",
@@ -1451,126 +1548,6 @@
         "Family"
       ],
       "description": "Having spent the summer engaging common criminals with his new-found powers, not so typical 16-year-old Peter Parker must conceal his secret identity and battle super-villains in the real world as he enters his junior year of high school."
-    },
-    {
-      "id": "tt1660055",
-      "type": "series",
-      "name": "Scooby-Doo! Mystery Incorporated",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
-    },
-    {
-      "id": "tt2230557",
-      "type": "series",
-      "name": "Glitter Force",
-      "poster": "https://image.tmdb.org/t/p/w500/tahqw8y3BEjeBMLhwF516diK5Ch.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sFTubrjweAZ0YyR8fOgNZ94Xtz.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Comedy",
-        "Kids",
-        "Family",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Candy, a fairy from Märchenland follows the shining light that leads to the five legendary PreCure warriors in order to fight Bad End Kingdom villains who are trying to vanquish the entire world to the “Worst Ending."
-    },
-    {
-      "id": "tt3213642",
-      "type": "series",
-      "name": "Gundam Build Fighters",
-      "poster": "https://image.tmdb.org/t/p/w500/dzvm78n4yOmeO2FdtD2aAbjDTuG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9TCkLTsVeMLVy9vSpe6qHKLwIBK.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Family"
-      ],
-      "description": "Sei Iori is a Gunpla builder whose family runs a hobby shop in a small town. He aspires to be a Gunpla Battle champion like his father, but despite his exceptional building skills, he lacks the combat abilities to compete with other contestants. Then one day, he meets a mysterious boy named Reiji, who helps him improve his confidence in participating in Gunpla Battles. Together, Sei and Reiji battle their way to the 7th Gunpla Battle World Tournament."
-    },
-    {
-      "id": "tt3559124",
-      "type": "series",
-      "name": "The Tom and Jerry Show",
-      "poster": "https://image.tmdb.org/t/p/w500/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/utqCOvMmjjMTlXNZz6PHOzRM5QP.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
-      "genres": [
-        "Family",
-        "Animation",
-        "Comedy",
-        "Kids"
-      ],
-      "description": "The iconic cat and mouse rivals are back in a fresh take on the classic series. Preserving the look, characters and sensibility of the original, this series shines a brightly colored, high-definition lens on the madcap slapstick and never-ending battle that has made Tom and Jerry two of the most beloved characters of all time."
-    },
-    {
-      "id": "tt0112221",
-      "type": "series",
-      "name": "Wedding Peach",
-      "poster": "https://image.tmdb.org/t/p/w500/e304jgLE7y3Z7CPsxJoJm2ZW40s.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gzMbvJGbLlKYdByV73xaH1TUkZX.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Comedy",
-        "Action & Adventure",
-        "Drama",
-        "Kids",
-        "Family"
-      ],
-      "description": "Wedding Peach is a Japanese magical girl anime series created by Kunihiko Yuyuma, and was aired on TV Tokyo from April 5, 1995 to March 27, 1996."
-    },
-    {
-      "id": "tt0283226",
-      "type": "series",
-      "name": "Totally Spies!",
-      "poster": "https://image.tmdb.org/t/p/w500/w4JZDCrWxDhO5wKUeTvVHSzaTDk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Comedy",
-        "Action & Adventure"
-      ],
-      "description": "Totally Spies! depicts three girlfriends 'with an attitude' who have to cope with their daily lives at high school as well as the unpredictable pressures of international espionage. They confront the most intimidating - and demented - of villains, each with their own special agenda for demonic, global rude behavior."
-    },
-    {
-      "id": "tt0081933",
-      "type": "series",
-      "name": "The Smurfs",
-      "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Family",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Comedy"
-      ],
-      "description": "Classic Saturday-morning cartoon series featuring magical blue elf-like creatures called Smurfs. The Smurfs, named for their personalities, inhabit a village of mushroom houses in an enchanted forest. These loveable creatures are led by Papa Smurf and live carefree... except for one major threat to their existance: Gargamel, an evil but inept wizard who lives in a stone-built house in the forest; and his feline companion, the equally nasty Azrael."
     },
     {
       "id": "tt0198254",
@@ -1588,19 +1565,36 @@
       "description": "Tom and Jerry in their childhood days, playing cat-and-mouse games even then."
     },
     {
-      "id": "tt0118289",
+      "id": "tt1710177",
       "type": "series",
-      "name": "Cow and Chicken",
-      "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iohe4KtMpFKYzuA3QIBRrcbJIbz.jpg",
-      "releaseInfo": "1997",
+      "name": "Octonauts",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
+      "releaseInfo": "2010",
       "imdbRating": "7.1",
       "genres": [
         "Animation",
+        "Kids",
+        "Action & Adventure"
+      ],
+      "description": "Follows an underwater exploring crew made up of stylized anthropomorphic animals, a team of eight adventurers who live in an undersea base, the Octopod, from where they go on undersea adventures with the help of a fleet of aquatic vehicles."
+    },
+    {
+      "id": "tt0320808",
+      "type": "series",
+      "name": "The Adventures of Jimmy Neutron: Boy Genius",
+      "poster": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
         "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
         "Kids"
       ],
-      "description": "Follows the surreal adventures of a cow, named Cow, and her chicken brother, named Chicken. They are often antagonized by \"The Red Guy\", who poses as various characters to scam them."
+      "description": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures."
     }
   ]
 }

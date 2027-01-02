@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T04:50:07.481Z",
+  "updatedAt": "2027-01-02T13:00:09.380Z",
   "catalogs": {
     "latest-tamil-releases": {
       "type": "movie",
       "name": "Latest Tamil Releases",
-      "count": 125,
+      "count": 126,
       "usedFallback": false
     },
     "popular-tamil-movies": {
@@ -46,7 +46,7 @@
     "tamil-cartoons": {
       "type": "series",
       "name": "Tamil Cartoons",
-      "count": 120,
+      "count": 118,
       "usedFallback": false
     }
   },

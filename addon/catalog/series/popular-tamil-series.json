@@ -43,18 +43,18 @@
       "description": "A young lawyer, brilliant with case details, struggles to find her place within the legal fraternity. Her two opponents: her celebrated father and her stammer."
     },
     {
-      "id": "tt39182415",
+      "id": "tt29625288",
       "type": "series",
-      "name": "LBW: Love Beyond Wicket",
-      "poster": "https://image.tmdb.org/t/p/w500/tC5K8MkLipwV9bIdJV9SQcCzgUF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bMxAWOQN8Y0USoCrGSywQ0K2Sfb.jpg",
+      "name": "Akka",
+      "poster": "https://image.tmdb.org/t/p/w500/tdnHaR0vlKMQbjmaCs2V3LDmzSd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cVUKFfws4upCB4ytz5uGIONIiRc.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "7.9",
       "genres": [
         "Drama",
-        "Comedy"
+        "Crime"
       ],
-      "description": "A washed-up PT teacher, a legendary coach and a generation of misfit students come together to save a legacy."
+      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy."
     },
     {
       "id": "tt13357946",
@@ -70,20 +70,6 @@
       "description": "From amusement to awe, the nine human emotions of Indian aesthetic theory are explored in this anthology series."
     },
     {
-      "id": "tt29625288",
-      "type": "series",
-      "name": "Akka",
-      "poster": "https://image.tmdb.org/t/p/w500/tdnHaR0vlKMQbjmaCs2V3LDmzSd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cVUKFfws4upCB4ytz5uGIONIiRc.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy."
-    },
-    {
       "id": "tt20873118",
       "type": "series",
       "name": "Suzhal - The Vortex",
@@ -96,6 +82,20 @@
         "Mystery"
       ],
       "description": "A minor girl goes missing in a small town in Tamilnadu and an investigation follows. A sub inspector investigating a missing girl's case in a uncovers some shocking revelations and dirty truths those threaten to shake up the cultural societal fabric."
+    },
+    {
+      "id": "tt39182415",
+      "type": "series",
+      "name": "LBW: Love Beyond Wicket",
+      "poster": "https://image.tmdb.org/t/p/w500/tC5K8MkLipwV9bIdJV9SQcCzgUF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bMxAWOQN8Y0USoCrGSywQ0K2Sfb.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "A washed-up PT teacher, a legendary coach and a generation of misfit students come together to save a legacy."
     },
     {
       "id": "tt39151086",
@@ -155,19 +155,6 @@
       "description": "When newlyweds Varun and Nikitha move into a close-knit street, crime podcaster Archana and the neighbors soon suspect Nikitha is suffering severe domestic abuse."
     },
     {
-      "id": "tt27671508",
-      "type": "series",
-      "name": "Mathagam",
-      "poster": "https://image.tmdb.org/t/p/w500/3jnMI7H5820bkAOpSVLckTBT2Wl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7eNfGRNxnAPExNNnLn2aWLGhQzG.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.4",
-      "genres": [
-        "Crime"
-      ],
-      "description": "A \"dead\" gangster resurrects, and he is a man with an elaborate plan. With the city under threat, IPS officer Ashwath's only choice is to be two steps ahead..."
-    },
-    {
       "id": "tt22771498",
       "type": "series",
       "name": "Pettaikaali",
@@ -197,17 +184,17 @@
       "description": "To take revenge, Rayar and his two brothers are on a ruthless killing spree. At the same time, a family ruling Virudhunagar corporation for 40 years is facing turmoil and their throne is being challenged."
     },
     {
-      "id": "tt25966494",
+      "id": "tt27671508",
       "type": "series",
-      "name": "Ayali",
-      "poster": "https://image.tmdb.org/t/p/w500/sFQ46nRkYCCKj1zRU6AaeFVm32l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fxYSC7Z5HjzyNIhTL0C6bKTcue.jpg",
+      "name": "Mathagam",
+      "poster": "https://image.tmdb.org/t/p/w500/3jnMI7H5820bkAOpSVLckTBT2Wl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7eNfGRNxnAPExNNnLn2aWLGhQzG.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "imdbRating": "5.4",
       "genres": [
-        "Drama"
+        "Crime"
       ],
-      "description": "Young Tamizhselvi dreams of becoming a doctor. But her village, Veerappannai, has fearsome age-old customs and traditions which inadvertently suppress women of the village. Will she be able to overcome them?"
+      "description": "A \"dead\" gangster resurrects, and he is a man with an elaborate plan. With the city under threat, IPS officer Ashwath's only choice is to be two steps ahead..."
     },
     {
       "id": "tt38674953",
@@ -235,6 +222,19 @@
         "Mystery"
       ],
       "description": "Anu travels to Varanasi for her mother’s last rites, where a priest asks her to deliver an ancient relic to a temple in Tamil Nadu. While she plans to disobey his command, fate has other plans."
+    },
+    {
+      "id": "tt25966494",
+      "type": "series",
+      "name": "Ayali",
+      "poster": "https://image.tmdb.org/t/p/w500/sFQ46nRkYCCKj1zRU6AaeFVm32l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fxYSC7Z5HjzyNIhTL0C6bKTcue.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Young Tamizhselvi dreams of becoming a doctor. But her village, Veerappannai, has fearsome age-old customs and traditions which inadvertently suppress women of the village. Will she be able to overcome them?"
     },
     {
       "id": "tt27494250",
@@ -279,17 +279,19 @@
       "description": "In the desolate hinterlands of Tamil Nadu, a stranded urbanite enlists the help of three locals to find his missing family believed to have been abducted by nefarious beings of a cursed village. Meanwhile, a maniacal heir to a pharma empire sends a group of mercenaries to the same village to retrieve something long forgotten. Will they come out of this terror-stricken night alive?"
     },
     {
-      "id": "tt11393148",
+      "id": "tt21908550",
       "type": "series",
-      "name": "Queen",
-      "poster": "https://image.tmdb.org/t/p/w500/4wJPOwVKyMatK4dZYuZJ5Z2hl06.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m1uFrS71tRE9yRDFpLqQydgQ4CK.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "5.1",
+      "name": "Vadhandhi",
+      "poster": "https://image.tmdb.org/t/p/w500/1dXkWfyRQiibyQB8yNWjNussjCM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mRq7ZKtXp2eI52iQ2tLF2jWelLX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
       "genres": [
+        "Mystery",
+        "Crime",
         "Drama"
       ],
-      "description": "A brilliant young girl, who wishes to study further, is forced to become an actress. After achieving superstardom, she sets her eyes on political dominion while trying to rein in her wayward heart."
+      "description": "Vivek, a diligent cop, takes charge of the investigation of the murder of a beautiful young girl, Velonie. The rumours about her that spring up post her death threatens to irrevocably damage Velonie's image, Vivek must wade through a web of half-truths and confusing leads to solve the case."
     },
     {
       "id": "tt19733404",
@@ -305,46 +307,17 @@
       "description": "Anantham has sheltered and nurtured families since 1964. When Ananth, the son of the house owner returns to Anantham, he learns about the many untold past stories of the house."
     },
     {
-      "id": "tt25965602",
+      "id": "tt11393148",
       "type": "series",
-      "name": "Label",
-      "poster": "https://image.tmdb.org/t/p/w500/8zxQoEp3rqIB8SxhLQTXH1Mpw4Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r5TmzLH3TPGQ718k6R43Z4LIuJs.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
+      "name": "Queen",
+      "poster": "https://image.tmdb.org/t/p/w500/4wJPOwVKyMatK4dZYuZJ5Z2hl06.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m1uFrS71tRE9yRDFpLqQydgQ4CK.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "5.1",
       "genres": [
-        "Crime",
         "Drama"
       ],
-      "description": "An attempt for justice gets squashed when forced to take an unjust path. Will an aspiring judge stand his moral ground despite the identity forced upon him?"
-    },
-    {
-      "id": "tt15716624",
-      "type": "series",
-      "name": "Vilangu",
-      "poster": "https://image.tmdb.org/t/p/w500/p1VTdQ58aMEE8GkV9eBfu0ebnao.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rs9JwF3OghxJ0VDAQXlMIsYZzRj.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Paridhi, a cop undergoing a stressful personal situation, must solve a mysterious murder case that has put the police department on its toes."
-    },
-    {
-      "id": "tt15561184",
-      "type": "series",
-      "name": "Kuthukku Pathu",
-      "poster": "https://image.tmdb.org/t/p/w500/aMaPl94IU0IkCw5rydNm9hNZkVf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t4k6dWVnahCWwe3k64yyZeHSnDM.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A group of friends try sorting out issues between a couple. When one of them gets attacked by the relatives of the couple, all the friends react in a harsh manner. The entry of a few gangsters makes things complex from a hand fight."
+      "description": "A brilliant young girl, who wishes to study further, is forced to become an actress. After achieving superstardom, she sets her eyes on political dominion while trying to rein in her wayward heart."
     },
     {
       "id": "tt21320334",
@@ -362,61 +335,46 @@
       "description": "Four different people fall victim to their situations and must face the consequences of their actions. The choices they now make will define their outcomes."
     },
     {
-      "id": "tt21908550",
+      "id": "tt15716624",
       "type": "series",
-      "name": "Vadhandhi",
-      "poster": "https://image.tmdb.org/t/p/w500/1dXkWfyRQiibyQB8yNWjNussjCM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mRq7ZKtXp2eI52iQ2tLF2jWelLX.jpg",
+      "name": "Vilangu",
+      "poster": "https://image.tmdb.org/t/p/w500/p1VTdQ58aMEE8GkV9eBfu0ebnao.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rs9JwF3OghxJ0VDAQXlMIsYZzRj.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "7.1",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "description": "Vivek, a diligent cop, takes charge of the investigation of the murder of a beautiful young girl, Velonie. The rumours about her that spring up post her death threatens to irrevocably damage Velonie's image, Vivek must wade through a web of half-truths and confusing leads to solve the case."
-    },
-    {
-      "id": "tt12299956",
-      "type": "series",
-      "name": "Triples",
-      "poster": "https://image.tmdb.org/t/p/w500/qOHDSLFWZrPxkKlgY5nZLt244oC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sA5gM6avFQD1vF2hyBRb4wf7rPn.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.2",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Three friends set out to Goa to deal with a major problem that threatens to ruin their business, and lives. A loan shark, a politician who is on the lookout for his daughter, an ex-wife and a current girlfriend make their journey adventurous."
-    },
-    {
-      "id": "tt38568136",
-      "type": "series",
-      "name": "Kuttram Purindhavan",
-      "poster": "https://image.tmdb.org/t/p/w500/innSYNL2dv1TNTKb0bcKYnqdqcK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wyFde5LleXElpLLriTmztEGADgj.jpg",
-      "releaseInfo": "2025",
       "imdbRating": "8.0",
       "genres": [
         "Crime",
+        "Drama",
         "Mystery"
       ],
-      "description": "In a small-town, when a girl goes missing, Retiree Baskaran takes extreme measures to protect his grandson, Esther is consumed by guilt, and powerless constable Gautham races to find the truth. Secrets surface, leading to an uneasy alliance between Baskaran and Gautham, to a final showdown, justice is served, but guilt leaves some with closure and others haunted."
+      "description": "Paridhi, a cop undergoing a stressful personal situation, must solve a mysterious murder case that has put the police department on its toes."
     },
     {
-      "id": "tt32270661",
+      "id": "tt25965602",
       "type": "series",
-      "name": "Thalaimai Seyalagam",
-      "poster": "https://image.tmdb.org/t/p/w500/xKn7UPWLAJhJcQh5wNPbA7Ah5MT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b0A7BZy4Aon2Df3K721FAomxSQT.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
+      "name": "Label",
+      "poster": "https://image.tmdb.org/t/p/w500/8zxQoEp3rqIB8SxhLQTXH1Mpw4Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r5TmzLH3TPGQ718k6R43Z4LIuJs.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
       "genres": [
-        "Drama",
-        "Crime"
+        "Crime",
+        "Drama"
       ],
-      "description": "When the Chief Minister faces the bars of prison, a power struggle brews among the members of the ruling party. Meanwhile, the CBI follows a trail of murders from Jharkhand that might have a connection with another murder case in Tamil Nadu. However, things take an unexpected turn when all the chaos seems linked to each other."
+      "description": "An attempt for justice gets squashed when forced to take an unjust path. Will an aspiring judge stand his moral ground despite the identity forced upon him?"
+    },
+    {
+      "id": "tt15561184",
+      "type": "series",
+      "name": "Kuthukku Pathu",
+      "poster": "https://image.tmdb.org/t/p/w500/aMaPl94IU0IkCw5rydNm9hNZkVf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t4k6dWVnahCWwe3k64yyZeHSnDM.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A group of friends try sorting out issues between a couple. When one of them gets attacked by the relatives of the couple, all the friends react in a harsh manner. The entry of a few gangsters makes things complex from a hand fight."
     },
     {
       "id": "tt28744259",
@@ -433,6 +391,20 @@
       "description": "A rich entrepreneur struggling with an allergy to human touch finds a solution in a robot. But when it crashes before delivery, a 'real' replacement is sent."
     },
     {
+      "id": "tt32270661",
+      "type": "series",
+      "name": "Thalaimai Seyalagam",
+      "poster": "https://image.tmdb.org/t/p/w500/xKn7UPWLAJhJcQh5wNPbA7Ah5MT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b0A7BZy4Aon2Df3K721FAomxSQT.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "description": "When the Chief Minister faces the bars of prison, a power struggle brews among the members of the ruling party. Meanwhile, the CBI follows a trail of murders from Jharkhand that might have a connection with another murder case in Tamil Nadu. However, things take an unexpected turn when all the chaos seems linked to each other."
+    },
+    {
       "id": "tt11071276",
       "type": "series",
       "name": "Fingertip",
@@ -447,59 +419,18 @@
       "description": "The anthology series showcases how a single social media post, instigated by negative emotions, can change one's life forever."
     },
     {
-      "id": "tt21223050",
+      "id": "tt12299956",
       "type": "series",
-      "name": "Meme Boys",
-      "poster": "https://image.tmdb.org/t/p/w500/1aktD253QoJOl9nAQ3lddg1FARJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zE8RCQViITKXbxNwsnniMkagd6U.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.0",
+      "name": "Triples",
+      "poster": "https://image.tmdb.org/t/p/w500/qOHDSLFWZrPxkKlgY5nZLt244oC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sA5gM6avFQD1vF2hyBRb4wf7rPn.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2",
       "genres": [
         "Comedy",
         "Drama"
       ],
-      "description": "Four unassuming friends, launch an anonymous social media page \"Meme Boys\" shedding light on their oppressive college administration with a punch of humor. What starts as an innocent fun exercise, soon revolutionizes the entire college, birthing a movement of sorts in no time. With memes taking the college by storm, a cat-and-mouse game kicks off between the Meme Boys’ gang and the Dean."
-    },
-    {
-      "id": "tt15509558",
-      "type": "series",
-      "name": "Putham Pudhu Kaalai Vidiyaadhaa",
-      "poster": "https://image.tmdb.org/t/p/w500/v98aXekm5eBp8aLkyQVWOf6GXbX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wMGGzSfzNiYKKcOTuQmrzw4Xqio.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.0",
-      "genres": [
-        "Drama"
-      ],
-      "description": "This is a Tamil anthology series comprising five episodes. All five tales hark back to themes of love, hope and togetherness in trying times"
-    },
-    {
-      "id": "tt21340072",
-      "type": "series",
-      "name": "Emoji",
-      "poster": "https://image.tmdb.org/t/p/w500/pPpD48fMXKaoZ9IjPLIAb2C5O0F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yrnzeYJODBH09frYr8eDo425vgJ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.3",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Aadhav and Deeksha, a vibrant young couple are about to be separated as passion pulls them apart. Can love win them back together?"
-    },
-    {
-      "id": "tt12299732",
-      "type": "series",
-      "name": "Live Telecast",
-      "poster": "https://image.tmdb.org/t/p/w500/6XHskcxfTk36li7DrJiVVeNylzt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2kykWFnAZUyDvGwvThOvNcpapih.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "description": "A TV crew goes to a haunted house, where a family lives, to create a new live show that captures ghost on camera, only to be trapped inside with no way of getting out."
+      "description": "Three friends set out to Goa to deal with a major problem that threatens to ruin their business, and lives. A loan shark, a politician who is on the lookout for his daughter, an ex-wife and a current girlfriend make their journey adventurous."
     },
     {
       "id": "tt23642102",
@@ -516,6 +447,20 @@
       "description": "An accident followed by memory loss has Divya trying to piece her life together. Will her near and dear ones support her quest for the truth?"
     },
     {
+      "id": "tt38568136",
+      "type": "series",
+      "name": "Kuttram Purindhavan",
+      "poster": "https://image.tmdb.org/t/p/w500/innSYNL2dv1TNTKb0bcKYnqdqcK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wyFde5LleXElpLLriTmztEGADgj.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "description": "In a small-town, when a girl goes missing, Retiree Baskaran takes extreme measures to protect his grandson, Esther is consumed by guilt, and powerless constable Gautham races to find the truth. Secrets surface, leading to an uneasy alliance between Baskaran and Gautham, to a final showdown, justice is served, but guilt leaves some with closure and others haunted."
+    },
+    {
       "id": "tt26351394",
       "type": "series",
       "name": "Engga Hostel",
@@ -528,6 +473,20 @@
         "Drama"
       ],
       "description": "The relatable and curious life inside a Tamil Nadu engineering hostel by capturing the trials and tribulations of 6 engineering students and their struggles with identity, friendship, love, life and academics"
+    },
+    {
+      "id": "tt21211254",
+      "type": "series",
+      "name": "TamilRockerz",
+      "poster": "https://image.tmdb.org/t/p/w500/hV2qjOlqVOS0gcnU2trrF6hatgu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wlQTky8pIAUqDJs9QQ74WkLZERa.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.1",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Tamil Rockerz, an anonymous cyber pirates are threatening to release a highly anticipated film featuring a massively popular star. It's up to the cop Rudra to find the lawbreakers and bring them to justice."
     },
     {
       "id": "tt8055980",
@@ -557,20 +516,6 @@
       "description": "An eclectic bouquet of love stories – funny, quirky, deep and puzzling. While the stories converse with your heart, you also catch a glimpse into the soul of Chennai with its unique terrains and diverse inhabitants."
     },
     {
-      "id": "tt21211254",
-      "type": "series",
-      "name": "TamilRockerz",
-      "poster": "https://image.tmdb.org/t/p/w500/hV2qjOlqVOS0gcnU2trrF6hatgu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wlQTky8pIAUqDJs9QQ74WkLZERa.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.1",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Tamil Rockerz, an anonymous cyber pirates are threatening to release a highly anticipated film featuring a massively popular star. It's up to the cop Rudra to find the lawbreakers and bring them to justice."
-    },
-    {
       "id": "tt11123072",
       "type": "series",
       "name": "Iru Dhuruvam",
@@ -582,6 +527,61 @@
         "Crime"
       ],
       "description": "The series consists of hard-core police investigation stories dealing with investigation, detection and suspense."
+    },
+    {
+      "id": "tt15509558",
+      "type": "series",
+      "name": "Putham Pudhu Kaalai Vidiyaadhaa",
+      "poster": "https://image.tmdb.org/t/p/w500/v98aXekm5eBp8aLkyQVWOf6GXbX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wMGGzSfzNiYKKcOTuQmrzw4Xqio.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.0",
+      "genres": [
+        "Drama"
+      ],
+      "description": "This is a Tamil anthology series comprising five episodes. All five tales hark back to themes of love, hope and togetherness in trying times"
+    },
+    {
+      "id": "tt12299732",
+      "type": "series",
+      "name": "Live Telecast",
+      "poster": "https://image.tmdb.org/t/p/w500/6XHskcxfTk36li7DrJiVVeNylzt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2kykWFnAZUyDvGwvThOvNcpapih.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "description": "A TV crew goes to a haunted house, where a family lives, to create a new live show that captures ghost on camera, only to be trapped inside with no way of getting out."
+    },
+    {
+      "id": "tt21340072",
+      "type": "series",
+      "name": "Emoji",
+      "poster": "https://image.tmdb.org/t/p/w500/pPpD48fMXKaoZ9IjPLIAb2C5O0F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yrnzeYJODBH09frYr8eDo425vgJ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.3",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Aadhav and Deeksha, a vibrant young couple are about to be separated as passion pulls them apart. Can love win them back together?"
+    },
+    {
+      "id": "tt21223050",
+      "type": "series",
+      "name": "Meme Boys",
+      "poster": "https://image.tmdb.org/t/p/w500/1aktD253QoJOl9nAQ3lddg1FARJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zE8RCQViITKXbxNwsnniMkagd6U.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.0",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Four unassuming friends, launch an anonymous social media page \"Meme Boys\" shedding light on their oppressive college administration with a punch of humor. What starts as an innocent fun exercise, soon revolutionizes the entire college, birthing a movement of sorts in no time. With memes taking the college by storm, a cat-and-mouse game kicks off between the Meme Boys’ gang and the Dean."
     },
     {
       "id": "tt31701070",
@@ -599,6 +599,19 @@
       "description": "A sceptic one-eyed crime branch Inspector Rishi Nandhan assisted by his two trusted sub-inspectors Ayyanar and Chitra, investigates strange and mind-bending cases involving supernatural or paranormal phenomena. He stops at nothing in his efforts to find the truth behind unexplainable murders while also battling various challenges in his personal life."
     },
     {
+      "id": "tt8273246",
+      "type": "series",
+      "name": "As I'm Suffering From Kadhal",
+      "poster": "https://image.tmdb.org/t/p/w500/kh8niKfsAu294A4pq9l68SknQ5L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m0gnmQGEwDgYRAt1sTXSwjjNw3l.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.2",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "The different problems that arise between couples before they tie the knot and after, the issues faced by couples who don’t believe in the concept of marriage and the complications in the life of a divorcee."
+    },
+    {
       "id": "tt28434030",
       "type": "series",
       "name": "Chutney Sambar",
@@ -611,19 +624,6 @@
         "Drama"
       ],
       "description": "An orphaned street vendor unexpectedly becomes part of his wealthy stepbrother's family, navigating the challenges of gaining acceptance in his new circumstances."
-    },
-    {
-      "id": "tt8273246",
-      "type": "series",
-      "name": "As I'm Suffering From Kadhal",
-      "poster": "https://image.tmdb.org/t/p/w500/kh8niKfsAu294A4pq9l68SknQ5L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m0gnmQGEwDgYRAt1sTXSwjjNw3l.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.2",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "The different problems that arise between couples before they tie the knot and after, the issues faced by couples who don’t believe in the concept of marriage and the complications in the life of a divorcee."
     },
     {
       "id": "tt16227378",
@@ -641,31 +641,17 @@
       "description": "To solve a kidnapping case of a high-profile politician and to investigate the mysterious disappearances of men from the city's affluent families, ACP Robert Vasudevan is appointed. Will he succeed in finding the culprit?"
     },
     {
-      "id": "tt10230036",
+      "id": "tt13090856",
       "type": "series",
-      "name": "Auto Shankar",
-      "poster": "https://image.tmdb.org/t/p/w500/p8QH55ZOAMhV5uyct5fFntoBtba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ofXn61tdE0Fu2wOZ84a9hFdOw7x.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.7",
+      "name": "Time Enna Boss!?",
+      "poster": "https://image.tmdb.org/t/p/w500/3LabFHWsP0Ofh619ssiosEhGJOB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5eo7obBU8GCLKxz9ggOIxSPuGhn.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "5.7",
       "genres": [
-        "Crime"
+        "Comedy"
       ],
-      "description": "Based on horrifying true incidents that happened between 1985 - 1995 in Chennai, still remembered as 'Once upon a time in Madras'."
-    },
-    {
-      "id": "tt21908802",
-      "type": "series",
-      "name": "Sweet Kaaram Coffee",
-      "poster": "https://image.tmdb.org/t/p/w500/qhm8HKWUVS5BbWLqM8C4AE2NnXl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2ndoTmP1kXXAb8n9YqOd3rqT4wl.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "description": "Braving the unknown, three women of different generations living in the same house set off on an epic road trip as an attempt to put themselves before the people they are bound by for the first time."
+      "description": "Bala - an average IT guy, is forced to host 4 random time travellers who land up in his new house until they find their way back. But will they ever leave?"
     },
     {
       "id": "tt9377880",
@@ -679,6 +665,33 @@
         "Drama"
       ],
       "description": "Deva gets introduced as an arrogant beast. An advocate fighting for proper judgment to shut down the corrupt industry, two struggling villagers who are trying their luck, a doctor and his loneliness and an ambitious PT teacher who plans to arrange money to build the unsteady school building by sending students to a reality show are introduced"
+    },
+    {
+      "id": "tt10230036",
+      "type": "series",
+      "name": "Auto Shankar",
+      "poster": "https://image.tmdb.org/t/p/w500/p8QH55ZOAMhV5uyct5fFntoBtba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ofXn61tdE0Fu2wOZ84a9hFdOw7x.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.7",
+      "genres": [
+        "Crime"
+      ],
+      "description": "Based on horrifying true incidents that happened between 1985 - 1995 in Chennai, still remembered as 'Once upon a time in Madras'."
+    },
+    {
+      "id": "tt38126232",
+      "type": "series",
+      "name": "The Game: You Never Play Alone",
+      "poster": "https://image.tmdb.org/t/p/w500/c7WlnmjQvcKIoaUtOzzb951Hc5E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hDsoCUGGPB0F8MddjII2RuhNVr1.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "description": "A career-driven game developer fights back against misogynistic expectations after she becomes the target of brutal attacks online and in real life."
     },
     {
       "id": "tt13331708",
@@ -695,18 +708,18 @@
       "description": "Saraswathi believes she is the only woman in her husband Bharathi's life. However, a marriage alliance for their son brings back a blast from the past."
     },
     {
-      "id": "tt12299774",
+      "id": "tt21908802",
       "type": "series",
-      "name": "November Story",
-      "poster": "https://image.tmdb.org/t/p/w500/l93GSW1EO7qO6bPUp5qHCDkfyOT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vRlWWaCZ5Bt0etqwkae4viuO3WP.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
+      "name": "Sweet Kaaram Coffee",
+      "poster": "https://image.tmdb.org/t/p/w500/qhm8HKWUVS5BbWLqM8C4AE2NnXl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2ndoTmP1kXXAb8n9YqOd3rqT4wl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
       "genres": [
-        "Crime",
-        "Mystery"
+        "Comedy",
+        "Family"
       ],
-      "description": "A celebrated crime novelist suffering from Alzheimer's is found at a murder scene with no memory of what happened. Now, it is up to his daughter to save him."
+      "description": "Braving the unknown, three women of different generations living in the same house set off on an epic road trip as an attempt to put themselves before the people they are bound by for the first time."
     },
     {
       "id": "tt27510191",
@@ -723,17 +736,18 @@
       "description": "Vyom, the school principal's a nerdy teenager son is disliked by most of his classmates, has only four friends, and a crush, Tara. When Tara goes missing and found dead, Vyom decides to solve the mystery behind her death."
     },
     {
-      "id": "tt13090856",
+      "id": "tt12299774",
       "type": "series",
-      "name": "Time Enna Boss!?",
-      "poster": "https://image.tmdb.org/t/p/w500/3LabFHWsP0Ofh619ssiosEhGJOB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5eo7obBU8GCLKxz9ggOIxSPuGhn.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.7",
+      "name": "November Story",
+      "poster": "https://image.tmdb.org/t/p/w500/l93GSW1EO7qO6bPUp5qHCDkfyOT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vRlWWaCZ5Bt0etqwkae4viuO3WP.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
       "genres": [
-        "Comedy"
+        "Crime",
+        "Mystery"
       ],
-      "description": "Bala - an average IT guy, is forced to host 4 random time travellers who land up in his new house until they find their way back. But will they ever leave?"
+      "description": "A celebrated crime novelist suffering from Alzheimer's is found at a murder scene with no memory of what happened. Now, it is up to his daughter to save him."
     },
     {
       "id": "tt9372626",
@@ -748,20 +762,6 @@
         "Drama"
       ],
       "description": "The series follows 24 year old Mahati (Amrutha Srinivasan) through a series of misadventures that begin after being forced into an arranged marriage. Then the newly married Mahati accidentally stabs her husband to death in self-defense after a heated argument. She then promptly wipes her blood-spattered face and calls her boyfriend to clean up the mess. This sets off a chain of events that the true nature of every character involved in this marriage"
-    },
-    {
-      "id": "tt38126232",
-      "type": "series",
-      "name": "The Game: You Never Play Alone",
-      "poster": "https://image.tmdb.org/t/p/w500/c7WlnmjQvcKIoaUtOzzb951Hc5E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hDsoCUGGPB0F8MddjII2RuhNVr1.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "description": "A career-driven game developer fights back against misogynistic expectations after she becomes the target of brutal attacks online and in real life."
     },
     {
       "id": "tt8737004",
