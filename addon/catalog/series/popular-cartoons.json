@@ -667,6 +667,21 @@
       "description": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn’t change it for the world!"
     },
     {
+      "id": "tt0278238",
+      "type": "series",
+      "name": "Samurai Jack",
+      "poster": "https://image.tmdb.org/t/p/w500/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/CrVAqxtdmvelqVcj8pVeQg7wNV.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Animation"
+      ],
+      "description": "A great warrior is displaced to the distant future by the evil shape-shifting wizard Aku. The world has become a bleak place under the rule of Aku, segregated into fantastic tribes and ruled by Aku's evil robot warlords. Jack travels this foreign landscape in search of a time portal that can return him to his home time so he can \"undo the future that is Aku!\"."
+    },
+    {
       "id": "tt0094469",
       "type": "series",
       "name": "Garfield and Friends",
@@ -727,21 +742,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "In attempt to find a non-violent alternative for reducing Hell's overpopulation, the daughter of Lucifer opens a rehabilitation hotel that offers a group of misfit demons a chance at redemption."
-    },
-    {
-      "id": "tt0278238",
-      "type": "series",
-      "name": "Samurai Jack",
-      "poster": "https://image.tmdb.org/t/p/w500/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/CrVAqxtdmvelqVcj8pVeQg7wNV.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.4",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure",
-        "Animation"
-      ],
-      "description": "A great warrior is displaced to the distant future by the evil shape-shifting wizard Aku. The world has become a bleak place under the rule of Aku, segregated into fantastic tribes and ruled by Aku's evil robot warlords. Jack travels this foreign landscape in search of a time portal that can return him to his home time so he can \"undo the future that is Aku!\"."
     },
     {
       "id": "tt0784896",

@@ -19,7 +19,7 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.5",
@@ -227,7 +227,7 @@
       "type": "movie",
       "name": "Project Hail Mary",
       "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
       "releaseInfo": "2026",
       "imdbRating": "8.6",
       "genres": [
@@ -497,8 +497,7 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure",
-        "Family"
+        "Adventure"
       ],
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
     },
